@@ -281,6 +281,112 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "29 ilde düzenlenen sahte içki operasyonu kapsamında 76 şüpheli hakkında adli işlem başlatıldı ve binlerce litre sahte alkol ele geçirildi.",
       "focusKeyword": "sahte içki operasyonu"
+    },
+    {
+      "title": "Manchester City'nin Kural İhlali Davası Temyiz Süreci Başladı",
+      "srcTitles": [
+        "Manchester City'nin kural ihlali davasında temyiz süreci başlıyor",
+        "M.City davasında temyiz süreci başlıyor",
+        "Manchester City'nin kural ihlali davasında temyiz süreci başlıyor"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor-43414078",
+        "https://www.haberturk.com/spor/manchester-city-nin-kural-ihlali-davasinda-temyiz-sureci-basliyor-3934853",
+        "https://www.aa.com.tr/tr/spor/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor/4158237"
+      ],
+      "ts": 1797265372741,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/manchester-citynin-kural-ihlali-davas.html",
+      "metaDescription": "İngiltere Premier Lig ekibi Manchester City'nin mali kuralları ihlal davasında temyiz duruşmaları Londra'da başladı. Karar 2027 başında bekleniyor.",
+      "focusKeyword": "Manchester City"
+    },
+    {
+      "title": "Trabzonspor Puan Kayıplarını Deplasmanda Yaşıyor",
+      "srcTitles": [
+        "Trabzonspor, tüm kayıplarını deplasmanda yaşadı",
+        "Trabzonspor, tüm kayıplarını deplasmanda yaşadı",
+        "Trabzonspor, tüm kayıplarını deplasmanda yaşadı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/trabzonspor-tum-kayiplarini-deplasmanda-yasadi-43413760",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/14/trabzonspor-tum-kayiplarini-deplasmanda-yasadi",
+        "https://www.aa.com.tr/tr/spor/trabzonspor-tum-kayiplarini-deplasmanda-yasadi/4157964"
+      ],
+      "ts": 1797265382082,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-puan-kayplarn-deplasmanda.html",
+      "metaDescription": "Trabzonspor, Süper Lig'in 15. haftasında Fenerbahçe'ye yenilerek tüm puan kayıplarını dış sahada yaşadı ve zirve yarışında yara aldı.",
+      "focusKeyword": "Trabzonspor"
+    },
+    {
+      "title": "T3 FPV Dron Akademisi Staj Programı Başvuruları Başladı",
+      "srcTitles": [
+        "Dron Akademisi'ne staj başvuruları başladı",
+        "T3 FPV Dron Akademisi Staj Programı için başvurular başladı",
+        "T3 FPV Dron Akademisi Staj Programı için başvurular başladı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/t3-vakfi-universite-ogrencilerine-yonelik-fpv-dron-akademisi-basvurularini-acti-3934538",
+        "https://www.trthaber.com/haber/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi-966374.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi/4157029"
+      ],
+      "ts": 1797265421964,
+      "score": 85,
+      "originality": 22,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "T3 FPV Dron Akademisi Staj Programı başvuruları üniversite öğrencileri için başladı. Son başvuru tarihi 21 Aralık 2026 olarak duyuruldu.",
+      "focusKeyword": "T3 FPV Dron Akademisi Staj Programı"
+    },
+    {
+      "title": "Borsa İstanbul BIST 100 endeksi günü yükselişle kapattı",
+      "srcTitles": [
+        "SON DAKİKA HABERİ: Borsa günü yükselişle tamamladı",
+        "Borsa günü yükselişle tamamladı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/borsa/son-dakika-haberi-borsa-gunu-yukselisle-tamamladi-3506978",
+        "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4158562"
+      ],
+      "ts": 1797265443571,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/borsa-istanbul-bist-100-endeksi-gunu.html",
+      "metaDescription": "Borsa İstanbul'da BIST 100 endeksi 14 Aralık 2026 tarihinde yüzde 1,04 değer kazanarak günü 10.888,30 puandan tamamladı.",
+      "focusKeyword": "BIST 100 endeksi"
+    },
+    {
+      "title": "TCDD 67 işçi alımı başvuruları başladı: Şartlar ve detaylar",
+      "srcTitles": [
+        "TCDD PERSONEL ALIMI 2026: İŞKUR Başvurusu Nasıl Yapılır? TCDD Engelli ve Eski Hükümlü İşçi Alımı Başvuru Şartları Neler?",
+        "TCDD işçi alımı 2026. TCDD 67 engelli ve eski hükümlü işçi alımı başvurusu nasıl yapılır?"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/tcdd-personel-alimi-2026-iskur-basvurusu-nasil-yapilir-tcdd-engelli-ve-eski-hukumlu-isci-alimi-basvuru-sartlari-neler-3506798",
+        "https://www.ntv.com.tr/turkiye/galeri-tcdd-isci-alimi-2026-tcdd-67-engelli-ve-eski-hukumlu-isci-alimi-basvurusu-nasil-yapilir-1755417"
+      ],
+      "ts": 1797265451718,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tcdd-67-isci-alm-basvurular-baslad.html",
+      "metaDescription": "TCDD 67 işçi alımı başvuru süreci İŞKUR üzerinden başladı. Engelli ve eski hükümlü personel alımı şartları, tarihleri ve kura detayları haberimizde.",
+      "focusKeyword": "TCDD 67 işçi alımı"
     }
   ]
 }
