@@ -649,6 +649,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Çin'in Gansu eyaletinde 5,8 büyüklüğündeki deprem sabah saatlerinde 61 ölü, 121 yaralı ve 6 bin 300'den fazla evin hasar görmesine yol açtı.",
       "focusKeyword": "Çin'de 5,8 Deprem"
+    },
+    {
+      "title": "Bakan Kurum'dan TOKİ konutları eleştirisine sert yanıt",
+      "srcTitles": [
+        "Bakan Kurum'dan \"Nerede bu TOKİ konutları?\" diyen milletvekiline sert cevap",
+        "Bakan Kurum’dan, “Nerede bu TOKİ Konutları?” diyen Selçuk Özdağ'a sert cevap: Bu kadar emeğe asla leke sürdürmem",
+        "Bakan Kurum’dan “Nerede bu TOKİ konutları?” diyen vekile sert cevap: “Geleceksin sahaya bakacaksın”"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bakan-kurumdan-nerede-bu-toki-konutlari-diyen-milletvekiline-sert-cevap-3506999",
+        "https://www.hurriyet.com.tr/gundem/bakan-kurumdan-nerede-bu-toki-konutlari-diyen-selcuk-ozdaga-sert-cevap-bu-kadar-emege-asla-leke-surdurmem-43414279",
+        "https://www.sabah.com.tr/gundem/2026/12/14/bakan-kurumdan-nerede-bu-toki-konutlari-diyen-vekile-sert-cevap-geleceksin-sahaya-bakacaksin"
+      ],
+      "ts": 1797271288459,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, TBMM'deki TOKİ konutları tartışmasında eleştirilere veri ve projelerle yanıt verdi.",
+      "focusKeyword": "TOKİ konutları"
+    },
+    {
+      "title": "Trump'tan G20 Zirvesi'nde İran ve Ukrayna Açıklaması",
+      "srcTitles": [
+        "Trump'tan G20'de İran mesajı",
+        "ABD Başkanı Trump'tan G20'de İran mesajı: Nükleer silaha sahip olamayacak"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/trumptan-g20de-iran-mesaji-3506993",
+        "https://www.sabah.com.tr/dunya/abd-baskani-trumptan-g20de-iran-mesaji-nukleer-silaha-sahip-olamayacak-7722087"
+      ],
+      "ts": 1797271302840,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-g20-zirvesinde-iran-ve-ukrayna.html",
+      "metaDescription": "ABD Başkanı Donald Trump, Miami'deki G20 Zirvesi açılışında İran'ın nükleer silaha sahip olamayacağını vurguladı ve ateşkes duyurdu.",
+      "focusKeyword": "G20 Zirvesi"
+    },
+    {
+      "title": "AK Parti Genel Başkan Yardımcısı Zorlu Kazakistan'da",
+      "srcTitles": [
+        "AK Parti Genel Başkan Yardımcısı Zorlu, Kazakistanda temaslarda bulundu",
+        "AK Parti Genel Başkan Yardımcısı Zorlu, bağımsızlığının 35. yılında Kazakistan’da temaslarda bulundu"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turk-dunyasi/ak-parti-genel-baskan-yardimcisi-zorlu-kazakistanda-temaslarda-bulundu-966536.html",
+        "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-bagimsizliginin-35-yilinda-kazakistan-da-temaslarda-bulundu/4158644"
+      ],
+      "ts": 1797271320446,
+      "score": 95,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ak-parti-genel-baskan-yardmcs-zorlu.html",
+      "metaDescription": "AK Parti Genel Başkan Yardımcısı Kürşad Zorlu, Kazakistan'ın bağımsızlığının 35. yılı dolayısıyla başkent Astana'da temaslarda bulundu.",
+      "focusKeyword": "Kürşad Zorlu"
+    },
+    {
+      "title": "2026 PUBG Mobile Dünya Şampiyonası İstanbul'da Tamamlandı",
+      "srcTitles": [
+        "PUBG Mobile Dünya Şampiyonası espor, müzik ve eğlence dünyasını İstanbul’da buluşturdu",
+        "PUBG Mobile Dünya Şampiyonası Espor, müzik ve eğlence dünyasını İstanbul'da buluşturdu"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/pubg-mobile-dunya-sampiyonasi-espor-muzik-ve-eglence-dunyasini-istanbulda-bulusturdu-43414265",
+        "https://www.haberturk.com/spor/pubg-mobile-dunya-sampiyonasi-espor-muzik-ve-eglence-dunyasini-istanbul-da-bulusturdu-3934906"
+      ],
+      "ts": 1797271327656,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2026-pubg-mobile-dunya-sampiyonas.html",
+      "metaDescription": "2026 PUBG Mobile Dünya Şampiyonası İstanbul'da sona erdi. Güney Koreli DK şampiyon olurken Türk ekibi Gaming Stars ikinci sırada yer aldı.",
+      "focusKeyword": "2026 PUBG Mobile Dünya Şampiyonası"
+    },
+    {
+      "title": "Abdullah Kiğılı son yolculuğuna uğurlandı",
+      "srcTitles": [
+        "Abdullah Kiğılı son yolculuğuna uğurlandı",
+        "İş insanı Abdullah Kiğılı son yolculuğuna uğurlandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/abdullah-kigili-son-yolculuguna-ugurlandi-966534.html",
+        "https://www.haberturk.com/ekonomi/is-insani-abdullah-kigili-hayatini-kaybetti-3934762"
+      ],
+      "ts": 1797271358839,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abdullah-kigl-son-yolculuguna-ugurland.html",
+      "metaDescription": "İş insanı ve spor adamı Abdullah Kiğılı, İstanbul'da düzenlenen cenaze töreninin ardından son yolculuğuna uğurlandı.",
+      "focusKeyword": "Abdullah Kiğılı"
     }
   ]
 }
