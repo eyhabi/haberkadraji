@@ -1,17 +1,18 @@
 #!/usr/bin/env node
 "use strict";
 /*
- * Haber Botu Pro — Chrome'suz çalıştırıcı (GitHub Actions)
- * Eklentinin (bot2/shared.js) kurallarını kullanır: RSS toplama, kümeleme,
- * AI sağlayıcı zinciri, kalite denetimi, mükerrer koruma, nofollow kaynaklar.
- * Yayın: Blogger API v3 (etiketler dahil). Görseller: ImgBB (ücretsiz hesap).
+ * Haber Botu Pro — Chrome'suz çalıştırıcı (GitHub Actions) — v7
+ * Eklentinin (lib/shared.js) kurallarını kullanır.
+ * v7: ana metin çıkarımı (article/JSON-LD), özgünlük (kaynağa benzerlik) denetimi,
+ *     hassas konu kapısı, kategori zorlaması, iç bağlantı (İlgili haberler),
+ *     NewsArticle yapılandırılmış veri, 503 yoğunluk için yeniden deneme, özet raporu.
  */
 const fs = require("fs");
 const path = require("path");
 const HB = require("./lib/shared.js");
 
 const ENV = process.env;
-const UA = "Mozilla/5.0 (compatible; HaberBotuPro/6.0)";
+const UA = "Mozilla/5.0 (compatible; HaberBotuPro/7.0)";
 const BLOG_URL = (ENV.BLOG_URL || HB.DEFAULT_CFG.site.blogUrl).replace(/\/+$/, "");
 const BLOG_ID = ENV.BLOG_ID || "";
 const PUBLISH = (ENV.PUBLISH || "draft").toLowerCase();      // draft | live
@@ -19,14 +20,18 @@ const MAX_POSTS = Math.max(1, Math.min(5, parseInt(ENV.MAX_POSTS || "2", 10)));
 const MAX_PER_DAY = Math.max(1, parseInt(ENV.MAX_PER_DAY || "12", 10));
 const MIN_SCORE = parseInt(ENV.MIN_SCORE || "75", 10);
 const LIVE_MIN_SCORE = 85;
+const ORIGINALITY_MAX = 0.3;     // 8 kelimelik parçaların %30'undan fazlası kaynakla birebirse reddet
 const MULTI_SOURCE_ONLY = ENV.MULTI_SOURCE_ONLY !== "0";
 const CONTENT_TYPE = ENV.CONTENT_TYPE || "haber";
 const SITE_NAME = ENV.SITE_NAME || HB.DEFAULT_CFG.site.name;
 const DRY = ENV.DRY_RUN === "1";
 const HIST_FILE = path.join(__dirname, "data", "history.json");
+// Hassas konular: otomatik yayın yerine taslakta bırakılır (kendi kararınızla genişletin)
+const SENSITIVE_RE = /saldır|bombalı|patlama|cinayet|intihar|tecavüz|istismar|terör|rehin|kaza.{0,20}(öl|hayat)|yangın.{0,20}(öl|hayat)|deprem.{0,20}(öl|enkaz)|ölü|hayatını kaybet/i;
 
 const log = (...a) => console.log(new Date().toISOString(), ...a);
 const safeLog = (s) => String(s).replace(/(key|token|secret)=[^&\s]+/gi, "$1=***");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /* ---------- ağ ---------- */
 function fetchT(url, opts = {}, ms = 15000) {
@@ -40,7 +45,7 @@ async function pool(tasks, limit) {
   return out;
 }
 
-/* ---------- RSS / Atom (eklentiyle aynı mantık) ---------- */
+/* ---------- RSS / Atom ---------- */
 function tagText(block, tag) {
   const r = new RegExp(`<${tag}(?:\\s[^>]*)?>\\s*(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?\\s*</${tag}>`, "i");
   const m = block.match(r);
@@ -70,7 +75,7 @@ function parseFeed(xml, feed) {
 
 async function loadFeeds() {
   const res = await pool(HB.FEEDS.map((f) => async () => {
-    const r = await fetchT(f.url, {}, 12000);
+    const r = await fetchT(f.url, { headers: { Accept: "application/rss+xml, application/xml, text/xml, */*" } }, 12000);
     if (!r.ok) throw new Error(`${f.name} (${f.cat}) HTTP ${r.status}`);
     return parseFeed(await r.text(), f);
   }), 6);
@@ -80,23 +85,51 @@ async function loadFeeds() {
   return items.filter((it) => (seen.has(it.link) ? false : seen.add(it.link)));
 }
 
-/* ---------- makale bağlamı: og:image + sayfa metni (basit çıkarım) ---------- */
+/* ---------- makale bağlamı ---------- */
 function ogImage(html) {
   const m = html.match(/<meta[^>]+property=["']og:image["'][^>]*content=["']([^"']+)["']/i) || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
   const u = m ? HB.decodeEntities(m[1]) : "";
   return u && /^https?:/i.test(u) && !isBadLogoUrl(u) ? u : "";
+}
+// Ana metin: önce JSON-LD articleBody, sonra <article>, en son tüm sayfa (menü/alt bilgi atılarak)
+function mainText(html) {
+  for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      const o = JSON.parse(m[1]);
+      const nodes = (Array.isArray(o) ? o : [o]).flatMap((x) => (x["@graph"] ? x["@graph"] : [x]));
+      const hit = nodes.find((x) => x && typeof x.articleBody === "string" && x.articleBody.length > 200);
+      if (hit) return HB.stripHtml(hit.articleBody);
+    } catch (e) { /* geçersiz JSON-LD: yoksay */ }
+  }
+  const art = html.match(/<article[\s\S]*?<\/article>/i);
+  const base = art && art[0].length > 400 ? art[0] : html;
+  return HB.stripHtml(base.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<nav[\s\S]*?<\/nav>|<footer[\s\S]*?<\/footer>|<aside[\s\S]*?<\/aside>|<header[\s\S]*?<\/header>/gi, " "));
 }
 async function articleContext(item) {
   try {
     const r = await fetchT(item.link, {}, 15000);
     if (!r.ok) return { image: "", text: "" };
     const html = await r.text();
-    const text = HB.stripHtml(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<nav[\s\S]*?<\/nav>|<footer[\s\S]*?<\/footer>/gi, " ")).slice(0, 3500);
-    return { image: ogImage(html), text };
+    return { image: ogImage(html), text: mainText(html).slice(0, 3500) };
   } catch (e) { return { image: "", text: "" }; }
 }
 
-/* ---------- mükerrer koruma: bot geçmişi + blog akışı ---------- */
+/* ---------- özgünlük: kaynakla birebir örtüşme ---------- */
+function shingles(text, n = 8) {
+  const w = HB.norm(text).split(" ").filter(Boolean);
+  const s = new Set();
+  for (let i = 0; i + n <= w.length; i++) s.add(w.slice(i, i + n).join(" "));
+  return s;
+}
+function originality(html, sources) {
+  const out = shingles(HB.stripHtml(html));
+  if (!out.size) return 1;
+  const src = shingles(sources.map((s) => s.text).join(" "));
+  let hit = 0; for (const x of out) if (src.has(x)) hit++;
+  return hit / out.size;
+}
+
+/* ---------- geçmiş ve mükerrer koruma ---------- */
 function readHist() {
   try { return JSON.parse(fs.readFileSync(HIST_FILE, "utf8")); } catch (e) { return { items: [] }; }
 }
@@ -130,9 +163,16 @@ function findDup(cluster, hist, blogRows) {
   }
   return null;
 }
+// İç bağlantı: aynı kategoriden yayınlanmış (taslak değil) son yazılar
+function relatedFor(category, hist) {
+  const pub = hist.items.filter((h) => h.draft === false && h.url);
+  const same = pub.filter((h) => h.category === category);
+  const others = pub.filter((h) => h.category !== category);
+  return [...same.slice().reverse(), ...others.slice().reverse()].slice(0, 3).map((h) => ({ title: h.title, url: h.url }));
+}
 
-/* ---------- AI sağlayıcı zinciri (ücretsiz öncelikli, otomatik yedek) ---------- */
-const SYSTEM_TR = "Sen kıdemli bir Türkçe haber editörü, doğruluk denetçisi ve SEO editörüsün. Yalnızca verilen kaynaklara dayanırsın, kaynakta olmayan hiçbir olgu, sayı, alıntı veya neden-sonuç uydurmazsın. Yalnızca geçerli JSON döndürürsün.";
+/* ---------- AI sağlayıcı zinciri ---------- */
+const SYSTEM_TR = "Sen kıdemli bir Türkçe haber editörü, doğruluk denetçisi ve SEO editörüsün. Yalnızca verilen kaynaklara dayanırsın, kaynakta olmayan hiçbir olgu, sayı, alıntı veya neden-sonuç uydurmazsın. Kaynak cümlelerini kelimesi kelimesine kopyalamaz, özgün biçimde yeniden yazarsın. Yalnızca geçerli JSON döndürürsün.";
 const cooldown = {};
 function httpErr(status, msg) { const e = new Error(msg); e.status = status; return e; }
 
@@ -145,7 +185,7 @@ async function callOpenAICompat(endpoint, key, model, prompt, extra, name) {
   const mk = (json) => fetchT(endpoint, {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}`, ...(extra || {}) },
-    body: JSON.stringify({ model, messages: [{ role: "system", content: SYSTEM_TR }, { role: "user", content: prompt }], temperature: 0.55, max_tokens: 6000, ...(json ? { response_format: { type: "json_object" } } : {}) })
+    body: JSON.stringify({ model, messages: [{ role: "system", content: SYSTEM_TR }, { role: "user", content: prompt }], temperature: 0.55, max_tokens: 4000, ...(json ? { response_format: { type: "json_object" } } : {}) })
   }, 90000);
   let r = await mk(true);
   if (r.status === 400 || r.status === 422) r = await mk(false);
@@ -156,11 +196,12 @@ async function callOpenAICompat(endpoint, key, model, prompt, extra, name) {
   return HB.parseJsonLoose(raw);
 }
 async function callGemini(prompt, key, model) {
-  const r = await fetchT(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+  const req = () => fetchT(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": key },
     body: JSON.stringify({ systemInstruction: { parts: [{ text: SYSTEM_TR }] }, contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.55, responseMimeType: "application/json" } })
   }, 90000);
+  const r = await req();
   const data = await r.json().catch(() => ({}));
   if (!r.ok) throw httpErr(r.status, `Gemini: ${data?.error?.message || "HTTP " + r.status}`);
   const raw = (data?.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
@@ -181,6 +222,11 @@ async function callProvider(id, prompt) {
   if (id === "cloudflare") return callOpenAICompat(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(ENV.CF_ACCOUNT_ID)}/ai/v1/chat/completions`, key, model, prompt, {}, def.name);
   return callOpenAICompat(def.endpoint, key, model, prompt, def.extraHeaders, def.name);
 }
+// 503 (yoğunluk) geçici: 20 sn bekleyip bir kez daha dene
+async function callWithRetry(id, prompt) {
+  try { return await callProvider(id, prompt); }
+  catch (e) { if (e.status === 503) { await sleep(20000); return callProvider(id, prompt); } throw e; }
+}
 async function runLLM(prompt) {
   const order = (ENV.PROVIDER_ORDER ? ENV.PROVIDER_ORDER.split(",").map((s) => s.trim()) : HB.DEFAULT_ORDER)
     .filter((id) => providerKeys(id).length && (id !== "cloudflare" || ENV.CF_ACCOUNT_ID));
@@ -188,7 +234,7 @@ async function runLLM(prompt) {
   const errors = [];
   for (const id of order) {
     if (cooldown[id] && cooldown[id] > Date.now()) { errors.push(`${id}: beklemede`); continue; }
-    try { return { data: await callProvider(id, prompt), provider: id }; }
+    try { return { data: await callWithRetry(id, prompt), provider: id }; }
     catch (e) {
       const s = e.status || 0;
       const mins = s === 429 ? 20 : (s === 401 || s === 403) ? 120 : s >= 500 ? 3 : 1;
@@ -209,8 +255,10 @@ function buildPrompt(cluster, sources) {
   return `Bugünün tarihi: ${today}. Aşağıdaki ${sources.length} kaynağa dayanarak Türkçe bir haber yazısı hazırla.
 Yazı türü: ${spec}
 Ton: ${HB.TONES.resmi}.
-SEO kuralları: focusKeyword başlıkta ve ilk paragrafın ilk cümlesinde doğal biçimde geçsin. title 45-68 karakter. metaDescription 115-160 karakter ve odak ifadeyi içersin.
-Etiketler: labels dizisinin ilk öğesi şu kategorilerden biri olsun: ${HB.CATS.join(", ")}. Toplam 2-5 etiket; konuya özgü 1-3 etiket ekle.
+Kategori: Bu haber "${cluster.category}" kategorisindedir; labels dizisinin ilk öğesi bu olsun.
+SEO kuralları: focusKeyword başlıkta ve ilk paragrafın ilk cümlesinde doğal biçimde geçsin. title 45-68 karakter ve tıklama tuzağı (clickbait) olmasın. metaDescription 115-160 karakter ve odak ifadeyi içersin. Gövdede en az 2 H2 başlık olsun.
+Özgünlük: Kaynak cümlelerini kopyalama; bilgiyi kendi cümlelerinle anlat. Alıntı gerekiyorsa en fazla bir kısa alıntı yap ve kaynağını belirt.
+Etiketler: toplam 2-5 etiket; konuya özgü 1-3 etiket ekle.
 Kurallar: Yalnızca kaynaklardaki bilgileri kullan. Kaynaklar çelişiyorsa bunu belirt. Tahmin, kişisel yorum, uydurma alıntı yok. Gövdede <h1> kullanma. Kaynak linki veya "Kaynak:" bölümü ekleme (sistem ekleyecek).
 Yalnızca şu JSON'u döndür:
 {"title":"","metaDescription":"","focusKeyword":"","labels":[],"imageAlt":"görseli somut anlatan 20+ karakterlik cümle","htmlBody":"<p>...</p><h2>...</h2>"}
@@ -218,9 +266,9 @@ Yalnızca şu JSON'u döndür:
 ${srcBlock}`;
 }
 
-/* ---------- görsel: ImgBB'ye URL ile yükle (ücretsiz hesap) ---------- */
+/* ---------- görsel: ImgBB ---------- */
 async function hostImage(url, name) {
-  if (!ENV.IMGBB_KEY) return url; // anahtar yoksa kaynak görsel doğrudan kullanılır (uyarı loglanır)
+  if (!ENV.IMGBB_KEY) return url;
   const form = new URLSearchParams({ key: ENV.IMGBB_KEY, image: url, name: name.slice(0, 60) });
   const r = await fetchT("https://api.imgbb.com/1/upload", { method: "POST", body: form }, 30000);
   const j = await r.json().catch(() => ({}));
@@ -228,16 +276,22 @@ async function hostImage(url, name) {
   return j.data.url;
 }
 
-/* ---------- yazı derleme (saf fonksiyon, test edilebilir) ---------- */
-function composePost(data, sources, imageUrl, primarySource) {
+/* ---------- yazı derleme (saf fonksiyon) ---------- */
+function composePost(data, sources, imageUrl, primarySource, related = []) {
   const alt = HB.esc(String(data.imageAlt || data.title || "").slice(0, 200));
   const title = HB.esc(String(data.title || "").slice(0, 200));
   const credit = `<p><small>Görsel: ${HB.esc(primarySource)} (kaynak sitenin görseli)</small></p>`;
   const figure = `<div class="separator" style="clear:both;text-align:center"><img src="${HB.esc(imageUrl)}" alt="${alt}" title="${title}" /></div>${credit}`;
   const body = HB.sanitizeBodyHtml(data.htmlBody || "");
+  const relHtml = related.length
+    ? `<section class="ilgili"><h2>İlgili haberler</h2><ul>${related.map((r) => `<li><a href="${HB.esc(r.url)}">${HB.esc(r.title)}</a></li>`).join("")}</ul></section>`
+    : "";
   const srcList = sources.map((s) => `<li><a href="${HB.esc(s.link)}" target="_blank" rel="noopener noreferrer nofollow">${HB.esc(s.source)}: ${HB.esc(s.title)}</a></li>`).join("");
   const sourcesHtml = `<section class="bot-kaynaklar"><h2>Kaynaklar</h2><ul>${srcList}</ul></section>`;
-  return `${figure}${body}${sourcesHtml}`;
+  // Yapılandırılmış veri (NewsArticle). Not: Blogger bazı script etiketlerini kaldırabilir; doğrulanmadı.
+  const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: String(data.title || "").slice(0, 110), description: data.metaDescription || "", image: imageUrl, datePublished: new Date().toISOString(), publisher: { "@type": "Organization", name: SITE_NAME } };
+  const ldHtml = `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`;
+  return `${figure}${body}${relHtml}${sourcesHtml}${ldHtml}`;
 }
 
 /* ---------- Blogger API ---------- */
@@ -262,40 +316,52 @@ async function bloggerInsert(token, { title, content, labels, isDraft }) {
   return j;
 }
 
-/* ---------- ana akış ---------- */
-async function processCluster(cluster, hist, token) {
+/* ---------- bir olayı işle ---------- */
+async function processCluster(cluster, hist, token, stats) {
   const top = cluster.items.slice(0, 4);
   const ctxs = await pool(top.map((it) => () => articleContext(it)), 3);
   const sources = top.map((it, i) => {
-    const c = ctxs[i].ok ? ctxs[i].v : { text: "" };
+    const c = ctxs[i].ok ? ctxs[i].v : { text: "", image: "" };
     return { source: it.source, title: it.title, link: it.link, text: [it.desc, c.text].filter(Boolean).join("\n").slice(0, 3800), image: c.image || it.rssImage };
   }).filter((s) => s.text.length > 120);
-  if (!sources.length) return log("Atlandı (yeterli kaynak metni yok):", cluster.title);
+  if (sources.length < 1) { stats.skip.push("yeterli kaynak metni yok"); return false; }
 
   const { data, provider } = await runLLM(buildPrompt(cluster, sources));
   log(`Yazı üretildi (${provider}):`, safeLog(data.title || ""));
 
   const srcImg = sources.find((s) => s.image);
-  if (!srcImg) return log("Atlandı (kaynakta görsel yok):", data.title);
-  const primary = sources.find((s) => s.image);
+  if (!srcImg) { stats.skip.push("kaynakta görsel yok"); return false; }
   const imageUrl = await hostImage(srcImg.image, data.focusKeyword || data.title);
   if (!ENV.IMGBB_KEY) log("UYARI: IMGBB_KEY yok, kaynak sitenin görsel adresi kullanıldı.");
 
-  const labels = HB.normalizeLabels(data.labels, (data.labels || [])[0]);
+  // Kategori zorlaması: olayın kendi kategorisi ilk etiket olur
+  const labels = HB.normalizeLabels(data.labels, cluster.category);
   const payload = { ...data, labels, htmlBody: HB.sanitizeBodyHtml(data.htmlBody || "") };
+
+  const orig = originality(payload.htmlBody, sources);
+  log(`Özgünlük: kaynakla örtüşme %${Math.round(orig * 100)}`);
+  if (orig > ORIGINALITY_MAX) { stats.skip.push(`özgünlük düşük (%${Math.round(orig * 100)})`); return false; }
+
   const q = HB.validateDraft(payload, { minWords: 350, minH2: 2, needFaq: false, hasImage: true });
   log(`Kalite puanı: ${q.score}/100 — ${data.title}`);
   q.checks.filter((c) => !c.ok).forEach((c) => log("  eksik:", c.fix));
-  if (q.score < MIN_SCORE) return log("Atlandı (kalite puanı düşük):", data.title);
+  if (q.score < MIN_SCORE) { stats.skip.push(`kalite düşük (${q.score})`); return false; }
 
-  const content = composePost(payload, sources, imageUrl, primary.source);
-  const isDraft = !(PUBLISH === "live" && q.score >= LIVE_MIN_SCORE);
+  const sensitive = SENSITIVE_RE.test(`${cluster.title} ${data.title}`);
+  const liveOk = PUBLISH === "live" && q.score >= LIVE_MIN_SCORE && !sensitive && sources.length >= 2 && orig <= 0.15;
+  const isDraft = !liveOk;
+  if (sensitive) log("Hassas konu tespit edildi, taslakta bırakıldı:", data.title);
+
+  const content = composePost(payload, sources, imageUrl, srcImg.source, relatedFor(cluster.category, hist));
+  let url = "";
   if (DRY) { log(`[DRY_RUN] ${isDraft ? "taslak" : "yayın"} olurdu: ${data.title} | etiketler: ${labels.join(", ")} | meta: ${data.metaDescription}`); }
   else {
     const res = await bloggerInsert(token, { title: data.title, content, labels, isDraft });
-    log(`Blogger'a ${isDraft ? "TASLAK" : "YAYIN"} olarak eklendi:`, res.url || res.id);
+    url = res.url || "";
+    log(`Blogger'a ${isDraft ? "TASLAK" : "YAYIN"} olarak eklendi:`, url || res.id);
   }
-  hist.items.push({ title: data.title, srcTitles: cluster.items.map((i) => i.title), links: cluster.items.map((i) => i.link), ts: Date.now(), score: q.score, provider, draft: isDraft, metaDescription: data.metaDescription || "" });
+  hist.items.push({ title: data.title, srcTitles: cluster.items.map((i) => i.title), links: cluster.items.map((i) => i.link), ts: Date.now(), score: q.score, originality: Math.round(orig * 100), provider, draft: isDraft, category: cluster.category, url, metaDescription: data.metaDescription || "", focusKeyword: data.focusKeyword || "" });
+  stats[isDraft ? "draft" : "live"]++;
   return true;
 }
 
@@ -314,20 +380,22 @@ async function main() {
 
   const blogRows = await loadBlogRows();
   const token = DRY ? "" : await accessToken();
+  const stats = { draft: 0, live: 0, skip: [] };
   let done = 0;
   try {
     for (const c of clusters) {
       if (done >= room) break;
       const dup = findDup(c, hist, blogRows);
-      if (dup) { log("Atlandı (mükerrer):", c.title, "←", dup); continue; }
-      try { if (await processCluster(c, hist, token)) done++; }
-      catch (e) { log("HATA:", safeLog(c.title), "-", safeLog(e.message)); }
+      if (dup) { stats.skip.push("mükerrer"); continue; }
+      try { if (await processCluster(c, hist, token, stats)) done++; }
+      catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message)); }
     }
   } finally { writeHist(hist); }
-  log(`Bitti. Bu çalıştırmada ${done} yazı işlendi.`);
+  const reasons = stats.skip.reduce((m, r) => (m[r] = (m[r] || 0) + 1, m), {});
+  log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
 }
 
-module.exports = { parseFeed, buildPrompt, composePost, findDup, ogImage, safeLog };
+module.exports = { parseFeed, buildPrompt, composePost, findDup, ogImage, mainText, originality, relatedFor, SENSITIVE_RE, safeLog };
 if (require.main === module) {
   main().catch((e) => { console.error(safeLog(e.message)); process.exit(1); });
 }
