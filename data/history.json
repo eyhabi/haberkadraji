@@ -387,6 +387,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/tcdd-67-isci-alm-basvurular-baslad.html",
       "metaDescription": "TCDD 67 işçi alımı başvuru süreci İŞKUR üzerinden başladı. Engelli ve eski hükümlü personel alımı şartları, tarihleri ve kura detayları haberimizde.",
       "focusKeyword": "TCDD 67 işçi alımı"
+    },
+    {
+      "title": "Rusya ve Ukrayna arasında Noel ve yılbaşı geçici ateşkesi",
+      "srcTitles": [
+        "SON DAKİKA... Rusya-Ukrayna arasında Noel ve yılbaşı için ‘geçici ateşkes’",
+        "Ukrayna ile Rusya arasında Noel ve yılbaşı ateşkesi",
+        "Rusya ile Ukrayna arasında geçici ateşkes anlaşması"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/son-dakika-rusya-ukrayna-arasinda-noel-ve-yilbasi-icin-gecici-ateskes-3506862",
+        "https://www.trthaber.com/haber/dunya/ukrayna-ile-rusya-arasinda-noel-ve-yilbasi-ateskesi-966521.html",
+        "https://www.hurriyet.com.tr/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-anlasmasi-43414099"
+      ],
+      "ts": 1797265874150,
+      "score": 100,
+      "originality": 25,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Rusya ve Ukrayna arasında Noel ve yılbaşı tatillerini kapsayan geçici ateşkes ilan edildi. Çatışmalara verilecek aranın detayları açıklandı.",
+      "focusKeyword": "geçici ateşkes"
+    },
+    {
+      "title": "OPEC'in Günlük Ham Petrol Üretimi Kasımda Arttı",
+      "srcTitles": [
+        "OPEC'in petrol üretimi kasımda 447 bin varil arttı",
+        "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/opecin-petrol-uretimi-kasimda-447-bin-varil-artti-3506870",
+        "https://www.aa.com.tr/tr/ekonomi/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti/4158457"
+      ],
+      "ts": 1797265894945,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "OPEC'in kasım ayındaki günlük ham petrol üretimi 447 bin varil artarak 27 milyon 663 bin varile yükseldi, talep tahminleri revize edildi.",
+      "focusKeyword": "OPEC petrol üretimi"
+    },
+    {
+      "title": "Trabzonspor Kızılyıldız maçı hazırlıklarına başladı",
+      "srcTitles": [
+        "Trabzonspor'da Kızılyıldız maçı mesaisi!",
+        "Trabzonspor'da Kızılyıldız mesaisi başladı!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/trabzonspor-da-kizilyildiz-maci-mesaisi-3934931",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/14/trabzonsporda-kizilyildiz-mesaisi-basladi"
+      ],
+      "ts": 1797265923866,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-kzlyldz-mac-hazrlklarna.html",
+      "metaDescription": "Trabzonspor, UEFA Konferans Ligi 6. haftasında Sırbistan'da oynayacağı Kızılyıldız maçı hazırlıklarına teknik direktör Thomas Reis yönetiminde başladı.",
+      "focusKeyword": "Kızılyıldız maçı"
+    },
+    {
+      "title": "Meta Çökmesi Sonrası Erişim Sorunları Giderildi",
+      "srcTitles": [
+        "Meta'dan kesinti açıklaması: Siber saldırı değil",
+        "Meta'dan kesinti açıklaması"
+      ],
+      "links": [
+        "https://www.bloomberght.com/meta-dan-kesinti-aciklamasi-siber-saldiri-degil-3797641",
+        "https://www.haberturk.com/ekonomi/meta-yasanan-kesintinin-siber-saldiri-kaynakli-olmadigini-bildirdi-3934914"
+      ],
+      "ts": 1797265932423,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Meta uygulamalarında yaşanan erişim sorunları giderildi. Şirket, kesintinin siber saldırı kaynaklı olmadığını açıkladı.",
+      "focusKeyword": "Meta"
+    },
+    {
+      "title": "Anthropic CEO'su Amodei: Yapay Zeka Nasıl Çalışıyor Bilmiyoruz",
+      "srcTitles": [
+        "Dünyayı değiştiriyorlar ama yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
+        "Anthropic: Yapay zeka modellerinin nasıl çalıştığını bilmiyoruz"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz--214175",
+        "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz-966466.html"
+      ],
+      "ts": 1797265941414,
+      "score": 90,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/anthropic-ceosu-amodei-yapay-zeka-nasl.html",
+      "metaDescription": "Anthropic CEO'su Dario Amodei, yapay zeka modellerinin iç işleyişini tam olarak bilmediklerini belirterek sürecin bitki yetiştirmeye benzediğini söyledi.",
+      "focusKeyword": "yapay zeka modellerinin nasıl çalıştığını"
     }
   ]
 }
