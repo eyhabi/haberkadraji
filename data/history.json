@@ -43,6 +43,124 @@
       "provider": "gemini",
       "draft": true,
       "metaDescription": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 255 sözleşmeli personel alımı yapacak. Başvurular 25 Aralık'a kadar Kariyer Kapısı üzerinden alınacak."
+    },
+    {
+      "title": "Meta Platformlarında Küresel Erişim Sorunu Yaşandı",
+      "srcTitles": [
+        "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
+        "Instagram, Facebook ve WhatsApp’ta küresel erişim sorunu yaşanıyor",
+        "Meta’nın Üç Büyük Platformunda Küresel Kesinti: Instagram, WhatsApp ve Facebook’a Erişim Sorunu",
+        "WhatsApp, Instagram ve Facebook'ta erişim sorunu",
+        "Instagram, WhatsApp ve Facebook çöktü mü?"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/teknoloji/sosyal-medyada-kuresel-kesinti-facebook-whatsapp-ve-instagramda-erisim-sorunlari-yasandi-1755394",
+        "https://www.donanimhaber.com/instagram-facebook-ve-whatsapp-ta-kuresel-erisim-sorunu--214152",
+        "https://www.webtekno.com/instagram-whatsapp-ve-facebook-erisim-sorunu-h230539.html",
+        "https://www.haberturk.com/ekonomi/son-dakika-instagram-facebook-ve-whatsapp-coktu-mu-sosyal-medya-platformlarinda-kuresel-sorun-3934734",
+        "https://shiftdelete.net/instagram-whatsapp-facebook-coktu-mu-meta-kesintisi"
+      ],
+      "ts": 1797244760475,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Meta çatısı altındaki Instagram, WhatsApp, Facebook ve Threads platformlarında yaşanan küresel erişim sorunları çözüldü.",
+      "focusKeyword": "erişim sorunu"
+    },
+    {
+      "title": "DMM'den uçak hibe iddialarına yalanlama: Ticari satış",
+      "srcTitles": [
+        "'Türkiye’nin başka bir ülkeye uçak hibe ettiği' iddialarına DMM'den yalanlama",
+        "DMM'den 'Türkiyenin başka bir ülkeye uçak hibe ettiği' iddialarına yalanlama",
+        "DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" iddialarına yalanlama",
+        "DMM’den “Türkiye uçak hibe etti” iddialarına yalanlama!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-dmmden-yalanlama-3506526",
+        "https://www.trthaber.com/haber/gundem/dmmden-turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-yalanlama-966441.html",
+        "https://www.ntv.com.tr/turkiye/dmmden-turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-yalanlama-1755380",
+        "https://www.sabah.com.tr/gundem/2026/12/13/dmmden-turkiye-ucak-hibe-etti-iddialarina-yalanlama"
+      ],
+      "ts": 1797244775772,
+      "score": 80,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dezenformasyonla Mücadele Merkezi, Türkiye'nin başka bir ülkeye uçak hibe ettiği iddialarını yalanlayarak bunun ticari bir satış olduğunu belirtti.",
+      "focusKeyword": "uçak hibe"
+    },
+    {
+      "title": "Rusya'da Telegram ve YouTube reklamlarına ceza dönemi",
+      "srcTitles": [
+        "Rusya’da YouTube ve Telegram reklamlarına sıkı denetim: Para cezası uygulanacak",
+        "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
+        "Rusya'da Telegram ve YouTube'da reklam verenlere para ceza",
+        "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/rusyada-youtube-ve-telegram-reklamlarina-siki-denetim-para-cezasi-uygulanacak-7721917",
+        "https://www.trthaber.com/haber/dunya/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak-966499.html",
+        "https://www.bloomberght.com/rusya-da-telegram-ve-youtube-da-reklam-verenlere-para-ceza-3797592",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak/4158104"
+      ],
+      "ts": 1797244783377,
+      "score": 80,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Rusya Federal Anti-Tekel Servisi, Telegram ve YouTube reklamları için 1 Ocak 2027'den itibaren para cezası uygulanacağını duyurdu.",
+      "focusKeyword": "Telegram ve YouTube reklamları"
+    },
+    {
+      "title": "Türkiye'nin 11 Aylık Fındık İhracatı 2,5 Milyar Doları Aştı",
+      "srcTitles": [
+        "Türkiye'nin fındık ihracatı 11 ayda 2,5 milyar doları aştı",
+        "Fındık ihracatı 11 ayda 2,5 milyar doları aştı",
+        "Türkiye'nin 11 aylık fındık ihracatı 2,5 milyar doları aştı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/turkiyenin-findik-ihracati-11-ayda-2-5-milyar-dolari-asti-3506704",
+        "https://www.trthaber.com/haber/ekonomi/findik-ihracati-11-ayda-25-milyar-dolari-asti-966494.html",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-findik-ihracati-2-5-milyar-dolari-asti/4157952"
+      ],
+      "ts": 1797244798661,
+      "score": 80,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'de ocak-kasım döneminde fındık ihracatı 2,5 milyar doları aşarken miktar azalsa da elde edilen toplam gelir artış gösterdi.",
+      "focusKeyword": "fındık ihracatı"
+    },
+    {
+      "title": "ABD'deki alışveriş merkezine silahlı saldırı: 1 ölü",
+      "srcTitles": [
+        "ABD'de alışveriş merkezine silahlı saldırı: 1 ölü",
+        "ABD’de alışveriş merkezine kanlı saldırı: 1 ölü",
+        "ABD'de alışveriş merkezine silahlı saldırı: 1 ölü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/abdde-alisveris-merkezine-silahli-saldiri-1-olu-3506695",
+        "https://www.sabah.com.tr/dunya/abdde-alisveris-merkezine-kanli-saldiri-1-olu-7721914",
+        "https://www.hurriyet.com.tr/dunya/abdde-alisveris-merkezine-silahli-saldiri-1-olu-43413401"
+      ],
+      "ts": 1797244805643,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin Indiana eyaletinde bulunan bir alışveriş merkezine silahlı saldırı düzenlendi. Olayda 19 yaşındaki bir kişi yaşamını yitirdi.",
+      "focusKeyword": "silahlı saldırı"
     }
   ]
 }
