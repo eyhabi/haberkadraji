@@ -853,6 +853,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/anadolu-efes-euroleaguede-partizan.html",
       "metaDescription": "Anadolu Efes, EuroLeague 17. haftasında yarın sahasında Sırbistan temsilcisi Partizan ile karşılaşacak. Maç detayları haberimizde.",
       "focusKeyword": "Anadolu Efes"
+    },
+    {
+      "title": "Endonezya'dan S-400 Açıklaması: Satış Planı Yok",
+      "srcTitles": [
+        "Endonezya'dan S-400 açıklaması: 'Türkiye'den S-400 alma planımız yok'",
+        "Endonezya: 'Şu anda Türkiye'den S-400 alma kararımız veya planımız yok'",
+        "Endonezya: 'Türkiye'den S-400 alma planımız yok'"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/endonezya-dan-turkiye-nin-s-400-satisi-iddialarina-yanit--214195",
+        "https://tr.euronews.com/2026/12/14/endonezya-turkiyeden-s-400-alma-kararimiz-veya-planimiz-yok",
+        "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "ts": 1797274889571,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-acklamas-sats-plan.html",
+      "metaDescription": "Endonezya Savunma Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerini satacağı yönündeki iddiaları yalanlayarak herhangi bir planın olmadığını duyurdu.",
+      "focusKeyword": "S-400"
+    },
+    {
+      "title": "Meteorolojiden Ege ve Doğu Akdeniz İçin Fırtına Uyarısı",
+      "srcTitles": [
+        "Meteorolojiden denizlerde fırtına uyarısı",
+        "Meteorolojiden denizlerde fırtına uyarısı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/meteorolojiden-denizlerde-firtina-uyarisi-7722146",
+        "https://www.aa.com.tr/tr/gundem/meteorolojiden-denizlerde-firtina-uyarisi/4158660"
+      ],
+      "ts": 1797274902138,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/meteorolojiden-ege-ve-dogu-akdeniz-icin.html",
+      "metaDescription": "Meteoroloji Genel Müdürlüğü Ege ve Doğu Akdeniz bölgeleri için fırtına uyarısında bulundu. Rüzgarın kuvveti ve etkili olacağı saatler açıklandı.",
+      "focusKeyword": "fırtına uyarısı"
+    },
+    {
+      "title": "Iğdır'da Fuhuş Operasyonu: 20 Şüpheli Yakalandı",
+      "srcTitles": [
+        "Iğdır’da fuhuş operasyonu: 18 şüpheli gözaltında",
+        "Iğdır’da fuhuş operasyonu: 18 şüpheli gözaltında!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/igdirda-fuhus-operasyonu-18-supheli-gozaltinda-43414292",
+        "https://www.sabah.com.tr/yasam/igdirda-fuhus-operasyonu-18-supheli-gozaltinda-7722131"
+      ],
+      "ts": 1797274931827,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/igdrda-fuhus-operasyonu-20-supheli.html",
+      "metaDescription": "Iğdır'da düzenlenen eş zamanlı fuhuş operasyonunda 20 şüpheli gözaltına alındı, 14 kadın kurtarıldı ve 300 milyon TL'lik para hareketi belirlendi.",
+      "focusKeyword": "fuhuş operasyonu"
+    },
+    {
+      "title": "Gazze'de şiddetli yağmurlar çadırları tehdit ediyor",
+      "srcTitles": [
+        "Gazze'de şiddetli yağmurlar binlerce çadırı kanalizasyon suyunun altında bırakabilir",
+        "Gazze'de şiddetli yağmurlar binlerce çadırı kanalizasyon sularının altında bırakabilir"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/gazzede-siddetli-yagmurlar-binlerce-cadiri-kanalizasyon-suyunun-altinda-birakabilir-966533.html",
+        "https://www.aa.com.tr/tr/dunya/gazzede-siddetli-yagmurlar-binlerce-cadiri-kanalizasyon-sularinin-altinda-birakabilir/4158664"
+      ],
+      "ts": 1797274941786,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gazzede-siddetli-yagmurlar-cadrlar.html",
+      "metaDescription": "Gazze'de şiddetli yağmurlar ve ağır kış şartları nedeniyle binlerce çadır kanalizasyon suyu altında kalma tehlikesiyle karşı karşıya.",
+      "focusKeyword": "şiddetli yağmurlar"
+    },
+    {
+      "title": "İngiltere'de AJ Bell ve New Look şirketlerine siber saldırı",
+      "srcTitles": [
+        "İngiltere'de iki şirkete daha siber saldırı yapıldı",
+        "İngiltere'de iki şirkete daha siber saldırı yapıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403",
+        "https://www.trthaber.com/haber/dunya/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi-966516.html"
+      ],
+      "ts": 1797274974048,
+      "score": 100,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İngiltere'de yatırım platformu AJ Bell ve perakende şirketi New Look siber saldırıya uğradı. Müşteri bilgileri tehlikede mi? Son gelişmeler.",
+      "focusKeyword": "siber saldırı"
     }
   ]
 }
