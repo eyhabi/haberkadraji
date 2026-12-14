@@ -1,0 +1,49 @@
+name: Haber Botu (Chrome'suz)
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: haber-botu
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Botu çalıştır
+        env:
+          BLOG_ID: ${{ secrets.BLOG_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
+          GROQ_KEY: ${{ secrets.GROQ_KEY }}
+          MISTRAL_KEY: ${{ secrets.MISTRAL_KEY }}
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_TOKEN: ${{ secrets.CF_TOKEN }}
+          IMGBB_KEY: ${{ secrets.IMGBB_KEY }}
+          BLOG_URL: ${{ vars.BLOG_URL }}
+          PUBLISH: ${{ vars.PUBLISH || 'draft' }}
+          MAX_POSTS: ${{ vars.MAX_POSTS || '2' }}
+          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '12' }}
+          MIN_SCORE: ${{ vars.MIN_SCORE || '75' }}
+          MULTI_SOURCE_ONLY: ${{ vars.MULTI_SOURCE_ONLY || '1' }}
+        run: node run.js
+      - name: Geçmişi kaydet (mükerrer koruma için)
+        run: |
+          git config user.name "haber-botu"
+          git config user.email "haber-botu@users.noreply.github.com"
+          git add data/history.json
+          git diff --cached --quiet || (git commit -m "bot: geçmiş güncellendi" && git push)
