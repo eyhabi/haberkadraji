@@ -489,6 +489,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/anthropic-ceosu-amodei-yapay-zeka-nasl.html",
       "metaDescription": "Anthropic CEO'su Dario Amodei, yapay zeka modellerinin iç işleyişini tam olarak bilmediklerini belirterek sürecin bitki yetiştirmeye benzediğini söyledi.",
       "focusKeyword": "yapay zeka modellerinin nasıl çalıştığını"
+    },
+    {
+      "title": "Rusya'dan dondurulmuş varlık tepkisi: Kabul edilemez",
+      "srcTitles": [
+        "Rusya: AB’nin dondurulmuş Rus varlıklarının kullanma planı kabul edilemez",
+        "Rusya: AB'nin dondurulmuş Rus varlıklarını kullanma planları kabul edilemez"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/rusya-abnin-dondurulmus-rus-varliklarinin-kullanma-plani-kabul-edilemez-7722093",
+        "https://www.trthaber.com/haber/dunya/rusya-abnin-dondurulmus-rus-varliklarini-kullanma-planlari-kabul-edilemez-966526.html"
+      ],
+      "ts": 1797267694043,
+      "score": 80,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Rusya Dışişleri Bakanlığı, Avrupa Birliği'nin dondurulmuş Rus varlıkları gelirlerini Ukrayna'ya aktarma planına tepki gösterdi.",
+      "focusKeyword": "dondurulmuş Rus varlıkları"
+    },
+    {
+      "title": "Beşiktaş ile Gaziantep FK Maçı 15. Hafta Süper Lig'de 20.00'de",
+      "srcTitles": [
+        "CANLI | Süper Lig’de Gaziantep FK - Beşiktaş maçı! İlk 11'ler belli oldu",
+        "Beşiktaş, Süper Lig'de Gaziantep deplasmanında! Maçın heyecanı canlı sohbet ile Misli'de"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/14/canli-super-ligde-gaziantep-fk-besiktas-maci-ne-zaman-saat-kacta-hangi-kanalda",
+        "https://www.hurriyet.com.tr/sporarena/besiktas-super-ligde-gaziantep-deplasmaninda-macin-heyecani-canli-sohbet-ile-mislide-43413517"
+      ],
+      "ts": 1797267769079,
+      "score": 75,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Beşiktaş ile Gaziantep FK maçı, Süper Lig 15. haftada 20.00'de Gaziantep Büyükşehir Stadyumu'nda oynanacak; iki takımın puan durumu ve kadro detayları haberimizde.",
+      "focusKeyword": "Beşiktaş ile Gaziantep FK maçı"
+    },
+    {
+      "title": "Intellexa'nın ana tedarikçisi ABD'li Kryptos Logic çıktı",
+      "srcTitles": [
+        "Haaretz: Gazeteci ve siyasetçileri hedef alan İsrailli Intellexa'nın ana tedarikçisi ABD'li şirket çıktı",
+        "Haaretz: Gazeteci ve siyasetçileri hedef alan İsrailli Intellexa'nın ana tedarikçisi ABD'li şirket çıktı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/haaretz-gazeteci-ve-siyasetcileri-hedef-alan-israilli-intellexanin-ana-tedarikcisi-abdli-sirket-cikti-966514.html",
+        "https://www.aa.com.tr/tr/dunya/haaretz-gazeteci-ve-siyasetcileri-hedef-alan-israilli-intellexanin-ana-tedarikcisi-abdli-sirket-cikti/4158328"
+      ],
+      "ts": 1797267934698,
+      "score": 75,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Intellexa'nın ana tedarikçisi ABD'li Kryptos Logic çıktı haberi ile küresel casus yazılım ağının detayları ve tedarik zinciri gün yüzüne çıktı.",
+      "focusKeyword": "Intellexa'nın ana tedarikçisi ABD'li Kryptos Logic çıktı"
+    },
+    {
+      "title": "Serbest bölgelerden 11 ayda 12 milyar doları aşan rekor ihracat",
+      "srcTitles": [
+        "Serbest bölgelerde ihracat rekoru: 11 ayda 12 milyar doları aştı",
+        "Serbest bölgelerden 11 ayda 12 milyar doları aşan rekor ihracat"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/serbest-bolgelerde-ihracat-rekoru-11-ayda-12-milyar-dolari-asti-7721947",
+        "https://www.aa.com.tr/tr/ekonomi/serbest-bolgelerden-11-ayda-12-milyar-dolari-asan-rekor-ihracat/4157953"
+      ],
+      "ts": 1797267966626,
+      "score": 80,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'deki 19 serbest bölgenin ocak-kasım dönemindeki ihracatı rekor kırarak 12 milyar doları aştı, ticaret hacmi 26,9 milyar dolara ulaştı.",
+      "focusKeyword": "serbest bölgeler"
+    },
+    {
+      "title": "Hindistan'da Kömür Madeninde Patlama: 2 Ölü, 53 İşçi Mahsur",
+      "srcTitles": [
+        "Hindistan’da kömür madeninde korkunç patlama: 2 kişi öldü, 53 işçi mahsur kaldı",
+        "Hindistan'da kömür madeninde patlama: 2 kişi yaşamını yitirdi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/hindistanda-komur-madeninde-korkunc-patlama-2-kisi-oldu-53-isci-mahsur-kaldi-7721912",
+        "https://www.hurriyet.com.tr/dunya/hindistanda-komur-madeninde-patlama-2-kisi-yasamini-yitirdi-43413410"
+      ],
+      "ts": 1797268143303,
+      "score": 75,
+      "originality": 28,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Hindistan'ın Batı Bengal eyaletindeki bir kömür madeninde meydana gelen patlamada 2 kişi öldü, 53 işçi madende mahsur kaldı. Patlamada metan gazı şüphesi bulunuyor.",
+      "focusKeyword": "Hindistan kömür madeninde patlama"
     }
   ]
 }
