@@ -589,6 +589,66 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Hindistan'ın Batı Bengal eyaletindeki bir kömür madeninde meydana gelen patlamada 2 kişi öldü, 53 işçi madende mahsur kaldı. Patlamada metan gazı şüphesi bulunuyor.",
       "focusKeyword": "Hindistan kömür madeninde patlama"
+    },
+    {
+      "title": "OpenAI ilk yapay zekâ cihazı özellikleri sızdırıldı",
+      "srcTitles": [
+        "OpenAI yapay zeka cihazının özellikleri sızdı",
+        "OpenAI’ın İlk Yapay Zekâ Cihazının Özellikleri Sızdırıldı: Tasarımı Çok Konuşulacak!"
+      ],
+      "links": [
+        "https://shiftdelete.net/openai-yapay-zeka-cihazi-ozellikleri-sizdi",
+        "https://www.webtekno.com/openai-ilk-yapay-zeka-cihazinin-ozellikleri-sizdirildi-h230581.html"
+      ],
+      "ts": 1797269553243,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/openai-ilk-yapay-zeka-cihaz-ozellikleri.html",
+      "metaDescription": "OpenAI ilk yapay zekâ cihazı özellikleri ve tasarımı sızdırıldı. Ekranı olmayan, kameralı halka şeklindeki cihaz 2027'de tanıtılacak.",
+      "focusKeyword": "yapay zekâ cihazı"
+    },
+    {
+      "title": "Windows 11 güncellemesi sonrası Windows.old klasörü nasıl silinir?",
+      "srcTitles": [
+        "Windows.old klasörü nedir, nasıl silinir?",
+        "Windows 11 güncellemesi sonrası oluşan Windows.old klasörü nasıl silinir?"
+      ],
+      "links": [
+        "https://shiftdelete.net/windows-old-klasoru-nedir-nasil-silinir",
+        "https://www.donanimhaber.com/windows-11-de-yer-acin-windows-old-klasoru-nasil-silinir--214164"
+      ],
+      "ts": 1797269611941,
+      "score": 75,
+      "originality": 4,
+      "provider": "groq",
+      "draft": true,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Windows 11 büyük güncellemelerinin ardından C: sürücüsünde oluşan Windows.old klasörü, gigabaytlarca alan kaplayabilir; güvenli silme adımları burada anlatılıyor.",
+      "focusKeyword": "Windows.old klasörü"
+    },
+    {
+      "title": "Çin'de 5,8 Deprem Gansu'da 61 Ölüm ve Binlerce Ev Hasar Gördü",
+      "srcTitles": [
+        "Çin'de 5,8 büyüklüğünde deprem. Ölü sayısı artıyor",
+        "Çin'de 5,8 büyüklüğünde deprem: En az 61 ölü"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/cinde-58-buyuklugunde-deprem-olu-sayisi-artiyor-1755385",
+        "https://www.dw.com/tr/çin-de-5-8-büyüklüğünde-deprem-en-az-61-ölü/a-80215277?maca=tur-rss-tur-all-1495-rdf"
+      ],
+      "ts": 1797269625510,
+      "score": 100,
+      "originality": 4,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çin'in Gansu eyaletinde 5,8 büyüklüğündeki deprem sabah saatlerinde 61 ölü, 121 yaralı ve 6 bin 300'den fazla evin hasar görmesine yol açtı.",
+      "focusKeyword": "Çin'de 5,8 Deprem"
     }
   ]
 }
