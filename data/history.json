@@ -161,6 +161,126 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD'nin Indiana eyaletinde bulunan bir alışveriş merkezine silahlı saldırı düzenlendi. Olayda 19 yaşındaki bir kişi yaşamını yitirdi.",
       "focusKeyword": "silahlı saldırı"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan ABD'de Kritik G20 Temasları",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan'dan ABD'de diplomasi trafiği",
+        "Başkan Erdoğan'ın ABD'deki diplomasi trafiği başladı: Endonezya Cumhurbaşkanı ile neler görüşüldü?",
+        "Cumhurbaşkanı Erdoğan ABD'de",
+        "SON DAKİKA HABERİ: Cumhurbaşkanı Erdoğan, G20 Zirvesi için ABD'de",
+        "Cumhurbaşkanı Erdoğan ABD'de",
+        "Cumhurbaşkanı Erdoğan ABD'ye gitti",
+        "Cumhurbaşkanı Erdoğan ABD'ye hareket etti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogandan-abdde-diplomasi-trafigi-3506834",
+        "https://www.sabah.com.tr/gundem/2026/12/14/baskan-erdoganin-abddeki-diplomasi-trafigi-basladi-endonezya-cumhurbaskani-ile-neler-gorusuldu",
+        "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-abd-ye-ulasti-3934718",
+        "https://www.cnnturk.com/dunya/son-dakika-haberi-cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-3506528",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abdde-966440.html",
+        "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-abd-ye-gitti-3934592",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abdye-hareket-etti-966392.html"
+      ],
+      "ts": 1797253635149,
+      "score": 95,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogandan-abdde-kritik.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi için gittiği ABD'nin Miami kentinde Endonezya Cumhurbaşkanı Subianto ile bir araya geldi.",
+      "focusKeyword": "G20 Liderler Zirvesi"
+    },
+    {
+      "title": "Türkiye'nin Elektrik Üretimi Ekim Ayında Yüzde 4,7 Artış Gösterdi",
+      "srcTitles": [
+        "Türkiye'nin elektrik üretimi ekimde yüzde 4,7 arttı: Tüketim 23,4 milyon megavatsaat oldu",
+        "Türkiye'nin elektrik üretimi ekimde arttı",
+        "Türkiye'nin elektrik üretimi ekimde yüzde 4,7 arttı",
+        "Elektrik üretimi ekimde yüzde 4,7 arttı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/turkiyenin-elektrik-uretimi-ekimde-yuzde-4-7-artti-tuketim-23-4-milyon-megavatsaat-oldu-3506675",
+        "https://www.haberturk.com/ekonomi/turkiye-nin-elektrik-uretimi-ekimde-yuzde-4-7-artti-3934613",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-uretimi-ekimde-yuzde-4-7-artti/4157305",
+        "https://www.trthaber.com/haber/ekonomi/elektrik-uretimi-ekimde-yuzde-47-artti-966402.html"
+      ],
+      "ts": 1797253643348,
+      "score": 75,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'nin lisanslı elektrik üretimi ekim ayında yüzde 4,7 artarak 26,6 milyon megavatsaate ulaştı. Tüketici sayısı ve kurulu güç verileri açıklandı.",
+      "focusKeyword": "elektrik üretimi"
+    },
+    {
+      "title": "Gaziantep FK - Beşiktaş Maçının VAR Hakemi Alan Kijas Oldu",
+      "srcTitles": [
+        "Gaziantep FK - Beşiktaş maçının VAR'ına Avusturyalı hakem",
+        "Gaziantep FK - Beşiktaş maçının VAR’ı belli oldu!",
+        "G.Antep-Beşiktaş maçının VAR'ı belli oldu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/gaziantep-fk-besiktas-macinin-varina-avusturyali-hakem-3506792",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/14/gaziantep-fk-besiktas-macinin-vari-belli-oldu",
+        "https://www.haberturk.com/spor/gaziantep-fk-besiktas-macinin-var-hakemi-alan-kijas-oldu-3934821"
+      ],
+      "ts": 1797253670435,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gaziantep-fk-besiktas-macnn-var-hakemi.html",
+      "metaDescription": "Trendyol Süper Lig 15. hafta kapanış maçında Gaziantep FK ile Beşiktaş kozlarını paylaşacak. Gaziantep FK Beşiktaş maçının VAR hakemi Alan Kijas oldu.",
+      "focusKeyword": "Gaziantep FK Beşiktaş maçının VAR hakemi"
+    },
+    {
+      "title": "Naim Süleymanoğlu'nun Türkiye'ye gelişinde rol oynayan Rasim Arda vefat etti",
+      "srcTitles": [
+        "\"Cep Herkülü\" Naim Süleymanoğlu'nu Türkiye'ye getiren Rasim Arda yaşamını yitirdi",
+        "\"Cep Herkülü Naim Süleymanoğlu'nun\" Türkiye'ye getirilmesini sağlamıştı: Rasim Arda evinde ölü bulundu!",
+        "Naim Süleymanoğlu'nun yurda gelmesini sağlamıştı: Rasim Arda yaşamını yitirdi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/cep-herkulu-naim-suleymanoglunu-turkiyeye-getiren-rasim-arda-yasamini-yitirdi-1755501",
+        "https://www.sabah.com.tr/yasam/cep-herkulu-naim-suleymanoglunun-turkiyeye-getirilmesini-saglamisti-rasim-arda-evinde-olu-bulundu-7721971",
+        "https://www.hurriyet.com.tr/gundem/naim-suleymanoglunun-yurda-gelmesini-saglamisti-rasim-arda-yasamini-yitirdi-43414016"
+      ],
+      "ts": 1797253676826,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Naim Süleymanoğlu'nun Türkiye'ye getirilmesinde kritik rol oynayan Rasim Arda, Bursa'daki evinde 75 yaşında yaşamını yitirdi.",
+      "focusKeyword": "Rasim Arda"
+    },
+    {
+      "title": "29 ilde sahte içki operasyonu: 76 şüpheliye işlem yapıldı",
+      "srcTitles": [
+        "29 ilde sahte içki operasyonu. 76 şüpheli hakkında adli işlem yapıldı",
+        "Kaçak ve sahte içki operasyonlarında 76 şüpheli hakkında adli işlem yapıldı",
+        "29 ilde 'Alkollü İçki Kaçakçılığı' operasyonu: 76 şüpheli hakkında adli işlem yapıldı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/29-ilde-sahte-icki-operasyonu-76-supheli-hakkinda-adli-islem-yapildi-1755492",
+        "https://www.aa.com.tr/tr/gundem/kacak-ve-sahte-icki-operasyonlarinda-76-supheli-hakkinda-adli-islem-yapildi/4158285",
+        "https://www.sabah.com.tr/gundem/2026/12/14/29-ilde-alkollu-icki-kacakciligi-operasyonu-76-supheli-hakkinda-adli-islem-yapildi"
+      ],
+      "ts": 1797253685000,
+      "score": 85,
+      "originality": 28,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "29 ilde düzenlenen sahte içki operasyonu kapsamında 76 şüpheli hakkında adli işlem başlatıldı ve binlerce litre sahte alkol ele geçirildi.",
+      "focusKeyword": "sahte içki operasyonu"
     }
   ]
 }
