@@ -1,1 +1,48 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "title": "Oğuz Kaan Salıcı CHP Genel Başkanlığına adaylığını açıkladı",
+      "srcTitles": [
+        "SON DAKİKA! Oğuz Kağan Salıcı açıkladı: \"CHP Genel Başkanlığına adayım\"",
+        "Oğuz Kaan Salıcı CHP Genel Başkanlığına adaylığını açıkladı",
+        "Oğuz Kaan Salıcı: 'CHP genel başkanlığına adaylığımı ilan ediyorum'",
+        "CHP'de adaylık hamlesi. Oğuz Kaan Salıcı resmen açıkladı",
+        "Oğuz Kaan Salıcı: CHP Genel Başkanlığı’na adaylığımı ilan ediyorum"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-oguz-kagan-salici-acikladi-chp-genel-baskanligina-adayim-3506693",
+        "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf",
+        "https://www.bbc.com/turkce/articles/cw0k6lpd3zzlo?at_medium=RSS&at_campaign=rss",
+        "https://www.ntv.com.tr/turkiye/chpde-adaylik-hamlesi-oguz-kaan-salici-resmen-acikladi-1755395",
+        "https://www.hurriyet.com.tr/gundem/oguz-kaan-salici-chp-genel-baskanligina-adayligimi-ilan-ediyorum-43413630"
+      ],
+      "ts": 1797244375501,
+      "score": 80,
+      "provider": "gemini",
+      "draft": true,
+      "metaDescription": "CHP İstanbul Milletvekili Oğuz Kaan Salıcı, parti genel merkezinde düzenlediği basın toplantısıyla CHP Genel Başkanlığına aday olduğunu duyurdu."
+    },
+    {
+      "title": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
+      "srcTitles": [
+        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
+        "Siber Güvenlik Başkanlığı 255 personel alacak",
+        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
+        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
+        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak!"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak--214168",
+        "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
+        "https://www.cnnturk.com/turkiye/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak-3506525",
+        "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak-1755381",
+        "https://www.sabah.com.tr/gundem/2026/12/13/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak"
+      ],
+      "ts": 1797244382718,
+      "score": 80,
+      "provider": "gemini",
+      "draft": true,
+      "metaDescription": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 255 sözleşmeli personel alımı yapacak. Başvurular 25 Aralık'a kadar Kariyer Kapısı üzerinden alınacak."
+    }
+  ]
+}
