@@ -342,7 +342,8 @@ async function processCluster(cluster, hist, token, stats) {
   log(`Özgünlük: kaynakla örtüşme %${Math.round(orig * 100)}`);
   if (orig > ORIGINALITY_MAX) { stats.skip.push(`özgünlük düşük (%${Math.round(orig * 100)})`); return false; }
 
-  const q = HB.validateDraft(payload, { minWords: 350, minH2: 2, needFaq: false, hasImage: true });
+  // Kaynak bölümü bu aşamada henüz eklenmedi (composePost ekliyor); bu yüzden noSources: true
+  const q = HB.validateDraft(payload, { minWords: 350, minH2: 2, needFaq: false, hasImage: true, noSources: true });
   log(`Kalite puanı: ${q.score}/100 — ${data.title}`);
   q.checks.filter((c) => !c.ok).forEach((c) => log("  eksik:", c.fix));
   if (q.score < MIN_SCORE) { stats.skip.push(`kalite düşük (${q.score})`); return false; }
