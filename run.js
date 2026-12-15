@@ -105,13 +105,19 @@ function mainText(html) {
   const base = art && art[0].length > 400 ? art[0] : html;
   return HB.stripHtml(base.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<nav[\s\S]*?<\/nav>|<footer[\s\S]*?<\/footer>|<aside[\s\S]*?<\/aside>|<header[\s\S]*?<\/header>/gi, " "));
 }
+// Yalnızca YouTube "embed" bağlantıları (iframe ya da og:video); düz metindeki linkler alınmaz
+function youtubeIds(html) {
+  const ids = new Set();
+  for (const m of html.matchAll(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/gi)) ids.add(m[1]);
+  return [...ids].slice(0, 2);
+}
 async function articleContext(item) {
   try {
     const r = await fetchT(item.link, {}, 15000);
-    if (!r.ok) return { image: "", text: "" };
+    if (!r.ok) return { image: "", text: "", videos: [] };
     const html = await r.text();
-    return { image: ogImage(html), text: mainText(html).slice(0, 3500) };
-  } catch (e) { return { image: "", text: "" }; }
+    return { image: ogImage(html), text: mainText(html).slice(0, 3500), videos: youtubeIds(html) };
+  } catch (e) { return { image: "", text: "", videos: [] }; }
 }
 
 /* ---------- özgünlük: kaynakla birebir örtüşme ---------- */
@@ -283,12 +289,13 @@ function boxHtml(title, inner, cls = "bot-kutu") {
   return `<div class="${cls}" style="margin:28px 0;padding:16px 18px;border:1px solid #e5e7eb;border-radius:12px;background:#f8fafc;line-height:1.6">` +
     `<p style="margin:0 0 6px;font-size:18px;font-weight:700;color:#111827">${title}</p>${inner}</div>`;
 }
-function composePost(data, sources, imageUrl, primarySource, related = []) {
+function composePost(data, sources, imageUrl, primarySource, related = [], videos = []) {
   const alt = HB.esc(String(data.imageAlt || data.title || "").slice(0, 200));
   const title = HB.esc(String(data.title || "").slice(0, 200));
   const credit = `<p style="font-size:13px;color:#6b7280"><small>Görsel: ${HB.esc(primarySource)} (kaynak sitenin görseli)</small></p>`;
   const figure = `<div class="separator" style="clear:both;text-align:center"><img src="${HB.esc(imageUrl)}" alt="${alt}" title="${title}" /></div>${credit}`;
   const body = HB.sanitizeBodyHtml(data.htmlBody || "");
+  const videoHtml = videos.map((id) => `<div class="bot-video" style="position:relative;padding-top:56.25%;margin:20px 0"><iframe src="https://www.youtube-nocookie.com/embed/${id}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allowfullscreen loading="lazy" title="${title} videosu"></iframe></div>`).join("");
   const relInner = related.map((r) => `<p style="margin:8px 0"><a href="${HB.esc(r.url)}" style="${LINK_STYLE}">${HB.esc(r.title)}</a></p>`).join("");
   const relHtml = related.length ? boxHtml("İlgili haberler", relInner, "ilgili") : "";
   const srcInner = sources.map((s) => `<p style="margin:8px 0;font-size:15px;color:#374151">${HB.esc(s.source)}: <a href="${HB.esc(s.link)}" target="_blank" rel="noopener noreferrer nofollow" style="${LINK_STYLE}">${HB.esc(s.title)}</a></p>`).join("");
@@ -296,7 +303,7 @@ function composePost(data, sources, imageUrl, primarySource, related = []) {
   // Yapılandırılmış veri (NewsArticle). Blogger bazı script etiketlerini kaldırabilir; doğrulanmadı.
   const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: String(data.title || "").slice(0, 110), description: data.metaDescription || "", image: imageUrl, datePublished: new Date().toISOString(), publisher: { "@type": "Organization", name: SITE_NAME } };
   const ldHtml = `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`;
-  return `${figure}${body}${relHtml}${sourcesHtml}${ldHtml}`;
+  return `${figure}${videoHtml}${body}${relHtml}${sourcesHtml}${ldHtml}`;
 }
 
 /* ---------- Blogger API ---------- */
@@ -341,6 +348,7 @@ async function processCluster(cluster, hist, token, stats) {
   const { data, provider } = await runLLM(buildPrompt(cluster, sources));
   log(`Yazı üretildi (${provider}):`, safeLog(data.title || ""));
 
+  const videos = [...new Set(ctxs.flatMap((x) => (x.ok && x.v.videos) || []))].slice(0, 2);
   const srcImg = sources.find((s) => s.image);
   if (!srcImg) { stats.skip.push("kaynakta görsel yok"); return false; }
   const imageUrl = await hostImage(srcImg.image, data.focusKeyword || data.title);
@@ -365,7 +373,7 @@ async function processCluster(cluster, hist, token, stats) {
   const isDraft = !liveOk;
   if (sensitive) log("Hassas konu tespit edildi, taslakta bırakıldı:", data.title);
 
-  const content = composePost(payload, sources, imageUrl, srcImg.source, relatedFor(cluster.category, hist));
+  const content = composePost(payload, sources, imageUrl, srcImg.source, relatedFor(cluster.category, hist), videos);
   let url = "";
   if (DRY) { log(`[DRY_RUN] ${isDraft ? "taslak" : "yayın"} olurdu: ${data.title} | etiketler: ${labels.join(", ")} | meta: ${data.metaDescription}`); }
   else {
