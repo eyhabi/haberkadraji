@@ -32,3 +32,16 @@ assert.ok(html.includes('class="bot-kaynaklar"'));
 // log maskeleme
 assert.strictEqual(B.safeLog("key=ABC123&x=1"), "key=***&x=1");
 console.log("OFFLINE TESTLER GEÇTİ");
+
+const lead = "Antalya’da düzenlenen kongrede uzay araştırmaları ve uluslararası iş birliği öne çıktı.";
+const withLead = B.composePost({ title: "Kongre", htmlBody: `<p>${lead}</p><h2>Ayrıntılar</h2><p>İkinci paragraf.</p>`, metaDescription: lead }, [], "https://image.example/1.jpg", "Kurum");
+assert.ok(withLead.startsWith(`<p>${lead}</p>`), "görsel kredisi başlamadan gerçek giriş gelmeli");
+assert.strictEqual((withLead.match(/<p>Antalya’da/g) || []).length, 1, "giriş paragrafı tekrarlanmamalı");
+assert.ok(withLead.indexOf("Görsel: Kurum") > withLead.indexOf(lead), "görsel kredisi korunmalı");
+assert.ok(withLead.includes(JSON.stringify(lead)), "yapılandırılmış açıklama korunmalı");
+assert.deepStrictEqual(B.relatedFor("Spor", { items: [
+  { title: "Spor haberi", url: "https://example.com/spor", category: "Spor", draft: false },
+  { title: "Dünya haberi", url: "https://example.com/dunya", category: "Dünya", draft: false },
+  { title: "Spor taslağı", url: "https://example.com/taslak", category: "Spor", draft: true }
+]}).map(x => x.title), ["Spor haberi"]);
+console.log("Haber girişi, görsel kredisi ve ilgili haberler doğrulandı");
