@@ -277,18 +277,23 @@ async function hostImage(url, name) {
 }
 
 /* ---------- yazı derleme (saf fonksiyon) ---------- */
+// Kutular satır içi (inline) stille çizilir: tema CSS'i liste/bağlantı metnini gizlese bile görünür kalır.
+const LINK_STYLE = "color:#1d4ed8;text-decoration:underline;font-weight:600";
+function boxHtml(title, inner, cls = "bot-kutu") {
+  return `<div class="${cls}" style="margin:28px 0;padding:16px 18px;border:1px solid #e5e7eb;border-radius:12px;background:#f8fafc;line-height:1.6">` +
+    `<p style="margin:0 0 6px;font-size:18px;font-weight:700;color:#111827">${title}</p>${inner}</div>`;
+}
 function composePost(data, sources, imageUrl, primarySource, related = []) {
   const alt = HB.esc(String(data.imageAlt || data.title || "").slice(0, 200));
   const title = HB.esc(String(data.title || "").slice(0, 200));
-  const credit = `<p><small>Görsel: ${HB.esc(primarySource)} (kaynak sitenin görseli)</small></p>`;
+  const credit = `<p style="font-size:13px;color:#6b7280"><small>Görsel: ${HB.esc(primarySource)} (kaynak sitenin görseli)</small></p>`;
   const figure = `<div class="separator" style="clear:both;text-align:center"><img src="${HB.esc(imageUrl)}" alt="${alt}" title="${title}" /></div>${credit}`;
   const body = HB.sanitizeBodyHtml(data.htmlBody || "");
-  const relHtml = related.length
-    ? `<section class="ilgili"><h2>İlgili haberler</h2><ul>${related.map((r) => `<li><a href="${HB.esc(r.url)}">${HB.esc(r.title)}</a></li>`).join("")}</ul></section>`
-    : "";
-  const srcList = sources.map((s) => `<li><a href="${HB.esc(s.link)}" target="_blank" rel="noopener noreferrer nofollow">${HB.esc(s.source)}: ${HB.esc(s.title)}</a></li>`).join("");
-  const sourcesHtml = `<section class="bot-kaynaklar"><h2>Kaynaklar</h2><ul>${srcList}</ul></section>`;
-  // Yapılandırılmış veri (NewsArticle). Not: Blogger bazı script etiketlerini kaldırabilir; doğrulanmadı.
+  const relInner = related.map((r) => `<p style="margin:8px 0"><a href="${HB.esc(r.url)}" style="${LINK_STYLE}">${HB.esc(r.title)}</a></p>`).join("");
+  const relHtml = related.length ? boxHtml("İlgili haberler", relInner, "ilgili") : "";
+  const srcInner = sources.map((s) => `<p style="margin:8px 0;font-size:15px;color:#374151">${HB.esc(s.source)}: <a href="${HB.esc(s.link)}" target="_blank" rel="noopener noreferrer nofollow" style="${LINK_STYLE}">${HB.esc(s.title)}</a></p>`).join("");
+  const sourcesHtml = boxHtml("Kaynaklar", srcInner, "bot-kaynaklar");
+  // Yapılandırılmış veri (NewsArticle). Blogger bazı script etiketlerini kaldırabilir; doğrulanmadı.
   const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: String(data.title || "").slice(0, 110), description: data.metaDescription || "", image: imageUrl, datePublished: new Date().toISOString(), publisher: { "@type": "Organization", name: SITE_NAME } };
   const ldHtml = `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`;
   return `${figure}${body}${relHtml}${sourcesHtml}${ldHtml}`;
@@ -305,15 +310,22 @@ async function accessToken() {
   if (!r.ok || !j.access_token) throw new Error("OAuth yenileme başarısız: " + (j.error_description || j.error || r.status));
   return j.access_token;
 }
-async function bloggerInsert(token, { title, content, labels, isDraft }) {
-  const r = await fetchT(`https://www.googleapis.com/blogger/v3/blogs/${encodeURIComponent(BLOG_ID)}/posts/?isDraft=${isDraft ? "true" : "false"}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
-    body: JSON.stringify({ kind: "blogger#post", title, content, labels }),
-  }, 30000);
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(`Blogger ${r.status}: ${j?.error?.message || "bilinmeyen hata"}`);
-  return j;
+async function bloggerInsert(token, { title, content, labels, isDraft, metaDescription }) {
+  const url = `https://www.googleapis.com/blogger/v3/blogs/${encodeURIComponent(BLOG_ID)}/posts/?isDraft=${isDraft ? "true" : "false"}`;
+  const send = async (extra) => {
+    const r = await fetchT(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ kind: "blogger#post", title, content, labels, ...extra }),
+    }, 30000);
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(`Blogger ${r.status}: ${j?.error?.message || "bilinmeyen hata"}`);
+    return j;
+  };
+  if (!metaDescription) return send({});
+  // Arama açıklaması (customMetaData) denenir; reddedilirse meta olmadan yayınlanır
+  try { return await send({ customMetaData: String(metaDescription).slice(0, 160) }); }
+  catch (e) { log("Arama açıklaması kabul edilmedi, meta olmadan devam:", safeLog(e.message)); return send({}); }
 }
 
 /* ---------- bir olayı işle ---------- */
@@ -357,7 +369,7 @@ async function processCluster(cluster, hist, token, stats) {
   let url = "";
   if (DRY) { log(`[DRY_RUN] ${isDraft ? "taslak" : "yayın"} olurdu: ${data.title} | etiketler: ${labels.join(", ")} | meta: ${data.metaDescription}`); }
   else {
-    const res = await bloggerInsert(token, { title: data.title, content, labels, isDraft });
+    const res = await bloggerInsert(token, { title: data.title, content, labels, isDraft, metaDescription: data.metaDescription });
     url = res.url || "";
     log(`Blogger'a ${isDraft ? "TASLAK" : "YAYIN"} olarak eklendi:`, url || res.id);
   }
