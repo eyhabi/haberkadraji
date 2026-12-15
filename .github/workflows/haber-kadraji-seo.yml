@@ -1,0 +1,141 @@
+name: Haber Kadrajı SEO Agent V2.0
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: haber-kadraji-seo-v2
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Bağlantıları doğrula ve Türkçe raporla
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from html.parser import HTMLParser
+          from urllib.error import HTTPError
+          from urllib.parse import urljoin, urlsplit, urlunsplit
+          from urllib.request import HTTPRedirectHandler, Request, build_opener
+          from xml.etree import ElementTree
+          from datetime import datetime, timezone
+          import os
+
+          TARGET = "https://haberkadraji.blogspot.com/"
+          SITEMAP = TARGET + "sitemap.xml"
+          GOAL, MIN_DR = 100, 40
+          # 15.12.2026 Ahrefs Free Domain Rating anlık görüntüsü; canlı API değildir.
+          CANDIDATES = [
+              ("Bundle",54,"TR","https://about.bundle.app/tr/iletisim","Yayıncı formu; editoryal onay gerekli"),
+              ("Journo",48,"TR","https://journo.com.tr/iletisim","Yalnızca editoryal başvuru"),
+              ("NewsLabTurkey",40,"TR","https://www.newslabturkey.org/","Editoryal aday; otomatik yerleşim yok"),
+              ("Flipboard",87,"INT","https://about.flipboard.com/forpublishers/","Yayıncı şartları ve hesap gerekli"),
+              ("Ground News",75,"INT","https://help.ground.news/en/articles/1750273","Kaynak önerisi; yayın onayına bağlı"),
+          ]
+          # Bir kayıt, halka açık kaynak sayfası + hedef sayfasıdır.
+          SOURCES = [("https://github.com/eyhabi/haberkadraji", TARGET, 97, "Proje sahibi bağlantısı")]
+
+          def canonical(raw):
+              p = urlsplit(raw)
+              host = (p.hostname or "").lower().removeprefix("www.")
+              if p.scheme not in ("http", "https") or not host or p.username or p.password:
+                  return ""
+              path = (p.path or "/").rstrip("/") or "/"
+              return urlunsplit(("https",host,path,"",""))
+
+          def host_of(raw):
+              return urlsplit(canonical(raw)).hostname
+
+          class SafeRedirect(HTTPRedirectHandler):
+              def redirect_request(self, request, fp, code, msg, headers, newurl):
+                  # Redirects may only remain on the originating domain.
+                  if urlsplit(newurl).scheme != "https" or host_of(request.full_url) != host_of(newurl):
+                      raise HTTPError(newurl, code, "Farklı alan adına yönlendirme", headers, fp)
+                  return super().redirect_request(request, fp, code, msg, headers, newurl)
+
+          def get(url):
+              req = Request(url, headers={"User-Agent":"HaberKadrajiLinkAudit/2.0"})
+              with build_opener(SafeRedirect()).open(req, timeout=8) as res:
+                  data = res.read(4_000_001)
+                  if len(data) > 4_000_000:
+                      raise ValueError("Yanıt çok büyük")
+                  return res.geturl(),data
+
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.links = []
+              def handle_starttag(self, tag, attrs):
+                  item = dict(attrs)
+                  if tag == "a" and item.get("href"):
+                      self.links.append((item["href"], item.get("rel") or ""))
+
+          def matching(content, base, target):
+              parser = Links()
+              parser.feed(content)
+              return sorted({rel or "rel belirtilmemiş" for href, rel in parser.links
+                             if canonical(urljoin(base,href)) == canonical(target)})
+
+          assert canonical(TARGET+"?utm_medium=test#x") == canonical(TARGET)
+          assert matching('<a href="https://haberkadraji.blogspot.com.evil/">x</a>',TARGET,TARGET) == []
+          assert matching('<a href="'+TARGET+'" rel="nofollow">x</a>',TARGET,TARGET) == ["nofollow"]
+
+          def verify(row):
+              source,target,dr,kind = row
+              try:
+                  base, data = get(source)
+                  result = matching(data.decode("utf-8", "replace"),base,target)
+                  return row, "Yayında: " + ", ".join(result) if result else "HTML bağlantısı bulunamadı", bool(result)
+              except HTTPError as err:
+                  return row, "Doğrulanamadı (HTTP "+str(err.code)+")", False
+              except Exception as err:
+                  return row, "Doğrulanamadı ("+type(err).__name__+")", False
+
+          unique={}
+          for row in SOURCES:
+              if row[2]>=MIN_DR:
+                  unique.setdefault((canonical(row[0]),canonical(row[1])), row)
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              results=list(pool.map(verify,unique.values()))
+
+          try:
+              _, data = get(SITEMAP)
+              root = ElementTree.fromstring(data)
+              if root.tag.rsplit("}",1)[-1] not in ("urlset","sitemapindex"):
+                  raise ValueError("Geçersiz sitemap biçimi")
+              sitemap_state = f"Erişilebilir, XML geçerli ({len(list(root))} kayıt; dizin sayısı değil)."
+          except Exception as err:
+              sitemap_state = f"Doğrulanamadı ({type(err).__name__})."
+
+          lines = [
+              "# Haber Kadrajı SEO Agent V2.0",
+              "",
+              f"Çalışma: {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC · Hedef: {GOAL} kaynak · Minimum DR: {MIN_DR}",
+              f"Canlı doğrulanan: {sum(ok for _,_,ok in results)} · Bu çalışmada yeni yayımlanan: 0 · Tekrar elenen: {len(SOURCES)-len(unique)}",
+              "",
+              "## Bağlantı sicili",
+          ]
+          for (source,target,dr,kind),status,_ in results:
+              lines.append(f"- [{source}]({source}) → [{target}]({target}) · DR {dr} (alan adı) · {kind} · {status}")
+          lines += ["", "## Başvuru adayları (backlink sayılmaz)"]
+          seen = set()
+          for name,dr,lang,url,note in sorted(CANDIDATES,key=lambda a:(a[2]!="TR",-a[1])):
+              key=canonical(url)
+              if dr<MIN_DR or not key or key in seen: continue
+              seen.add(key)
+              lines.append(f"- [{name}]({url}) · DR {dr} · {lang} · {note}")
+          lines += ["", "Puanlar: 15.12.2026 Ahrefs ücretsiz DR ölçümü; yeni bir ölçüm yapılmış sayılmaz.",
+                    "", "## Tarama", f"- [Blogger site haritası]({SITEMAP}): {sitemap_state}",
+                    "- Harici URL pinglenmedi ve dizine alınma iddia edilmedi. Google sitemap ping kapalıdır; Bing/Yandex yalnızca doğrulanmış mülk kapsamındadır.",
+                    "- Bu iş akışı dış sitelere form göndermez, yeni bağlantı yayımlamaz ve blog temasına dokunmaz. Yeni fırsatlar ve canlı Ahrefs ölçümü için Dot’a “Haber Kadrajı SEO Agent V2.0 çalıştır” yazın."]
+          report="\n".join(lines)+"\n"
+          print(report)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write(report)
+          PY
