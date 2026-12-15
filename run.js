@@ -167,8 +167,7 @@ function findDup(cluster, hist, blogRows) {
 function relatedFor(category, hist) {
   const pub = hist.items.filter((h) => h.draft === false && h.url);
   const same = pub.filter((h) => h.category === category);
-  const others = pub.filter((h) => h.category !== category);
-  return [...same.slice().reverse(), ...others.slice().reverse()].slice(0, 3).map((h) => ({ title: h.title, url: h.url }));
+  return same.slice().reverse().slice(0, 3).map((h) => ({ title: h.title, url: h.url }));
 }
 
 /* ---------- AI sağlayıcı zinciri ---------- */
@@ -256,7 +255,7 @@ function buildPrompt(cluster, sources) {
 Yazı türü: ${spec}
 Ton: ${HB.TONES.resmi}.
 Kategori: Bu haber "${cluster.category}" kategorisindedir; labels dizisinin ilk öğesi bu olsun.
-SEO kuralları: focusKeyword başlıkta ve ilk paragrafın ilk cümlesinde doğal biçimde geçsin. title 45-68 karakter ve tıklama tuzağı (clickbait) olmasın. metaDescription 115-160 karakter ve odak ifadeyi içersin. Gövdede en az 2 H2 başlık olsun.
+SEO kuralları: focusKeyword başlıkta ve ilk paragrafın ilk cümlesinde doğal biçimde geçsin. title 45-68 karakter ve tıklama tuzağı (clickbait) olmasın. metaDescription 115-150 karakter ve odak ifadeyi içersin. htmlBody ilk olarak metaDescription metnini tek bir <p> içinde aynen versin; sonraki paragraflar aynı bilgiyi tekrarlamasın. Gövdede en az 2 H2 başlık olsun.
 Özgünlük: Kaynak cümlelerini kopyalama; bilgiyi kendi cümlelerinle anlat. Alıntı gerekiyorsa en fazla bir kısa alıntı yap ve kaynağını belirt.
 Etiketler: toplam 2-5 etiket; konuya özgü 1-3 etiket ekle.
 Kurallar: Yalnızca kaynaklardaki bilgileri kullan. Kaynaklar çelişiyorsa bunu belirt. Tahmin, kişisel yorum, uydurma alıntı yok. Gövdede <h1> kullanma. Kaynak linki veya "Kaynak:" bölümü ekleme (sistem ekleyecek).
@@ -283,6 +282,11 @@ function composePost(data, sources, imageUrl, primarySource, related = []) {
   const credit = `<p><small>Görsel: ${HB.esc(primarySource)} (kaynak sitenin görseli)</small></p>`;
   const figure = `<div class="separator" style="clear:both;text-align:center"><img src="${HB.esc(imageUrl)}" alt="${alt}" title="${title}" /></div>${credit}`;
   const body = HB.sanitizeBodyHtml(data.htmlBody || "");
+  // Blogger'ın özeti ilk metinden türetilir. Görsel kredisi başlamadan
+  // önce haberin mevcut giriş paragrafını taşı; gövdede tekrarlama.
+  const opening = body.match(/^\s*(<p(?:\s[^>]*)?>[\s\S]*?<\/p\s*>)/i);
+  const lead = opening ? opening[1] : "";
+  const rest = opening ? body.slice(opening[0].length) : body;
   const relHtml = related.length
     ? `<section class="ilgili"><h2>İlgili haberler</h2><ul>${related.map((r) => `<li><a href="${HB.esc(r.url)}">${HB.esc(r.title)}</a></li>`).join("")}</ul></section>`
     : "";
@@ -291,7 +295,7 @@ function composePost(data, sources, imageUrl, primarySource, related = []) {
   // Yapılandırılmış veri (NewsArticle). Not: Blogger bazı script etiketlerini kaldırabilir; doğrulanmadı.
   const ld = { "@context": "https://schema.org", "@type": "NewsArticle", headline: String(data.title || "").slice(0, 110), description: data.metaDescription || "", image: imageUrl, datePublished: new Date().toISOString(), publisher: { "@type": "Organization", name: SITE_NAME } };
   const ldHtml = `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`;
-  return `${figure}${body}${relHtml}${sourcesHtml}${ldHtml}`;
+  return `${lead}${figure}${rest}${relHtml}${sourcesHtml}${ldHtml}`;
 }
 
 /* ---------- Blogger API ---------- */
@@ -331,8 +335,6 @@ async function processCluster(cluster, hist, token, stats) {
 
   const srcImg = sources.find((s) => s.image);
   if (!srcImg) { stats.skip.push("kaynakta görsel yok"); return false; }
-  const imageUrl = await hostImage(srcImg.image, data.focusKeyword || data.title);
-  if (!ENV.IMGBB_KEY) log("UYARI: IMGBB_KEY yok, kaynak sitenin görsel adresi kullanıldı.");
 
   // Kategori zorlaması: olayın kendi kategorisi ilk etiket olur
   const labels = HB.normalizeLabels(data.labels, cluster.category);
@@ -353,6 +355,8 @@ async function processCluster(cluster, hist, token, stats) {
   const isDraft = !liveOk;
   if (sensitive) log("Hassas konu tespit edildi, taslakta bırakıldı:", data.title);
 
+  const imageUrl = DRY ? srcImg.image : await hostImage(srcImg.image, data.focusKeyword || data.title);
+  if (!DRY && !ENV.IMGBB_KEY) log("UYARI: IMGBB_KEY yok, kaynak sitenin görsel adresi kullanıldı.");
   const content = composePost(payload, sources, imageUrl, srcImg.source, relatedFor(cluster.category, hist));
   let url = "";
   if (DRY) { log(`[DRY_RUN] ${isDraft ? "taslak" : "yayın"} olurdu: ${data.title} | etiketler: ${labels.join(", ")} | meta: ${data.metaDescription}`); }
@@ -391,7 +395,7 @@ async function main() {
       try { if (await processCluster(c, hist, token, stats)) done++; }
       catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message)); }
     }
-  } finally { writeHist(hist); }
+  } finally { if (!DRY) writeHist(hist); }
   const reasons = stats.skip.reduce((m, r) => (m[r] = (m[r] || 0) + 1, m), {});
   log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
 }
