@@ -1623,6 +1623,66 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Şarkıcı İlyas Yalçıntaş, uyuşturucu madde kullanmak suçundan 1 yıl 8 ay hapis cezasına çarptırıldı. Hükmün açıklanması geri bırakıldı.",
       "focusKeyword": "İlyas Yalçıntaş"
+    },
+    {
+      "title": "Trump, F-35 ve F-16'ların Türkiye’ye teslim edileceğini duyurdu",
+      "srcTitles": [
+        "Trump’tan Erdoğan’a: F-35 ve F-16'lar hazır",
+        "Trump'tan Erdoğan'a: F-35/F-16'lar hazır"
+      ],
+      "links": [
+        "https://www.dw.com/tr/trump-tan-erdoğan-a-f-35-ve-f-16-lar-hazır/a-80234093?maca=tur-rss-tur-all-1495-rdf",
+        "https://www.haberturk.com/dunya/son-dakika-trump-tan-erdogan-a-f-35f-16-lar-hazir-3935213"
+      ],
+      "ts": 1797357713781,
+      "score": 80,
+      "originality": 1,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Donald Trump, Miami'deki G20 Zirvesi'nde F-35 ve F-16'ların hazır olduğunu ve kısa sürede Türkiye'ye teslim edileceğini belirtti.",
+      "focusKeyword": "F-35 ve F-16'lar"
+    },
+    {
+      "title": "Gazze Yakıt Krizi Aşamaya Ulaştı: Hastanelerde Stoklar Tükendi",
+      "srcTitles": [
+        "Gazze'deki Sağlık Bakanlığı: Yakıt krizi kritik bir aşamaya ulaştı, hastaların hayatı tehdit altında",
+        "Gazze'deki Sağlık Bakanlığı: Yakıt krizi kritik bir aşamaya ulaştı, hastaların hayatı tehdit altında"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/gazzedeki-saglik-bakanligi-yakit-krizi-kritik-bir-asamaya-ulasti-hastalarin-hayati-tehdit-altinda-966677.html",
+        "https://www.aa.com.tr/tr/dunya/gazzedeki-saglik-bakanligi-yakit-krizi-kritik-bir-asamaya-ulasti-hastalarin-hayati-tehdit-altinda/4160277"
+      ],
+      "ts": 1797357723731,
+      "score": 75,
+      "originality": 7,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Gazze yakıt krizi, Filistin Sağlık Bakanlığı’nın uyarısıyla iki günden kısa sürede hastane yakıt stoklarının tükenme tehlikesiyle karşı karşıya olduğunu bildiriyor. Uluslararası yardım çağrısı yapıldı.",
+      "focusKeyword": "Gazze yakıt krizi"
+    },
+    {
+      "title": "Rojin Kabaiş iddianamesi: Van’da 9 yurt ve güvenlik görevlilere dava",
+      "srcTitles": [
+        "Rojin Kabaiş soruşturmasında 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı",
+        "Rojin Kabaiş soruşturmasında 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/rojin-kabais-sorusturmasinda-9-yurt-ve-guvenlik-gorevlisi-hakkinda-iddianame-hazirlandi-966676.html",
+        "https://www.aa.com.tr/tr/gundem/rojin-kabais-sorusturmasinda-9-yurt-ve-guvenlik-gorevlisi-hakkinda-iddianame-hazirlandi/4160253"
+      ],
+      "ts": 1797357736618,
+      "score": 75,
+      "originality": 2,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Van’da 21 yaşındaki üniversite öğrencisi Rojin Kabaiş’in ölümüyle ilgili soruşturma kapsamında 9 yurt ve güvenlik görevlisine ‘görevi kötüye kullanmak’ suçlamasıyla iddianame hazırlandı.",
+      "focusKeyword": "Rojin Kabaiş iddianamesi"
     }
   ]
 }
