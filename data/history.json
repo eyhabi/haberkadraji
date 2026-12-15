@@ -1543,6 +1543,86 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/acklamal-kazakca-turkce-sozluk-ankarada.html",
       "metaDescription": "Ahmet Yesevi Üniversitesi tarafından hazırlanan Açıklamalı Kazakça-Türkçe Sözlük, 15 Aralık Dünya Türk Dili Ailesi Günü'nde Ankara'da tanıtıldı.",
       "focusKeyword": "Açıklamalı Kazakça-Türkçe Sözlük"
+    },
+    {
+      "title": "Erdoğan'dan G20 Zirvesi'nde Barış ve Enerji Yatırımı Vurgusu",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan: Tüm ülkeleri barışın tesisine yönelik çalışmalara destek sağlamaya davet ediyorum",
+        "Cumhurbaşkanı Erdoğan: Tüm ülkeleri barışın tesisine yönelik çalışmalara destek sağlamaya davet ediyorum"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum-966671.html",
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum/4160190"
+      ],
+      "ts": 1797355900775,
+      "score": 80,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cumhurbaşkanı Erdoğan ABD'deki G20 Liderler Zirvesi'nde tüm ülkeleri barış çalışmalarına destek olmaya ve enerji yatırımlarını artırmaya çağırdı.",
+      "focusKeyword": "G20 Liderler Zirvesi"
+    },
+    {
+      "title": "Apple, iPhone 20 Pro’da Fiziksel SIM Kartı Kaldırıp eSIM’e Geçiyor",
+      "srcTitles": [
+        "Apple, iPhone 20 Pro serisinde fiziksel SIM kart yuvasını tamamen kaldırabilir",
+        "Apple, iPhone 20 Pro Serisinde Fiziksel SIM Kart Dönemini Bitirebilir"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/apple-iphone-20-pro-da-fiziksel-sim-kart-yuvasini-kaldirabilir--214236",
+        "https://www.webtekno.com/iphone-20-pro-fiziksel-sim-kart-esim-h230677.html"
+      ],
+      "ts": 1797355944608,
+      "score": 75,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Apple, iPhone 20 Pro serisini 2027'de yalnızca eSIM desteğiyle sunmayı planlıyor. Fiziksel SIM kart yuvası kaldırılarak küresel bir tasarım değişikliği hedefleniyor.",
+      "focusKeyword": "iPhone 20 Pro eSIM"
+    },
+    {
+      "title": "Kremlin'den S-400 açıklaması: Ankara ile temas halindeyiz",
+      "srcTitles": [
+        "Kremlin'den S-400 açıklaması: Türk ortaklarımızla temas halindeyiz",
+        "Kremlin'den S-400 açıklaması: Türk ortaklarımızla temas halindeyiz"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/kremlinden-s-400-aciklamasi-turk-ortaklarimizla-temas-halindeyiz-1755687",
+        "https://www.hurriyet.com.tr/dunya/abd-basinindan-dikkat-ceken-s-400-iddiasi-turkiye-harekete-gecti-43415011"
+      ],
+      "ts": 1797356145800,
+      "score": 100,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kremlinden-s-400-acklamas-ankara-ile.html",
+      "metaDescription": "Kremlin Sözcüsü Peskov, Türkiye'nin elindeki S-400 sistemlerinin geleceği konusunda Ankara ile temasların sürdüğünü bildirdi.",
+      "focusKeyword": "S-400"
+    },
+    {
+      "title": "İlyas Yalçıntaş'ın Cezası Belli Oldu: 1 Yıl 8 Ay Hapis",
+      "srcTitles": [
+        "Şarkıcı İlyas Yalçıntaş'ın cezası belli oldu",
+        "Şarkıcı İlyas Yalçıntaş’ın cezası belli oldu"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/sarkici-ilyas-yalcintasin-cezasi-belli-oldu-1755680",
+        "https://www.hurriyet.com.tr/gundem/sarkici-ilyas-yalcintas-uyusturucu-davasi-icin-adliyeye-geldi-43415069"
+      ],
+      "ts": 1797356249759,
+      "score": 85,
+      "originality": 22,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Şarkıcı İlyas Yalçıntaş, uyuşturucu madde kullanmak suçundan 1 yıl 8 ay hapis cezasına çarptırıldı. Hükmün açıklanması geri bırakıldı.",
+      "focusKeyword": "İlyas Yalçıntaş"
     }
   ]
 }
