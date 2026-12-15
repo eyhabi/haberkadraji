@@ -1441,6 +1441,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İsrail ordusunun Gazze Şeridi'ne düzenlediği saldırılarda ateşkese rağmen can kayıpları artmaya devam ediyor, bölgedeki son gelişmeler.",
       "focusKeyword": "İsrail'in Gazze'ye"
+    },
+    {
+      "title": "AJet'ten Yurt Dışı Uçuşlarda İndirimli Bilet Kampanyası",
+      "srcTitles": [
+        "AJet'ten yurt dışı uçuşlarda indirimli bilet kampanyası",
+        "AJet'ten yurt dışı uçuşlarda büyük indirim! Bilet fiyatları 29 dolardan başlıyor",
+        "AJet’ten yurt dışı bilet kampanyası"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/ajetten-yurt-disi-ucuslarda-indirimli-bilet-kampanyasi/4159523",
+        "https://www.sabah.com.tr/ekonomi/ajetten-yurt-disi-ucuslarda-buyuk-indirim-bilet-fiyatlari-29-dolardan-basliyor-7722507",
+        "https://www.haberturk.com/ekonomi/ajetten-yurt-disi-bilet-kampanyasi-3935079"
+      ],
+      "ts": 1797354117646,
+      "score": 80,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AJet, Türkiye çıkışlı ve varışlı yurt dışı uçuşlar için indirimli bilet kampanyası başlattı. Kampanya detayları ve bilet fiyatları haberimizde.",
+      "focusKeyword": "AJet'ten yurt dışı uçuşlarda indirimli bilet kampanyası"
+    },
+    {
+      "title": "Avro Bölgesi sanayi üretimi ekimde %0,2 artış gösterdi",
+      "srcTitles": [
+        "Avro Bölgesi'nde sanayi üretimi beklentilerin aksine arttı",
+        "Avro Bölgesi'nde sanayi üretimi ekimde beklentinin aksine arttı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/avro-bolgesinde-sanayi-uretimi-beklentilerin-aksine-artti-3507472",
+        "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-sanayi-uretimi-ekimde-beklentinin-aksine-artti/4159936"
+      ],
+      "ts": 1797354151095,
+      "score": 80,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Eurostat'ın verilerine göre Avro Bölgesi sanayi üretimi ekimde %0,2 artarak piyasa beklentilerini aştı; yıllık bazda %0,2 azaldı.",
+      "focusKeyword": "Avro Bölgesi sanayi üretimi"
+    },
+    {
+      "title": "Zengezur Koridoru İmzalandı: Trump'tan F-35 ve F-16 Hazır",
+      "srcTitles": [
+        "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
+        "Zengezur Koridoru'nun imza töreninde konuşan Trump'tan Türkiye'ye: 'F-35 ve F-16'larınız hazır'"
+      ],
+      "links": [
+        "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss",
+        "https://tr.euronews.com/2026/12/15/zengezur-koridorunun-imza-toreninde-konusan-trumptan-turkiyeye-f-35-ve-f-16lariniz-hazir"
+      ],
+      "ts": 1797354161125,
+      "score": 90,
+      "originality": 6,
+      "provider": "groq",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/zengezur-koridoru-imzaland-trumptan-f.html",
+      "metaDescription": "15 Aralık 2026'da Miami'de gerçekleştirilen imza töreninde Zengezur Koridoru projesi onaylandı; ABD Başkanı Trump, F-35 ve F-16 uçaklarının teslimata hazır olduğunu duyurdu.",
+      "focusKeyword": "Zengezur Koridoru"
+    },
+    {
+      "title": "Kolombiya Küba ve Nikaragua ile İlişkilerini Kesti",
+      "srcTitles": [
+        "Kolombiya, Küba ve Nikaragua ile diplomatik ilişkilerini kesti",
+        "Kolombiya, Küba ve Nikaragua ile diplomatik ilişkilerini kesti"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/15/kolombiya-kuba-ve-nikaragua-ile-diplomatik-iliskilerini-kesti",
+        "https://www.cnnturk.com/dunya/kolombiya-kuba-ve-nikaragua-ile-diplomatik-iliskilerini-kesti-3507236"
+      ],
+      "ts": 1797354454576,
+      "score": 75,
+      "originality": 13,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kolombiya, Küba ve Nikaragua ile diplomatik ilişkilerini kesti. Kolombiya Cumhurbaşkanı Abelardo de la Espriella, iki ülkeyi otoriter rejimler olarak nitelendirdi.",
+      "focusKeyword": "Kolombiya Küba ve Nikaragua"
+    },
+    {
+      "title": "Açıklamalı Kazakça-Türkçe Sözlük Ankara'da Tanıtıldı",
+      "srcTitles": [
+        "Açıklamalı KazakçaTürkçe Sözlük Ankara'da tanıtıldı",
+        "7 ciltlik \"Açıklamalı Kazakça-Türkçe Sözlük\" Ankara'da tanıtıldı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turk-dunyasi/aciklamali-kazakca-turkce-sozluk-ankarada-tanitildi-966651.html",
+        "https://www.aa.com.tr/tr/kultur/7-ciltlik-aciklamali-kazakca-turkce-sozluk-ankarada-tanitildi/4159632"
+      ],
+      "ts": 1797354597448,
+      "score": 100,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/acklamal-kazakca-turkce-sozluk-ankarada.html",
+      "metaDescription": "Ahmet Yesevi Üniversitesi tarafından hazırlanan Açıklamalı Kazakça-Türkçe Sözlük, 15 Aralık Dünya Türk Dili Ailesi Günü'nde Ankara'da tanıtıldı.",
+      "focusKeyword": "Açıklamalı Kazakça-Türkçe Sözlük"
     }
   ]
 }
