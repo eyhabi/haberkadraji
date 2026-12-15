@@ -1261,6 +1261,72 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'nde ABD Başkanı Donald Trump'a teşekkür etti ve küresel ekonomide açık, adil ve kurallara dayalı bir ticaret düzeninin önemini vurguladı.",
       "focusKeyword": "G20 Zirvesi"
+    },
+    {
+      "title": "Dünya Türk Dili Ailesi Günü 15 Aralık'ta Türkiye'de Coşkulu Kutlandı",
+      "srcTitles": [
+        "MHP lideri Devlet Bahçeli'den “15 Aralık Dünya Türk Dili Ailesi Günü” mesajı",
+        "Bahçeli'den \"Dünya Türk Dili Ailesi Günü\" mesajı",
+        "MHP lideri Devlet Bahçeli'den '15 Aralık Dünya Türk Dili Ailesi Günü' mesajı",
+        "İletişim Başkanı Duran'dan 'Dünya Türk Dili Ailesi Günü' mesajı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/mhp-lideri-devlet-bahceliden-15-aralik-dunya-turk-dili-ailesi-gunu-mesaji-3507358",
+        "https://www.ntv.com.tr/turkiye/bahceliden-dunya-turk-dili-ailesi-gunu-mesaji-1755674",
+        "https://www.sabah.com.tr/gundem/2026/12/15/mhp-lideri-devlet-bahceliden-15-aralik-dunya-turk-dili-ailesi-gunu-mesaji",
+        "https://www.sabah.com.tr/gundem/2026/12/15/iletisim-baskani-durandan-dunya-turk-dili-ailesi-gunu-mesaji"
+      ],
+      "ts": 1797343331885,
+      "score": 75,
+      "originality": 6,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "15 Aralık 2026'da Dünya Türk Dili Ailesi Günü kutlandı; MHP lideri Devlet Bahçeli, Türk dilinin korunması ve gelecek nesillere aktarılması gerektiğini vurguladı.",
+      "focusKeyword": "Dünya Türk Dili Ailesi Günü"
+    },
+    {
+      "title": "VakıfBank Kadın Voleybol Takımı Dünya Şampiyonası'nı Kazandı",
+      "srcTitles": [
+        "Dünya şampiyonu VakıfBank Voleybol Takımı yurda döndü",
+        "Dünya şampiyonu VakıfBank, yurda döndü!",
+        "Dünya şampiyonu VakıfBank, yurda döndü"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/dunya-sampiyonu-vakifbank-voleybol-takimi-yurda-dondu/4159845",
+        "https://www.haberturk.com/spor/kulupler-dunya-sampiyonu-vakifbank-yurda-dondu-3935127",
+        "https://www.hurriyet.com.tr/sporarena/dunya-sampiyonu-vakifbank-yurda-dondu-43415115"
+      ],
+      "ts": 1797343498686,
+      "score": 85,
+      "originality": 29,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "VakıfBank Kadın Voleybol Takımı, Brezilya'da düzenlenen 2026 FIVB Kulüpler Dünya Şampiyonası finalinde Eczacıbaşı Peron İstanbul'u 3-0 yenerek şampiyon oldu.",
+      "focusKeyword": "VakıfBank Kadın Voleybol Takımı"
+    },
+    {
+      "title": "Kasım Ayında 128 Bin 723 Taşıtın Trafiğe Kaydı Yapıldı",
+      "srcTitles": [
+        "Kasımda trafiğe 128 bin 723 yeni taşıt kaydedildi",
+        "Trafiğe kasımda 128 bin 723 taşıtın kaydı yapıldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/kasimda-trafige-128-bin-723-yeni-tasit-kaydedildi-3507341",
+        "https://www.aa.com.tr/tr/ekonomi/trafige-kasimda-128-bin-723-tasitin-kaydi-yapildi/4159376"
+      ],
+      "ts": 1797344036232,
+      "score": 75,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye İstatistik Kurumu verilerine göre kasım ayında trafiğe kaydedilen taşıt sayısı 128 bin 723 oldu. Toplam araç sayısı 35,3 milyona ulaştı.",
+      "focusKeyword": "trafiğe kaydı yapılan taşıt sayısı"
     }
   ]
 }
