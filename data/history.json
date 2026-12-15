@@ -1705,6 +1705,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/siper-urun-2-ilk-dikey-atsnda-hedefini.html",
       "metaDescription": "Yerli ve milli hava savunma sistemi SİPER Ürün-2, monoblok yapısıyla gerçekleştirdiği ilk dikey atış testinde hedefi başarıyla vurdu.",
       "focusKeyword": "SİPER Ürün-2"
+    },
+    {
+      "title": "Bakan Bayraktar ve ABD Başkanı Trump'tan Miami'de Görüşme",
+      "srcTitles": [
+        "ABD Başkanı Donald Trump, Bakan Bayraktar ile görüştü",
+        "Bakan Bayraktar ve ABD Başkanı Trump arasında sürpriz görüşme"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/abd-baskani-donald-trump-bakan-bayraktar-ile-gorustu-3507595",
+        "https://www.hurriyet.com.tr/gundem/bakan-bayraktar-ve-abd-baskani-trump-arasinda-surpriz-gorusme-43415522"
+      ],
+      "ts": 1797363074974,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-bayraktar-ve-abd-baskan-trumptan.html",
+      "metaDescription": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Miami'de düzenlenen G20 zirvesi kapsamında ABD Başkanı Donald Trump ile bir araya geldi.",
+      "focusKeyword": "Bakan Bayraktar"
+    },
+    {
+      "title": "SİPER-2’nin Yeni Hedef Değiştirme Kabiliyeti Test Edildi",
+      "srcTitles": [
+        "Bakan Kacır paylaştı: SİPER-2'nin yeni kabiliyeti göz doldurdu",
+        "Bakan Kacır paylaştı... SİPER-2’Nin yeni kabiliyeti göz doldurdu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bakan-kacir-paylasti-siper-2nin-yeni-kabiliyeti-goz-doldurdu-3507538",
+        "https://www.hurriyet.com.tr/gundem/bakan-kacir-paylasti-siper-2nin-yeni-kabiliyeti-goz-doldurdu-43415479"
+      ],
+      "ts": 1797363106751,
+      "score": 85,
+      "originality": 25,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "SİPER-2 uzun menzilli hava savunma sistemi Sinop'taki testte hedef değiştirme kabiliyetini başarıyla sergiledi. Detaylar haberimizde.",
+      "focusKeyword": "SİPER-2"
     }
   ]
 }
