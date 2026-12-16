@@ -2317,6 +2317,70 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "TCMB Başkanı Fatih Karahan, Türkiye Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi ve ekonomi ile bankacılık sektöründeki güncel gelişmeleri değerlendirdi.",
       "focusKeyword": "TCMB Başkanı Karahan"
+    },
+    {
+      "title": "ABD'de 4 Eyaletten Yapay Zekâ Şirketlerine Güvenlik Davası",
+      "srcTitles": [
+        "ABD’de 4 Eyalet Yapay Zekâ Şirketlerine Dava Açtı (Para Cezasından Çok Daha Fazlasını İstiyorlar)",
+        "ABD'de 4 eyalet önde gelen yapay zeka şirketlerine dava açtı",
+        "ABD'de 4 eyalet güvenlik endişeleri nedeniyle önde gelen yapay zeka şirketlerine dava açtı"
+      ],
+      "links": [
+        "https://www.webtekno.com/abd-dort-eyalet-yapay-zeka-guvenlik-davasi-h230782.html",
+        "https://www.trthaber.com/haber/dunya/abdde-4-eyalet-onde-gelen-yapay-zeka-sirketlerine-dava-acti-966804.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-4-eyalet-guvenlik-endiseleri-nedeniyle-onde-gelen-yapay-zeka-sirketlerine-dava-acti/4161324"
+      ],
+      "ts": 1797431647240,
+      "score": 75,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'deki 4 eyalet başsavcısı, güvenlik gerekçesiyle OpenAI ve Google dahil önde gelen yapay zekâ şirketlerine dava açarak yeni modellerin durdurulmasını istedi.",
+      "focusKeyword": "yapay zekâ şirketlerine dava"
+    },
+    {
+      "title": "Türkiye arkeolojik keşifleri: Kekova gemisi ve Şanlıurfa merdiveni",
+      "srcTitles": [
+        "Türkiye'den iki arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
+        "Türkiye'den 2 arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
+        "Dünyanın en dikkat çekici 10 arkeolojik keşfinden ikisi Türkiye’den"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/kultur/turkiyeden-iki-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda/4161262",
+        "https://tr.euronews.com/2026/12/16/turkiyeden-2-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda",
+        "https://www.hurriyet.com.tr/gundem/dunyanin-en-dikkat-cekici-10-arkeolojik-kesfinden-ikisi-turkiyeden-43416128"
+      ],
+      "ts": 1797431697105,
+      "score": 95,
+      "originality": 5,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiye-arkeolojik-kesifleri-kekova.html",
+      "metaDescription": "Türkiye arkeolojik keşifleri, 4 500 yıllık Kekova gemisi batığı ve 9 000 yıl öncesine ait Şanlıurfa taş merdivenle Archaeology Magazine’in 2026 listesine girdi.",
+      "focusKeyword": "Türkiye arkeolojik keşifleri"
+    },
+    {
+      "title": "Fenerbahçe Tarfin, EuroLeague'de Maccabi Tel Aviv ile Karşılaşacak",
+      "srcTitles": [
+        "Fenerbahçe Tarfin'in EuroLeague'de rakibi Maccabi Tel Aviv",
+        "F.Bahçe Tarfin'in rakibi M. Tel Aviv!"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/16/fenerbahce-tarfinin-euroleaguede-rakibi-maccabi-tel-aviv",
+        "https://www.haberturk.com/spor/fenerbahce-tarfin-in-rakibi-maccabi-tel-aviv-3935396"
+      ],
+      "ts": 1797432092507,
+      "score": 75,
+      "originality": 18,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçe Tarfin, EuroLeague'de Maccabi Tel Aviv'i konuk edecek. Sarı-lacivertliler, BMW Park'ta oynanacak karşılaşma ile çift maç haftasını 2'de 2'yle kapatmaya çalışacak.",
+      "focusKeyword": "Fenerbahçe Tarfin"
     }
   ]
 }
