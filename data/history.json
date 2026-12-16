@@ -1745,6 +1745,116 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "SİPER-2 uzun menzilli hava savunma sistemi Sinop'taki testte hedef değiştirme kabiliyetini başarıyla sergiledi. Detaylar haberimizde.",
       "focusKeyword": "SİPER-2"
+    },
+    {
+      "title": "Hatay'da 3.9 Büyüklüğünde Deprem Meydana Geldi",
+      "srcTitles": [
+        "AFAD duyurdu: Hatay'da 3.9 büyüklüğünde deprem",
+        "Hatay'da 3.9 büyüklüğünde deprem",
+        "Hatay'da 3.9 büyüklüğünde deprem"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/afad-duyurdu-hatayda-39-buyuklugunde-deprem-7723040",
+        "https://www.ntv.com.tr/turkiye/hatayda-39-buyuklugunde-deprem-1755731",
+        "https://www.hurriyet.com.tr/gundem/hatayda-3-9-buyuklugunde-deprem-43415667"
+      ],
+      "ts": 1797399067926,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Hatay'ın Kırıkhan ilçesinde AFAD verilerine göre 3.9 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olumsuzluk yaşanmadı.",
+      "focusKeyword": "Hatay'da deprem"
+    },
+    {
+      "title": "Gazzeli Emel Bebek Türkiye'de Tedavi Altına Alındı",
+      "srcTitles": [
+        "Gazzeli Emel bebek tedavi için Türkiye’de",
+        "Türkiye'ye getirilen Gazzeli Emel bebek tedavi altına alındı",
+        "Gazzeli Emel bebek tedavi için İstanbul'da"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/gazzeli-emel-bebek-tedavi-icin-turkiyede-43415594",
+        "https://www.ntv.com.tr/turkiye/turkiyeye-getirilen-gazzeli-emel-bebek-tedavi-altina-alindi-1755694",
+        "https://www.trthaber.com/haber/gundem/gazzeli-emel-bebek-tedavi-icin-istanbulda-966663.html"
+      ],
+      "ts": 1797399076942,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gazzeli-emel-bebek-turkiyede-tedavi.html",
+      "metaDescription": "Kafatasında sıvı birikmesi olan 9 aylık Gazzeli Emel bebek, Türkiye'nin koordinasyonuyla İstanbul'da hastanede tedavi altına alındı.",
+      "focusKeyword": "Emel bebek"
+    },
+    {
+      "title": "Rusya'dan Güvenlik Açıklaması: Müzakerelere Açığız",
+      "srcTitles": [
+        "Rusya: Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazırız",
+        "Rusya: Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazırız",
+        "Rusya: Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazırız"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/rusya-ukrayna-ve-avrupa-dahil-herkesin-guvenlik-cikarlarini-dikkate-almaya-haziriz-966696.html",
+        "https://www.ntv.com.tr/dunya/rusya-ukrayna-ve-avrupa-dahil-herkesin-guvenlik-cikarlarini-dikkate-almaya-haziriz-1755715",
+        "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-ve-avrupa-dahil-herkesin-guvenlik-cikarlarini-dikkate-almaya-haziriz/4160700"
+      ],
+      "ts": 1797399086928,
+      "score": 95,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rusyadan-guvenlik-acklamas-muzakerelere.html",
+      "metaDescription": "Rusya Dışişleri Bakanı Sergey Lavrov, Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazır olduklarını açıkladı.",
+      "focusKeyword": "güvenlik çıkarlarını"
+    },
+    {
+      "title": "Gazze Barış Kurulu'ndan Trump'ın Barış Planı'na bağlılık mesajı",
+      "srcTitles": [
+        "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi",
+        "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi",
+        "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi-966694.html",
+        "https://www.hurriyet.com.tr/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi-43415658",
+        "https://www.aa.com.tr/tr/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi/4160741"
+      ],
+      "ts": 1797399117558,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Gazze Barış Kurulu, ABD Başkanı Donald Trump'ın Kapsamlı Barış Planı'na ve Hamas'ın silahsızlandırılmasına bağlılığını yineledi.",
+      "focusKeyword": "Gazze Barış Kurulu"
+    },
+    {
+      "title": "TCMB'den Kredi ve KMH Zorunlu Karşılık Uygulamalarına Uzatma",
+      "srcTitles": [
+        "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
+        "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
+        "TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarını uzattı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti-43415645",
+        "https://www.aa.com.tr/tr/ekonomi/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti/4160652",
+        "https://www.bloomberght.com/tcmb-kredi-buyumesine-bagli-zorunlu-karsilik-uygulamalarini-uzatti-3797823"
+      ],
+      "ts": 1797399131155,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tcmbden-kredi-ve-kmh-zorunlu-karslk.html",
+      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası, kredi büyümesi ve KMH limitlerindeki artışa dayalı zorunlu karşılık uygulamasının süresini uzattı.",
+      "focusKeyword": "zorunlu karşılık"
     }
   ]
 }
