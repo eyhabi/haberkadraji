@@ -2449,6 +2449,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Emine Erdoğan, sosyal medya üzerinden G20 Miami Zirvesi'nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesini temenni etti.",
       "focusKeyword": "G20 Miami Zirvesi"
+    },
+    {
+      "title": "THY'den Üniversite Öğrencilerine Yarı Zamanlı İş Fırsatı",
+      "srcTitles": [
+        "THY'den üniversite öğrencilerine yarı zamanlı iş imkanı",
+        "THY'den öğrencilere yarı zamanlı iş imkanı",
+        "THY'den üniversite öğrencilerine yarı zamanlı iş imkanı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/thyden-universite-ogrencilerine-yari-zamanli-is-imkani/4161142",
+        "https://www.sabah.com.tr/ekonomi/thyden-ogrencilere-yari-zamanli-is-imkani-7723260",
+        "https://www.trthaber.com/haber/ekonomi/thyden-universite-ogrencilerine-yari-zamanli-is-imkani-966779.html"
+      ],
+      "ts": 1797442274301,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türk Hava Yolları'nın Take-Off 101 yetenek programı başvuruları başladı. Üniversite öğrencileri eğitimleri sürerken yarı zamanlı çalışma imkanı bulacak.",
+      "focusKeyword": "Take-Off 101 yetenek programı"
+    },
+    {
+      "title": "Taksilerde yeni dönem ve vergi sistemi 2027'de başlıyor",
+      "srcTitles": [
+        "Taksilerde yeni dönem başlıyor",
+        "Taksilerde yeni dönem"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/turkiye/taksilerde-yeni-donem-basliyor-3508110",
+        "https://www.haberturk.com/ekonomi/taksilerde-yeni-donem-takside-kredi-kartina-sifir-komisyon-3935438"
+      ],
+      "ts": 1797442282244,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/taksilerde-yeni-donem-ve-vergi-sistemi.html",
+      "metaDescription": "Taksilerde yeni dönem 2027 yılında hayata geçiyor. Kredi kartı komisyonları kalkacak, dijital kayıt ve hasılat usulü vergi sistemi geliyor.",
+      "focusKeyword": "taksilerde yeni dönem"
+    },
+    {
+      "title": "Emine Erdoğan'dan G20 Miami Zirvesi ve Barış Mesajı",
+      "srcTitles": [
+        "Emine Erdoğan'dan G20 paylaşımı: \"Dünya barışına hizmet etmesini temenni ediyorum\"",
+        "Emine Erdoğan: G20'nin dünya barışına hizmet etmesini temenni ediyorum"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/emine-erdogandan-g20-paylasimi-dunya-barisina-hizmet-etmesini-temenni-ediyorum-3508092",
+        "https://www.sabah.com.tr/gundem/2026/12/16/emine-erdogan-g20nin-dunya-barisina-hizmet-etmesini-temenni-ediyorum"
+      ],
+      "ts": 1797442295845,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Emine Erdoğan, Miami'deki 21. G20 Liderler Zirvesi hakkında paylaşım yaparak zirvenin dünya barışına hizmet etmesini diledi.",
+      "focusKeyword": "G20 Miami Zirvesi"
+    },
+    {
+      "title": "Uluslararası Barış ve Refah İçin Trump Yolu: Miami'de Açıklıyor",
+      "srcTitles": [
+        "İletişim Başkanı Duran'dan \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimine ilişkin paylaşım",
+        "İletişim Başkanı Duran'dan \"Uluslararası Barış ve Refah İçin Trump Yolu\" ve G20 Liderler Zirvesi'ne ilişkin paylaşım"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/iletisim-baskani-durandan-uluslararasi-baris-ve-refah-icin-trump-yolu-girisimine-iliskin-paylasim-43416687",
+        "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-uluslararasi-baris-ve-refah-icin-trump-yolu-ve-g20-liderler-zirvesine-iliskin-paylasim/4161802"
+      ],
+      "ts": 1797442338702,
+      "score": 75,
+      "originality": 18,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Miami'de gerçekleşen 21. G20 Liderler Zirvesi'nde 'Uluslararası Barış ve Refah İçin Trump Yolu' girişimini duyurdu, Güney Kafkasya'da kalıcı barış umutlarını vurguladı.",
+      "focusKeyword": "Uluslararası Barış ve Refah İçin Trump Yolu"
+    },
+    {
+      "title": "Bursa'da Oto Tamirhanesinde Yangın: 1 Minibüs Hasar Gördü",
+      "srcTitles": [
+        "Bursa'da korkutan yangın! Oto tamirhanesindeki yangında 1 minibüs kullanılamaz hale geldi",
+        "Bursa'da oto tamirhanesinde yangın: 1 minibüs kullanılamaz hale geldi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/bursada-korkutan-yangin-oto-tamirhanesindeki-yanginda-1-minibus-kullanilamaz-hale-geldi-43416655",
+        "https://www.sabah.com.tr/yasam/bursada-oto-tamirhanesinde-yangin-1-minibus-kullanilamaz-hale-geldi-7723427"
+      ],
+      "ts": 1797442497514,
+      "score": 75,
+      "originality": 19,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Bursa'da oto tamirhanesinde çıkan yangın itfaiye ekiplerince söndürülürken, 1 minibüs kullanılamaz hale geldi. Yangının çıkış nedeninin belirlenmesi için çalışma başlatıldı.",
+      "focusKeyword": "Bursa'da oto tamirhanesinde yangın"
     }
   ]
 }
