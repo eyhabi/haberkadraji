@@ -1955,6 +1955,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/cin-lideri-siden-yapay-zeka-icin.html",
       "metaDescription": "Çin Devlet Başkanı Şi Cinping, yapay zeka teknolojilerinin insan odaklı, güvenilir ve kontrol edilebilir olmasını vurguladı.",
       "focusKeyword": "yapay zeka"
+    },
+    {
+      "title": "Özgür Özel'den Ahmet Türk'e Ziyaret: Biz Hiç Masadan Kalkmadık",
+      "srcTitles": [
+        "Özgür Özel'den Ahmet Türk'e ziyaret: Biz hiç masadan kalkmadık",
+        "Özel’den Ahmet Türk’e ziyaret: ‘Biz hiç masadan kalkmadık’"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/ozgur-ozelden-ahmet-turke-ziyaret-biz-hic-masadan-kalkmadik-3507686",
+        "https://www.hurriyet.com.tr/gundem/ozelden-ahmet-turke-ziyaret-biz-hic-masadan-kalkmadik-43415634"
+      ],
+      "ts": 1797402704235,
+      "score": 85,
+      "originality": 19,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Yeni Parti Genel Başkanı Özgür Özel, görevine iade edilen Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü makamında ziyaret etti.",
+      "focusKeyword": "Özgür Özel"
+    },
+    {
+      "title": "Ankara’da sahte içki operasyonu: 5 şüpheli gözaltına alındı",
+      "srcTitles": [
+        "Ankara’da sahte içki operasyonu: 5 kişi gözaltına alındı",
+        "Ankara'da sahte içki operasyonu"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/ankarada-sahte-icki-operasyonu-5-kisi-gozaltina-alindi-43415669",
+        "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html"
+      ],
+      "ts": 1797402754075,
+      "score": 75,
+      "originality": 12,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Sahte içki operasyonu kapsamında Ankara’da 15 Aralık’ta 15 adrese eş zamanlı baskın gerçekleştirildi; 5 şüpheli gözaltına alındı, 3.316 lt etil alkol, dolum tankları ve damıtma motoru ele geçirildi.",
+      "focusKeyword": "sahte içki operasyonu"
     }
   ]
 }
