@@ -2121,6 +2121,32 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/kasif-kozinoglu-sorusturmasnda-iki.html",
       "metaDescription": "Kaşif Kozinoğlu'nun ölümüne ilişkin soruşturmada Kurtlar Vadisi Pusu dizisinin iki oyuncusu gözaltına alındı. Güncel detaylar haberimizde.",
       "focusKeyword": "Kaşif Kozinoğlu"
+    },
+    {
+      "title": "Antalya'ya gelen Rus uçaklarına bomba ihbari asılsız çıktı",
+      "srcTitles": [
+        "Rus yolcu uçağına bomba ihbarı! Antalya'ya indi",
+        "Antalya'da ikinci Rus uçağına bomba ihbarı",
+        "Rus uçağına ikinci bomba ihbarı!",
+        "SON DAKİKA | Antalya'ya gelen Rus uçağına bomba ihbarı! Valilikten açıklama geldi",
+        "Antalya'ya gelen ikinci Rus uçağı için bomba ihbarı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/rus-yolcu-ucagina-bomba-ihbari-antalyaya-indi-3507882",
+        "https://www.ntv.com.tr/turkiye/antalyada-ikinci-rus-ucagina-bomba-ihbari-1755820",
+        "https://www.haberturk.com/gundem/rus-ucagina-havada-bomba-ihbari-3935401",
+        "https://www.sabah.com.tr/yasam/son-dakika-antalyaya-gelen-rus-ucagina-bomba-ihbari-7723251",
+        "https://www.hurriyet.com.tr/dunya/antalyaya-gelen-rus-ucaginda-bomba-ihbari-43416129"
+      ],
+      "ts": 1797420708658,
+      "score": 80,
+      "originality": 3,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Antalya'ya gelen Rus uçaklarına yapılan bomba ihbari, güvenlik ekiplerinin müdahalesiyle asılsız çıktı; 164 yolcu ve 10 mürettebat bir şekilde tahliye edildi.",
+      "focusKeyword": "Antalya'ya gelen Rus uçaklarına bomba ihbari"
     }
   ]
 }
