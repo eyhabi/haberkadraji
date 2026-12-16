@@ -2147,6 +2147,114 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Antalya'ya gelen Rus uçaklarına yapılan bomba ihbari, güvenlik ekiplerinin müdahalesiyle asılsız çıktı; 164 yolcu ve 10 mürettebat bir şekilde tahliye edildi.",
       "focusKeyword": "Antalya'ya gelen Rus uçaklarına bomba ihbari"
+    },
+    {
+      "title": "PFDK sevkleri: Süper Lig'den 11 kulüp kurula gönderildi",
+      "srcTitles": [
+        "PFDK sevkleri açıklandı! Süper Lig'den 11 kulüp...",
+        "Süper Lig'den 11 kulüp PFDK'ye sevk edildi!",
+        "11 kulüp PFDK'ye sevk edildi",
+        "Süper Lig'den 11 kulüp PFDK'da!",
+        "Süper Lig'den 11 kulüp PFDK'ye sevk edildi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/pfdk-sevkleri-aciklandi-super-ligden-11-kulup-3507838",
+        "https://www.hurriyet.com.tr/sporarena/super-ligden-11-kulup-pfdkye-sevk-edildi-43415934",
+        "https://www.trthaber.com/haber/spor/11-kulup-pfdkye-sevk-edildi-966746.html",
+        "https://www.haberturk.com/spor/super-lig-den-11-kulup-pfdk-ya-sevk-edildi-3935337",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/16/super-ligden-11-kulup-pfdkye-sevk-edildi"
+      ],
+      "ts": 1797422517631,
+      "score": 75,
+      "originality": 18,
+      "provider": "groq",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye Futbol Federasyonu, 15. hafta ihlallerinin ardından Süper Lig'den 11 kulübü ve üç futbolcuyu Profesyonel Futbol Disiplin Kuruluna (PFDK) sevk etti. PFDK sevkleri futbol dünyasını yakından etkiliyor.",
+      "focusKeyword": "PFDK sevkleri"
+    },
+    {
+      "title": "Bolu Dağı'nda Yoğun Sis: Görüş Mesafesi 15 Metreye Düştü",
+      "srcTitles": [
+        "Bolu Dağı'nda sis nedeniyle görüş mesafesi 15 metreye düştü",
+        "Bolu Dağı'nda yoğun sis: Görüş mesafesi 15 metreye düştü",
+        "Bolu Dağı'nda yoğun sis"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bolu-daginda-sis-nedeniyle-gorus-mesafesi-15-metreye-dustu-3507776",
+        "https://www.hurriyet.com.tr/gundem/bolu-daginda-yogun-sis-gorus-mesafesi-15-metreye-dustu-43415973",
+        "https://www.haberturk.com/gundem/bolu-dagi-nda-yogun-sis-3935349"
+      ],
+      "ts": 1797422611267,
+      "score": 75,
+      "originality": 22,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Bolu Dağı'nda etkili olan yoğun sis nedeniyle görüş mesafesi yaklaşık 15 metreye düştü. Sürücüler, görüş mesafesinin düşmesi nedeniyle güzergah üzerinde hızlarını düşürerek ilerledi.",
+      "focusKeyword": "Bolu Dağı'nda sis"
+    },
+    {
+      "title": "Maymun Punch'ın Ölümü Sonrasında İhmal İddiaları ve Kampanya",
+      "srcTitles": [
+        "Maymun Punch'ın ölümünde 'ihmal' iddiaları: Sorulara yanıt talep edildi, imza kampanyası başlatıldı",
+        "Maymun Punch'ın ölümünde ihmal iddiası: İmza kampanyası başlatıldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/maymun-punchin-olumunde-ihmal-iddialari-sorulara-yanit-talep-edildi-imza-kampanyasi-baslatildi-3507884",
+        "https://www.hurriyet.com.tr/dunya/maymun-punchin-olumunde-ihmal-iddiasi-imza-kampanyasi-baslatildi-43415743"
+      ],
+      "ts": 1797422705940,
+      "score": 90,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Japonya'da peluş oyuncağıyla tanınan maymun Punch'ın ölümü sonrası ihmal iddialarıyla imza kampanyası başlatıldı.",
+      "focusKeyword": "maymun Punch"
+    },
+    {
+      "title": "Mardin'de hafif ticari araç ile motosiklet çarpıştı: 2 ölü, 2 yaralı",
+      "srcTitles": [
+        "Mardin’de feci kaza: Motosiklet ile hafif ticari araç çarpıştı! 2 ölü, 2 yaralı",
+        "Mardin'de hafif ticari araç ile motosiklet çarpıştı: 2 ölü, 2 yaralı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/mardinde-feci-kaza-motosiklet-ile-hafif-ticari-arac-carpisti-2-olu-2-yarali-7723305",
+        "https://www.hurriyet.com.tr/gundem/mardinde-hafif-ticari-arac-ile-motosiklet-carpisti-2-olu-2-yarali-43416321"
+      ],
+      "ts": 1797422721252,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Mardin Ömerli'de hafif ticari araç ile motosikletin çarpışması sonucu meydana gelen kazada iki kişi hayatını kaybetti, iki kişi yaralandı.",
+      "focusKeyword": "Mardin'de hafif ticari araç ile motosiklet çarpıştı"
+    },
+    {
+      "title": "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor",
+      "srcTitles": [
+        "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor",
+        "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor-966791.html",
+        "https://www.aa.com.tr/tr/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor/4160949"
+      ],
+      "ts": 1797422731479,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/esnafn-dijital-donusumu-icin-yeni-yol.html",
+      "metaDescription": "Ticaret Bakanlığı koordinesinde hazırlanan ESSEP ile esnafın dijital dönüşümünün hızlandırılması ve finansmana erişimi amaçlanıyor.",
+      "focusKeyword": "Esnafın dijital dönüşümü"
     }
   ]
 }
