@@ -2765,6 +2765,50 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/psg-mamelodi-sundowns-yenerek-fifa.html",
       "metaDescription": "Paris Saint-Germain, Mamelodi Sundowns'ı 2-0 yenerek FIFA Kıtalararası Kupa şampiyonu oldu. Maç detayları ve turnuvanın geçmişi haberimizde.",
       "focusKeyword": "FIFA Kıtalararası Kupa"
+    },
+    {
+      "title": "İçişleri Bakanı Çiftçi'den Şehit ve Gazi Ailelerine Vefa Mesajı",
+      "srcTitles": [
+        "Bakan Çiftçi: \"Şehitlerimizin emaneti vicdanımızın pusulasıdır\"",
+        "Bakan Çiftçi: Şehitlerimizin emaneti attığımız her adımda vicdanımızın pusulası olacak",
+        "Bakan Çiftçi: Şehitlerimizin emaneti, attığımız her adımda vicdanımızın pusulası olacaktır"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/16/bakan-ciftci-sehitlerimizin-emaneti-vicdanimizin-pusulasidir",
+        "https://www.trthaber.com/haber/gundem/bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacak-966829.html",
+        "https://www.hurriyet.com.tr/gundem/bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacaktir-43416696"
+      ],
+      "ts": 1797451312446,
+      "score": 80,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, şehit ve gazilerin emanetinin vicdan pusulası olduğunu belirterek terörle mücadelenin kesintisiz süreceğini vurguladı.",
+      "focusKeyword": "İçişleri Bakanı Mustafa Çiftçi"
+    },
+    {
+      "title": "Sağlık Bakanlığı 38 bin personel alımı kadro dağılımı",
+      "srcTitles": [
+        "Sağlık Bakanlığı 38 bin personel alımı yapacak! İşte kadro dağılımı",
+        "Sağlık Bakanlığı 38 Bin Personel Alımı Kadro Dağılımı Açıklandı! Başvurular Ne Zaman? Şartları Neler?",
+        "Sağlık Bakanlığı 8 bin 939 işçi alımı yapacak. Başvurular ne zaman, şartlar neler?"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/saglik-bakanligi-38-bin-personel-alimi-yapacak-iste-kadro-dagilimi-3507883",
+        "https://www.habergazetesi.com.tr/saglik-bakanligi-38-bin-personel-alimi-kadro-dagilimi-aciklandi-basvurular-ne-zaman-sartlari-neler",
+        "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-8-bin-939-isci-alimi-yapacak-basvurular-ne-zaman-sartlar-neler-1755831"
+      ],
+      "ts": 1797451318399,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/saglk-bakanlg-38-bin-personel-alm-kadro.html",
+      "metaDescription": "Sağlık Bakanlığı 38 bin personel alımı kadro dağılımı açıklandı. 29 bin 61 sözleşmeli ve 8 bin 939 sürekli işçi alınacak.",
+      "focusKeyword": "Sağlık Bakanlığı 38 bin personel alımı"
     }
   ]
 }
