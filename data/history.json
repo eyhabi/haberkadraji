@@ -2655,6 +2655,94 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Fenerbahçe, Süper Lig'in 16. haftasında Kasımpaşa ile oynayacağı maçın hazırlıklarına devam etti. İşte detaylar.",
       "focusKeyword": "Kasımpaşa maçı"
+    },
+    {
+      "title": "ABD, Tom Barrack'ın Özel Temsilcilik Süresini Uzattı",
+      "srcTitles": [
+        "ABD, Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı",
+        "ABD, Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı",
+        "ABD, Tom Barrackın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/abd-tom-barrackin-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti-3508124",
+        "https://www.aa.com.tr/tr/dunya/abd-tom-barrack-in-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti/4161846",
+        "https://www.trthaber.com/haber/dunya/abd-tom-barrackin-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti-966832.html"
+      ],
+      "ts": 1797445872163,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD yönetimi, Ankara Büyükelçisi Tom Barrack'ın Suriye ve Irak Özel Temsilcisi olarak görev süresini altı ay daha uzattığını duyurdu.",
+      "focusKeyword": "Tom Barrack"
+    },
+    {
+      "title": "Şehit aileleri yeni destek paketlerini Mecliste dinledi",
+      "srcTitles": [
+        "Bakan Göktaş: Şehitlerimizin aziz hatırasını daima yaşatacağız",
+        "Bakan Göktaş: Şehitlerimizin aziz hatırasını daima yaşatacağız",
+        "Bakan Göktaş: Bu geleceği inşa ederken şehitlerimizin aziz hatırasını daima yaşatacağız"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/16/bakan-goktas-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz",
+        "https://www.trthaber.com/haber/gundem/bakan-goktas-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz-966834.html",
+        "https://www.aa.com.tr/tr/gundem/bakan-goktas-bu-gelecegi-insa-ederken-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz/4161831"
+      ],
+      "ts": 1797445914221,
+      "score": 75,
+      "originality": 1,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, şehit aileleri ve gazilere yönelik 53.179 kişilik istihdam, mobil uygulama ve yeni tanıtım kartı gibi hizmetleri açıkladı; 150 binden fazla ziyaret gerçekleştirildi.",
+      "focusKeyword": "şehit aileleri"
+    },
+    {
+      "title": "Türkiye'nin F-35 alımı İsrail basınında endişe yarattı",
+      "srcTitles": [
+        "Türkiye'nin F-35'leri alacak olması İsrail'i tedirgin etti",
+        "Türkiye’nin F-35’leri alacak olması İsrail’i rahatsız etti! Orta Doğu ve Doğu Akdeniz’de dengeleri değiştirecek",
+        "Türkiye'nin F-35'leri \"hızlı bir şekilde\" alacak olması İsrail'in gündeminde"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/turkiye-nin-f-35-leri-alacak-olmasi-israil-i-tedirgin-etti-3935520",
+        "https://www.sabah.com.tr/dunya/turkiyenin-f-35leri-alacak-olmasi-israili-rahatsiz-etti-orta-dogu-ve-dogu-akdenizde-dengeleri-degistirecek-7723384",
+        "https://www.aa.com.tr/tr/dunya/turkiyenin-f-35leri-hizli-bir-sekilde-alacak-olmasi-israilin-gundeminde-/4161543"
+      ],
+      "ts": 1797446059042,
+      "score": 80,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Trump'ın açıklaması sonrası Türkiye'nin F-35 savaş uçaklarını alacak olması İsrail'de askeri ve diplomatik endişelere yol açtı.",
+      "focusKeyword": "F-35 alımı"
+    },
+    {
+      "title": "Bakan Güler'den Terörsüz Türkiye Süreci Açıklaması",
+      "srcTitles": [
+        "Bakan Güler: Atılan adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek",
+        "Bakan Güler: Terörsüz Türkiye sürecinde atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek",
+        "Bakan Güler: Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek niteliktedir"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/bakan-guler-atilan-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-966824.html",
+        "https://www.hurriyet.com.tr/gundem/bakan-guler-terorsuz-turkiye-surecinde-atilan-tum-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-43416682",
+        "https://www.aa.com.tr/tr/gundem/bakan-guler-atilan-tum-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-niteliktedir/4161790"
+      ],
+      "ts": 1797446092976,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Milli Savunma Bakanı Yaşar Güler, Terörsüz Türkiye sürecinde atılan adımların şehit hatırasına leke düşürmeyeceğini belirtti.",
+      "focusKeyword": "Terörsüz Türkiye"
     }
   ]
 }
