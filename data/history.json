@@ -2381,6 +2381,74 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Fenerbahçe Tarfin, EuroLeague'de Maccabi Tel Aviv'i konuk edecek. Sarı-lacivertliler, BMW Park'ta oynanacak karşılaşma ile çift maç haftasını 2'de 2'yle kapatmaya çalışacak.",
       "focusKeyword": "Fenerbahçe Tarfin"
+    },
+    {
+      "title": "Bakan Işıkhan'dan Emekli Zammı ve Asgari Ücret Açıklaması",
+      "srcTitles": [
+        "SON DAKİKA | Bakan Işıkhan'dan asgari ücret ve emekli zammı açıklaması",
+        "Bakan Işıkhan'dan maaş zammı açıklaması",
+        "Bakan Işıkhan'dan emekli maaşı açıklaması",
+        "Bakan Işıkhan'dan asgari ücret zammı açıklaması"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/son-dakika-bakan-isikhandan-asgari-ucret-ve-emekli-zammi-aciklamasi-3508111",
+        "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517",
+        "https://www.trthaber.com/haber/ekonomi/bakan-isikhandan-emekli-maasi-aciklamasi-966821.html",
+        "https://www.hurriyet.com.tr/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-43416660"
+      ],
+      "ts": 1797440550199,
+      "score": 100,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-iskhandan-emekli-zamm-ve-asgari.html",
+      "metaDescription": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, TBMM bütçe görüşmelerinde emekli zammı ve asgari ücret görüşmeleri hakkında açıklamalarda bulundu.",
+      "focusKeyword": "emekli zammı ve asgari ücret"
+    },
+    {
+      "title": "Apple ve Micron çip anlaşmasıyla ABD’de 8,5 milyar dolarlık yatırım",
+      "srcTitles": [
+        "Apple ve Micron'dan 8,5 milyar dolarlık çip anlaşması",
+        "Apple ile Micron’dan 8,5 milyar dolarlık çip anlaşması",
+        "Apple ile Micron, ABD üretimi bellek çipleri için 8,5 milyar dolarlık anlaşmaya vardı"
+      ],
+      "links": [
+        "https://www.bloomberght.com/apple-ve-micron-dan-8-5-milyar-dolarlik-cip-anlasmasi-3797940",
+        "https://www.hurriyet.com.tr/dunya/apple-ile-microndan-8-5-milyar-dolarlik-cip-anlasmasi-43416627",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/apple-ile-micron-abd-uretimi-bellek-cipleri-icin-8-5-milyar-dolarlik-anlasmaya-vardi/4161702"
+      ],
+      "ts": 1797440586908,
+      "score": 85,
+      "originality": 9,
+      "provider": "groq",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/apple-ve-micron-cip-anlasmasyla-abdde.html",
+      "metaDescription": "Apple ve Micron çip anlaşması kapsamında iki şirket, ABD’de 8,5 milyar dolarlık yatırımla 2028’de LPDDR5X bellek çipi üretimini başlatacak.",
+      "focusKeyword": "Apple ve Micron çip anlaşması"
+    },
+    {
+      "title": "Emine Erdoğan'dan G20 Miami Zirvesi'ne Dünya Barışı Dileği",
+      "srcTitles": [
+        "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım",
+        "Emine Erdoğan'dan G20 Liderler Zirvesi paylaşımı",
+        "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/emine-erdogandan-g20-liderler-zirvesine-iliskin-paylasim/4161670",
+        "https://www.trthaber.com/haber/gundem/emine-erdogandan-g20-liderler-zirvesi-paylasimi-966817.html",
+        "https://www.hurriyet.com.tr/gundem/emine-erdogandan-g20-zirvesi-aciklamasi-43416596"
+      ],
+      "ts": 1797440597411,
+      "score": 80,
+      "originality": 10,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Emine Erdoğan, sosyal medya üzerinden G20 Miami Zirvesi'nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesini temenni etti.",
+      "focusKeyword": "G20 Miami Zirvesi"
     }
   ]
 }
