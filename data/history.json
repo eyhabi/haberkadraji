@@ -2277,6 +2277,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/iran-cumhurbaskan-pezeskiyandan-abd-ve.html",
       "metaDescription": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD'nin görüşmelere hazır olduğunu ve kendilerinin diyaloğa inandığını ancak boyun eğmeyeceklerini belirtti.",
       "focusKeyword": "Pezeşkiyan"
+    },
+    {
+      "title": "Asgari ücret 2027 için 3. toplantı haftaya yapılıyor",
+      "srcTitles": [
+        "SON DAKİKA | Asgari ücret 3. toplantı tarihi belli oldu!",
+        "Asgari ücrette 3. toplantı tarihi belli oldu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/son-dakika-asgari-ucret-3-toplanti-tarihi-belli-oldu-3507774",
+        "https://www.bloomberght.com/asgari-ucrette-3-toplanti-tarihi-belli-oldu-3797870"
+      ],
+      "ts": 1797430028281,
+      "score": 85,
+      "originality": 6,
+      "provider": "openrouter",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/asgari-ucret-2027-icin-3-toplant.html",
+      "metaDescription": "Çalışma Bakanı Vedat Işıkhan, 2027 asgari ücreti belirleyecek komisyonun üçüncü toplantısının haftaya yapılacağını açıkladı; rakam henüz belli değil.",
+      "focusKeyword": "asgari ücret 2027"
+    },
+    {
+      "title": "TCMB Başkanı Karahan Bankalar Birliği ile Görüştü",
+      "srcTitles": [
+        "Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi",
+        "TCMB Başkanı Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi-3935461",
+        "https://www.aa.com.tr/tr/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi/4161277"
+      ],
+      "ts": 1797430243852,
+      "score": 75,
+      "originality": 24,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "TCMB Başkanı Fatih Karahan, Türkiye Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi ve ekonomi ile bankacılık sektöründeki güncel gelişmeleri değerlendirdi.",
+      "focusKeyword": "TCMB Başkanı Karahan"
     }
   ]
 }
