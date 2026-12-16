@@ -1995,6 +1995,72 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Sahte içki operasyonu kapsamında Ankara’da 15 Aralık’ta 15 adrese eş zamanlı baskın gerçekleştirildi; 5 şüpheli gözaltına alındı, 3.316 lt etil alkol, dolum tankları ve damıtma motoru ele geçirildi.",
       "focusKeyword": "sahte içki operasyonu"
+    },
+    {
+      "title": "Kaşif Kozinoğlu soruşturmasında 2 oyuncu gözaltına alındı",
+      "srcTitles": [
+        "Kaşif Kozinoğlu soruşturmasında 2 oyuncu gözaltına alındı",
+        "Kaşif Kozinoğlu soruşturması. Oyuncu Erdem Ergüney ve Adnan Erdoğan gözaltına alındı",
+        "Kaşif Kozinoğlu'nun ölümü soruşturmasında 2 oyuncu gözaltında",
+        "SON DAKİKA | Kaşif Kozinoğlu soruşturmasında yeni gelişme: Kurtlar Vadisi Pusu oyuncuları Erdem Ergüney ve Adnan Erdoğan gözaltına alındı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/kasif-kozinoglu-sorusturmasinda-2-oyuncu-gozaltina-alindi-3507701",
+        "https://www.ntv.com.tr/turkiye/galeri-kasif-kozinoglu-sorusturmasi-oyuncu-erdem-erguney-ve-adnan-erdogan-gozaltina-alindi-1755762",
+        "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html",
+        "https://www.sabah.com.tr/gundem/2026/12/16/son-dakika-kasif-kozinoglu-sorusturmasinda-yeni-gelisme-kurtlar-vadisi-pusu-oyunculari-erdem-erguney-ve-adnan-erdogan-gozaltina-alindi"
+      ],
+      "ts": 1797404486299,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kasif-kozinoglu-sorusturmasnda-2-oyuncu.html",
+      "metaDescription": "Eski MİT görevlisi Kaşif Kozinoğlu soruşturması kapsamında Kurtlar Vadisi Pusu oyuncuları Erdem Ergüney ile Adnan Erdoğan gözaltına alındı.",
+      "focusKeyword": "Kaşif Kozinoğlu soruşturması"
+    },
+    {
+      "title": "The New York Times ile Google Arasında Yapay Zeka Anlaşması",
+      "srcTitles": [
+        "New York Times ile Google'dan yapay zeka anlaşması",
+        "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı",
+        "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/new-york-times-ile-googledan-yapay-zeka-anlasmasi-43415750",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti/4160785",
+        "https://www.trthaber.com/haber/dunya/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti-966728.html"
+      ],
+      "ts": 1797404496630,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/the-new-york-times-ile-google-arasnda.html",
+      "metaDescription": "ABD merkezli The New York Times gazetesi, içeriklerinin Google yapay zeka ürünlerinde kullanılması için kapsamlı bir lisans anlaşması imzaladı.",
+      "focusKeyword": "The New York Times"
+    },
+    {
+      "title": "PMI verileri küresel piyasalarda risk iştahını düşürdü",
+      "srcTitles": [
+        "Küresel piyasalar PMI verilerine odaklandı",
+        "Küresel piyasalar dünya genelinde açıklanacak PMI verilerine odaklandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-pmi-verilerine-odaklandi-966734.html",
+        "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-dunya-genelinde-aciklanacak-pmi-verilerine-odaklandi/4160769"
+      ],
+      "ts": 1797404546785,
+      "score": 80,
+      "originality": 6,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "16 Aralık 2026'da ABD makro verileri enflasyon baskısının sürdüğünü gösterdi, risk iştahını azalttı ve küresel yatırımcıların dikkatini PMI verilerine çevirdi.",
+      "focusKeyword": "PMI verileri"
     }
   ]
 }
