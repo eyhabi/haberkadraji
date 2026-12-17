@@ -3179,6 +3179,46 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "AK Parti Sözcüsü Ömer Çelik, Tunus İstinaf Mahkemesinin Nahda Hareketi lideri Raşid el-Gannuşi'ye verilen müebbet hapis cezasını onamasına tepki gösterdi.",
       "focusKeyword": "Raşid el-Gannuşi"
+    },
+    {
+      "title": "Nevşehir'de Ambulans ve Otomobil Çarpıştı: 5 Yaralı",
+      "srcTitles": [
+        "Nevşehir'de hasta taşıyan ambulans ile otomobil çarpıştı: 5 yaralı",
+        "Ambulans ile otomobil çarpıştı: 5 yaralı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/nevsehirde-hasta-tasiyan-ambulans-ile-otomobil-carpisti-5-yarali-3508435",
+        "https://www.trthaber.com/haber/turkiye/ambulans-ile-otomobil-carpisti-5-yarali-966967.html"
+      ],
+      "ts": 1797512566560,
+      "score": 75,
+      "originality": 9,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Nevşehir ambulans kazası, Uçhisar Cezaevi Kavşağı'nda 13.30'da gerçekleşti; ambulans ve otomobil çarpıştı, 5 kişi yaralandı, yaralılar hastaneye kaldırıldı.",
+      "focusKeyword": "Nevşehir ambulans kazası"
+    },
+    {
+      "title": "Çevre Bakanlığı 498 sözleşmeli personel alımı başlıyor",
+      "srcTitles": [
+        "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 498 sözleşmeli personel alacak",
+        "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 498 personel alacak"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/cevre-sehircilik-ve-iklim-degisikligi-bakanligi-498-sozlesmeli-personel-alacak/4162778",
+        "https://www.trthaber.com/haber/ekonomi/cevre-sehircilik-ve-iklim-degisikligi-bakanligi-498-personel-alacak-966966.html"
+      ],
+      "ts": 1797512581746,
+      "score": 75,
+      "originality": 16,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 17-24 Aralık tarihleri arasında 498 sözleşmeli personel alımı için başvuruları ÖSYM üzerinden kabul ediyor. Detaylar haberimizde.",
+      "focusKeyword": "498 sözleşmeli personel alımı"
     }
   ]
 }
