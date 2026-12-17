@@ -3323,6 +3323,100 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/75-ulke-bmde-kuvvetlerin-ayrstrlmas.html",
       "metaDescription": "BM Güvenlik Konseyi'nde 75 ülke, Suriye güneyindeki işgale son vermek için Kuvvetlerin Ayrıştırılması Anlaşması'na tam riayet çağrısında bulundu.",
       "focusKeyword": "Kuvvetlerin Ayrıştırılması Anlaşması"
+    },
+    {
+      "title": "Kırmızı bültenle aranan Kerem Akarsu Türkiye'ye getiriliyor",
+      "srcTitles": [
+        "Kırmızı bültenle aranıyordu: Organize suç örgütü üyesi Kerem Akarsu, İtalya’dan Türkiye'ye getiriliyor",
+        "Kırmızı bültenle aranan suç örgütü üyesi İtalya'dan Türkiye'ye getiriliyor",
+        "Kırmızı bültenle aranan organize suç örgütü üyesi Kerem Akarsu, İtalya'dan Türkiye'ye iade ediliyor",
+        "Kırmızı bültenle aranıyordu: Kerem Akarsu, İtalya'dan Türkiye'ye iade ediliyor",
+        "Kırmızı bültenle aranan Kerem Akarsu İtalya'dan Türkiye'ye getiriliyor",
+        "Kırmızı bültenle aranan suç örgütü üyesi Türkiye'ye iade ediliyor"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/kirmizi-bultenle-araniyordu-organize-suc-orgutu-uyesi-kerem-akarsu-italyadan-turkiyeye-getiriliyor-3508515",
+        "https://www.ntv.com.tr/turkiye/kirmizi-bultenle-aranan-suc-orgutu-uyesi-italyadan-turkiyeye-getiriliyor-1756022",
+        "https://www.aa.com.tr/tr/gundem/kirmizi-bultenle-aranan-organize-suc-orgutu-uyesi-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor/4162938",
+        "https://anlatilaninotesi.com.tr/20261217/kirmizi-bultenle-araniyordu-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor-1111101594.html",
+        "https://www.hurriyet.com.tr/gundem/kirmizi-bultenle-aranan-kerem-akarsu-italyadan-turkiyeye-getiriliyor-43417824",
+        "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-iade-ediliyor-966974.html"
+      ],
+      "ts": 1797523313836,
+      "score": 100,
+      "originality": 21,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Organize suç örgütü üyesi Kerem Akarsu kırmızı bültenle arandığı İtalya'dan Türkiye'ye iade ediliyor. Gelişmeler ve ayrıntılar haberimizde.",
+      "focusKeyword": "Kerem Akarsu"
+    },
+    {
+      "title": "İstanbul'da Mezarlık Ücretleri Arttı: En Pahalı Mezar Yeri Belirlendi",
+      "srcTitles": [
+        "İstanbul'da en pahalı mezar yeri 428 bin 97 lira olarak belirlendi",
+        "İstanbul'da mezarlık ücretlerine zam! En pahalı boş mezar yeri 428 bin 97 lira oldu",
+        "İstanbul'da en pahalı mezar yeri 428 bin 97 lira oldu",
+        "İstanbul'da en pahalı mezar yeri 428 bin 97 lira olarak belirlendi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/galeri-istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi-1756025",
+        "https://www.sabah.com.tr/yasam/istanbulda-mezarlik-ucretlerine-zam-en-pahali-bos-mezar-yeri-428-bin-97-lira-oldu-7724113",
+        "https://anlatilaninotesi.com.tr/20261217/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-oldu-1111101189.html",
+        "https://www.aa.com.tr/tr/gundem/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi/4162899"
+      ],
+      "ts": 1797523324075,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-mezarlk-ucretleri-artt-en.html",
+      "metaDescription": "İstanbul Büyükşehir Belediyesi Meclisi'nde alınan kararla mezarlık ücretleri zamlandı. İstanbul'da en pahalı mezar yeri 428 bin 97 lira oldu.",
+      "focusKeyword": "en pahalı mezar yeri"
+    },
+    {
+      "title": "Trump veto: Epstein Dosyası Tasarısına Karşı Aldığı Karar",
+      "srcTitles": [
+        "Trump'tan Epstein dosyaları çıkışı: \"Yeniden sunulursa tekrar tekrar veto edeceğim\"",
+        "Trump'tan akılalmaz Epstein çıkışı: Cinsel istismarı savundu! \"Tekrar tekrar veto edeceğim\""
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/trumptan-epstein-dosyalari-cikisi-yeniden-sunulursa-tekrar-tekrar-veto-edecegim-3508565",
+        "https://www.sabah.com.tr/dunya/trumptan-akilalmaz-epstein-cikisi-cinsel-istismari-savundu-tekrar-tekrar-veto-edecegim-7724103"
+      ],
+      "ts": 1797523361543,
+      "score": 80,
+      "originality": 6,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Trump veto, Epstein dosyası şeffaflık tasarısının veto edilmesiyle ilgili açıklamaları ve Kongre'nin olası geçersiz kılma sürecini özetliyor.",
+      "focusKeyword": "Trump veto"
+    },
+    {
+      "title": "Kızılyıldız Trabzonspor maçı 17 Aralık'ta Belgrad'da sahada",
+      "srcTitles": [
+        "KIZILYILDIZ TRABZONSPOR MAÇI NE ZAMAN? UEFA Konferans Ligi Kızılyıldız Trabzonspor Maçı Saat Kaçta, Hangi Kanalda? Trabzonspor İlk 8'e Kalacak Mı?",
+        "KIZILYILDIZ-TRABZONSPOR MAÇI HANGİ KANALDA? Kızılyıldız-Trabzonspor Maçı Ne Zaman, Saat Kaçta? UEFA Konferans Ligi Trabzonspor Maçı Canlı Yayın İzleme Bilgileri",
+        "Kızılyıldız - Trabzonspor Maçı Saat Kaçta? Hangi Kanalda? Muhtemel 11'ler ve Eksikler"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-maci-ne-zaman-uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-saat-kacta-hangi-kanalda-trabzonspor-ilk-3507353",
+        "https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-maci-hangi-kanalda-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-uefa-konferans-ligi-trabzonspor-maci-3508354",
+        "https://www.habergazetesi.com.tr/kizilyildiz-trabzonspor-maci-saat-kacta-hangi-kanalda-muhtemel-11ler-ve-eksikler"
+      ],
+      "ts": 1797523370274,
+      "score": 80,
+      "originality": 10,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "UEFA Konferans Ligi 6. haftada Trabzonspor, 12 puanla üçüncü sırada Kızılyıldız ile 17 Aralık 2026 Perşembe 23:00'de Belgrad'daki Rajko Mitiç Stadyumu",
+      "focusKeyword": "Kızılyıldız Trabzonspor maçı"
     }
   ]
 }
