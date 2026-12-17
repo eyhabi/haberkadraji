@@ -3459,6 +3459,68 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Trendyol Süper Lig ekiplerinden Başakşehir, takım kaptanı Olivier Kemen ile 2030 yazına kadar sürecek yeni bir sözleşme imzaladı.",
       "focusKeyword": "Olivier Kemen"
+    },
+    {
+      "title": "İstanbul'da Aylık Öğrenci Abonman Ücreti 200 Liraya Düşürüldü",
+      "srcTitles": [
+        "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
+        "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
+        "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-3508603",
+        "https://www.hurriyet.com.tr/gundem/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-43417960",
+        "https://www.aa.com.tr/tr/gundem/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-/4163065"
+      ],
+      "ts": 1797528701931,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-aylk-ogrenci-abonman-ucreti.html",
+      "metaDescription": "İstanbul Büyükşehir Belediyesi Meclisinde alınan kararla, toplu ulaşımda uygulanan aylık öğrenci abonman ücreti 200 liraya indirildi.",
+      "focusKeyword": "aylık öğrenci abonman ücreti"
+    },
+    {
+      "title": "Pezeşkiyan: İran'ı ne savaş ne barış durumundan çıkaracağız",
+      "srcTitles": [
+        "İran Cumhurbaşkanı Pezeşkiyan: İran'ı ne savaş ne barış durumundan çıkarmak istiyoruz",
+        "İran Cumhurbaşkanı Pezeşkiyan: İran'ı ne savaş ne barış durumundan çıkarmak istiyoruz"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-irani-ne-savas-ne-baris-durumundan-cikarmak-istiyoruz/4163069",
+        "https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-pezeskiyan-irani-ne-savas-ne-baris-durumundan-cikarmak-istiyoruz-966985.html"
+      ],
+      "ts": 1797528717629,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/pezeskiyan-iran-ne-savas-ne-bars.html",
+      "metaDescription": "İran Cumhurbaşkanı Pezeşkiyan, ülkeyi ne savaş ne barış durumundan çıkarmak istediklerini belirterek diplomatik girişimleri sürdürdüklerini açıkladı.",
+      "focusKeyword": "ne savaş ne barış"
+    },
+    {
+      "title": "Mardin 1969 Spor ve Sarıyer 1-1 berabere kaldı",
+      "srcTitles": [
+        "Mardin'de kazanan yok!",
+        "Derbide kazanan yok"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/mardin-1969-spor-sariyer-mac-sonucu-iste-mardin-1969-spor-sariyer-maci-ozeti-ve-golleri-1-lig-3935812",
+        "https://www.trthaber.com/haber/spor/derbide-kazanan-yok-964938.html"
+      ],
+      "ts": 1797528747141,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mardin-1969-spor-ve-saryer-1-1-berabere.html",
+      "metaDescription": "Trendyol 1. Lig erteleme maçında Mardin 1969 Spor sahasında Sarıyer ile 1-1 berabere kaldı. Karşılaşmanın ayrıntıları haberimizde.",
+      "focusKeyword": "Mardin 1969 Spor"
     }
   ]
 }
