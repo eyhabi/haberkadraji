@@ -3219,6 +3219,46 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 17-24 Aralık tarihleri arasında 498 sözleşmeli personel alımı için başvuruları ÖSYM üzerinden kabul ediyor. Detaylar haberimizde.",
       "focusKeyword": "498 sözleşmeli personel alımı"
+    },
+    {
+      "title": "İspanya'da Vox partisinin genel merkezine operasyon",
+      "srcTitles": [
+        "İspanya'da aşırı sağcı Vox'un genel merkezinde arama",
+        "Avrupa Kamu Savcılığı, İspanya'da aşırı sağcı Vox partisinin genel merkezinde arama yaptı"
+      ],
+      "links": [
+        "https://www.dw.com/tr/i̇spanya-da-aşırı-sağcı-vox-un-genel-merkezinde-arama/a-80253613?maca=tur-rss-tur-all-1495-rdf",
+        "https://www.trthaber.com/haber/dunya/avrupa-kamu-savciligi-ispanyada-asiri-sagci-vox-partisinin-genel-merkezinde-arama-yapti-966934.html"
+      ],
+      "ts": 1797514303251,
+      "score": 100,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İspanya'da aşırı sağcı Vox partisinin genel merkezinde AB bütçesine yönelik dolandırıcılık soruşturması kapsamında arama yapıldı.",
+      "focusKeyword": "Vox"
+    },
+    {
+      "title": "TCMB rezervlerinde artış 144,3 milyar dolara ulaştı",
+      "srcTitles": [
+        "TCMB rezervlerinde artış",
+        "TCMB rezervlerinde toparlanma"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/tcmb-rezervlerinde-artis-3935763",
+        "https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3798043"
+      ],
+      "ts": 1797514347910,
+      "score": 85,
+      "originality": 2,
+      "provider": "groq",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tcmb-rezervlerinde-arts-1443-milyar.html",
+      "metaDescription": "TCMB rezervlerinde artış, 11 Aralık haftasında toplam rezervleri 144,3 milyar dolara yükselterek döviz ve altın stoklarını güçlendirdi, piyasaların gü",
+      "focusKeyword": "TCMB rezervlerinde artış"
     }
   ]
 }
