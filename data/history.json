@@ -3621,6 +3621,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "75 ülke ve kuruluş, İsrail'e Suriye'nin güneyinde 1974 Anlaşması'na uyma talebinde bulundu; BM Güvenlik Konseyi'nde açıklama barış gücünün güvenliğini",
       "focusKeyword": "1974 Anlaşması"
+    },
+    {
+      "title": "BM yerleşkesine saldırı soruşturması: 4 asker hayatını kaybetti",
+      "srcTitles": [
+        "BM, Suriye'nin güneyindeki yerleşkesine yönelik saldırı için soruşturma başlattı",
+        "BM, Suriye'nin güneyindeki yerleşkesine yönelik saldırı için soruşturma başlattı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-966987.html",
+        "https://www.hurriyet.com.tr/gundem/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-43417997"
+      ],
+      "ts": 1797532329157,
+      "score": 100,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Birleşmiş Milletler, Suriye'nin güneyindeki yerleşkesine düzenlenen ve 4 askerin öldüğü İsrail saldırısı için soruşturma başlattı.",
+      "focusKeyword": "BM yerleşkesine saldırı"
+    },
+    {
+      "title": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi Açıldı",
+      "srcTitles": [
+        "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi Açıldı!",
+        "Halkbank Hubrica Girişimcilik ve İnovasyon Merkezi açıldı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi-7724229",
+        "https://www.haberturk.com/ekonomi/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi-3935778"
+      ],
+      "ts": 1797532340325,
+      "score": 85,
+      "originality": 20,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi İstanbul Finans Merkezi'nde törenle açıldı. Merkez girişimcilere destek olacak.",
+      "focusKeyword": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi"
+    },
+    {
+      "title": "Şeb-i Arûs törenlerinde Gazze mesajı: Vicdanı yaralıyor",
+      "srcTitles": [
+        "Bakan Ersoy’dan Şeb-i Arûs’ta Gazze mesajı: Gazze’de çocukların ölümüne sessiz kalan kalpler insanlık tarihinin vicdanını yaralamaktadır",
+        "Bakan Ersoy’dan Şeb-i Arûs’ta Gazze mesajı: Çocukların ölümüne sessiz kalan kalpler insanlık tarihinin vicdanını yaralamaktadır"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-seb-i-arusta-gazze-mesaji-gazzede-cocuklarin-olumune-sessiz-kalan-kalpler-insanlik-tarihinin-vicdanini-yaralamaktadir-43417983",
+        "https://www.sabah.com.tr/gundem/2026/12/17/bakan-ersoydan-seb-i-arusta-gazze-mesaji-cocuklarin-olumune-sessiz-kalan-kalpler-insanlik-tarihinin-vicdanini-yaralamaktadir"
+      ],
+      "ts": 1797532354595,
+      "score": 75,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Konya'da düzenlenen Şeb-i Arûs törenlerinde konuşan Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Gazze'deki vicdan yaralayan olaylara dikkat çekti.",
+      "focusKeyword": "Şeb-i Arûs"
+    },
+    {
+      "title": "İstanbul ve İzmir'de konteyner yangını işçileri etkiledi",
+      "srcTitles": [
+        "Ataşehir'de işçilerin kaldığı konteynerde yangın",
+        "İzmir'de işçilerin kaldığı konteynerde yangın çıktı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/atasehirde-iscilerin-kaldigi-konteynerde-yangin-1756024",
+        "https://www.trthaber.com/haber/turkiye/izmirde-iscilerin-kaldigi-konteynerde-yangin-cikti-966964.html"
+      ],
+      "ts": 1797532388549,
+      "score": 85,
+      "originality": 1,
+      "provider": "groq",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbul-ve-izmirde-konteyner-yangn.html",
+      "metaDescription": "Konteyner yangını, İstanbul Ataşehir ve İzmir Konak'ta inşaat işçilerini etkiledi; itfaiye ekipleri müdahale ederek yangınları söndürdü ve soğutma çal",
+      "focusKeyword": "konteyner yangını"
+    },
+    {
+      "title": "İsrail'in Lübnan'da okul saldırısı: Rab es‑Selasin'de okulu yıkıldı",
+      "srcTitles": [
+        "İşgalci İsrail ordusu Lübnan'ın güneyinde bir okulu patlayıcılarla yıktı",
+        "İsrail ordusu ateşkese rağmen Lübnan'ın güneyinde bir okulu patlayıcılarla yıktı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-lubnanin-guneyinde-bir-okulu-patlayicilarla-yikti-966978.html",
+        "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyinde-bir-okulu-patlayicilarla-yikti/4162933"
+      ],
+      "ts": 1797532400610,
+      "score": 80,
+      "originality": 8,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail'in Lübnan'da okul saldırısı 17 Aralık 2026'da Rab es‑Selasin'deki devlet okulunu patlayıcılarla yıktı, eğitim bakanı Rima Karami uluslararası m",
+      "focusKeyword": "İsrail'in Lübnan'da okul saldırısı"
     }
   ]
 }
