@@ -23,7 +23,7 @@ const LIVE_MIN_SCORE = 85;
 const ORIGINALITY_MAX = 0.3;     // 8 kelimelik parçaların %30'undan fazlası kaynakla birebirse reddet
 const MULTI_SOURCE_ONLY = ENV.MULTI_SOURCE_ONLY !== "0";
 const CONTENT_TYPE = ENV.CONTENT_TYPE || "haber";
-const SITE_NAME = ENV.SITE_NAME || HB.DEFAULT_CFG.site.name;
+const SITE_NAME = /^https?:\/\/haberkadraji\.blogspot\.com$/i.test(BLOG_URL) ? "Haber Kadrajı" : (ENV.SITE_NAME || HB.DEFAULT_CFG.site.name);
 const DRY = ENV.DRY_RUN === "1";
 const HIST_FILE = path.join(__dirname, "data", "history.json");
 // Hassas konular: otomatik yayın yerine taslakta bırakılır (kendi kararınızla genişletin)
@@ -264,7 +264,7 @@ Ton: ${HB.TONES.resmi}.
 Kategori: Bu haber "${cluster.category}" kategorisindedir; labels dizisinin ilk öğesi bu olsun.
 SEO kuralları: focusKeyword başlıkta ve ilk paragrafın ilk cümlesinde doğal biçimde geçsin. title 45-68 karakter ve tıklama tuzağı (clickbait) olmasın. metaDescription 115-160 karakter ve odak ifadeyi içersin. Gövdede en az 2 H2 başlık olsun.
 Özgünlük: Kaynak cümlelerini kopyalama; bilgiyi kendi cümlelerinle anlat. Alıntı gerekiyorsa en fazla bir kısa alıntı yap ve kaynağını belirt.
-Etiketler: toplam 2-5 etiket; konuya özgü 1-3 etiket ekle.
+Etiketler: toplam 2-5 etiket. Konuya özgü etiketleri Türkçe başlık biçiminde yaz. Kısaltmaları ve marka yazımlarını koru. # veya yinelenen etiket kullanma.
 Kurallar: Yalnızca kaynaklardaki bilgileri kullan. Kaynaklar çelişiyorsa bunu belirt. Tahmin, kişisel yorum, uydurma alıntı yok. Gövdede <h1> kullanma. Kaynak linki veya "Kaynak:" bölümü ekleme (sistem ekleyecek).
 Yalnızca şu JSON'u döndür:
 {"title":"","metaDescription":"","focusKeyword":"","labels":[],"imageAlt":"görseli somut anlatan 20+ karakterlik cümle","htmlBody":"<p>...</p><h2>...</h2>"}
@@ -326,13 +326,20 @@ async function bloggerInsert(token, { title, content, labels, isDraft, metaDescr
       body: JSON.stringify({ kind: "blogger#post", title, content, labels, ...extra }),
     }, 30000);
     const j = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(`Blogger ${r.status}: ${j?.error?.message || "bilinmeyen hata"}`);
+    if (!r.ok) {
+      const err = new Error(`Blogger ${r.status}: ${j?.error?.message || "bilinmeyen hata"}`);
+      err.metaRejected = r.status === 400 && /custom_?meta_?data/i.test(JSON.stringify(j.error || {}));
+      throw err;
+    }
+    const actual = new Set(Array.isArray(j.labels) ? j.labels : []);
+    if (actual.size !== labels.length || labels.some(label => !actual.has(label)))
+      log("UYARI: Blogger yanıtında etiketler doğrulanamadı. Yeniden gönderilmeyecek.");
     return j;
   };
   if (!metaDescription) return send({});
   // Arama açıklaması (customMetaData) denenir; reddedilirse meta olmadan yayınlanır
   try { return await send({ customMetaData: String(metaDescription).slice(0, 160) }); }
-  catch (e) { log("Arama açıklaması kabul edilmedi, meta olmadan devam:", safeLog(e.message)); return send({}); }
+  catch (e) { if (!e.metaRejected) throw e; log("Arama açıklaması kabul edilmedi, meta olmadan devam:", safeLog(e.message)); return send({}); }
 }
 
 /* ---------- bir olayı işle ---------- */
@@ -349,13 +356,14 @@ async function processCluster(cluster, hist, token, stats) {
   log(`Yazı üretildi (${provider}):`, safeLog(data.title || ""));
 
   const videos = [...new Set(ctxs.flatMap((x) => (x.ok && x.v.videos) || []))].slice(0, 2);
-  const srcImg = sources.find((s) => s.image);
+  const srcImg = await require("./lib/image-width.js").chooseImage(sources, fetchT);
   if (!srcImg) { stats.skip.push("kaynakta görsel yok"); return false; }
   const imageUrl = await hostImage(srcImg.image, data.focusKeyword || data.title);
   if (!ENV.IMGBB_KEY) log("UYARI: IMGBB_KEY yok, kaynak sitenin görsel adresi kullanıldı.");
 
   // Kategori zorlaması: olayın kendi kategorisi ilk etiket olur
   const labels = HB.normalizeLabels(data.labels, cluster.category);
+  data.metaDescription = HB.stripHtml(String(data.metaDescription || "")).replace(/^(?:görsel|fotoğraf):[^()]*\([^)]*\)\s*/iu, "").trim().slice(0, 150);
   const payload = { ...data, labels, htmlBody: HB.sanitizeBodyHtml(data.htmlBody || "") };
 
   const orig = originality(payload.htmlBody, sources);
@@ -416,7 +424,7 @@ async function main() {
   log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
 }
 
-module.exports = { parseFeed, buildPrompt, composePost, findDup, ogImage, mainText, originality, relatedFor, SENSITIVE_RE, safeLog };
+module.exports = { bloggerInsert, parseFeed, buildPrompt, composePost, findDup, ogImage, mainText, originality, relatedFor, SENSITIVE_RE, safeLog };
 if (require.main === module) {
   main().catch((e) => { console.error(safeLog(e.message)); process.exit(1); });
 }
