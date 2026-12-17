@@ -3823,6 +3823,54 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Hürmüz Boğazı'nda savaş öncesi günlük 130-140 olan gemi geçişi 2-3'e geriledi. Basra Körfezi'nde binlerce denizci mahsur kaldı.",
       "focusKeyword": "Hürmüz Boğazı"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan Mevlana'nın 753. Vuslat Yıl Dönümü Mesajı",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan'dan Mevlana'nın 753. Vuslat Yıl Dönümü mesajı",
+        "Cumhurbaşkanı Erdoğan'dan \"Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü\" mesajı",
+        "Cumhurbaşkanı Erdoğan'dan Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü mesajı",
+        "Cumhurbaşkanı Erdoğan'dan \"Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü\" mesajı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogandan-mevlananin-753-vuslat-yil-donumu-mesaji-3508605",
+        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-43417977",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-966986.html",
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji/4163074"
+      ],
+      "ts": 1797538299124,
+      "score": 85,
+      "originality": 28,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, Mevlana'nın 753. Vuslat Yıl Dönümü mesajında birlik, kardeşlik ve barış vurgusu yaparak öğretilerinin hayata yansıtılmasını ist",
+      "focusKeyword": "Mevlana'nın 753. Vuslat Yıl Dönümü"
+    },
+    {
+      "title": "Trump'ın Vetosu Aşıldı: Epstein Yasa Tasarısı Yasalaştı",
+      "srcTitles": [
+        "Trump'ın veto ettiği Epstein yasa tasarısı kabul edilerek yasalaştı",
+        "Trump'ın veto kararı geçersiz kılındı: Epstein tasarısı ABD Senatosu'nda kabul edilerek yasalaştı",
+        "Epstein yasa tasarısı Trump'ın vetosuna rağmen yasalaştı",
+        "Trump'ın veto ettiği Epstein yasa tasarısı, Senatoda da vetoyu aşan çoğunlukla kabul edilerek yasalaştı"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/trump-in-epstein-dosyalarina-iliskin-vetosunu-iptal-karari-3935850",
+        "https://anlatilaninotesi.com.tr/20261217/trumpin-veto-karari-gecersiz-kilindi-epstein-tasarisi-abd-senatosunda-kabul-edilerek-yasalasti-1111106835.html",
+        "https://www.bloomberght.com/epstein-yasa-tasarisi-trump-in-vetosuna-ragmen-yasalasti-3798153",
+        "https://www.aa.com.tr/tr/dunya/trumpin-veto-ettigi-epstein-yasa-tasarisi-senatoda-da-vetoyu-asan-cogunlukla-kabul-edilerek-yasalasti/4163164"
+      ],
+      "ts": 1797538310219,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trumpn-vetosu-asld-epstein-yasa-tasars.html",
+      "metaDescription": "ABD Kongresi, Başkan Donald Trump'ın veto ettiği Epstein Dosyaları Şeffaflık Yasası 2 tasarısını her iki kanatta da kabul ederek yasalaştırdı.",
+      "focusKeyword": "Epstein yasa tasarısı"
     }
   ]
 }
