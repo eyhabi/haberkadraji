@@ -4,6 +4,6 @@
   "private": true,
   "description": "Chrome kapalıyken çalışan Haber Botu (GitHub Actions + Blogger API)",
   "main": "run.js",
-  "scripts": { "start": "node run.js", "test": "node test/offline.test.js" },
+  "scripts": { "start": "node run.js", "test": "node test/offline.test.js && node test/labels.test.js && node test/publish.test.js" },
   "engines": { "node": ">=20" }
 }
