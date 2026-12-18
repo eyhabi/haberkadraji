@@ -3919,6 +3919,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/made-in-eu-henuz-yasalasmad-turkiye-ab.html",
       "metaDescription": "Ticaret Bakanlığı, Avrupa Parlamentosu'nun Made in EU taslağını onayladığını, ancak düzenlemenin henüz yasalaşmadığını ve en erken 2027'nin ilk yarısı",
       "focusKeyword": "Made in EU"
+    },
+    {
+      "title": "1974'te bulunan cesedin kimliği DNA teknolojisiyle belirlendi",
+      "srcTitles": [
+        "1974'te cesedi bulundu, 52 yıl sonra kimliği belirlendi",
+        "1974'te cesedi bulundu, 52 yıl sonra kimliği belirlendi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/1974te-cesedi-bulundu-52-yil-sonra-kimligi-belirlendi-43418170",
+        "https://www.ntv.com.tr/dunya/1974te-cesedi-bulundu-52-yil-sonra-kimligi-belirlendi-1756051"
+      ],
+      "ts": 1797595604099,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/1974te-bulunan-cesedin-kimligi-dna.html",
+      "metaDescription": "ABD'nin Oklahoma eyaletinde 1974 yılında cesedi bulunan Linda Jane Rhodes'un kimliği gelişen DNA teknolojisi sayesinde 52 yıl sonra tespit edildi.",
+      "focusKeyword": "DNA teknolojisi"
+    },
+    {
+      "title": "Avrupa Birliği'nden TikTok'a rekor ceza: 1,91 milyar euro",
+      "srcTitles": [
+        "TikTok'a bağımlılık yaratan tasarımı nedeniyle rekor ceza",
+        "AB'den TikTok'a \"bağımlılık yaratma\" gerekçesiyle rekor ceza"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/tiktok-a-bagimlilik-yaratan-tasarimi-nedeniyle-rekor-ceza--214328",
+        "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf"
+      ],
+      "ts": 1797595612628,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/avrupa-birliginden-tiktoka-rekor-ceza.html",
+      "metaDescription": "Avrupa Birliği, bağımlılık yaratan tasarım özellikleri ve çocukları korumadığı gerekçesiyle TikTok'a 1,91 milyar euro rekor para cezası verdi.",
+      "focusKeyword": "TikTok"
     }
   ]
 }
