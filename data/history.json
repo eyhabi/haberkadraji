@@ -4073,6 +4073,46 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Türk havacılık tarihinin ilk milli SİHA’sı Bayraktar TB2, 12 yılda 1.5 milyon saatten fazla uçuşla yeni rekor kırdı; bu başarı savunma sanayine ışık t",
       "focusKeyword": "Bayraktar TB2 1.5 milyon saat uçuş"
+    },
+    {
+      "title": "Galatasaray Muşspor maçı 23 Aralık'ta Esenler'de oynanacak",
+      "srcTitles": [
+        "Galatasaray – Muşspor maçının adresi değişti",
+        "Galatasaray - Muşspor maçının oynanacağı stadyum değişti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/galatasaray-musspor-macinin-adresi-degisti-3509014",
+        "https://www.hurriyet.com.tr/sporarena/galatasaray-musspor-macinin-oynanacagi-stadyum-degisti-43419077"
+      ],
+      "ts": 1797609618007,
+      "score": 85,
+      "originality": 14,
+      "provider": "groq",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-musspor-mac-23-aralkta.html",
+      "metaDescription": "Galatasaray ile Muşspor, Ziraat Türkiye Kupası 5. eleme maçını 23 Aralık Çarşamba 20.30'da Esenler Erokspor Stadyumu'nda oynayacak ve ATV'den izleyebi",
+      "focusKeyword": "Galatasaray Muşspor maçı"
+    },
+    {
+      "title": "Almanya Sol Parti, 2027 Cumhurbaşkanlığı Adayı olarak Seda Başay Yıldız'ı açıkladı",
+      "srcTitles": [
+        "Almanya'da Sol Parti, cumhurbaşkanı adayını duyurdu: Seda Başay Yıldız",
+        "Almanya'da Sol Parti, Türk kökenli avukat Seda Başay Yıldız'ı cumhurbaşkanı adayı gösterdi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/almanyada-sol-parti-cumhurbaskani-adayini-duyurdu-seda-basay-yildiz-3508981",
+        "https://www.aa.com.tr/tr/dunya/almanyada-sol-parti-turk-kokenli-avukat-seda-basay-yildizi-cumhurbaskani-adayi-gosterdi/4163625"
+      ],
+      "ts": 1797609637074,
+      "score": 80,
+      "originality": 3,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Almanya Sol Parti, 2027 cumhurbaşkanlığı seçiminde Türk kökenli avukat Seda Başay Yıldız'ı aday gösterdi. Parti, insan hakları ve göçmen hakları konus",
+      "focusKeyword": "Seda Başay Yıldız"
     }
   ]
 }
