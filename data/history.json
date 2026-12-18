@@ -4307,6 +4307,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Adalet Bakanı Akın Gürlek, 13. Yargı Paketi ile yargılamaların hızlandırılacağını duyurarak hedef sürenin atamalarda dikkate alınacağını belirtti.",
       "focusKeyword": "13. Yargı Paketi"
+    },
+    {
+      "title": "Merkez Bankası 2027 Yılı Para Politikası Yol Haritası Açıklandı",
+      "srcTitles": [
+        "Merkez Bankası 2027 yol haritasını açıkladı! TL mevduat, kredi ve döviz politikası belli oldu",
+        "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/merkez-bankasi-2027-yol-haritasini-acikladi-tl-mevduat-kredi-ve-doviz-politikasi-belli-oldu-3509052",
+        "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html"
+      ],
+      "ts": 1797625911250,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/merkez-bankas-2027-yl-para-politikas.html",
+      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası 2027 yılı para politikası yol haritasını duyurdu. Fiyat istikrarı, Türk lirası mevduat ve kredi adımları belirlendi.",
+      "focusKeyword": "Merkez Bankası 2027 yılı para politikası"
+    },
+    {
+      "title": "Niğde'de Kamyonet Taziye Çadırına Çarptı: 7 Yaralı",
+      "srcTitles": [
+        "Kamyonet taziye çadırına çarptı",
+        "Niğde’de kamyonet taziye çadırına çarptı: 7 yaralı!"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/nigde-de-kamyonetin-yol-kenarindaki-taziye-cadirina-carpmasi-sonucu-7-kisi-yaralandi-3936151",
+        "https://www.sabah.com.tr/yasam/nigdede-kamyonet-taziye-cadirina-carpti-7-yarali-7724957"
+      ],
+      "ts": 1797625916967,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/nigdede-kamyonet-taziye-cadrna-carpt-7.html",
+      "metaDescription": "Niğde'de kamyonetin taziye çadırına çarpması sonucu meydana gelen kazada 7 kişi yaralanarak hastaneye kaldırıldı. Polis inceleme başlattı.",
+      "focusKeyword": "Niğde"
+    },
+    {
+      "title": "Bakan Fidan'dan Berlin'de Ortak Sınamalar ve İşbirliği Vurgusu",
+      "srcTitles": [
+        "Dışişleri Bakanı Fidan, Türkiye'nin sınamalar karşısında yapıcı ve öncü rolünü sürdüreceğini bildirdi",
+        "Bakan Fidan: Türkiye sınamalar karşısında yapıcı ve öncü rolünü sürdürecek"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-turkiyenin-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdurecegini-bildirdi/4164252",
+        "https://www.sabah.com.tr/gundem/2026/12/18/bakan-fidan-turkiye-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdurecek"
+      ],
+      "ts": 1797625933802,
+      "score": 80,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Berlin'de düzenlenen R4 ve R4+E4 Dışişleri Bakanları toplantılarında Türkiye'nin yapıcı rolünü sürdüreceğini açıkladı.",
+      "focusKeyword": "Dışişleri Bakanı Hakan Fidan"
+    },
+    {
+      "title": "Ticaret Bakanı Bolat'tan Made in EU Düzenlemesi Uyarısı",
+      "srcTitles": [
+        "\"Avrupa’da 250 bin istihdam kaybolabilir\"",
+        "Bakan Bolat’tan \"Made in EU\" açıklaması. \"Avrupa’da 250 bin istihdam kaybolabilir\""
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/ticaret-bakani-omer-bolat-dan-made-in-eu-aciklamasi-3936149",
+        "https://www.ntv.com.tr/dunya/bakan-bolattan-made-in-eu-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-1756191"
+      ],
+      "ts": 1797625962494,
+      "score": 100,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ticaret-bakan-bolattan-made-in-eu.html",
+      "metaDescription": "Ticaret Bakanı Ömer Bolat, Made in EU düzenlemesinin Türkiye'yi dışlaması halinde Avrupa'da 250 bin istihdamın kaybolabileceğini belirtti.",
+      "focusKeyword": "Made in EU düzenlemesi"
+    },
+    {
+      "title": "Anadolu Efes, Armani Olimpia Milan'a 77-72 Mağlup Oldu",
+      "srcTitles": [
+        "Anadolu Efes, Armani Olimpia Milan'a kaybetti!",
+        "Anadolu Efes, sahasında Armani Olimpia Milan'a 77-72 mağlup oldu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/18/anadolu-efes-armani-olimpia-milana-kaybetti",
+        "https://www.aa.com.tr/tr/spor/anadolu-efes-sahasinda-armani-olimpia-milana-77-72-maglup-oldu/4164233"
+      ],
+      "ts": 1797625970400,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/anadolu-efes-armani-olimpia-milana-77.html",
+      "metaDescription": "Anadolu Efes, EuroLeague 18. hafta mücadelesinde evinde Armani Olimpia Milan'a 77-72 mağlup olarak bu sezonki 11. yenilgisini aldı.",
+      "focusKeyword": "Anadolu Efes"
     }
   ]
 }
