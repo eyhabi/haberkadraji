@@ -4707,6 +4707,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Dışişleri Bakanı Hakan Fidan, Almanya'nın başkenti Berlin'de düzenlenen R4+E4 Dışişleri Bakanları Toplantısı'na katılarak ikili görüşmeler gerçekleşti",
       "focusKeyword": "R4+E4 Dışişleri Bakanları Toplantısı"
+    },
+    {
+      "title": "Rusya'dan Ukrayna açıklaması: Geçici ateşkes barışı getirmez",
+      "srcTitles": [
+        "Rusya: Ateşkes, uzun vadeli barışı sağlamayacak",
+        "Rusya: Ukrayna'da olası geçici ateşkes, uzun vadeli barışı sağlamayacak"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/rusya-ateskes-uzun-vadeli-barisi-saglamayacak-3936166",
+        "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-olasi-gecici-ateskes-uzun-vadeli-barisi-saglamayacak/4164297"
+      ],
+      "ts": 1797633085089,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rusyadan-ukrayna-acklamas-gecici.html",
+      "metaDescription": "Rusya Dışişleri Bakanlığı Sözcüsü Zaharova, Ukrayna'da geçici ateşkesin uzun vadeli barışı sağlamayacağını ve çatışmaların sonlandırılması gerektiğini",
+      "focusKeyword": "geçici ateşkes"
+    },
+    {
+      "title": "Ticaret Bakanı Bolat'tan Made in EU ve İhracat Açıklaması",
+      "srcTitles": [
+        "Bakan Bolat’tan “Made in EU\" açıklaması: Avrupalı firmalara büyük zarar vereceğini anlattık",
+        "Bakan Bolat: (AB'nin sanayi düzenlemeleri) Avrupalı firmalara büyük zarar vereceğini kendilerine anlattık"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/18/bakan-bolattan-made-in-eu-aciklamasi-avrupali-firmalara-buyuk-zarar-verecegini-anlattik",
+        "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-abnin-sanayi-duzenlemeleri-avrupali-firmalara-buyuk-zarar-verecegini-kendilerine-anlattik/4164276"
+      ],
+      "ts": 1797633093269,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ticaret-bakan-bolattan-made-in-eu-ve.html",
+      "metaDescription": "Ticaret Bakanı Ömer Bolat, İstanbul'daki ihracat ödül töreninde Made in EU düzenlemeleri ile elektrik ve elektronik sektörünün ihracatını değerlendird",
+      "focusKeyword": "Made in EU"
+    },
+    {
+      "title": "Tunceli'de Yolcu Otobüsü Şarampole Devrildi: 13 Yaralı",
+      "srcTitles": [
+        "Yolcu otobüsü şarampole devrildi: 13 yaralı",
+        "Tunceli'de yolcu otobüsü şarampole devrildi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/yolcu-otobusu-sarampole-devrildi-13-yarali-43419190",
+        "https://www.trthaber.com/haber/turkiye/tuncelide-yolcu-otobusu-sarampole-devrildi-967112.html"
+      ],
+      "ts": 1797633099737,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tuncelide-yolcu-otobusu-sarampole.html",
+      "metaDescription": "Tunceli-Elazığ karayolunda yolcu otobüsünün şarampole devrilmesi sonucu 13 kişi yaralandı. Olayla ilgili resmi inceleme başlatıldı.",
+      "focusKeyword": "yolcu otobüsü şarampole devrildi"
+    },
+    {
+      "title": "Ankara'da Yılbaşı Öncesi Denetimlerde 16 Düzensiz Göçmen Yakalandi",
+      "srcTitles": [
+        "Ankara'da 16 düzensiz göçmen yakalandı",
+        "Ankara'da 16 düzensiz göçmen yakalandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/ankarada-16-duzensiz-gocmen-yakalandi-967114.html",
+        "https://www.hurriyet.com.tr/gundem/ankarada-16-duzensiz-gocmen-yakalandi-43419159"
+      ],
+      "ts": 1797633109466,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ankarada-ylbas-oncesi-denetimlerde-16.html",
+      "metaDescription": "Ankara'da yılbaşı öncesi düzenlenen eş zamanlı asayiş denetimlerinde 16 düzensiz göçmen yakalandı ve haklarında yasal işlem başlatıldı.",
+      "focusKeyword": "düzensiz göçmen"
+    },
+    {
+      "title": "Haftalık Yatırım Araçları Performansı: BIST, Döviz ve Altın",
+      "srcTitles": [
+        "Bu hafta yatırım araçlarının performansı",
+        "Yatırım araçlarının haftalık performansı nasıl oldu?"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4164065",
+        "https://www.ntv.com.tr/ekonomi/yatirim-araclarinin-haftalik-performansi-nasil-oldu-1734435"
+      ],
+      "ts": 1797633143919,
+      "score": 75,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "19 Aralık 2026 haftasında Borsa İstanbul, döviz ve altın fiyatlarındaki değişimler iki kaynaktan farklı raporlandı; yatırımcılar bu dalgalanmalara oda",
+      "focusKeyword": "haftalık yatırım araçları performansı"
     }
   ]
 }
