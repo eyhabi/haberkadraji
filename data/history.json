@@ -4113,6 +4113,70 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Almanya Sol Parti, 2027 cumhurbaşkanlığı seçiminde Türk kökenli avukat Seda Başay Yıldız'ı aday gösterdi. Parti, insan hakları ve göçmen hakları konus",
       "focusKeyword": "Seda Başay Yıldız"
+    },
+    {
+      "title": "Netflix, 2030 ve 2034 Dünya Kupası yayın haklarını aldı",
+      "srcTitles": [
+        "Netflix, 2030 ve 2034 Dünya Kupası'nın yayın haklarını aldı",
+        "Netflix, 2030 ve 2034 FIFA Dünya Kupası Yayın Haklarını Aldı (Maalesef Bizde Yok)",
+        "4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/netflix-2030-ve-2034-dunya-kupasi-nin-yayin-haklarini-aldi--214382",
+        "https://www.webtekno.com/netflix-2030-ve-2034-fifa-dunya-kupasi-yayin-haklarini-aldi-h230887.html",
+        "https://www.ntv.com.tr/teknoloji/4-milyar-dolarlik-anlasma-netflix-dunya-kupasinin-yayin-haklarini-satin-aldi-1755161"
+      ],
+      "ts": 1797615126200,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/netflix-2030-ve-2034-dunya-kupas-yayn.html",
+      "metaDescription": "Netflix, 2030 ve 2034 FIFA Dünya Kupası'nın yayın haklarını alarak geleneksel televizyon yayıncılarını geride bıraktı. Ayrıntılar haberimizde.",
+      "focusKeyword": "Dünya Kupası yayın hakları"
+    },
+    {
+      "title": "Galatasaray, Alanyaspor Maçına Hazır: Kemerburgaz’da Antrenman",
+      "srcTitles": [
+        "Galatasaray, Alanyaspor maçına hazır!",
+        "G.Saray'da Alanyaspor maçına hazır!",
+        "Galatasaray, Alanyaspor maçına hazır!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/galatasaray-alanyaspor-macina-hazir-43419221",
+        "https://www.haberturk.com/spor/galatasaray-da-corendon-alanyaspor-maci-hazirliklari-tamamlandi-3936113",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/18/galatasaray-alanyaspor-macina-hazir"
+      ],
+      "ts": 1797615158258,
+      "score": 80,
+      "originality": 2,
+      "provider": "groq",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Galatasaray Alanyaspor maçı hazırlıkları Kemerburgaz Metin Oktay Tesisleri’nde tamamlandı; dinamik ısınma, 8’e 2 pas çalışması ve taktik seansları yap",
+      "focusKeyword": "Galatasaray Alanyaspor maçı hazırlıkları"
+    },
+    {
+      "title": "Çiftçi: Ahmet Özer göreve iade için hukuki engel yok",
+      "srcTitles": [
+        "Bakan Çiftçi'den \"Ahmet Özer göreve iade edilecek mi?\" sorusuna yanıt",
+        "Bakan Çiftçi'den Ahmet Özer açıklaması: Her an için göreve iade edilebilir"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/turkiye/bakan-ciftciden-ahmet-ozer-goreve-iade-edilecek-mi-sorusuna-yanit-3509040",
+        "https://anlatilaninotesi.com.tr/20261218/bakan-ciftciden-ahmet-ozer-aciklamasi-her-an-icin-goreve-iade-edilebilir-1111124965.html"
+      ],
+      "ts": 1797615178482,
+      "score": 80,
+      "originality": 2,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, 18 Aralık 2026 tarihinde Esenyurt Belediye Başkanı Ahmet Özer’in göreve iade sürecinde hukuki bir engel bulunmadığını ",
+      "focusKeyword": "Ahmet Özer göreve iade"
     }
   ]
 }
