@@ -4607,6 +4607,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Fransa'nın kamu borcu 2026 üçüncü çeyrekte 3,631 trilyon euroyu aşarak rekor kırdı; artan borç GSYH oranı ve kredi notu risk altında.",
       "focusKeyword": "Fransa kamu borcu"
+    },
+    {
+      "title": "Gaziantep'te Silahlı Saldırı: Bir Kadın Hayatını Kaybetti",
+      "srcTitles": [
+        "Tartıştığı kadını av tüfeği ile öldürüp, intihar etti",
+        "Gaziantep'te dehşet anları... Tartıştığı kadını av tüfeği ile öldürüp, intihar etti"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-1756200",
+        "https://www.hurriyet.com.tr/gundem/gaziantepte-dehset-anlari-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-43419229"
+      ],
+      "ts": 1797631287077,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Gaziantep Sanayi Mahallesi'nde meydana gelen olayda Rıdvan Sayan, tartıştıktan sonra Şaziye Yasemin Serengil'i öldürüp intihar etti.",
+      "focusKeyword": "Gaziantep'te Silahlı Saldırı"
+    },
+    {
+      "title": "Beşiktaş Fuzul, EuroLeague'de Kızılyıldız'a Mağlup Oldu",
+      "srcTitles": [
+        "Beşiktaş Fuzul, Kızılyıldız'a farklı mağlup!",
+        "Beşiktaş Fuzul farklı kaybetti!"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/18/besiktas-fuzul-kizilyildiza-farkli-maglup",
+        "https://www.haberturk.com/spor/kizilyildiz-113-besiktas-fuzul-73-mac-sonucu-3936161"
+      ],
+      "ts": 1797631292780,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/besiktas-fuzul-euroleaguede-kzlyldza.html",
+      "metaDescription": "Beşiktaş Fuzul, EuroLeague 18. hafta mücadelesinde deplasmanda Kızılyıldız'a 113-73 mağlup olarak üst üste altıncı yenilgisini aldı.",
+      "focusKeyword": "Beşiktaş Fuzul"
+    },
+    {
+      "title": "ABD'den Irak'ın silahsızlandırma hamlesine tam destek",
+      "srcTitles": [
+        "Irak’taki silahsızlandırma sürecine destek",
+        "ABD’nin Irak ve Suriye Özel Temsilcisi Barrack’tan Irak’taki silahsızlandırma sürecine destek"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/tom-barrack-dan-silahsizlandirma-surecine-destek-3936159",
+        "https://www.hurriyet.com.tr/dunya/abdnin-irak-ve-suriye-ozel-temsilcisi-barracktan-iraktaki-silahsizlandirma-surecine-destek-43419367"
+      ],
+      "ts": 1797631299210,
+      "score": 75,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'li yetkili Tom Barrack, Irak Başbakanı Ali Zeydi'nin silahsızlandırma girişimlerini desteklediklerini ve iç işlerine karışmayacaklarını açıkladı.",
+      "focusKeyword": "silahsızlandırma sürecine destek"
+    },
+    {
+      "title": "Berlin'deki R4 Dışişleri Bakanları Toplantısı Tamamlandı",
+      "srcTitles": [
+        "Berlin'deki R4 Dışişleri Bakanları Toplantısı: Ortak açıklama yapıldı",
+        "R4 Grubu Dışişleri Bakanları Toplantısı sonrası ortak açıklama"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/berlindeki-r4-disisleri-bakanlari-toplantisi-ortak-aciklama-yapildi-3509003",
+        "https://www.trthaber.com/haber/gundem/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-967101.html"
+      ],
+      "ts": 1797631306054,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/berlindeki-r4-dsisleri-bakanlar.html",
+      "metaDescription": "Türkiye, Mısır, Pakistan ve Suudi Arabistan'dan oluşan R4 Grubu dışişleri bakanları Berlin'deki toplantıda bölgesel barış için diyalog mesajı verdi.",
+      "focusKeyword": "R4 Dışişleri Bakanları Toplantısı"
+    },
+    {
+      "title": "Dışişleri Bakanı Fidan Berlin'deki R4+E4 Toplantısı'na Katıldı",
+      "srcTitles": [
+        "Bakan Fidan, R4+E4 Dışişleri Bakanları Toplantısı'na katıldı: Pakistanlı mevkidaşı ile görüştü",
+        "Bakan Fidan, R4 Dışişleri Bakanları Toplantısı'na ev sahipliği yaptı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/18/bakan-fidan-r4e4-disisleri-bakanlari-toplantisina-katildi-pakistanli-mevkidasi-ile-gorustu",
+        "https://www.trthaber.com/haber/gundem/bakan-fidan-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti-967095.html"
+      ],
+      "ts": 1797631312966,
+      "score": 80,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Almanya'nın başkenti Berlin'de düzenlenen R4+E4 Dışişleri Bakanları Toplantısı'na katılarak ikili görüşmeler gerçekleşti",
+      "focusKeyword": "R4+E4 Dışişleri Bakanları Toplantısı"
     }
   ]
 }
