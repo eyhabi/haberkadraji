@@ -4507,6 +4507,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/berlin-dsisleri-bakanlar-bildirisi-orta.html",
       "metaDescription": "Berlin dışişleri bakanları bildirisi, Orta Doğu’da gerilimi azaltma, Babülmendep boğazında güvenli geçiş, Ukrayna’da barış ve Gazze’ye insani yardım ç",
       "focusKeyword": "Berlin dışişleri bakanları bildirisi"
+    },
+    {
+      "title": "Hakan Fidan'dan Berlin'de Ortak Diplomasi Vurgusu",
+      "srcTitles": [
+        "Dışişleri Bakanı Hakan Fidan'dan Berlin'de ortak diplomasi vurgusu",
+        "Dışişleri Bakanı Hakan Fidan, Berlin'de bölgesel ve küresel krizlere karşı ortak diplomasi vurgusu yaptı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidandan-berlinde-ortak-diplomasi-vurgusu-43419359",
+        "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
+      ],
+      "ts": 1797629487943,
+      "score": 95,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hakan-fidandan-berlinde-ortak-diplomasi.html",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Berlin'de düzenlenen R4 ve E4 toplantılarında bölgesel ve küresel krizlere karşı ortak diplomasi mesajı verdi.",
+      "focusKeyword": "Dışişleri Bakanı Hakan Fidan"
+    },
+    {
+      "title": "İstanbul Boğazı Çengelköy Açıklarında Kasklı Ceset Bulundu",
+      "srcTitles": [
+        "İstanbul Boğazı'nda motosiklet kasklı erkek cesedi bulundu",
+        "İstanbul Boğazı’nda kasklı erkek cesedi bulundu!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/istanbul-bogazinda-motosiklet-kaskli-erkek-cesedi-bulundu-43419356",
+        "https://www.sabah.com.tr/yasam/istanbul-bogazinda-kaskli-erkek-cesedi-bulundu-7724994"
+      ],
+      "ts": 1797629494285,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Boğazı Çengelköy açıklarında kasklı erkek cesedi bulundu. Cihad Sevük'e ait olduğu belirlenen cesetle ilgili soruşturma başlatıldı.",
+      "focusKeyword": "kasklı erkek cesedi"
+    },
+    {
+      "title": "Moody's, Volkswagen'in kredi notu görünümünü düşürdü",
+      "srcTitles": [
+        "Moody's, Volkswagen'in kredi notu görünümünü negatife çevirdi",
+        "Moody's, Volkswagen'in kredi notu görünümünü \"negatif\"e düşürdü"
+      ],
+      "links": [
+        "https://www.bloomberght.com/moody-s-volkswagen-in-kredi-notu-gorunumunu-negatife-cevirdi-3798299",
+        "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168"
+      ],
+      "ts": 1797629502598,
+      "score": 100,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/moodys-volkswagenin-kredi-notu.html",
+      "metaDescription": "Uluslararası kredi derecelendirme kuruluşu Moody's, zayıf kârlılık ve nakit akışı beklentileri nedeniyle Volkswagen'in görünümünü negatife çevirdi.",
+      "focusKeyword": "Volkswagen"
+    },
+    {
+      "title": "Üçlü müzakereler yılbaşı tatillerinden sonra sürebilir",
+      "srcTitles": [
+        "Ukrayna: ABD ve Rusya'yla üçlü müzakereler yılbaşı tatillerinden sonra devam edebilir",
+        "Ukrayna: ABD ve Rusya'yla üçlü müzakereler yılbaşı tatillerinden sonra devam edebilir"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/ukrayna-abd-ve-rusyayla-uclu-muzakereler-yilbasi-tatillerinden-sonra-devam-edebilir-967119.html",
+        "https://www.aa.com.tr/tr/dunya/ukrayna-abd-ve-rusyayla-uclu-muzakereler-yilbasi-tatillerinden-sonra-devam-edebilir-/4164162"
+      ],
+      "ts": 1797629511580,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/uclu-muzakereler-ylbas-tatillerinden.html",
+      "metaDescription": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD ve Rusya ile üçlü müzakerelerin yeni turunun yılbaşı tatillerinden sonra yapılabileceğini duyurdu.",
+      "focusKeyword": "üçlü müzakereler"
+    },
+    {
+      "title": "Fransa'nın kamu borcu 3,631 trilyon euroyu aştı, tarihî rekor kırdı",
+      "srcTitles": [
+        "Fransa'nın kamu borcu rekor kırdı",
+        "Fransa'nın kamu borcu 3 trilyon 631 milyar avroyu aşarak rekor kırdı"
+      ],
+      "links": [
+        "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
+        "https://www.aa.com.tr/tr/dunya/fransanin-kamu-borcu-3-trilyon-631-milyar-avroyu-asarak-rekor-kirdi/4164094"
+      ],
+      "ts": 1797629545140,
+      "score": 80,
+      "originality": 3,
+      "provider": "groq",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fransa'nın kamu borcu 2026 üçüncü çeyrekte 3,631 trilyon euroyu aşarak rekor kırdı; artan borç GSYH oranı ve kredi notu risk altında.",
+      "focusKeyword": "Fransa kamu borcu"
     }
   ]
 }
