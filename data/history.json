@@ -5423,6 +5423,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/bagclarda-3-katl-binann-catsnda-yangn.html",
       "metaDescription": "İstanbul Bağcılar'da 3 katlı bir binanın çatısında henüz bilinmeyen nedenle yangın çıktı. İtfaiye ekiplerinin müdahalesiyle söndürüldü.",
       "focusKeyword": "Bağcılar'da yangın"
+    },
+    {
+      "title": "Litvanya'da kaçak sigara balonları yolcu uçağına çarptı",
+      "srcTitles": [
+        "Kaçak sigara balonları yolcu uçağına çarptı",
+        "Litvanya'da kaçak sigara balonları uçağa çarptı",
+        "Litvanya'da kaçak sigara yüklü balonlar Ryanair uçağına çarptı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/kacak-sigara-balonlari-yolcu-ucagina-carpti-967199.html",
+        "https://www.dw.com/tr/litvanya-da-kaçak-sigara-balonları-uçağa-çarptı/a-80266583?maca=tur-rss-tur-all-1495-rdf",
+        "https://www.ntv.com.tr/dunya/litvanyada-kacak-sigara-yuklu-balonlar-ryanair-ucagina-carpti-1756315"
+      ],
+      "ts": 1797715886633,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/litvanyada-kacak-sigara-balonlar-yolcu.html",
+      "metaDescription": "Litvanya'da Belarus'tan gelen kaçak sigara yüklü meteoroloji balonları park halindeki Ryanair yolcu uçağına çarptı, olayda hasar oluşmadı.",
+      "focusKeyword": "kaçak sigara balonları"
+    },
+    {
+      "title": "Nevşehir ve Ankara'da Kaçak İçki Operasyonu Düzenlendi",
+      "srcTitles": [
+        "Nevşehir’de 1 ton 220 litre kaçak içki ele geçirildi!",
+        "Ankara'da 5 bin 110 litre kaçak içki ele geçirildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/nevsehirde-1-ton-220-litre-kacak-icki-ele-gecirildi-7725517",
+        "https://www.haberturk.com/gundem/ankara-da-ilcede-operasyon-5-bin-110-litre-kacak-icki-ele-gecirildi-3936233"
+      ],
+      "ts": 1797715898876,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/nevsehir-ve-ankarada-kacak-icki.html",
+      "metaDescription": "Nevşehir ve Ankara'da güvenlik güçlerince gerçekleştirilen kaçak içki operasyonlarında tonlarca sahte alkol ele geçirildi ve şüpheliler yakalandı.",
+      "focusKeyword": "kaçak içki operasyonu"
+    },
+    {
+      "title": "Manchester City 2-1 Hull City Maçında Etihad Stadyumu'nda Galibiyet",
+      "srcTitles": [
+        "Hull City, Manchester City'e direnemedi!",
+        "Manchester City 2-1 Hull City (Premier Lig)"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/manchester-city-2-hull-city-1-mac-sonucu-3936319",
+        "https://www.hurriyet.com.tr/sporarena/manchester-city-2-1-hull-city-premier-lig-43420218"
+      ],
+      "ts": 1797715909757,
+      "score": 85,
+      "originality": 0,
+      "provider": "groq",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/manchester-city-2-1-hull-city-macnda.html",
+      "metaDescription": "Manchester City 2-1 Hull City skoruyla Etihad Stadyumu'nda galip geldi; City puanı 31'e yükselirken Hull 24 puanda kaldı ve yenilmezlik serisi sona er",
+      "focusKeyword": "Manchester City 2-1 Hull City"
+    },
+    {
+      "title": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli men cezası verdi",
+      "srcTitles": [
+        "UEFA'dan Olimpik Marsilya'ya 'bir turnuvadan men' cezası",
+        "UEFA'dan Olimpik Marsilya'ya \"bir turnuvadan men\" cezası"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi-43420044",
+        "https://www.aa.com.tr/tr/spor/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi/4164614"
+      ],
+      "ts": 1797715933243,
+      "score": 80,
+      "originality": 4,
+      "provider": "groq",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli men cezası vererek kulübün sezon içindeki iç saha maçlarını seyircisiz oynatmasını ve 200 bin avroluk par",
+      "focusKeyword": "Olimpik Marsilya men cezası"
+    },
+    {
+      "title": "ASELSAN TOLUN F Mühimmatı Tek Sortide Dört Hedefi Vurdu",
+      "srcTitles": [
+        "ASELSAN TOLUN F ile tek sortide dört hedefi vurdu",
+        "ASELSAN'ın TOLUN F mühimmatı tek sortide dört hedefi vurdu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/aselsan-tolun-f-ile-tek-sortide-dort-hedefi-vurdu-3509242",
+        "https://www.ntv.com.tr/turkiye/aselsanin-tolun-f-muhimmati-tek-sortide-dort-hedefi-vurdu-1756240"
+      ],
+      "ts": 1797715994443,
+      "score": 85,
+      "originality": 26,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ASELSAN tarafından geliştirilen TOLUN F mühimmatı, F-16 savaş uçağından gerçekleştirilen dörtlü salvo atışında hedefleri başarıyla vurdu.",
+      "focusKeyword": "ASELSAN TOLUN F"
     }
   ]
 }
