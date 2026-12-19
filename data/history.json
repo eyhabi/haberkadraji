@@ -5745,6 +5745,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/besiktas-super-ligin-16-haftasnda.html",
       "metaDescription": "Beşiktaş, Süper Lig 16. hafta maçında yarın Çaykur Rizespor ile karşılaşacak. Tüpraş Stadı'ndaki mücadelenin detayları haberimizde.",
       "focusKeyword": "Beşiktaş"
+    },
+    {
+      "title": "Arda Turan'a Ukrayna'da 5 maç men cezası verildi",
+      "srcTitles": [
+        "Arda Turan'a 5 maç ceza!",
+        "Arda Turan'a \"2'si ertelemeli 5 maç\" ceza"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/ukrayna-da-arda-turan-a-5-mac-ceza-3936255",
+        "https://www.aa.com.tr/tr/spor/arda-turana-2si-ertelemeli-5-mac-ceza/4164561"
+      ],
+      "ts": 1797721292730,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Shakhtar Donetsk Teknik Direktörü Arda Turan'a, hakeme yönelik sözleri nedeniyle 2'si ertelemeli 5 maç men ve para cezası verildi.",
+      "focusKeyword": "Arda Turan"
+    },
+    {
+      "title": "İran şiddetli fırtına nedeniyle Hürmüz Boğazı'nı kapattı",
+      "srcTitles": [
+        "İran hava durumu nedeniyle Hürmüz Boğazını gemi trafiğine kapattı",
+        "İran hava durumu nedeniyle Hürmüz Boğazı’nı gemi trafiğine kapattı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazini-gemi-trafigine-kapatti-967168.html",
+        "https://www.aa.com.tr/tr/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti/4164452"
+      ],
+      "ts": 1797721300659,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/iran-siddetli-frtna-nedeniyle-hurmuz.html",
+      "metaDescription": "İran, olumsuz hava koşulları ve şiddetli fırtına beklentisi nedeniyle Hürmüz Boğazı'nı geçici olarak gemi trafiğine kapattı.",
+      "focusKeyword": "Hürmüz Boğazı"
+    },
+    {
+      "title": "Küresel piyasalar Noel haftasına girerken karışık seyrediyor",
+      "srcTitles": [
+        "Küresel piyasalar Noel haftasına giriyor",
+        "Küresel piyasalar Noel haftasına giriyor"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/kuresel-piyasalar-noel-haftasina-giriyor-3936249",
+        "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasina-giriyor/4164433"
+      ],
+      "ts": 1797721309047,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-piyasalar-noel-haftasna.html",
+      "metaDescription": "Küresel piyasalar Noel haftasına girerken merkez bankalarının kararları ve G20 temaslarıyla karışık seyrediyor, gözler ABD verilerinde.",
+      "focusKeyword": "Küresel piyasalar"
+    },
+    {
+      "title": "Turistik Doğu Ekspresi 2026-2027 Seferi Başlıyor",
+      "srcTitles": [
+        "Turistik Doğu Ekspresi'nin yeni sezon seferleri 21 Aralık'ta başlıyor",
+        "Turistik Doğu Ekspresi seferleri 21 Aralık'ta başlayacak"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/turistik-dogu-ekspresinin-yeni-sezon-seferleri-21-aralikta-basliyor-1756258",
+        "https://www.aa.com.tr/tr/kultur/turistik-dogu-ekspresi-seferleri-21-aralikta-baslayacak/4164404"
+      ],
+      "ts": 1797721337193,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turistik-dogu-ekspresi-2026-2027-seferi.html",
+      "metaDescription": "Turistik Doğu Ekspresi 2026-2027 kış sezonu seferlerine 21 Aralık'ta başlıyor. Yeni sezonda toplam 70 sefer ve 10 bin yolcu hedefleniyor.",
+      "focusKeyword": "Turistik Doğu Ekspresi"
+    },
+    {
+      "title": "IPARD III Programı 13. Başvuru Çağrı İlanı Yayımlandı",
+      "srcTitles": [
+        "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek",
+        "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek-3936220",
+        "https://www.trthaber.com/haber/ekonomi/ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek-967147.html"
+      ],
+      "ts": 1797721343468,
+      "score": 85,
+      "originality": 18,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "IPARD III Programı 13. Başvuru Çağrı İlanı kapsamında çiftlik faaliyetleri için 52 milyon euro hibe desteği sağlanacağı açıklandı.",
+      "focusKeyword": "IPARD III Programı"
     }
   ]
 }
