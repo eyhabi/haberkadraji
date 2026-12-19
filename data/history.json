@@ -4955,6 +4955,52 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Milliyetçi Hareket Partisi Genel Başkanı Devlet Bahçeli, partisinin 15. Olağan Büyük Kongresi'nin 7 Şubat 2027 tarihinde yapılacağını duyurdu.",
       "focusKeyword": "MHP 15. Olağan Büyük Kongresi"
+    },
+    {
+      "title": "Anthropic'in Piyasa Değeri 2 Trilyon Doları Aştı",
+      "srcTitles": [
+        "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+        "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+        "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+        "Anthropic'in piyasa değeri 2 trilyon doları aştı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/anthropic-in-piyasa-degeri-2-trilyon-dolari-asti-3936199",
+        "https://www.bloomberght.com/anthropic-in-piyasa-degeri-2-trilyon-dolari-asti-3798306",
+        "https://www.trthaber.com/haber/dunya/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-967134.html",
+        "https://www.aa.com.tr/tr/ekonomi/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-/4164316"
+      ],
+      "ts": 1797683483603,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/anthropicin-piyasa-degeri-2-trilyon.html",
+      "metaDescription": "Claude modellerinin geliştiricisi Anthropic'in piyasa değeri hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıkarak 7. sıraya yerleşti.",
+      "focusKeyword": "Anthropic'in piyasa değeri"
+    },
+    {
+      "title": "23 yıldır aranan cinayet zanlısı Şanlıurfa'da yakalandı",
+      "srcTitles": [
+        "23 yıldır aranan cinayet zanlısı Şanlıurfa'da yakalandı",
+        "Cinayet ve yağmadan 23 yıldır aranıyordu! Şanlıurfa'da yakalandı",
+        "23 yıldır aranan cinayet ve yağma zanlısı Şanlıurfa'da yakalandı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/23-yildir-aranan-cinayet-zanlisi-sanliurfada-yakalandi-3509285",
+        "https://www.hurriyet.com.tr/gundem/cinayet-ve-yagmadan-23-yildir-araniyordu-sanliurfada-yakalandi-43419914",
+        "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html"
+      ],
+      "ts": 1797683491469,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Erzincan'da 23 yıl önce işlenen cinayet ve yağma suçlarından aranan cinayet zanlısı Şanlıurfa'da jandarma ekiplerince bir çiftlikte yakalandı.",
+      "focusKeyword": "cinayet zanlısı"
     }
   ]
 }
