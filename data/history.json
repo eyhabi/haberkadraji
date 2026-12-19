@@ -5155,6 +5155,72 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/suudi-arabistanda-erken-uyar-sistemi.html",
       "metaDescription": "Suudi Arabistan'ın Cazan ve Necran kentlerinde saldırı tehdidine karşı erken uyarı sistemi devreye alındı, tehlike kısa sürede geçti.",
       "focusKeyword": "erken uyarı sistemi"
+    },
+    {
+      "title": "Boşanma davasında sahte evrak düzenleyen iki polis açığa alındı",
+      "srcTitles": [
+        "Boşanma davasında sahte evrak skandalı! 2 polis görevden uzaklaştırıldı",
+        "Polislerin boşanma davasında sahte evrak skandalı. Görevden uzaklaştırıldılar",
+        "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
+        "Sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bosanma-davasinda-sahte-evrak-skandali-2-polis-gorevden-uzaklastirildi-3509349",
+        "https://www.ntv.com.tr/turkiye/polislerin-bosanma-davasinda-sahte-evrak-skandali-gorevden-uzaklastirildilar-1756329",
+        "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
+        "https://www.trthaber.com/haber/turkiye/sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-967187.html"
+      ],
+      "ts": 1797703292863,
+      "score": 80,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul'da çekişmeli boşanma davası için mahkemeye sahte evrak ve imzasız görüntü sunduğu belirlenen iki polis memuru görevden uzaklaştırıldı.",
+      "focusKeyword": "boşanma davasında sahte evrak"
+    },
+    {
+      "title": "Konyaspor Teknik Direktörü İlhan Palut'tan Öz Eleştiri",
+      "srcTitles": [
+        "İlhan Palut: Elimizden gelen iyi değil, yeterli değil",
+        "\"Elimizden gelen yeterli değil!\""
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/ilhan-palut-elimizden-gelen-iyi-degil-yeterli-degil-3509317",
+        "https://www.haberturk.com/spor/konyaspor-teknik-direktoru-ilhan-palut-elimizden-gelen-yeterli-degil-3936272"
+      ],
+      "ts": 1797703304576,
+      "score": 85,
+      "originality": 24,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Trendyol Süper Lig'in 16. haftasında Eyüpspor'u yenen TÜMOSAN Konyaspor'da teknik direktör İlhan Palut'tan maç sonu öz eleştiri.",
+      "focusKeyword": "İlhan Palut"
+    },
+    {
+      "title": "Dışişleri Bakanı Hakan Fidan, Antalya'da Büyükelçilerle Görüştü",
+      "srcTitles": [
+        "Bakan Fidan, Balkan büyükelçileriyle görüştü",
+        "Bakan Fidan Balkan ülkelerinde görevli büyükelçilerle görüştü",
+        "Bakan Fidan'dan iki kritik görüşme"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/bakan-fidan-balkan-ulkelerinde-gorev-yapan-turk-buyukelcileriyle-gorusme-yapti-3936317",
+        "https://www.trthaber.com/haber/gundem/bakan-fidan-balkan-ulkelerinde-gorevli-buyukelcilerle-gorustu-967181.html",
+        "https://www.haberturk.com/dunya/son-dakika-bakan-fidan-iki-kritik-gorusme-3936154"
+      ],
+      "ts": 1797703311565,
+      "score": 80,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Antalya'daki 17. Büyükelçiler Konferansı kapsamında Balkan ülkelerinde görevli büyükelçilerle bir araya geldi.",
+      "focusKeyword": "Büyükelçiler Konferansı"
     }
   ]
 }
