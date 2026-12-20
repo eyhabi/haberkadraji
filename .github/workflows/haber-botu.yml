@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+    inputs:
+      media:
+        description: Normal akış veya tek medya taslağı
+        type: choice
+        options: [normal, gallery, video]
+        default: normal
 
 permissions:
   contents: write
@@ -36,6 +42,7 @@ jobs:
           MAX_POSTS: ${{ vars.MAX_POSTS || '2' }}
           MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '12' }}
           MIN_SCORE: ${{ vars.MIN_SCORE || '75' }}
+          MEDIA_MODE: ${{ inputs.media }}
           MULTI_SOURCE_ONLY: ${{ vars.MULTI_SOURCE_ONLY || '1' }}
         run: node run.js
       - name: Geçmişi kaydet (mükerrer koruma için)
