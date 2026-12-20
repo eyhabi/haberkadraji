@@ -5991,6 +5991,50 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Ukrayna ordusu, Kırım Köprüsü'ne insansız hava araçları ve füzelerle yeni bir saldırı düzenledi. Stratejik köprüde trafik durduruldu.",
       "focusKeyword": "Kırım Köprüsü"
+    },
+    {
+      "title": "İran'da iki araçta patlama: 2 kişi hayatını kaybetti",
+      "srcTitles": [
+        "SON DAKİKA! İran'da iki araçta patlama! 2 ölü",
+        "İran'da iki araçta patlama",
+        "İran'da iki araçta patlama meydana geldi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/son-dakika-iranda-iki-aracta-patlama-hayatini-kaybedenler-var-3509666",
+        "https://www.haberturk.com/dunya/iran-da-iki-aracta-patlama-meydana-geldi-3936440",
+        "https://www.aa.com.tr/tr/dunya/iranda-iki-aracta-patlama-meydana-geldi/4165103"
+      ],
+      "ts": 1797771684044,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran'ın başkenti Tahran'ın batısında bir otomobil ile kamyonette meydana gelen İran'da iki araçta patlama olayında iki kişi yaşamını yitirdi.",
+      "focusKeyword": "İran'da iki araçta patlama"
+    },
+    {
+      "title": "Fenerbahçe'den Abdullah Kiğılı için mevlit programı",
+      "srcTitles": [
+        "Fenerbahçe'de Abdullah Kiğılı için mevlit okutuldu",
+        "Abdullah Kiğılı için mevlit okutuldu",
+        "Fenerbahçe'de Abdullah Kiğılı için mevlit okutuldu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/fenerbahcede-abdullah-kigili-icin-mevlit-okutuldu-3509669",
+        "https://www.haberturk.com/spor/fenerbahce-de-abdullah-kigili-icin-mevlit-okutuldu-3936433",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/20/fenerbahcede-abdullah-kigili-icin-mevlit-okutuldu"
+      ],
+      "ts": 1797771689894,
+      "score": 85,
+      "originality": 20,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçe Kulübü, vefat eden eski yöneticisi Abdullah Kiğılı anısına Faruk Ilgaz Tesisleri'nde mevlit okutulduğunu açıkladı.",
+      "focusKeyword": "Abdullah Kiğılı"
     }
   ]
 }
