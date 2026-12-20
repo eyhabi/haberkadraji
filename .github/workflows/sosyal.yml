@@ -1,6 +1,11 @@
 name: Sosyal paylaşım
 on:
   workflow_dispatch:
+    inputs:
+      telegram_test:
+        description: İlk kurulumda son haberi Telegram kanalına gönder
+        type: boolean
+        default: false
   schedule:
     - cron: '13,43 * * * *'
 permissions:
@@ -17,21 +22,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: pip install requests-oauthlib==2.0.0
+      - run: pip install requests cryptography
       - shell: python
         env:
           TG: ${{ vars.TELEGRAM_ENABLED }}
           CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
           BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           X: ${{ vars.X_ENABLED }}
-          KEY: ${{ secrets.X_API_KEY }}
-          SECRET: ${{ secrets.X_API_SECRET }}
-          TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          KEY: ${{ secrets.X_CLIENT_ID }}
+          SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          REFRESH: ${{ secrets.X_REFRESH_TOKEN }}
+          TEST: ${{ inputs.telegram_test }}
         run: |
           import json, os, requests, subprocess, time
           from pathlib import Path
-          from requests_oauthlib import OAuth1
+          from cryptography.fernet import Fernet
+          import base64,hashlib
           e = os.environ
           base = 'https://haberkadraji.blogspot.com/'
           r = requests.get(base+'feeds/posts/default?alt=json&max-results=100',timeout=25)
@@ -49,18 +55,20 @@ jobs:
               git('pull','--rebase','origin','main')
               git('push','origin','HEAD:main')
           failed = False
-          for net,keys in [('TG',['BOT','CHANNEL']),('X',['KEY','SECRET','TOKEN','TOKEN_SECRET'])]:
+          for net,keys in [('TG',['BOT','CHANNEL']),('X',['KEY','SECRET','REFRESH'])]:
+              if net=='X' and e['TEST']=='true': continue
               if e[net]!='true': continue
               if not all(e.get(k) for k in keys):
                   print(net,'Ayar eksik')
                   failed=True
                   continue
               if net not in state:
-                  state[net]=list(items)
+                  test = net=='TG' and e['TEST']=='true'
+                  state[net]=list(items)[:-1] if test else list(items)
                   save()
-                  print(net,'Başlangıç kaydedildi. Eski haberler gönderilmedi.')
-                  continue
-              for uid in [u for u in items if u not in state[net]][:5]:
+                  if not test: continue
+              access=None
+              for uid in [u for u in items if u not in state[net]][:1 if net=='X' else 5]:
                   p=items[uid]
                   url=next(l['href'] for l in p['link'] if l['rel']=='alternate')
                   assert url.startswith(base)
@@ -71,7 +79,19 @@ jobs:
                           res=requests.post('https://api.telegram.org/bot'+e['BOT']+'/sendMessage',json={'chat_id':e['CHANNEL'],'text':msg},timeout=20)
                           ok=res.ok and res.json().get('ok')
                       else:
-                          res=requests.post('https://api.x.com/2/tweets',auth=OAuth1(*(e[k] for k in keys)),json={'text':msg},timeout=20)
+                          if not access:
+                              client=e['KEY'].strip('"')
+                              secret=e['SECRET'].strip('"')
+                              cipher=Fernet(base64.urlsafe_b64encode(hashlib.sha256(secret.encode()).digest()))
+                              refresh=cipher.decrypt(state['encrypted_refresh'].encode()).decode() if 'encrypted_refresh' in state else e['REFRESH']
+                              token=requests.post('https://api.x.com/2/oauth2/token',auth=(client,secret),data={'grant_type':'refresh_token','refresh_token':refresh},timeout=20)
+                              token.raise_for_status()
+                              data=token.json()
+                              access=data['access_token']
+                              if data.get('refresh_token'):
+                                  state['encrypted_refresh']=cipher.encrypt(data['refresh_token'].encode()).decode()
+                                  save()
+                          res=requests.post('https://api.x.com/2/tweets',headers={'Authorization':'Bearer '+access},json={'text':msg},timeout=20)
                           ok=res.ok and res.json().get('data',{}).get('id')
                       if not ok: print(net,res.status_code)
                   except Exception:
