@@ -37,6 +37,11 @@ jobs:
         run: |
           import json, os, requests, subprocess, time
           from pathlib import Path
+          from urllib.parse import urlencode
+          def buttons(msg):
+              title,url=msg.rsplit('\n',1)
+              intent='https://x.com/intent/tweet?'+urlencode({'text':title,'url':url})
+              return {'inline_keyboard':[[{'text':"X'te Paylaş",'url':intent}]]}
           e = os.environ
           base = 'https://haberkadraji.blogspot.com/'
           r = requests.get(base+'feeds/posts/default?alt=json&max-results=100',timeout=25)
@@ -55,6 +60,24 @@ jobs:
               git('push','origin','HEAD:main')
           if not e.get('BOT') or e.get('CHANNEL')!='@HaberKadraji':
               raise SystemExit('Telegram ayarlarını kontrol edin.')
+          if not state.get('share_buttons_v1'):
+              previous={
+                  2:"UEFA, Olimpik Marsilya'ya iki yıl ertelemeli men cezası verdi\n"+base+"2026/12/uefa-olimpik-marsilyaya-iki-yl.html",
+                  4:"Sakarya’da Görülmesi Gereken 10 Yer: Doğa ve Tarih Dolu Bir Rehber\n"+base+"2026/12/sakaryada-gorulmesi-gereken-10-yer-doga.html"
+              }
+              for mid,text in previous.items():
+                  try:
+                      result=requests.post('https://api.telegram.org/bot'+e['BOT']+'/editMessageReplyMarkup',
+                          json={'chat_id':e['CHANNEL'],'message_id':mid,'reply_markup':buttons(text)},timeout=20).json()
+                      if not result.get('ok') and 'message is not modified' not in result.get('description',''):
+                          print('::warning::Buton eklenemedi',mid,result.get('error_code'))
+                          break
+                  except requests.RequestException:
+                      print('::warning::Telegram erişim hatası',mid)
+                      break
+              else:
+                  state['share_buttons_v1']=True
+                  save()
           if 'TG' not in state:
               state['TG']=list(items)[:-1] if e['TEST']=='true' else list(items)
               save()
@@ -65,7 +88,7 @@ jobs:
               title=' '.join(p['title']['$t'].split())
               msg=(title if len(title)<=120 else title[:119]+'…')+'\n'+url
               try:
-                  res=requests.post('https://api.telegram.org/bot'+e['BOT']+'/sendMessage',json={'chat_id':e['CHANNEL'],'text':msg,'allow_paid_broadcast':False},timeout=20)
+                  res=requests.post('https://api.telegram.org/bot'+e['BOT']+'/sendMessage',json={'chat_id':e['CHANNEL'],'text':msg,'reply_markup':buttons(msg),'allow_paid_broadcast':False},timeout=20)
                   ok=res.ok and res.json().get('ok')
               except Exception:
                   ok=False
