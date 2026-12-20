@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   paylas:
-    if: vars.TELEGRAM_ENABLED == 'true'
+    if: vars.TELEGRAM_ENABLED == 'true' || vars.BUFFER_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -24,6 +24,7 @@ jobs:
           ref: main
       - run: pip install requests
       - shell: python
+        if: vars.TELEGRAM_ENABLED == 'true'
         env:
           TG: ${{ vars.TELEGRAM_ENABLED }}
           CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
@@ -66,5 +67,60 @@ jobs:
                   ok=False
               if not ok: raise SystemExit('Telegram gönderilemedi.')
               state['TG'].append(uid)
+              save()
+              time.sleep(2)
+
+      - name: Buffer Free üzerinden X
+        if: vars.BUFFER_ENABLED == 'true' && !inputs.telegram_test
+        shell: python
+        env:
+          BUFFER: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          import json, os, requests, subprocess, time
+          from pathlib import Path
+          e = os.environ
+          base = 'https://haberkadraji.blogspot.com/'
+          r = requests.get(base+'feeds/posts/default?alt=json&max-results=100',timeout=25)
+          r.raise_for_status()
+          posts = r.json()['feed']['entry']
+          items = {p['id']['$t']:p for p in reversed(posts)}
+          path = Path('buffer-history.json')
+          state = json.loads(path.read_text()) if path.exists() else {}
+          def git(*args):
+              subprocess.run(['git',*args],check=True)
+          def save():
+              path.write_text(json.dumps(state,indent=2)+'\n')
+              git('add',str(path))
+              git('-c','user.name=github-actions[bot]','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com','commit','-m','Buffer paylaşım kaydı')
+              git('pull','--rebase','origin','main')
+              git('push','origin','HEAD:main')
+          pending=[u for u in items if u not in state.get('sent',[])]
+          if not pending: raise SystemExit(0)
+          def api(query):
+              res=requests.post('https://api.buffer.com',headers={'Authorization':'Bearer '+e['BUFFER']},json={'query':query},timeout=30)
+              res.raise_for_status()
+              data=res.json()
+              if data.get('errors'): raise SystemExit('Buffer API sorgusu reddedildi')
+              return data['data']
+          orgs=api('{account{organizations{id}}}')['account']['organizations']
+          if len(orgs)!=1: raise SystemExit('Tek Buffer organizasyonu gerekli')
+          org=json.dumps(orgs[0]['id'])
+          channels=api('{channels(input:{organizationId:'+org+'}){id name displayName service}}')['channels']
+          targets=[c for c in channels if c['service']=='twitter' and any((c.get(k) or '').lower().lstrip('@')=='haber_kadraji' for k in ['name','displayName'])]
+          if len(targets)!=1: raise SystemExit('Buffer: @haber_kadraji doğrulanamadı')
+          channel=json.dumps(targets[0]['id'])
+          if 'sent' not in state:
+              state['sent']=list(items)[:-1]
+              pending=list(items)[-1:]
+              save()
+          for uid in pending[:3]:
+              post=items[uid]
+              url=next(l['href'] for l in post['link'] if l['rel']=='alternate')
+              if not url.startswith(base): raise SystemExit('Bilinmeyen adres')
+              title=' '.join(post['title']['$t'].split())
+              msg=json.dumps((title if len(title)<=120 else title[:119]+'…')+'\n'+url)
+              result=api('mutation {createPost(input:{channelId:'+channel+',text:'+msg+',schedulingType:automatic,mode:shareNow}){... on PostActionSuccess{post{id}} ... on MutationError{message}}}')['createPost']
+              if not result.get('post',{}).get('id'): raise SystemExit('Buffer gönderiyi kabul etmedi')
+              state['sent'].append(uid)
               save()
               time.sleep(2)
