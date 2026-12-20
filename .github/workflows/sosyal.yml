@@ -1,0 +1,85 @@
+name: Sosyal paylaşım
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13,43 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: sosyal-paylasim
+  cancel-in-progress: false
+jobs:
+  paylas:
+    if: vars.TELEGRAM_ENABLED == 'true' || vars.X_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install requests-oauthlib==2.0.0
+      - shell: python
+        env:
+          TG: ${{ vars.TELEGRAM_ENABLED }}
+          CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          X: ${{ vars.X_ENABLED }}
+          KEY: ${{ secrets.X_API_KEY }}
+          SECRET: ${{ secrets.X_API_SECRET }}
+          TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: |
+          import json, os, requests, subprocess, time
+          from pathlib import Path
+          from requests_oauthlib import OAuth1
+          e = os.environ
+          base = 'https://haberkadraji.blogspot.com/'
+          r = requests.get(base+'feeds/posts/default?alt=json&max-results=100',timeout=25)
+          r.raise_for_status()
+          posts = r.json()['feed']['entry']
+          items = {p['id']['$t']:p for p in reversed(posts)}
+          path = Path('social-history.json')
+          state = json.loads(path.read_text()) if path.exists() else {}
+          def git(*args):
+              subprocess.run(['git',*args],check=True)
+          def save():
+              path.write_text(json.dumps(state,indent=2)+'\n')
+              git('add',str(path))
+              git('-c','user.name=github-actions[bot]','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com','commit','-m','Sosyal paylaşım kaydı')
+              git('pull','--rebase','origin','main')
+              git('push','origin','HEAD:main')
+          failed = False
+          for net,keys in [('TG',['BOT','CHANNEL']),('X',['KEY','SECRET','TOKEN','TOKEN_SECRET'])]:
+              if e[net]!='true': continue
+              if not all(e.get(k) for k in keys):
+                  print(net,'Ayar eksik')
+                  failed=True
+                  continue
+              if net not in state:
+                  state[net]=list(items)
+                  save()
+                  print(net,'Başlangıç kaydedildi. Eski haberler gönderilmedi.')
+                  continue
+              for uid in [u for u in items if u not in state[net]][:5]:
+                  p=items[uid]
+                  url=next(l['href'] for l in p['link'] if l['rel']=='alternate')
+                  assert url.startswith(base)
+                  title=' '.join(p['title']['$t'].split())
+                  msg=(title if len(title)<=120 else title[:119]+'…')+'\n'+url
+                  try:
+                      if net=='TG':
+                          res=requests.post('https://api.telegram.org/bot'+e['BOT']+'/sendMessage',json={'chat_id':e['CHANNEL'],'text':msg},timeout=20)
+                          ok=res.ok and res.json().get('ok')
+                      else:
+                          res=requests.post('https://api.x.com/2/tweets',auth=OAuth1(*(e[k] for k in keys)),json={'text':msg},timeout=20)
+                          ok=res.ok and res.json().get('data',{}).get('id')
+                      if not ok: print(net,res.status_code)
+                  except Exception:
+                      ok=False
+                  if not ok:
+                      failed=True
+                      break
+                  state[net].append(uid)
+                  save()
+                  time.sleep(2)
+          if failed: raise SystemExit('Paylaşım ayarlarını ve API erişimini kontrol edin.')
