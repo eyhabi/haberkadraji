@@ -15,29 +15,23 @@ concurrency:
   cancel-in-progress: false
 jobs:
   paylas:
-    if: vars.TELEGRAM_ENABLED == 'true' || vars.X_ENABLED == 'true'
+    if: vars.TELEGRAM_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: pip install requests cryptography
+      - run: pip install requests
       - shell: python
         env:
           TG: ${{ vars.TELEGRAM_ENABLED }}
           CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
           BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          X: ${{ vars.X_ENABLED }}
-          KEY: ${{ secrets.X_CLIENT_ID }}
-          SECRET: ${{ secrets.X_CLIENT_SECRET }}
-          REFRESH: ${{ secrets.X_REFRESH_TOKEN }}
           TEST: ${{ inputs.telegram_test }}
         run: |
           import json, os, requests, subprocess, time
           from pathlib import Path
-          from cryptography.fernet import Fernet
-          import base64,hashlib
           e = os.environ
           base = 'https://haberkadraji.blogspot.com/'
           r = requests.get(base+'feeds/posts/default?alt=json&max-results=100',timeout=25)
@@ -54,52 +48,23 @@ jobs:
               git('-c','user.name=github-actions[bot]','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com','commit','-m','Sosyal paylaşım kaydı')
               git('pull','--rebase','origin','main')
               git('push','origin','HEAD:main')
-          failed = False
-          for net,keys in [('TG',['BOT','CHANNEL']),('X',['KEY','SECRET','REFRESH'])]:
-              if net=='X' and e['TEST']=='true': continue
-              if e[net]!='true': continue
-              if not all(e.get(k) for k in keys):
-                  print(net,'Ayar eksik')
-                  failed=True
-                  continue
-              if net not in state:
-                  test = net=='TG' and e['TEST']=='true'
-                  state[net]=list(items)[:-1] if test else list(items)
-                  save()
-                  if not test: continue
-              access=None
-              for uid in [u for u in items if u not in state[net]][:1 if net=='X' else 5]:
-                  p=items[uid]
-                  url=next(l['href'] for l in p['link'] if l['rel']=='alternate')
-                  assert url.startswith(base)
-                  title=' '.join(p['title']['$t'].split())
-                  msg=(title if len(title)<=120 else title[:119]+'…')+'\n'+url
-                  try:
-                      if net=='TG':
-                          res=requests.post('https://api.telegram.org/bot'+e['BOT']+'/sendMessage',json={'chat_id':e['CHANNEL'],'text':msg},timeout=20)
-                          ok=res.ok and res.json().get('ok')
-                      else:
-                          if not access:
-                              client=e['KEY'].strip('"')
-                              secret=e['SECRET'].strip('"')
-                              cipher=Fernet(base64.urlsafe_b64encode(hashlib.sha256(secret.encode()).digest()))
-                              refresh=cipher.decrypt(state['encrypted_refresh'].encode()).decode() if 'encrypted_refresh' in state else e['REFRESH']
-                              token=requests.post('https://api.x.com/2/oauth2/token',auth=(client,secret),data={'grant_type':'refresh_token','refresh_token':refresh},timeout=20)
-                              token.raise_for_status()
-                              data=token.json()
-                              access=data['access_token']
-                              if data.get('refresh_token'):
-                                  state['encrypted_refresh']=cipher.encrypt(data['refresh_token'].encode()).decode()
-                                  save()
-                          res=requests.post('https://api.x.com/2/tweets',headers={'Authorization':'Bearer '+access},json={'text':msg},timeout=20)
-                          ok=res.ok and res.json().get('data',{}).get('id')
-                      if not ok: print(net,res.status_code)
-                  except Exception:
-                      ok=False
-                  if not ok:
-                      failed=True
-                      break
-                  state[net].append(uid)
-                  save()
-                  time.sleep(2)
-          if failed: raise SystemExit('Paylaşım ayarlarını ve API erişimini kontrol edin.')
+          if not e.get('BOT') or e.get('CHANNEL')!='@HaberKadraji':
+              raise SystemExit('Telegram ayarlarını kontrol edin.')
+          if 'TG' not in state:
+              state['TG']=list(items)[:-1] if e['TEST']=='true' else list(items)
+              save()
+          for uid in [u for u in items if u not in state['TG']][:5]:
+              p=items[uid]
+              url=next(l['href'] for l in p['link'] if l['rel']=='alternate')
+              assert url.startswith(base)
+              title=' '.join(p['title']['$t'].split())
+              msg=(title if len(title)<=120 else title[:119]+'…')+'\n'+url
+              try:
+                  res=requests.post('https://api.telegram.org/bot'+e['BOT']+'/sendMessage',json={'chat_id':e['CHANNEL'],'text':msg,'allow_paid_broadcast':False},timeout=20)
+                  ok=res.ok and res.json().get('ok')
+              except Exception:
+                  ok=False
+              if not ok: raise SystemExit('Telegram gönderilemedi.')
+              state['TG'].append(uid)
+              save()
+              time.sleep(2)
