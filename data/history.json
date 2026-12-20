@@ -5965,6 +5965,32 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Kanada'nın Alberta eyaletinde hükümet sistemlerine düzenlenen siber saldırıdan yaklaşık 350 bin kişi etkilendi; kişisel bilgiler sızdırılmış olabilir.",
       "focusKeyword": "Kanada'da siber saldırı"
+    },
+    {
+      "title": "Ukrayna'dan Kırım Köprüsü'ne İHA ve Füze Saldırısı",
+      "srcTitles": [
+        "Rusya: Ukrayna, Kırım Köprüsü'ne saldırı düzenledi",
+        "Rusya: Ukrayna, Kerç Boğazı'ndaki Kırım Köprüsü'ne yeni saldırı düzenledi",
+        "Rusya: Ukrayna, Kırım Köprüsü'ne yeniden saldırdı",
+        "Ukrayna'dan Kırım'ın Kerç Köprüsü'ne şiddetli saldırı",
+        "Rusya: Ukrayna, Kırım Köprüsü'ne saldırı düzenledi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/rusya-ukrayna-kirim-koprusune-saldiri-duzenledi-967233.html",
+        "https://tr.euronews.com/2026/12/20/rusya-ukrayna-kerc-bogazindaki-kirim-koprusune-yeni-saldiri-duzenledi",
+        "https://www.cnnturk.com/dunya/rusya-ukrayna-kirim-koprusune-yeniden-saldirdi-3509507",
+        "https://www.hurriyet.com.tr/dunya/ukraynadan-kirimin-kerc-koprusune-siddetli-saldiri-43420628",
+        "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-kirim-koprusune-saldiri-duzenledi/4164982"
+      ],
+      "ts": 1797769877626,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ukrayna ordusu, Kırım Köprüsü'ne insansız hava araçları ve füzelerle yeni bir saldırı düzenledi. Stratejik köprüde trafik durduruldu.",
+      "focusKeyword": "Kırım Köprüsü"
     }
   ]
 }
