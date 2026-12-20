@@ -5945,6 +5945,26 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Rihanna'nın Los Angeles'taki evine mart ayında düzenlenen silahlı saldırı davasında, saldırganın ChatGPT ile yaptığı yazışmalar ortaya çıktı.",
       "focusKeyword": "Rihanna'nın evine düzenlenen saldırı"
+    },
+    {
+      "title": "Kanada'da Siber Saldırı: 350 Bin Kişinin Bilgileri Sızdı",
+      "srcTitles": [
+        "Kanada'nın Alberta eyaletindeki siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor",
+        "Kanada'da siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/kanadanin-alberta-eyaletindeki-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor/4164912",
+        "https://www.trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html"
+      ],
+      "ts": 1797750083598,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kanada'nın Alberta eyaletinde hükümet sistemlerine düzenlenen siber saldırıdan yaklaşık 350 bin kişi etkilendi; kişisel bilgiler sızdırılmış olabilir.",
+      "focusKeyword": "Kanada'da siber saldırı"
     }
   ]
 }
