@@ -55,4 +55,13 @@ jobs:
           git config user.name "haber-botu"
           git config user.email "haber-botu@users.noreply.github.com"
           git add data/history.json
-          git diff --cached --quiet || (git commit -m "bot: geçmiş güncellendi" && git push)
+          if git diff --cached --quiet; then echo "Geçmişte değişiklik yok"; exit 0; fi
+          git commit -m "bot: geçmiş güncellendi"
+          # Sosyal paylaşım iş akışı main'e sık commit attığı için push reddedilebilir: getir, yeniden yaz, tekrar dene
+          for i in 1 2 3 4 5; do
+            if git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main; then
+              echo "Geçmiş kaydedildi (deneme $i)"; exit 0
+            fi
+            echo "Push reddedildi, yeniden deneniyor ($i)"; git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          echo "::error::Geçmiş kaydedilemedi"; exit 1
