@@ -6709,6 +6709,46 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "DEM Parti heyeti üyeleri Pervin Buldan ve Mithat Sancar, TBMM Başkanı Numan Kurtulmuş ile Şanlıurfa'da bir araya gelerek Terörsüz Türkiye sürecinin me",
       "focusKeyword": "DEM Parti"
+    },
+    {
+      "title": "Gazze Barış Kurulu toplantısı: Yetkililerle Barış Planı Görüşü",
+      "srcTitles": [
+        "İsrail Dışişleri Bakanı, Gazze Barış Kurulu üyeleriyle görüştü",
+        "Soykırımcı İsrail'in Başbakanı Eisenkot, Gazze Barış Kurulu'nun üyeleriyle görüştü"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/israil-disisleri-bakani-gazze-baris-kurulu-uyeleriyle-gorustu-7726627",
+        "https://www.trthaber.com/haber/dunya/soykirimci-israilin-basbakani-eisenkot-gazze-baris-kurulunun-uyeleriyle-gorustu-967351.html"
+      ],
+      "ts": 1797872523224,
+      "score": 85,
+      "originality": 6,
+      "provider": "groq",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gazze-bars-kurulu-toplants-yetkililerle.html",
+      "metaDescription": "Gazze Barış Kurulu toplantısı, İsrail yetkilileriyle Batı Kudüs'te gerçekleşti; Trump'ın 20 maddelik barış planı ve Hamas silahsızlandırma hedefi görü",
+      "focusKeyword": "Gazze Barış Kurulu toplantısı"
+    },
+    {
+      "title": "The Witcher 4'te İpuçları Görev Sonuçlarını Değiştirecek",
+      "srcTitles": [
+        "The Witcher 4'te ipuçları görevleri değiştirecek",
+        "The Witcher 4’te Ciri’nin Kararları Görevleri Değiştirecek"
+      ],
+      "links": [
+        "https://shiftdelete.net/the-witcher-4-ipuclari-gorev-sonu-sorusturma",
+        "https://www.webtekno.com/the-witcher-yeni-oynanis-bilgileri-h230968.html"
+      ],
+      "ts": 1797872531819,
+      "score": 80,
+      "originality": 8,
+      "provider": "groq",
+      "draft": true,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "CD Projekt Red, The Witcher 4'te ipuçları görevleri değiştirecek sistemle oyuncuların bulduğu kanıtları yorumlayarak görev sonlarını etkileyebileceğin",
+      "focusKeyword": "The Witcher 4'te ipuçları görevleri değiştirecek"
     }
   ]
 }
