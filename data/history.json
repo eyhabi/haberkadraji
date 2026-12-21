@@ -6667,6 +6667,48 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Filistin kamu borcu 17 milyar dolara ulaştı. İsrail'in 20 ay süren vergi kesintileri memur maaşlarını engelliyor; fonlar serbest bırakıldığında ödemel",
       "focusKeyword": "Filistin kamu borcu"
+    },
+    {
+      "title": "Sudan altın madeni göçük: 35 madenci hayatını kaybetti",
+      "srcTitles": [
+        "Sudan'da altın madeninde göçük: 35 kişi öldü",
+        "Sudan'da altın madeninde göçük: 35 madenci hayatını kaybetti",
+        "Sudan'da altın madeni göçtü: 35 kişi hayatını kaybetti!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/sudanda-altin-madeninde-gocuk-35-kisi-oldu-3510253",
+        "https://anlatilaninotesi.com.tr/20261221/sudanda-altin-madeninde-gocuk-35-madenci-hayatini-kaybetti-1111174140.html",
+        "https://www.sabah.com.tr/dunya/sudanda-altin-madeni-goctu-35-kisi-hayatini-kaybetti-7726586"
+      ],
+      "ts": 1797870704389,
+      "score": 85,
+      "originality": 3,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Sudan'ın doğusundaki Kassala eyaletinde 21 Aralık 2026'da gerçekleşen altın madeni göçük, 35 madencinin ölümüne, 9 kişinin yaralanmasına neden oldu ve",
+      "focusKeyword": "Sudan altın madeni göçük"
+    },
+    {
+      "title": "DEM Parti heyeti TBMM Başkanı Kurtulmuş ile Şanlıurfa'da görüştü",
+      "srcTitles": [
+        "DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret",
+        "DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/dem-partiden-tbmm-baskani-kurtulmusa-ziyaret-3510258",
+        "https://www.hurriyet.com.tr/gundem/dem-partiden-tbmm-baskani-kurtulmusa-ziyaret-43422090"
+      ],
+      "ts": 1797870712575,
+      "score": 80,
+      "originality": 3,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "DEM Parti heyeti üyeleri Pervin Buldan ve Mithat Sancar, TBMM Başkanı Numan Kurtulmuş ile Şanlıurfa'da bir araya gelerek Terörsüz Türkiye sürecinin me",
+      "focusKeyword": "DEM Parti"
     }
   ]
 }
