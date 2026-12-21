@@ -6521,6 +6521,50 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/tubitak-burslar-artrld-2027-yeni-burs.html",
       "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK bursları miktarının 2027 yılı için artırıldığını duyurdu. İşte güncel rakamlar.",
       "focusKeyword": "TÜBİTAK bursları"
+    },
+    {
+      "title": "Muradiye’de Okullar 22-25 Aralık Tarihlerinde Tatil Edildi",
+      "srcTitles": [
+        "Van'ın Muradiye ilçesinde okullar hafta sonuna kadar tatil edildi",
+        "Van'ın Muradiye ilçesinde okullar bu hafta tatil edildi",
+        "Van peş peşe sallandı: Okullar 1 hafta tatil edildi",
+        "Van Muradiye'de depremler nedeniyle ilçe genelinde okullar hafta boyunca tatil edildi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-hafta-sonuna-kadar-tatil-edildi-967359.html",
+        "https://www.dunya.com/gundem/vanin-muradiye-ilcesinde-okullar-bu-hafta-tatil-edildi-haberi-851756",
+        "https://www.sabah.com.tr/yasam/van-pes-pese-sallandi-okullar-1-hafta-tatil-edildi-7726570",
+        "https://www.haberler.com/3-sayfa/van-muradiye-de-depremler-nedeniyle-ilce-genelinde-20547590-haberi/"
+      ],
+      "ts": 1797865315665,
+      "score": 75,
+      "originality": 9,
+      "provider": "groq",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Van’ın Muradiye ilçesinde art arda gerçekleşen 5,4 ve 5,7 büyüklüğündeki depremler sonrasında, ilçe genelindeki okullar 22‑25 Aralık tarihleri arasınd",
+      "focusKeyword": "Muradiye okullar tatil"
+    },
+    {
+      "title": "Kabine Toplantısı: Asgari Ücret ve Emekli Maaş Artışı Masada",
+      "srcTitles": [
+        "SON DAKİKA... Kabine toplantısı başladı!",
+        "Başkan Erdoğan liderliğinde kabine toplantısı başladı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-kabine-toplantisi-basladi-3510204",
+        "https://www.sabah.com.tr/gundem/2026/12/21/baskan-erdogan-liderliginde-kabine-toplantisi-basladi"
+      ],
+      "ts": 1797865324937,
+      "score": 85,
+      "originality": 7,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kabine-toplants-asgari-ucret-ve-emekli.html",
+      "metaDescription": "21 Aralık 2026'da gerçekleşen Kabine toplantısında asgari ücret ve emekli maaş zamları, G20 sonuçları ve dış politika gündemi masada. Detaylar haberim",
+      "focusKeyword": "Kabine toplantısı"
     }
   ]
 }
