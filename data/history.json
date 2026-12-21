@@ -6311,6 +6311,112 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Zonguldak Limanı'nda Üzülmez Deresi'nin taşıdığı evsel atıklar ve pet şişeler kirliliğe yol açarken, balıkçılar ağ atmakta zorlanıyor.",
       "focusKeyword": "Zonguldak Limanı"
+    },
+    {
+      "title": "Erdoğan, eski AYM Başkanı Özkaya’yı Külliyesi’nde kabul etti",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan, eski AYM Başkanı Özkaya'yı kabul etti",
+        "Cumhurbaşkanı Erdoğan, eski AYM Başkanı Özkaya'yı kabul etti",
+        "Başkan Erdoğan eski AYM Başkanı Özkaya’yı kabul etti",
+        "Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti-967353.html",
+        "https://www.haberler.com/guncel/cumhurbaskani-erdogan-eski-aym-baskani-ozkaya-yi-20547401-haberi/",
+        "https://www.sabah.com.tr/gundem/2026/12/21/baskan-erdogan-eski-aym-baskani-ozkayayi-kabul-etti",
+        "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969"
+      ],
+      "ts": 1797861725065,
+      "score": 80,
+      "originality": 1,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "21 Aralık 2026 tarihinde Cumhurbaşkanı Erdoğan, eski AYM Başkanı Kadir Özkaya’yı veda ziyareti kapsamında Külliyesi’nde basına kapalı bir şekilde kabu",
+      "focusKeyword": "Erdoğan, eski AYM Başkanı Özkaya’yı kabul etti"
+    },
+    {
+      "title": "Urumçi'de 11 Yılda İlk MERS Vakaları: 1 Kişi Hayatını Kaybetti",
+      "srcTitles": [
+        "Çin'de 11 yıl sonra MERS vakaları görüldü: Bir kişi hayatını kaybetti! Develerden bulaşıyor...",
+        "Çin'de 11 yıl sonra ilk MERS vakaları: Bir kişi hayatını kaybetti",
+        "Çin'de MERS vakaları çıktı: Urumçi'de bir kişi hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/cinde-11-yil-sonra-mers-vakalari-goruldu-bir-kisi-hayatini-kaybetti-develerden-bulasiyor-3510014",
+        "https://anlatilaninotesi.com.tr/20261221/cinde-11-yil-sonra-ilk-mers-vakalari-bir-kisi-hayatini-kaybetti-1111168605.html",
+        "https://tr.euronews.com/2026/12/21/cinde-mers-urumqide-2015ten-bu-yana-ilk-uc-vaka-biri-oldu"
+      ],
+      "ts": 1797861738398,
+      "score": 100,
+      "originality": 2,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çin'in Sincan bölgesi Urumçi'de 11 yıl sonra ilk MERS vakaları tespit edildi; üç hastadan biri, 79 yaşındaki kadın, hayatını kaybetti. Virüsün kaynağı",
+      "focusKeyword": "MERS vakaları"
+    },
+    {
+      "title": "Silivri'de Vinç Kazası: Vinç Bina Üzerine Devrildi",
+      "srcTitles": [
+        "Silivri’de vinç binanın üzerine devrildi! Ekipler olay yerine sevk edildi",
+        "Silivri’de vinç binanın üzerine devrildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/silivride-vinc-binanin-uzerine-devrildi-ekipler-olay-yerine-sevk-edildi-7726547",
+        "https://www.hurriyet.com.tr/gundem/silivride-vinc-binanin-uzerine-devrildi-43421925"
+      ],
+      "ts": 1797861874145,
+      "score": 80,
+      "originality": 0,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul'un Silivri ilçesinde vinç binanın üzerine devrildi. Olay sırasında yaralanan olup olmadığı henüz bilinmiyor.",
+      "focusKeyword": "Silivri'de Vinç Kazası"
+    },
+    {
+      "title": "TBF Başkanı Türkoğlu'ndan Dünya Basketbol Günü mesajı",
+      "srcTitles": [
+        "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı",
+        "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/21/tbf-baskani-turkoglu-dunya-basketbol-gununu-kutladi",
+        "https://www.aa.com.tr/tr/spor/tbf-baskani-turkoglu-dunya-basketbol-gununu-kutladi/4166004"
+      ],
+      "ts": 1797861904528,
+      "score": 75,
+      "originality": 26,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye Basketbol Federasyonu Başkanı Hidayet Türkoğlu, 21 Aralık Dünya Basketbol Günü dolayısıyla bir kutlama mesajı yayımladı.",
+      "focusKeyword": "Dünya Basketbol Günü"
+    },
+    {
+      "title": "Trump'ın Evanjelik Hristiyanlar Arasındaki Onay Oranı Düştü",
+      "srcTitles": [
+        "\"Trump, Evanjeliklerden aldığı büyük desteği kaybediyor\"",
+        "Independent: Trump, Evanjeliklerden bir dönem aldığı büyük desteği kaybediyor"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor-3936690",
+        "https://www.aa.com.tr/tr/dunya/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor/4166010"
+      ],
+      "ts": 1797861996295,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trumpn-evanjelik-hristiyanlar-arasndaki.html",
+      "metaDescription": "ABD Başkanı Donald Trump ile Evanjelik Hristiyanlar arasındaki onay oranı anketlere göre sert bir düşüş yaşayarak yüzde 58'e geriledi.",
+      "focusKeyword": "Evanjelik Hristiyanlar"
     }
   ]
 }
