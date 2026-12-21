@@ -49,19 +49,24 @@ jobs:
           MIN_SCORE: ${{ vars.MIN_SCORE || '75' }}
           MEDIA_MODE: ${{ inputs.media }}
           MULTI_SOURCE_ONLY: ${{ vars.MULTI_SOURCE_ONLY || '1' }}
+        timeout-minutes: 12
         run: node run.js
       - name: Geçmişi kaydet (mükerrer koruma için)
+        if: ${{ always() && github.ref == 'refs/heads/main' }}
         run: |
           git config user.name "haber-botu"
           git config user.email "haber-botu@users.noreply.github.com"
-          git add data/history.json
-          if git diff --cached --quiet; then echo "Geçmişte değişiklik yok"; exit 0; fi
-          git commit -m "bot: geçmiş güncellendi"
-          # Sosyal paylaşım iş akışı main'e sık commit attığı için push reddedilebilir: getir, yeniden yaz, tekrar dene
+          git show HEAD:data/history.json > "$RUNNER_TEMP/base.json"
+          cp data/history.json "$RUNNER_TEMP/local.json"
           for i in 1 2 3 4 5; do
-            if git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main; then
-              echo "Geçmiş kaydedildi (deneme $i)"; exit 0
-            fi
-            echo "Push reddedildi, yeniden deneniyor ($i)"; git rebase --abort 2>/dev/null || true; sleep 5
+            git fetch -q origin main
+            dir="$RUNNER_TEMP/bot-push-$i"
+            git worktree add -q --detach "$dir" FETCH_HEAD
+            node lib/history-merge.js "$dir/data/history.json" "$RUNNER_TEMP/local.json" "$RUNNER_TEMP/base.json"
+            git -C "$dir" add data/history.json
+            if git -C "$dir" diff --cached --quiet; then echo "Geçmiş güncel"; exit 0; fi
+            git -C "$dir" commit -m "bot: geçmiş güncellendi"
+            if git -C "$dir" push -q origin HEAD:main; then echo "Geçmiş kaydedildi"; exit 0; fi
+            sleep 5
           done
           echo "::error::Geçmiş kaydedilemedi"; exit 1

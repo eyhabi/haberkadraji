@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "ts": 1797859904000,
+      "title": "Kuzey Marmara Otoyolu'nda zincirleme kaza: 12 yaralı ve yoğun trafik",
+      "draft": false,
+      "url": "https://haberkadraji.blogspot.com/2026/12/kuzey-marmara-otoyolunda-zincirleme.html",
+      "links": [],
+      "media": []
+    },
+    {
+      "ts": 1797860411000,
+      "title": "Numan Kurtulmuş: Yeni Anayasa İle Türkiye Demokrasisi Taçlanacak",
+      "draft": true,
+      "url": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "ts": 1797860853000,
+      "title": "Eğirdir Gölü'nde Kritik Düşüş: Su Seviyesi 2,8 Metreye Geriledi",
+      "draft": true,
+      "url": "",
+      "links": [
+        "https://www.haberler.com/yerel/dr-erol-kesici-egirdir-golu-nun-16-metreden-2-8-20547347-haberi/"
+      ],
+      "media": [
+        "Video Haber"
+      ]
+    }
+  ]
+}

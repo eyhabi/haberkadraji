@@ -403,6 +403,7 @@ async function processCluster(cluster, hist, token, stats, mode = "") {
     log(`Blogger'a ${isDraft ? "TASLAK" : "YAYIN"} olarak eklendi:`, url || res.id);
   }
   hist.items.push({ title: data.title, srcTitles: cluster.items.map((i) => i.title), links: cluster.items.map((i) => i.link), ts: Date.now(), score: q.score, originality: Math.round(orig * 100), provider, media: extra.labels, draft: isDraft, category: cluster.category, url, metaDescription: data.metaDescription || "", focusKeyword: data.focusKeyword || "" });
+  if(!DRY)writeHist(hist);
   stats[isDraft ? "draft" : "live"]++;
   return true;
 }
@@ -431,7 +432,7 @@ function plan(items, history, requested, multi, now = Date.now()) {
 
 async function main() {
   if (!BLOG_ID && !DRY) throw new Error("BLOG_ID tanımlı değil.");
-  const hist = readHist();
+  const hist = require("./lib/history-merge")(readHist(),require("./data/recovery-20261221.json"));
   const today = hist.items.filter((h) => h.ts > Date.now() - 86400000).length;
   const room = Math.min(MAX_POSTS, MAX_PER_DAY - today);
   if (room <= 0) return log("Günlük üretim limiti doldu (", today, "). Çıkılıyor.");
@@ -462,7 +463,7 @@ async function main() {
       }
       catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message)); if(/Tüm sağlayıcılar|Hiç AI anahtarı/.test(e.message))break; }
     }
-  } finally { writeHist(hist); }
+  } finally { if(!DRY)writeHist(hist); }
   if(!done && (mediaMode || stats.skip.includes("hata")))log("::warning::Hiç içerik oluşturulmadı. Sağlayıcı ve kaynak günlüklerini kontrol edin.");
   const reasons = stats.skip.reduce((m, r) => (m[r] = (m[r] || 0) + 1, m), {});
   log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
