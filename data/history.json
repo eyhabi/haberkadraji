@@ -6565,6 +6565,68 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/kabine-toplants-asgari-ucret-ve-emekli.html",
       "metaDescription": "21 Aralık 2026'da gerçekleşen Kabine toplantısında asgari ücret ve emekli maaş zamları, G20 sonuçları ve dış politika gündemi masada. Detaylar haberim",
       "focusKeyword": "Kabine toplantısı"
+    },
+    {
+      "title": "Anthropic'ten Yapay Zekanın Düşünme Becerisine Etkisi Uyarısı",
+      "srcTitles": [
+        "Anthropic'ten yapay zekanın düşünmeyi zayıflatma riskine karşı 'yöntem'",
+        "Anthropic, yapay zekanın düşünmeyi zayıflatma riskine karşı okullarda değerlendirme yönteminin değiştirilmesini önerdi",
+        "Anthropic, yapay zekanın düşünmeyi zayıflatma riskine karşı okullarda değerlendirme yönteminin değiştirilmesini önerdi"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/bilim-teknoloji/anthropic-ten-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-yontem-2566956",
+        "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi-967328.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi/4165787"
+      ],
+      "ts": 1797867099950,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/anthropicten-yapay-zekann-dusunme.html",
+      "metaDescription": "Anthropic, yapay zekanın öğrencilerin ve yeni çalışanların düşünme becerilerini zayıflatabileceği uyarısında bulunarak ölçme yöntemlerinin değişmesini",
+      "focusKeyword": "Anthropic"
+    },
+    {
+      "title": "Kademeli Emeklilik Teklifi Mecliste: 1999-2008 Sigortalıların Durumu",
+      "srcTitles": [
+        "EYT Erken Emeklilik Şartları 2026: Kademeli Emeklilik Çıkacak mı? 1999-2008 Arası Sigortalılar Emekli Olabilecek mi?",
+        "KADEMELİ EMEKLİLİK 2026 SON GELİŞME: Meclis'ten Geçti Mi, Ne Zaman Çıkacak? 1999-2008 Sigorta Girişliler Erken Emekli Olabilecek Mi?"
+      ],
+      "links": [
+        "https://www.habergazetesi.com.tr/eyt-erken-emeklilik-sartlari-2026-kademeli-emeklilik-cikacak-mi-1999-2008-arasi-sigortalilar-emekli-olabilecek-mi",
+        "https://www.cnnturk.com/ekonomi/kademeli-emeklilik-2026-son-gelisme-meclisten-gecti-mi-ne-zaman-cikacak-1999-2008-sigorta-girisliler-erken-emekli-olabilecek-mi-3506043"
+      ],
+      "ts": 1797867137091,
+      "score": 100,
+      "originality": 5,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kademeli-emeklilik-teklifi-mecliste.html",
+      "metaDescription": "1999-2008 arası sigorta başlangıcı olan çalışanlar için kademeli emeklilik teklifi inceleniyor; teklif komisyonda ve yasalaşmadı, emeklilik koşulları ",
+      "focusKeyword": "kademeli emeklilik"
+    },
+    {
+      "title": "Roberto Martinez, ABD Milli Takımı’nın Yeni Teknik Direktörü Oldu",
+      "srcTitles": [
+        "ABD'de Roberto Martinez dönemi!",
+        "ABD Milli Takımı'nda Roberto Martinez dönemi!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/abd-milli-takimi-nin-yeni-teknik-direktoru-roberto-martinez-oldu-3936728",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/21/abd-milli-takiminda-roberto-martinez-donemi"
+      ],
+      "ts": 1797867146266,
+      "score": 85,
+      "originality": 4,
+      "provider": "groq",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/roberto-martinez-abd-milli-takmnn-yeni.html",
+      "metaDescription": "ABD Futbol Federasyonu, 53 yaşındaki İspanyol teknik direktör Roberto Martinez ile 2030 FIFA Dünya Kupası’na kadar sürecek sözleşmeyi duyurdu ve Ameri",
+      "focusKeyword": "Roberto Martinez"
     }
   ]
 }
