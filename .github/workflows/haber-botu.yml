@@ -33,9 +33,14 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
-          PROVIDER_ORDER: openrouter
-          OPENROUTER_MODEL: openrouter/free
+          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
+          GROQ_KEY: ${{ secrets.GROQ_KEY }}
+          MISTRAL_KEY: ${{ secrets.MISTRAL_KEY }}
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          OPENROUTER_MODEL: openrouter/free
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_TOKEN: ${{ secrets.CF_TOKEN }}
+          PROVIDER_ORDER: gemini,groq,mistral,openrouter,cloudflare
           IMGBB_KEY: ${{ secrets.IMGBB_KEY }}
           BLOG_URL: ${{ vars.BLOG_URL }}
           PUBLISH: ${{ vars.PUBLISH || 'draft' }}
