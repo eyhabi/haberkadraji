@@ -6809,6 +6809,52 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "FIBA, 2027 Hall of Fame listesinde Sırbistanlı Zeljko Obradovic, ABD'li Carmelo Anthony ve Sheryl Swoopes gibi isimleri duyurdu; tören Katar’da gerçek",
       "focusKeyword": "FIBA 2027 Hall of Fame"
+    },
+    {
+      "title": "TFF olağanüstü toplantı: 22 Aralık Salı 11.00'de toplanacak",
+      "srcTitles": [
+        "TFF'den olağanüstü toplantı kararı aldı",
+        "TFF'den olağanüstü toplantı kararı",
+        "TFF resmen duyurdu: Olağanüstü gündemle toplantı kararı!",
+        "TFF'den olağanüstü toplantı kararı!",
+        "Son dakika: TFF'den olağanüstü toplantı kararı!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/son-dakika-tff-de-olaganustu-toplanma-karari-3936747",
+        "https://anlatilaninotesi.com.tr/20261221/tffden-olaganustu-toplanti-karari-1111175928.html",
+        "https://www.cumhuriyet.com.tr/spor/tff-resmen-duyurdu-olaganustu-gundemle-toplanti-karari-2566988",
+        "https://www.hurriyet.com.tr/sporarena/tffden-olaganustu-toplanti-karari-43422136",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/21/son-dakika-tffden-olaganustu-toplanti-karari"
+      ],
+      "ts": 1797876115975,
+      "score": 85,
+      "originality": 11,
+      "provider": "groq",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tff-olaganustu-toplant-22-aralk-sal.html",
+      "metaDescription": "Türkiye Futbol Federasyonu (TFF) Yönetim Kurulu, 22 Aralık 2026 Salı günü saat 11.00'de olağanüstü gündemle toplanacak ve aynı gün 15.00'te Riva Hasan",
+      "focusKeyword": "TFF olağanüstü toplantı"
+    },
+    {
+      "title": "AK Parti Grubu ve DEM Parti Heyeti Terörsüz Türkiye Sürecini Görüştü",
+      "srcTitles": [
+        "AK Parti Grubu, DEM Parti heyetiyle \"Terörsüz Türkiye\" sürecini görüştü",
+        "AK Parti Grubu, DEM Parti heyetiyle \"Terörsüz Türkiye\" sürecini görüştü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/ak-parti-grubu-dem-parti-heyetiyle-terorsuz-turkiye-surecini-gorustu-3510268",
+        "https://www.hurriyet.com.tr/gundem/ak-parti-grubu-dem-parti-heyetiyle-terorsuz-turkiye-surecini-gorustu-43422149"
+      ],
+      "ts": 1797876126166,
+      "score": 85,
+      "originality": 9,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AK Parti Grubu ve DEM Parti heyeti, Meclis'te Terörsüz Türkiye sürecini görüşerek Milli Dayanışma ve Toplumsal Bütünleşme Kanunu sonrası adımları değe",
+      "focusKeyword": "Terörsüz Türkiye"
     }
   ]
 }
