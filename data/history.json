@@ -6627,6 +6627,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/roberto-martinez-abd-milli-takmnn-yeni.html",
       "metaDescription": "ABD Futbol Federasyonu, 53 yaşındaki İspanyol teknik direktör Roberto Martinez ile 2030 FIFA Dünya Kupası’na kadar sürecek sözleşmeyi duyurdu ve Ameri",
       "focusKeyword": "Roberto Martinez"
+    },
+    {
+      "title": "AYM Başkanı Kadir Özkaya görev devri: Muhterem İnce'ye devredildi",
+      "srcTitles": [
+        "AYM Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti",
+        "AYM Başkanı Kadir Özkaya, görevini devretti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/21/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti",
+        "https://www.hurriyet.com.tr/gundem/aym-baskani-kadir-ozkaya-gorevini-devretti-43422105"
+      ],
+      "ts": 1797868921757,
+      "score": 80,
+      "originality": 2,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AYM Başkanı Kadir Özkaya, 2024’ten bu yana yürüttüğü başkanlık görevini 21 Aralık 2026’da Ankara’da Muhterem İnce’ye devretti. Törende Yüksek Mahkeme ",
+      "focusKeyword": "AYM Başkanı Kadir Özkaya görev devri"
+    },
+    {
+      "title": "Filistin kamu borcu 17 milyar dolara çıktı, maaşlar kesintiye bağlı",
+      "srcTitles": [
+        "Filistin: İsrail'in vergi gelirlerini alıkoyduğu Filistin yönetiminin kamu borcu 17 milyar dolara ulaştı",
+        "Filistin'in kamu borcu İsrail'in vergi kesintisiyle yaklaşık 17 milyar dolara ulaştı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251",
+        "https://www.haberler.com/guncel/filistin-in-kamu-borcu-israil-in-vergi-20547740-haberi/"
+      ],
+      "ts": 1797868934243,
+      "score": 80,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Filistin kamu borcu 17 milyar dolara ulaştı. İsrail'in 20 ay süren vergi kesintileri memur maaşlarını engelliyor; fonlar serbest bırakıldığında ödemel",
+      "focusKeyword": "Filistin kamu borcu"
     }
   ]
 }
