@@ -6749,6 +6749,66 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "CD Projekt Red, The Witcher 4'te ipuçları görevleri değiştirecek sistemle oyuncuların bulduğu kanıtları yorumlayarak görev sonlarını etkileyebileceğin",
       "focusKeyword": "The Witcher 4'te ipuçları görevleri değiştirecek"
+    },
+    {
+      "title": "Sudan'da İHA saldırıları 2026'da 2.230'dan fazla sivili öldürdü",
+      "srcTitles": [
+        "BM: Sudan'da ocak-ekim döneminde 2 bin 230'dan fazla sivil öldürüldü",
+        "BM, Sudan'da ocak-ekim 2026'da 2 bin 230'dan fazla sivilin öldürüldüğünü açıkladı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/bm-sudanda-ocak-ekim-doneminde-2-bin-230dan-fazla-sivil-olduruldu/4166407",
+        "https://www.haberler.com/guncel/bm-sudan-da-ocak-ekim-2026-da-2-bin-230-dan-fazla-20547897-haberi/"
+      ],
+      "ts": 1797874358988,
+      "score": 100,
+      "originality": 6,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Birleşmiş Milletler, Sudan'da Ocak-Ekim 2026 döneminde gerçekleştirilen İHA saldırılarının 2.230'dan fazla sivili öldürdüğünü ve kritik altyapıyı tehd",
+      "focusKeyword": "Sudan'da İHA saldırıları"
+    },
+    {
+      "title": "Silopi'de işçileri taşıyan araç refüje çıktı, 3 yaralı",
+      "srcTitles": [
+        "Silopi’de işçileri taşıyan araç refüje çıktı: 3 yaralı",
+        "Cizre'ye dönen işçileri taşıyan araç Silopi'de refüje çıktı, 3 kişi yaralandı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/silopide-iscileri-tasiyan-arac-refuje-cikti-3-yarali-7726634",
+        "https://www.haberler.com/3-sayfa/cizre-ye-donen-iscileri-tasiyan-arac-silopi-de-20547889-haberi/"
+      ],
+      "ts": 1797874365881,
+      "score": 85,
+      "originality": 16,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Silopi'de işçileri taşıyan araç refüje çıktı; üç işçi yaralanarak Silopi Devlet Hastanesi'nde tedavi altına alındı. Kaza, Türkiye‑Irak sınır hattındak",
+      "focusKeyword": "Silopi'de işçileri taşıyan araç refüje çıktı"
+    },
+    {
+      "title": "FIBA 2027 Hall of Fame Listesi Açıklandı: Önemli İsimler",
+      "srcTitles": [
+        "FIBA, 2027 Hall of Fame listesini yayınladı!",
+        "FIBA'nın 2027 Hall of Fame listesi belli oldu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/21/fiba-2027-hall-of-fame-listesini-yayinladi",
+        "https://www.aa.com.tr/tr/spor/fibanin-2027-hall-of-fame-listesi-belli-oldu/4166382"
+      ],
+      "ts": 1797874376927,
+      "score": 80,
+      "originality": 7,
+      "provider": "groq",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "FIBA, 2027 Hall of Fame listesinde Sırbistanlı Zeljko Obradovic, ABD'li Carmelo Anthony ve Sheryl Swoopes gibi isimleri duyurdu; tören Katar’da gerçek",
+      "focusKeyword": "FIBA 2027 Hall of Fame"
     }
   ]
 }
