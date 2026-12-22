@@ -7625,6 +7625,66 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/adana-01-fk-amedspor-mac-ne-zaman-saat.html",
       "metaDescription": "Ziraat Türkiye Kupası 5. eleme turunda Adana 01 FK ile Amedspor maçı ne zaman, saat kaçta ve hangi kanalda canlı yayınlanacak? İşte detaylar.",
       "focusKeyword": "Adana 01 FK - Amedspor maçı"
+    },
+    {
+      "title": "Belçika'da Eğitim Teknolojileri Şirketi Signpost'a Siber Saldırı",
+      "srcTitles": [
+        "Belçika'daki siber saldırı dalgasında bu kez eğitim teknolojileri şirketi Signpost hedef alındı",
+        "Belçika'daki siber saldırı dalgasında bu kez eğitim teknolojileri şirketi Signpost hedef alındı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291",
+        "https://www.trthaber.com/haber/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi-967486.html"
+      ],
+      "ts": 1797955712880,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Belçika'da son dönemdeki siber saldırı dalgasında eğitim teknolojileri şirketi Signpost hedef alındı. Kişisel verilerin sızdırıldığı öne sürüldü.",
+      "focusKeyword": "Signpost"
+    },
+    {
+      "title": "Antalya'da Yeni Kavşaklar Hizmete Girdi: Yol 1 Dakikaya İndi",
+      "srcTitles": [
+        "10 dakikalık yol 1 dakikaya düştü! Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
+        "Bakan Uraloğlu açıkladı: Antalya'da 10 dakikalık yol 1 dakikaya indi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/10-dakikalik-yol-1-dakikaya-dustu-bakan-uraloglu-acikladi-yillik-18-milyar-tl-tasarruf-saglanacak-7727162",
+        "https://www.dunya.com/gundem/bakan-uraloglu-acikladi-antalyada-10-dakikalik-yol-1-dakikaya-indi-haberi-851844"
+      ],
+      "ts": 1797955947675,
+      "score": 95,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/antalyada-yeni-kavsaklar-hizmete-girdi.html",
+      "metaDescription": "Antalya'da açılan Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşaklar ile 10 dakikalık yol 1 dakikaya indi, yıllık 1.88 milyar TL tasarruf sağlan",
+      "focusKeyword": "Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşaklar"
+    },
+    {
+      "title": "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı",
+      "srcTitles": [
+        "Küresel ham çelik üretimi kasımda azaldı",
+        "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-azaldi-7727160",
+        "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151"
+      ],
+      "ts": 1797955977969,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-ham-celik-uretimi-kasmda-yuzde.html",
+      "metaDescription": "Dünya Çelik Birliği verilerine göre küresel ham çelik üretimi kasım ayında yüzde 2,4 azalarak 137,6 milyon ton seviyesinde gerçekleşti.",
+      "focusKeyword": "küresel ham çelik üretimi"
     }
   ]
 }
