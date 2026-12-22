@@ -7751,6 +7751,68 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "22 Aralık 2026'da Gaziantep fizyoterapi merkezi yangını sonucu bir çocuk ve üç kişi hayatını kaybetti. Olayın nedeni ruhsata aykırı işlemler ve klima ",
       "focusKeyword": "Gaziantep fizyoterapi merkezi yangını"
+    },
+    {
+      "title": "Konya'da Otomobil Ağaca Çarptı: 4 Kişi Yaşamını Yitirdi",
+      "srcTitles": [
+        "Konya'da feci kaza... Otomobil ağaca çarptı: 4 kişi öldü",
+        "Konya’da feci kaza! Otomobil ağaca çarptı, 4 kişi hayatını kaybetti",
+        "Konya'da katliam gibi kaza! Otomobil ağaca çarptı: 4 kişi öldü"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/konya-da-feci-kaza-otomobil-agaca-carpti-4-kisi-oldu-2567274",
+        "https://www.haberler.com/guncel/konya-meram-da-agaca-carpan-otomobildeki-4-kisi-20551725-haberi/",
+        "https://www.sabah.com.tr/yasam/konyada-otomobilin-agaca-carpmasi-sonucu-4-kisi-oldu-7727351"
+      ],
+      "ts": 1797960689738,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Konya'nın Meram ilçesinde kontrolden çıkan otomobilin ağaca çarpması sonucu meydana gelen trafik kazasında 4 kişi hayatını kaybetti.",
+      "focusKeyword": "trafik kazası"
+    },
+    {
+      "title": "Cumhurbaşkanlığı Kültür-Sanat Ödülleri Sahiplerini Buldu",
+      "srcTitles": [
+        "SON DAKİKA HABERİ: Cumhurbaşkanlığı Kültür-Sanat Ödül Töreni! Erdoğan: İnsanlığın ortak defterine imza attık",
+        "SON DAKİKA I Başkan Erdoğan: İnsanlığın ortak defterine imza attık"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/turkiye/son-dakika-haberi-cumhurbaskanligi-kultur-sanat-odul-toreni-erdogandan-onemli-aciklamalar-3510854",
+        "https://www.sabah.com.tr/gundem/2026/12/22/son-dakika-i-baskan-erdogan-kultur-sanat-odulleri-toreninde-konusuyor"
+      ],
+      "ts": 1797960702275,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskanlg-kultur-sanat-odulleri.html",
+      "metaDescription": "Cumhurbaşkanlığı Kültür-Sanat Ödülleri Töreni Beştepe'de gerçekleşti. Cumhurbaşkanı Erdoğan insanlığın ortak defterine imza attıklarını belirtti.",
+      "focusKeyword": "Cumhurbaşkanlığı Kültür-Sanat Ödülleri"
+    },
+    {
+      "title": "Fenerbahçe Erzincanspor Ziraat Türkiye Kupası Maçı Canlı Yayın",
+      "srcTitles": [
+        "FENERBAHÇE ERZİNCANSPOR ATV CANLI İZLE! Türkiye Kupası Fenerbahçe 24 Erzincanspor Maçı Canlı Şifresiz İzle!",
+        "ATV Canlı İzle | Fenerbahçe - Erzincanspor maçı!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/fenerbahce-erzincanspor-maci-atv-canli-izle-turkiye-kupasi-fenerbahce-24-erzincanspor-maci-canli-sifresiz-izle-iste-fb-erz-mac-3510639",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/22/atv-canli-izle-fenerbahce-erzincanspor-maci"
+      ],
+      "ts": 1797960717808,
+      "score": 85,
+      "originality": 19,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçe Erzincanspor Ziraat Türkiye Kupası 5. eleme turu maçı 22 Aralık 2026 akşamı ATV ekranlarından naklen ve şifresiz olarak yayınlanıyor.",
+      "focusKeyword": "Fenerbahçe Erzincanspor maçı"
     }
   ]
 }
