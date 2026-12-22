@@ -7375,6 +7375,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İstanbul'da DHKP/C terör örgütüne yönelik operasyon düzenlendi ve 16 şüpheli gözaltına alındı. Operasyonda 2 LAV silahı ve 10 el bombası ele geçirildi",
       "focusKeyword": "DHKP/C Operasyonunda"
+    },
+    {
+      "title": "Sevil Aydar Yıldız, Ceyhan Belediye Başkanı olarak seçildi",
+      "srcTitles": [
+        "Ceyhan'da yeni başkan belli oldu: Kadir Aydar'ın yerine Sevil Aydar Yıldız seçildi",
+        "Ceyhan Belediye Başkanı Sevil Aydar Yıldız oldu",
+        "Ceyhan Belediye Başkanı Sevil Aydar Yıldız oldu"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261222/ceyhanda-yeni-baskan-belli-oldu-kadir-aydarin-yerine-sevil-aydar-yildiz-secildi-1111198236.html",
+        "https://www.ntv.com.tr/turkiye/ceyhan-belediye-baskani-sevil-aydar-yildiz-oldu-1756745",
+        "https://www.dunya.com/gundem/ceyhan-belediye-baskani-sevil-aydar-yildiz-oldu-haberi-851839"
+      ],
+      "ts": 1797949943850,
+      "score": 85,
+      "originality": 0,
+      "provider": "groq",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/sevil-aydar-yldz-ceyhan-belediye-baskan.html",
+      "metaDescription": "22 Aralık 2026'da Adana'nın Ceyhan ilçesinde Kadir Aydar'ın yerine Sevil Aydar Yıldız belediye başkanı seçildi. Seçim süreci ve tepkiler haberimizde.",
+      "focusKeyword": "Sevil Aydar Yıldız"
+    },
+    {
+      "title": "İsviçre'de kızamık salgını: Basel'de 73 kişi karantinada",
+      "srcTitles": [
+        "İsviçre'de kızamık salgını: Çok sayıda kişi karantinaya alındı",
+        "İsviçre'de kızamık salgını: 73 kişi karantinaya alındı",
+        "İsviçre'de kızamık teması nedeniyle 73 kişi karantinaya alındı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/isvicrede-kizamik-salgini-cok-sayida-kisi-karantinaya-alindi-43423204",
+        "https://www.sabah.com.tr/dunya/isvicrede-kizamik-salgini-73-kisi-karantinaya-alindi-7727274",
+        "https://www.trthaber.com/haber/dunya/isvicrede-kizamik-temasi-nedeniyle-73-kisi-karantinaya-alindi-967502.html"
+      ],
+      "ts": 1797949952294,
+      "score": 80,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsviçre'nin Basel bölgesinde kızamık salgını nedeniyle 73 kişi, 9'u 6 aydan küçük bebek, karantinaya alındı. Yetkililer 21 günlük kuluçka süresini dik",
+      "focusKeyword": "İsviçre'de kızamık salgını"
+    },
+    {
+      "title": "İstanbul'da DHKP/C Operasyonu: 16 Şüpheli Gözaltında",
+      "srcTitles": [
+        "SON DAKİKA... İstanbul'da terör örgütü DHKP/C'ye operasyon! 2 LAV silahı ve 10 el bombası ele geçirildi",
+        "İstanbul'da DHKP/C'ye yönelik operasyonda 2 LAV silahı ve 10 el bombası ele geçirildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/son-dakika-istanbulda-teror-orgutu-dhkpcye-operasyon-2-lav-silahi-ve-10-el-bombasi-ele-gecirildi-7727260",
+        "https://www.hurriyet.com.tr/gundem/istanbulda-dhkp-cye-yonelik-operasyonda-2-lav-silahi-ve-10-el-bombasi-ele-gecirildi-43423181"
+      ],
+      "ts": 1797950134905,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-dhkpc-operasyonu-16-supheli.html",
+      "metaDescription": "İstanbul'da DHKP/C terör örgütüne yönelik düzenlenen operasyonda 16 şüpheli gözaltına alındı, çok sayıda silah ve mühimmat ele geçirildi.",
+      "focusKeyword": "DHKP/C operasyonu"
+    },
+    {
+      "title": "İmamoğlu suç örgütü davasında para kuleleri detayı",
+      "srcTitles": [
+        "İmamoğlu suç örgütü davasında yeni detaylar! \"Para kuleleri\"ne ilişkin sahte bağış makbuzlarının temin edildiği belirtildi",
+        "İmamoğlu davası mütalaasında para kulelerine ilişkin sahte bağış makbuzlarının temin edildiği belirtildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/22/imamoglu-suc-orgutu-davasinda-yeni-detaylar-para-kulelerine-iliskin-sahte-bagis-makbuzlarinin-temin-edildigi-belirtildi",
+        "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-para-kulelerine-iliskin-sahte-bagis-makbuzlarinin-temin-edildigi-belirtildi-967498.html"
+      ],
+      "ts": 1797950169546,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/imamoglu-suc-orgutu-davasnda-para.html",
+      "metaDescription": "İmamoğlu suç örgütü davası mütalaasında para kuleleri olayına ilişkin sahte bağış makbuzlarının temin edildiği ve delil karartıldığı belirtildi.",
+      "focusKeyword": "İmamoğlu suç örgütü davası"
+    },
+    {
+      "title": "DEİK'ten AB'ye: Stratejik ortaklık anlayışını gözetin",
+      "srcTitles": [
+        "DEİK'ten AB'ye Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme çağrısı",
+        "DEİK'ten AB'ye \"Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme\" çağrısı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html",
+        "https://www.aa.com.tr/tr/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi/4167344"
+      ],
+      "ts": 1797950398186,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/deikten-abye-stratejik-ortaklk-anlaysn.html",
+      "metaDescription": "DEİK Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'ne Türkiye ile ilişkilerde stratejik ortaklık çağrısı yaptı",
+      "focusKeyword": "stratejik ortaklık"
     }
   ]
 }
