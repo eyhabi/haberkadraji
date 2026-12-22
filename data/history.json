@@ -7857,6 +7857,74 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Sırbistan’da eski Başbakan Milos Vucevic, Novi Sad’da yürütülen soruşturma kapsamında görevi kötüye kullanma, kara para aklama ve vergi kaçakçılığı şü",
       "focusKeyword": "Milos Vucevic gözaltına alındı"
+    },
+    {
+      "title": "ABD'den Orta Doğu'daki Vatandaşlarına Seyahat Uyarısı",
+      "srcTitles": [
+        "ABD'den Orta Doğu'daki vatandaşlarına seyahat uyarısı",
+        "ABD'den Orta Doğu'daki vatandaşlarına güvenlik ve seyahat uyarısı",
+        "ABD'den Orta Doğu'daki vatandaşlarına güvenlik ve seyahat uyarısı"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/abd-den-orta-dogu-daki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-3937044",
+        "https://www.hurriyet.com.tr/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-43423447",
+        "https://www.dunya.com/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-haberi-851888"
+      ],
+      "ts": 1797964285606,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abdden-orta-dogudaki-vatandaslarna.html",
+      "metaDescription": "ABD, artan silahlı saldırı tehditleri nedeniyle Orta Doğu'daki vatandaşlarına yönelik güvenlik ve seyahat uyarısı yayımladı.",
+      "focusKeyword": "seyahat uyarısı"
+    },
+    {
+      "title": "2027 Asgari Ücret ve Yeni Ödeme Kalemleri Belli Oldu",
+      "srcTitles": [
+        "2027 İŞSİZLİK MAAŞI NE KADAR? Asgari ücret ile belli oldu! İşsizlik maaşı kaç TL oldu?",
+        "2027 KIDEM TAZMİNATI NE KADAR? Asgari ücret ile belli oldu! Kıdem tazminatı kaç TL oldu?",
+        "2027 STAJYER ÜCRETİ NE KADAR? Asgari ücret ile belli oldu! Stajyer ücreti kaç TL oldu?",
+        "2027 ASKERLİK VE DOĞUM BORÇLANMASINDA NE KADAR OLDU? Asgari ücret ile belli oldu! Askerlik ve doğum borçlanması kaç TL?",
+        "2027 asgari ücret ne kadar oldu? Asgari ücrete yüzde kaç zam geldi?"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/2027-issizlik-maasi-ne-kadar-asgari-ucret-ile-belli-oldu-issizlik-maasi-kac-tl-oldu-3510858",
+        "https://www.cnnturk.com/ekonomi/2027-kidem-tazminati-ne-kadar-asgari-ucret-ile-belli-oldu-kidem-tazminati-kac-tl-oldu-3510859",
+        "https://www.cnnturk.com/ekonomi/2027-stajyer-ucreti-ne-kadar-asgari-ucret-ile-belli-oldu-stajyer-ucreti-kac-tl-oldu-3510860",
+        "https://www.cnnturk.com/ekonomi/2027-askerlik-ve-dogum-borclanmasinda-ne-kadar-oldu-asgari-ucret-ile-belli-oldu-askerlik-ve-dogum-borclanmasi-kac-tl-3510862",
+        "https://www.cumhuriyet.com.tr/ekonomi/2027-asgari-ucret-ne-kadar-oldu-asgari-ucrete-yuzde-kac-zam-geldi-2567199"
+      ],
+      "ts": 1797964298972,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "2027 yılı asgari ücret zammı sonrasında işsizlik maaşı, kıdem tazminatı, stajyer ücreti ile askerlik ve doğum borçlanması tutarları güncellendi.",
+      "focusKeyword": "2027 asgari ücret"
+    },
+    {
+      "title": "İtalya Savunma Bakanlığından Eurofighter Uçak Yalanlaması",
+      "srcTitles": [
+        "İtalya Savunma Bakanlığı, \"Ukrayna'ya Eurofighter uçakları göndereceği\" haberini yalanladı",
+        "İtalya Savunma Bakanlığı, Ukrayna'ya Eurofighter uçağı gönderme iddiasını yalanladı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/italya-savunma-bakanligi-ukraynaya-eurofighter-ucaklari-gonderecegi-haberini-yalanladi-43423463",
+        "https://www.haberler.com/guncel/italya-savunma-bakanligi-ukrayna-ya-eurofighter-20551854-haberi/"
+      ],
+      "ts": 1797964307677,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/italya-savunma-bakanlgndan-eurofighter.html",
+      "metaDescription": "İtalya Savunma Bakanlığı, Ukrayna'ya Eurofighter savaş uçakları gönderileceği yönündeki iddiaları resmi bir açıklamayla kesin bir dille yalanladı.",
+      "focusKeyword": "Eurofighter"
     }
   ]
 }
