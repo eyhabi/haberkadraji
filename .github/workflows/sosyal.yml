@@ -38,10 +38,77 @@ jobs:
           import json, os, requests, subprocess, time
           from pathlib import Path
           from urllib.parse import urlencode
-          def buttons(msg):
-              title,url=msg.rsplit('\n',1)
-              intent='https://x.com/intent/tweet?'+urlencode({'text':title,'url':url})
-              return {'inline_keyboard':[[{'text':"X'te Paylaş",'url':intent}]]}
+          import re, html
+          def clean(s):
+              return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', s)).replace('#','').split())
+
+          def clip(s,n):
+              if len(s)<=n: return s
+              return s[:n-1].rsplit(' ',1)[0].rstrip(',;:')+'…'
+
+          def article(p):
+              title=clean(p['title']['$t'])
+              body=p.get('content',{}).get('$t','')
+              source=re.sub(r'<(small|script|style|figcaption)\b[^>]*>.*?</\1>', '', body, flags=re.I|re.S)
+              parts=re.split(r'</?(?:p|div|br|h[1-6]|li|blockquote)\b[^>]*>',source,flags=re.I)
+              lead=''
+              for part in parts+[p.get('summary',{}).get('$t','')]:
+                  line=clean(part)
+                  if "Görsel:" in line or "· Kaynak" in line or len(line)<32 or line==title or re.match(r'^(?:görsel|fotoğraf|kaynak|video|haber)\s*:|^Haber Kadrajı ile',line,re.I):
+                      continue
+                  lead=line
+                  break
+              if not lead: return None
+              lead=re.sub(r'(?<=\w); .{50,}$','.',lead) if lead.find('; ')>105 else lead
+              if len(lead)>310:
+                  ends=[m.end() for m in re.finditer(r'(?<!\d)[.!?](?=\s)',lead) if 75<=m.end()<=310]
+                  lead=lead[:ends[-1]] if ends else clip(lead,310)
+              labels=[c['term'] for c in p.get('category',[])]
+              meta=(' '.join(labels)+' '+title).lower().replace('\u0307','')
+              badges=[]
+              if re.search(r'hk-gallery|bot-gallery|hk-place',body) or re.search(r'foto(?:ğraf)?\s*galeri',meta):
+                  badges.append('📸 Foto Galeri')
+              if re.search(r'video\s*galeri',meta) or 'video-gallery' in body or body.count('<video ')>1:
+                  badges.append('🎬 Video Galeri')
+              elif re.search(r'<video\b|hk-video|bot-video|youtube(?:-nocookie)?\.com/embed/',body) or 'video haber' in meta:
+                  badges.append('🎥 Video Haber')
+              tags={}
+              for label in sorted(labels,key=lambda l:l in ('Gündem','Dünya','Spor','Ekonomi'))+['Haber Kadrajı','Gündem']:
+                  tag=''.join(w[:1].replace('i','İ').upper()+w[1:] for w in re.findall(r'[^\W_]+',label))
+                  if not tag.isdigit() and 2<=len(tag)<=32 and not re.search('galeri|video',tag,re.I):
+                      tags.setdefault(tag.casefold(),'#'+tag)
+                  if len(tags)==2: break
+              hashtags=' '.join(tags.values())
+              caption='\n\n'.join(filter(None,['<b>'+html.escape(clip(title,180),quote=False)+'</b>', ' · '.join(badges),html.escape(lead,quote=False),hashtags]))
+              img=re.search(r"""<img\b[^>]*?\ssrc=["'](https://[^"']+)""",body,re.I)
+              return caption,html.unescape(img[1]) if img else '',clip(title,120)+'\n\n'+hashtags
+
+          def publish(p,mid=None):
+              url=next(l['href'] for l in p['link'] if l['rel']=='alternate')
+              assert url.startswith(base)
+              data=article(p)
+              if not data:
+                  print('::warning::Özet bulunamadı',url)
+                  return False
+              caption,photo,share=data
+              intent='https://x.com/intent/tweet?'+urlencode({'text':share,'url':url})
+              args={'chat_id':e['CHANNEL'],'reply_markup':{'inline_keyboard':[[
+                  {'text':'Haberi oku ↗','url':url},{'text':"X'te Paylaş",'url':intent}]]}}
+              if mid: args['message_id']=mid
+              else: args['allow_paid_broadcast']=False
+              def call(method,**kw):
+                  try:
+                      result=requests.post('https://api.telegram.org/bot'+e['BOT']+'/'+method,json={**args,**kw},timeout=25).json()
+                      if result.get('ok') or (mid and 'message is not modified' in result.get('description','')):
+                          return 200
+                      return result.get('error_code')
+                  except requests.RequestException:
+                      return None
+              if photo:
+                  media=dict(caption=caption,parse_mode='HTML')
+                  code=call('editMessageMedia',media=dict(type='photo',media=photo,**media)) if mid else call('sendPhoto',photo=photo,**media)
+                  if code!=400: return code==200
+              return call('editMessageText' if mid else 'sendMessage',text=caption,parse_mode='HTML',link_preview_options={'is_disabled':True})==200
           e = os.environ
           base = 'https://haberkadraji.blogspot.com/'
           r = requests.get(base+'feeds/posts/default?alt=json&max-results=100',timeout=25)
@@ -60,39 +127,49 @@ jobs:
               git('push','origin','HEAD:main')
           if not e.get('BOT') or e.get('CHANNEL')!='@HaberKadraji':
               raise SystemExit('Telegram ayarlarını kontrol edin.')
-          if not state.get('share_buttons_v1'):
-              previous={
-                  2:"UEFA, Olimpik Marsilya'ya iki yıl ertelemeli men cezası verdi\n"+base+"2026/12/uefa-olimpik-marsilyaya-iki-yl.html",
-                  4:"Sakarya’da Görülmesi Gereken 10 Yer: Doğa ve Tarih Dolu Bir Rehber\n"+base+"2026/12/sakaryada-gorulmesi-gereken-10-yer-doga.html"
-              }
-              for mid,text in previous.items():
-                  try:
-                      result=requests.post('https://api.telegram.org/bot'+e['BOT']+'/editMessageReplyMarkup',
-                          json={'chat_id':e['CHANNEL'],'message_id':mid,'reply_markup':buttons(text)},timeout=20).json()
-                      if not result.get('ok') and 'message is not modified' not in result.get('description',''):
-                          print('::warning::Buton eklenemedi',mid,result.get('error_code'))
-                          break
-                  except requests.RequestException:
-                      print('::warning::Telegram erişim hatası',mid)
-                      break
-              else:
-                  state['share_buttons_v1']=True
-                  save()
           if 'TG' not in state:
               state['TG']=list(items)[:-1] if e['TEST']=='true' else list(items)
               save()
           for uid in [u for u in items if u not in state['TG']][:5]:
-              p=items[uid]
-              url=next(l['href'] for l in p['link'] if l['rel']=='alternate')
-              assert url.startswith(base)
-              title=' '.join(p['title']['$t'].split())
-              msg=(title if len(title)<=120 else title[:119]+'…')+'\n'+url
-              try:
-                  res=requests.post('https://api.telegram.org/bot'+e['BOT']+'/sendMessage',json={'chat_id':e['CHANNEL'],'text':msg,'reply_markup':buttons(msg),'allow_paid_broadcast':False},timeout=20)
-                  ok=res.ok and res.json().get('ok')
-              except Exception:
-                  ok=False
-              if not ok: raise SystemExit('Telegram gönderilemedi.')
+              if not article(items[uid]):
+                  print('::warning::Özet bekleniyor',uid)
+                  continue
+              if not publish(items[uid]): raise SystemExit('Telegram gönderilemedi.')
               state['TG'].append(uid)
               save()
               time.sleep(2)
+
+          # Only verified original channel posts. Never resend during migration.
+          if not state.get('summary_v1'):
+              previous={
+                  '2026/12/bakan-fidan-17-buyukelciler.html': 57,
+                  '2026/12/igdrda-uyusturucu-operasyonu-3-kilodan.html': 56,
+                  '2026/12/gronland-basbakan-nielsenden-kacrlma.html': 55,
+                  '2026/12/2027-milli-piyango-ylbas-bilet-fiyatlar.html': 54,
+                  '2026/12/the-economist-2026-ekonomi-sralamas.html': 53,
+                  '2026/12/fenerbahce-erzincan-mac-hazrlklarn.html': 52,
+                  '2026/12/cukurova-belediyesi-rusvet.html': 51,
+                  '2026/12/sakaryadaki-sa-sorusturmasnda-canl.html': 50,
+                  '2026/12/van-erciste-deprem-nedeniyle-egitime.html': 49,
+                  '2026/12/sanlurfada-silah-operasyonu-cok-sayda.html': 48,
+                  '2026/12/sakaryada-15-yllk-kayp-sorusturmasnda.html': 47,
+                  '2026/12/ankarada-402-internet-sitesine-erisim.html': 46,
+                  '2026/12/tff-olaganustu-toplant-22-aralk-sal.html': 45,
+                  '2026/12/gazze-bars-kurulu-toplants-yetkililerle.html': 44,
+                  '2026/12/roberto-martinez-abd-milli-takmnn-yeni.html': 43,
+                  '2026/12/kademeli-emeklilik-teklifi-mecliste.html': 42,
+                  '2026/12/anthropicten-yapay-zekann-dusunme.html': 41,
+                  '2026/12/egirdir-golunde-kritik-dusus-su.html': 40,
+                  '2026/12/numan-kurtulmus-yeni-anayasa-ile.html': 39,
+                  '2026/12/zonguldak-liman-evsel-atklar-ve-pet.html': 38,
+              }
+              done=[]
+              for uid,p in items.items():
+                  url=next((l['href'] for l in p['link'] if l['rel']=='alternate'),'')
+                  mid=previous.get(url.removeprefix(base))
+                  if mid and uid in state['TG'] and url.startswith(base):
+                      if publish(p,mid): done.append(mid)
+                      else: print('::warning::Mesaj güncellenemedi',mid)
+                      time.sleep(2)
+              state['summary_v1']={'edited':done}
+              save()
