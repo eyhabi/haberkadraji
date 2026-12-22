@@ -7813,6 +7813,50 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Fenerbahçe Erzincanspor Ziraat Türkiye Kupası 5. eleme turu maçı 22 Aralık 2026 akşamı ATV ekranlarından naklen ve şifresiz olarak yayınlanıyor.",
       "focusKeyword": "Fenerbahçe Erzincanspor maçı"
+    },
+    {
+      "title": "Adana’da boşanma aşamasındaki eşini silahla vuran şüpheli kaçıyor",
+      "srcTitles": [
+        "Boşanma aşamasındaki eşini göğsünden vurdu!",
+        "Boşanma aşamasındaki eşini vurdu",
+        "Adana’da boşanma aşamasındaki eşini sokak ortasında vurdu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/bosanma-asamasindaki-esini-gogsunden-vurdu-7727381",
+        "https://www.haberturk.com/gundem/bosanma-asamasindaki-esini-sokak-ortasinda-silahla-agir-yaraladi-3937040",
+        "https://www.cumhuriyet.com.tr/turkiye/adana-da-bosanma-asamasindaki-esini-sokak-ortasinda-vurdu-2567272"
+      ],
+      "ts": 1797962508770,
+      "score": 75,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Adana Yüreğir Yenidoğan Mahallesi'nde boşanma sürecindeki Ümit G., eşini göğsünden vurdu; kadın kritik durumda hastaneye kaldırıldı, polis şüpheliyi a",
+      "focusKeyword": "Adana’da boşanma aşamasındaki eşini silahla vuran şüpheli"
+    },
+    {
+      "title": "Eski Başbakan Milos Vucevic, Novi Sad’da gözaltına alındı",
+      "srcTitles": [
+        "Eski Sırbistan Başbakanı Vucevic gözaltına alındı",
+        "Sırbistan'da eski Başbakan Vucevic gözaltına alındı",
+        "Sırbistan'da eski Başbakan Vucevic gözaltına alındı"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/eski-sirbistan-basbakani-vucevic-gozaltina-alindi-3937042",
+        "https://www.dunya.com/dunya/sirbistanda-eski-basbakan-vucevic-gozaltina-alindi-haberi-851889",
+        "https://www.bloomberght.com/sirbistan-da-eski-basbakan-vucevic-gozaltina-alindi-3798527"
+      ],
+      "ts": 1797962518210,
+      "score": 80,
+      "originality": 5,
+      "provider": "groq",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Sırbistan’da eski Başbakan Milos Vucevic, Novi Sad’da yürütülen soruşturma kapsamında görevi kötüye kullanma, kara para aklama ve vergi kaçakçılığı şü",
+      "focusKeyword": "Milos Vucevic gözaltına alındı"
     }
   ]
 }
