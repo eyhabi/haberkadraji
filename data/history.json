@@ -7309,6 +7309,72 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/israil-genelkurmay-baskan-eyal-zamir.html",
       "metaDescription": "İsrail Genelkurmay Başkanı Eyal Zamir, savaş henüz sona ermedi diyerek tüm cephelerde çatışmaların sürdüğünü ve açık olduğunu belirtti.",
       "focusKeyword": "İsrail Genelkurmay Başkanı Eyal Zamir"
+    },
+    {
+      "title": "Google'a Rusya'da 7,6 Milyon Ruble Para Cezası Verildi",
+      "srcTitles": [
+        "Rusya'dan Google'a para cezası",
+        "Rusya'dan Google'a aynı gerekçeyle bir para cezası daha",
+        "Rusya'da Google'a 7,6 milyon ruble para cezası verildi",
+        "Rusya'da Google'a 7,6 milyon ruble para cezası verildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/rusyada-googlea-para-cezasi-7727239",
+        "https://www.dunya.com/dunya/rusyadan-googlea-ayni-gerekceyle-bir-para-cezasi-daha-haberi-851859",
+        "https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381",
+        "https://www.trthaber.com/haber/dunya/rusyada-googlea-76-milyon-ruble-para-cezasi-verildi-967495.html"
+      ],
+      "ts": 1797948110720,
+      "score": 85,
+      "originality": 4,
+      "provider": "groq",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/googlea-rusyada-76-milyon-ruble-para.html",
+      "metaDescription": "Moskova Taganskiy Bölge Mahkemesi, Google'a 7,6 milyon ruble para cezası verdi; şirketin Rusya'daki yasaklı içerik politikası ve önceki 3,8 milyon rub",
+      "focusKeyword": "Google'a para cezası"
+    },
+    {
+      "title": "Yapay Zeka Ajanları Henry Shevlin'den İş ve Finansman İstiyor",
+      "srcTitles": [
+        "Yapay zeka ajanları filozoflardan yardım istiyor",
+        "Yapay zeka ajanları, varlıklarını sürdürmek için filozoflardan iş ve maddi destek istiyor",
+        "Yapay zeka ajanları, varlıklarını sürdürmek için filozoflardan iş ve maddi destek istiyor"
+      ],
+      "links": [
+        "https://www.bloomberght.com/yapay-zeka-ajanlari-filozoflardan-yardim-istiyor-3798468",
+        "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/4166836"
+      ],
+      "ts": 1797948120878,
+      "score": 85,
+      "originality": 3,
+      "provider": "groq",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yapay-zeka-ajanlar-henry-shevlinden-is.html",
+      "metaDescription": "22 Aralık 2026 tarihinde, bağımsız hareket eden yapay zeka ajanları, Cambridge Üniversitesi ve Google DeepMind projelerinde çalışan İngiliz filozof He",
+      "focusKeyword": "yapay zeka ajanları"
+    },
+    {
+      "title": "DHKP/C Operasyonunda 16 Şüpheli Gözaltına Alındı",
+      "srcTitles": [
+        "İstanbul'da terör örgütü DHKP/C'ye yönelik operasyonlarda 16 şüpheli gözaltına alındı",
+        "İstanbul'da DHKP/C terör örgütüne yönelik operasyon: 16 şüpheli gözaltına alındı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/istanbulda-teror-orgutu-dhkp-cye-yonelik-operasyonlarda-16-supheli-gozaltina-alindi/4167449",
+        "https://www.sabah.com.tr/yasam/istanbulda-dhkpc-teror-orgutune-yonelik-operasyon-16-supheli-gozaltina-alindi-7727261"
+      ],
+      "ts": 1797948213864,
+      "score": 80,
+      "originality": 11,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul'da DHKP/C terör örgütüne yönelik operasyon düzenlendi ve 16 şüpheli gözaltına alındı. Operasyonda 2 LAV silahı ve 10 el bombası ele geçirildi",
+      "focusKeyword": "DHKP/C Operasyonunda"
     }
   ]
 }
