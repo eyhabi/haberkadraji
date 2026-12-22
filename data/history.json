@@ -7729,6 +7729,28 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Yeni Parti Genel Başkanı Özgür Özel ve üç milletvekilinin dokunmazlık kaldırılması talepleri, 22 Aralık 2026’da TBMM Başkanlığına sunulup Karma Komisy",
       "focusKeyword": "dokunmazlık kaldırılması"
+    },
+    {
+      "title": "Gaziantep fizyoterapi merkezi yangını: 1 çocuk ve 3 kişi öldü",
+      "srcTitles": [
+        "Gaziantep'te fizyoterapi merkezinde yangın; 1'i çocuk, 3 ölü",
+        "Gaziantep'te fizyoterapi merkezinde yangın. Biri bebek, 3 ölü",
+        "Gaziantep'te fizyoterapi merkezinde yangın faciası! 1'i çocuk 3 kişi hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/gaziantep-te-fizyoterapi-merkezinde-yangin-1-i-20551647-haberi/",
+        "https://www.ntv.com.tr/turkiye/gaziantepte-fizyoterapi-merkezinde-yangin-biri-cocuk-3-olu-1756765",
+        "https://www.hurriyet.com.tr/gundem/gaziantepte-fizyoterapi-merkezinde-yangin-faciasi-1i-cocuk-3-kisi-hayatini-kaybetti-43423080"
+      ],
+      "ts": 1797958915937,
+      "score": 85,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "22 Aralık 2026'da Gaziantep fizyoterapi merkezi yangını sonucu bir çocuk ve üç kişi hayatını kaybetti. Olayın nedeni ruhsata aykırı işlemler ve klima ",
+      "focusKeyword": "Gaziantep fizyoterapi merkezi yangını"
     }
   ]
 }
