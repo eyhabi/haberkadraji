@@ -353,7 +353,7 @@ async function processCluster(cluster, hist, token, stats) {
   const ctxs = await pool(top.map((it) => () => articleContext(it)), 3);
   const sources = top.map((it, i) => {
     const c = ctxs[i].ok ? ctxs[i].v : { text: "", image: "" };
-    return { source: it.source, title: it.title, link: it.link, media:{...c.media,mp4:it.video||c.media?.mp4}, text: [it.desc, c.media?.captions || c.text].filter(Boolean).join("\n").slice(0, 3800), image: c.image || it.rssImage };
+    return { source: it.source, title: it.title, link: it.link, media:{...c.media,mp4:it.video||c.media?.mp4}, text: [it.desc, c.media?.captions, c.text].filter(Boolean).join("\n").slice(0, 3800), image: c.image || it.rssImage };
   }).filter((s) => s.text.length > 120);
   if (sources.length < 1) { stats.skip.push("yeterli kaynak metni yok"); return false; }
 
