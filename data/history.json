@@ -7081,6 +7081,120 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İran Ordusu, Hürmüz Boğazı'nda ABD'ye ait MQ-1 tipi İHA'yı yeni nesil savunma sistemleriyle düşürdüğünü duyurdu, bölgedeki gerilim tırmanıyor.",
       "focusKeyword": "ABD'ye ait MQ-1 tipi İHA"
+    },
+    {
+      "title": "Cem Küçük ve Tahir Sarıkaya Tahliye Edildi, 15 Şubat’a Ertelendi",
+      "srcTitles": [
+        "SON DAKİKA! Cem Küçük ve Tahir Sarıkaya tahliye edildi",
+        "Cem Küçük ve Tahir Sarıkaya serbest bırakıldı",
+        "Cem Küçük ve Tahir Sarıkaya'ya tahliye",
+        "Cem Küçük ve Tahir Sarıkaya tahliye edildi",
+        "Son dakika | Cem Küçük ve Tahir Sarıkaya hakkında tahliye kararı",
+        "Cem Küçük ve Tahir Sarıkaya'ya tahliye",
+        "Cem Küçük ve Tahir Sarıkaya tahliye edildi",
+        "Gazeteciler Cem Küçük ve Tahir Sarıkaya tahliye edildi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-3510537",
+        "https://www.bbc.com/turkce/articles/cwyqe433j9no?at_medium=RSS&at_campaign=rss",
+        "https://www.ntv.com.tr/turkiye/cem-kucuk-ve-tahir-sarikayaya-tahliye-1756737",
+        "https://www.haberturk.com/gundem/son-dakika-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-3936906",
+        "https://www.sabah.com.tr/gundem/2026/12/22/son-dakika-cem-kucuk-ve-tahir-sarikaya-hakkinda-tahliye-karari",
+        "https://anlatilaninotesi.com.tr/20261222/cem-kucuk-ve-tahir-sarikayaya-tahliye-1111188659.html",
+        "https://www.dunya.com/gundem/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-haberi-851835",
+        "https://www.hurriyet.com.tr/gundem/gazeteciler-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-43422743"
+      ],
+      "ts": 1797944502923,
+      "score": 75,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cem Küçük ve Tahir Sarıkaya, “halkı yanıltıcı bilgiyi alenen yayma” suçlamasıyla tutuklu bulunurken, İstanbul 65. Asliye Ceza Mahkemesi tarafından tah",
+      "focusKeyword": "Cem Küçük ve Tahir Sarıkaya tahliye edildi"
+    },
+    {
+      "title": "SUNGUR Hava Savunma Füze Sistemi Slovakya yolunda",
+      "srcTitles": [
+        "SUNGUR'a Avrupa yolu göründü",
+        "Milli füze SUNGUR'a Avrupa yolu göründü",
+        "Milli füze SUNGUR"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/milli-fuze-sungur-a-avrupa-yolu-gorundu-3936793",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570",
+        "https://www.trthaber.com/foto-galeri/milli-fuze-sungura-avrupa-yolu-gorundu/79562.html"
+      ],
+      "ts": 1797944830832,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ROKETSAN tarafından geliştirilen milli SUNGUR Hava Savunma Füze Sistemi, Slovakya'nın gerçekleştirmeyi planladığı tedarik ile Avrupa'ya ihraç ediliyor",
+      "focusKeyword": "SUNGUR Hava Savunma Füze Sistemi"
+    },
+    {
+      "title": "THY'nin transit yolcuları Türk turizminin yeni hedefi oldu",
+      "srcTitles": [
+        "THY’nin milyonlarca transit yolcusu Türk turizminin yeni hedefi",
+        "THY'nin milyonlarca transit yolcusu Türk turizminin yeni hedefi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/thynin-milyonlarca-transit-yolcusu-turk-turizminin-yeni-hedefi-3510654",
+        "https://www.ntv.com.tr/turkiye/galeri-thynin-milyonlarca-transit-yolcusu-turk-turizminin-yeni-hedefi-1756762"
+      ],
+      "ts": 1797944838854,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/thynin-transit-yolcular-turk-turizminin.html",
+      "metaDescription": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, THY'nin milyonlarca transit yolcusunu Türk turizmine kazandırmayı hedeflediklerini açıkladı.",
+      "focusKeyword": "transit yolcu"
+    },
+    {
+      "title": "Türkiye'den Husilerin saldırılarına sert kınama",
+      "srcTitles": [
+        "Türkiye'den Husilerin Suudi Arabistan ve Yemen’deki saldırılarına kınama",
+        "Dışişleri Bakanlığı'ndan Husilerin Suudi Arabistan ve Yemen'deki saldırılarına kınama"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/turkiyeden-husilerin-suudi-arabistan-ve-yemendeki-saldirilarina-kinama-3510599",
+        "https://www.hurriyet.com.tr/dunya/disisleri-bakanligindan-husilerin-suudi-arabistan-ve-yemendeki-saldirilarina-kinama-43422862"
+      ],
+      "ts": 1797944866276,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dışişleri Bakanlığı, Husilerin Suudi Arabistan ve Yemen'de sivilleri hedef alan saldırılarına sert kınama mesajı yayımladı.",
+      "focusKeyword": "Husilerin saldırılarına sert kınama"
+    },
+    {
+      "title": "Fenerbahçe Medicana deplasmanda Aras Kargo'yu 3-0 yendi",
+      "srcTitles": [
+        "Fenerbahçe Medicana deplasmanda Aras Kargo'yu devirdi: Lig'de 13'te 13 yaptı",
+        "Fenerbahçe Medicana, deplasmanda Aras Kargo'yu 3-0 mağlup etti"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/fenerbahce-medicana-deplasmanda-aras-kargo-yu-devirdi-lig-de-13-te-13-yapti-2567196",
+        "https://www.haberler.com/spor/fenerbahce-medicana-deplasmanda-aras-kargo-yu-3-0-20550815-haberi/"
+      ],
+      "ts": 1797944873851,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-medicana-deplasmanda-aras.html",
+      "metaDescription": "Fenerbahçe Medicana, Vodafone Sultanlar Ligi'nde Aras Kargo'yu deplasmanda 3-0 mağlup ederek ligdeki galibiyet serisini 13'te 13 yaptı.",
+      "focusKeyword": "Fenerbahçe Medicana"
     }
   ]
 }
