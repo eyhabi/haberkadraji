@@ -7685,6 +7685,50 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-ham-celik-uretimi-kasmda-yuzde.html",
       "metaDescription": "Dünya Çelik Birliği verilerine göre küresel ham çelik üretimi kasım ayında yüzde 2,4 azalarak 137,6 milyon ton seviyesinde gerçekleşti.",
       "focusKeyword": "küresel ham çelik üretimi"
+    },
+    {
+      "title": "Belgrad Belediye Başkanı Sapic yolsuzluk şüphesiyle gözaltında",
+      "srcTitles": [
+        "Sırbistan'da Belgrad Belediye Başkanı Sapic gözaltına alındı",
+        "Sırbistan'da yolsuzluk iddiası: Belgrad Belediye Başkanı Sapic gözaltına alındı",
+        "Belgrad Belediye Başkanı yolsuzluk şüphesiyle gözaltına alındı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/dunya/sirbistan-da-belgrad-belediye-baskani-sapic-gozaltina-alindi-2567250",
+        "https://www.sabah.com.tr/dunya/sirbistanda-yolsuzluk-iddiasi-belgrad-belediye-baskani-sapic-gozaltina-alindi-7727331",
+        "https://www.dw.com/tr/belgrad-belediye-başkanı-yolsuzluk-şüphesiyle-gözaltına-alındı/a-80279581?maca=tur-rss-tur-all-1495-rdf"
+      ],
+      "ts": 1797957090684,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/belgrad-belediye-baskan-sapic-yolsuzluk.html",
+      "metaDescription": "Belgrad Belediye Başkanı Aleksandar Sapic, mal varlığı ve gelirini eksik beyan edip gizlediği şüphesiyle Sırbistan'da gözaltına alındı.",
+      "focusKeyword": "Belgrad Belediye Başkanı Sapic"
+    },
+    {
+      "title": "Özgür Özel ve 3 milletvekilinin dokunmazlık kaldırılması TBMM’de",
+      "srcTitles": [
+        "Özgür Özel ve 3 milletvekilinin dokunulmazlık dosyaları Meclis'te",
+        "Özgür Özel dahil dört milletvekilinin dokunulmazlık dosyası Meclis'te",
+        "Özgür Özel ve 3 milletvekiline ait dokunulmazlık dosyaları Meclis'te"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/ozgur-ozel-ve-3-milletvekilinin-dokunulmazlik-dosyalari-mecliste-1756782",
+        "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss",
+        "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html"
+      ],
+      "ts": 1797957121166,
+      "score": 80,
+      "originality": 0,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Yeni Parti Genel Başkanı Özgür Özel ve üç milletvekilinin dokunmazlık kaldırılması talepleri, 22 Aralık 2026’da TBMM Başkanlığına sunulup Karma Komisy",
+      "focusKeyword": "dokunmazlık kaldırılması"
     }
   ]
 }
