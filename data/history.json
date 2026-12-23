@@ -9005,6 +9005,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İstanbul Ümraniye'de bir alışveriş merkezinde yangın çıktı. Yangın itfaiye ekiplerince söndürülürken, müşteriler ve çalışanlar tahliye edildi.",
       "focusKeyword": "Ümraniye'de Alışveriş Merkezinde Yangın"
+    },
+    {
+      "title": "Ali Yüksel Yeniden Refah Partisi'nden istifa etti",
+      "srcTitles": [
+        "Yeniden Refah Partisi'nde istifa: Konya Milletvekili Ali Yüksel'in yeni adresi belli oldu",
+        "Yeniden Refah Partisi'nde milletvekili Ali Yüksel istifa etti",
+        "Yeniden Refah Partisi Konya Milletvekili Ali Yüksel, partisinden istifa etti"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261223/yeniden-refah-partisinde-istifa-konya-milletvekili-ali-yukselin-yeni-adresi-belli-oldu-1111230355.html",
+        "https://www.sabah.com.tr/gundem/2026/12/23/yeniden-refah-partisinde-milletvekili-ali-yuksel-istifa-etti",
+        "https://www.cumhuriyet.com.tr/turkiye/yeniden-refah-partisi-konya-milletvekili-ali-yuksel-partisinden-istifa-etti-2567601"
+      ],
+      "ts": 1798054289567,
+      "score": 85,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Yeniden Refah Partisi Konya Milletvekili Ali Yüksel parti yönetimiyle görüş ayrılıkları nedeniyle istifa ederek Yeni Yol Partisi'ne katıldı.",
+      "focusKeyword": "Ali Yüksel"
+    },
+    {
+      "title": "Büyükelçilik görev değişiklikleri duyuruldu: Yeni atamalar açıklandı",
+      "srcTitles": [
+        "Bakan Fidan bazı büyükelçilikler için yeni görevleri tebliğ etti",
+        "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
+        "Dışişleri Bakanı Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html",
+        "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti",
+        "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012"
+      ],
+      "ts": 1798054325666,
+      "score": 85,
+      "originality": 0,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/buyukelcilik-gorev-degisiklikleri.html",
+      "metaDescription": "23 Aralık 2026'da Dışişleri Bakanı Hakan Fidan, Ankara’da büyükelçilik görev değişikliklerini açıkladı; Paris, Londra, Berlin gibi yeni büyükelçiler a",
+      "focusKeyword": "büyükelçilik görev değişiklikleri"
+    },
+    {
+      "title": "Corendon Alanyaspor Ziraat Türkiye Kupası'nda Son 16'ya Yükseldi",
+      "srcTitles": [
+        "Alanyaspor kupada son 16'ya yükseldi",
+        "Alanyaspor kupada son 16'ya kaldı!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/alanyaspor-3-trabzon-fk-2-mac-sonucu-ozeti-ve-golleri-3937357",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/23/alanyaspor-kupada-son-16ya-kaldi"
+      ],
+      "ts": 1798054509039,
+      "score": 85,
+      "originality": 9,
+      "provider": "cloudflare",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/corendon-alanyaspor-ziraat-turkiye.html",
+      "metaDescription": "Corendon Alanyaspor, Ziraat Türkiye Kupası 5. tur maçında 1461 Trabzon FK'yı 3-2 mağlup ederek son 16 turuna yükseldi.",
+      "focusKeyword": "Corendon Alanyaspor"
+    },
+    {
+      "title": "Edirne'de İşçi Servisi Tarlaya Devrildi: 14 Yaralı",
+      "srcTitles": [
+        "İşçi servisi tarlaya devrildi. 14 yaralı",
+        "Edirne'de işçi servisi devrildi: 14 yaralı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/isci-servisi-tarlaya-devrildi-14-yarali-1756940",
+        "https://www.trthaber.com/haber/turkiye/edirnede-isci-servisi-devrildi-14-yarali-967667.html"
+      ],
+      "ts": 1798054537661,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/edirnede-isci-servisi-tarlaya-devrildi.html",
+      "metaDescription": "Edirne'de tarım işçilerini taşıyan servis minibüsünün tarlaya devrilmesi sonucu 14 kişi yaralandı. Hayati tehlikesi bulunan yaralı yok.",
+      "focusKeyword": "işçi servisi"
+    },
+    {
+      "title": "Suudi Arabistan Süper Kupa'sını Al Nassr kazandı",
+      "srcTitles": [
+        "Al Nassr, Suudi Arabistan Süper Kupa'nın sahibi oldu",
+        "Süper Kupa'nın sahibi Al Nassr!"
+      ],
+      "links": [
+        "https://www.dunya.com/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu-haberi-852027",
+        "https://www.haberturk.com/spor/al-ahli-1-al-nassr-3-mac-sonucu-ozeti-ve-golleri-3937342"
+      ],
+      "ts": 1798054544115,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Suudi Arabistan Süper Kupa finalinde Al Ahli'yi 3-1 mağlup eden Al Nassr şampiyon oldu. Maçın detayları haberimizde.",
+      "focusKeyword": "Suudi Arabistan Süper Kupa"
     }
   ]
 }
