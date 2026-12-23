@@ -8761,6 +8761,48 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İstanbul Esenyurt'ta boş bir arazide park halindeki karavanda iki erkek cesedi bulundu. Olayla ilgili geniş çaplı inceleme başlatıldı.",
       "focusKeyword": "karavanda iki erkek cesedi"
+    },
+    {
+      "title": "Polonya’da siber saldırı uyarısı: Yakıt ve nakit para bulundurun",
+      "srcTitles": [
+        "Polonya'da vatandaşlara siber saldırılara karşı yakıt ve nakit para bulundurma çağrısı",
+        "Polonya’da vatandaşlara siber saldırı uyarısı! “Yakıt ve nakit para bulundurun”",
+        "Polonya'da vatandaşlara siber saldırılara karşı yakıt ve nakit para bulundurma çağrısı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi-967668.html",
+        "https://www.sabah.com.tr/dunya/polonyada-vatandaslara-siber-saldiri-uyarisi-yakit-ve-nakit-para-bulundurun-7728105",
+        "https://www.aa.com.tr/tr/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi/4168946"
+      ],
+      "ts": 1798045331043,
+      "score": 80,
+      "originality": 11,
+      "provider": "groq",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Polonya Enerji Bakan Yardımcısı Piotr Maslowski, artan siber saldırılar nedeniyle Noel ve yılbaşı döneminde vatandaşları yakıt depolarını doldurmaya v",
+      "focusKeyword": "Polonya siber saldırı uyarısı"
+    },
+    {
+      "title": "Çaykur Rizespor Türkiye Kupası'nda Son 16'ya Çıktı",
+      "srcTitles": [
+        "Çaykur Rizespor Türkiye Kupası'ndaki altı gollü maçta turu geçti!",
+        "6 gollü maçta turu geçen Çaykur Rizespor!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/caykur-rizespor-turkiye-kupasi-ndaki-alti-gollu-macta-turu-gecti-2567569",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/23/6-gollu-macta-turu-gecen-caykur-rizespor"
+      ],
+      "ts": 1798045526577,
+      "score": 75,
+      "originality": 7,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çaykur Rizespor, Türkiye Kupası 5. turunda Fatih Karagümrük'ü 4-2 mağlup ederek son 16 turuna yükseldi.",
+      "focusKeyword": "Çaykur Rizespor"
     }
   ]
 }
