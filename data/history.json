@@ -8939,6 +8939,72 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Dışişleri Bakanı Hakan Fidan, Cumhurbaşkanlığı Millet Kütüphanesi'nde yer alan Türk Diplomasi Tarihi Sergisi'ni ziyaret ederek incelemelerde bulundu.",
       "focusKeyword": "Türk Diplomasi Tarihi Sergisi"
+    },
+    {
+      "title": "Fransa'da cumhurbaşkanı seçim tarihleri değiştirildi",
+      "srcTitles": [
+        "Fransa'da cumhurbaşkanı seçiminin yeni tarihleri 11 ve 25 Nisan olarak belirlendi",
+        "Fransa'da cumhurbaşkanı seçiminin tarihleri öne çekildi",
+        "Fransa’da, cumhurbaşkanı seçiminin yeni tarihleri belirlendi!",
+        "Fransa'da cumhurbaşkanı seçiminin yeni tarihleri 11 ve 25 Nisan olarak belirlendi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi-967672.html",
+        "https://www.bloomberght.com/fransa-da-cumhurbaskani-seciminin-tarihleri-one-cekildi-3798668",
+        "https://www.sabah.com.tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-belirlendi-7728096",
+        "https://www.aa.com.tr/tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi/4168940"
+      ],
+      "ts": 1798052494461,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/fransada-cumhurbaskan-secim-tarihleri.html",
+      "metaDescription": "Fransa'da gelecek yıl düzenlenecek cumhurbaşkanı seçim tarihleri muhalefet itirazları ve müzakereler sonucunda 11 ve 25 Nisan olarak güncellendi.",
+      "focusKeyword": "Fransa'da cumhurbaşkanı seçim tarihleri"
+    },
+    {
+      "title": "İsrail Dinleme Skandalı: Miçotakis'in Yeğeni Gözaltı Kararı",
+      "srcTitles": [
+        "İsrail bağlantılı dinleme skandalında Yunanistan Başbakanı Miçotakis'in yeğenine gözaltı kararı",
+        "Yunanistan'da İsrail bağlantılı dinleme skandalı. Miçotakis'in yeğenine gözaltı kararı",
+        "İsrail bağlantılı dinleme skandalında yeni perde! Miçotakis'in yeğenine gözaltı: Yunanistan bunu konuşuyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html",
+        "https://www.ntv.com.tr/dunya/yunanistanda-israil-baglantili-dinleme-skandali-micotakisin-yegenine-gozalti-karari-1756925",
+        "https://www.sabah.com.tr/dunya/israil-baglantili-dinleme-skandalinda-yeni-perde-micotakisin-yegenine-gozalti-yunanistan-bunu-konusuyor-7728004"
+      ],
+      "ts": 1798052527482,
+      "score": 80,
+      "originality": 4,
+      "provider": "groq",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail dinleme skandalı kapsamında Yunanistan’da Başbakan Miçotakis'in yeğeni Grigoris Dimitriadis'e gözaltı kararı verildi; dava ve açıklamalar haber",
+      "focusKeyword": "İsrail dinleme skandalı"
+    },
+    {
+      "title": "Ümraniye'de Alışveriş Merkezinde Yangın Çıktı",
+      "srcTitles": [
+        "Ümraniye'de alışveriş merkezinde yangın: Yurttaşlar tahliye edildi",
+        "Ümraniye'de alışveriş merkezinde yangın"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/umraniye-de-alisveris-merkezinde-yangin-yurttaslar-tahliye-edildi-2567605",
+        "https://www.trthaber.com/haber/turkiye/umraniyede-alisveris-merkezinde-yangin-967679.html"
+      ],
+      "ts": 1798052749359,
+      "score": 85,
+      "originality": 18,
+      "provider": "cloudflare",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Ümraniye'de bir alışveriş merkezinde yangın çıktı. Yangın itfaiye ekiplerince söndürülürken, müşteriler ve çalışanlar tahliye edildi.",
+      "focusKeyword": "Ümraniye'de Alışveriş Merkezinde Yangın"
     }
   ]
 }
