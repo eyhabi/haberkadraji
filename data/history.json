@@ -8555,6 +8555,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/samsunspor-ziraat-turkiye-kupasnda-ust.html",
       "metaDescription": "Samsunspor, Ziraat Türkiye Kupası 5. turunda Sivasspor'u deplasmanda 2-0 yenerek üst tura adını yazdırdı. Teknik Direktör Nenad Bjelica konuştu.",
       "focusKeyword": "Ziraat Türkiye Kupası"
+    },
+    {
+      "title": "DESI 1917 yıldızı: 13 milyar yıllık evrenin ilk izleri keşfedildi",
+      "srcTitles": [
+        "13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfedildi",
+        "Bilim insanları, 13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfetti",
+        "Bilim insanları, 13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfetti"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/bilim-teknoloji/13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfedildi-2567550",
+        "https://www.aa.com.tr/tr/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti/4168265",
+        "https://www.trthaber.com/haber/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti-967617.html"
+      ],
+      "ts": 1798039943946,
+      "score": 85,
+      "originality": 13,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/desi-1917-yldz-13-milyar-yllk-evrenin.html",
+      "metaDescription": "Avrupa Güney Gözlemevi'nin VLT teleskobuyla incelenen DESI 1917 yıldızı, demiri çok düşük, stronsiyum ve baryum zengini yapısıyla 13 milyar yıldan dah",
+      "focusKeyword": "DESI 1917 yıldızı"
+    },
+    {
+      "title": "Von der Leyen'in Noel videosu Avrupa'da tartışma yarattı",
+      "srcTitles": [
+        "Von der Leyen'in Noel videosu Avrupa basınında alay konusu oldu",
+        "Von der Leyen'in Noel videosu Avrupa basınında alay konusu oldu"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu/4168798",
+        "https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html"
+      ],
+      "ts": 1798040153470,
+      "score": 80,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AB Komisyonu Başkanı Ursula von der Leyen'in Noel paylaşımı, çekim tarzı ve ışıklandırması nedeniyle sosyal medyada ve Avrupa basınında eleştirildi.",
+      "focusKeyword": "Noel videosu"
+    },
+    {
+      "title": "Bulgaristan Varna'da grip salgını nedeniyle uzaktan eğitim",
+      "srcTitles": [
+        "Bulgaristan'ın Varna kentinde grip salgını nedeniyle uzaktan eğitime geçildi",
+        "Bulgaristan'ın Varna kentinde grip salgını nedeniyle uzaktan eğitime geçildi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi-967649.html",
+        "https://www.aa.com.tr/tr/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi/4168456"
+      ],
+      "ts": 1798040170104,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bulgaristan-varnada-grip-salgn.html",
+      "metaDescription": "Bulgaristan Varna'da grip ve Kovid-19 vakalarındaki artış nedeniyle salgın ilan edilerek uzaktan eğitime geçildi, tedbirler artırıldı.",
+      "focusKeyword": "grip salgını"
+    },
+    {
+      "title": "Trump'tan Küba Açıklaması: Silah Üretilirse Askeri Müdahale Olabilir",
+      "srcTitles": [
+        "Trump, Küba'nın silah ürettiğinin tespiti halinde askeri müdahale olabileceğini söyledi",
+        "Trump: Küba'nın silah ürettiğinin tespiti halinde askeri müdahale olabilir"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilecegini-soyledi/4168678",
+        "https://www.trthaber.com/haber/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilir-967638.html"
+      ],
+      "ts": 1798040177689,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-kuba-acklamas-silah-uretilirse.html",
+      "metaDescription": "ABD Başkanı Donald Trump, Küba'da silah üretildiğinin tespiti halinde askeri müdahale olabileceğini belirterek durumun inceleneceğini ifade etti.",
+      "focusKeyword": "Trump"
+    },
+    {
+      "title": "2027 Asgari Ücretle Alınabilecek En İyi Telefonlar",
+      "srcTitles": [
+        "2027 Asgari ücret ile alınabilecek telefonlar",
+        "2027 Asgari Ücretle Alınabilecek En İyi Telefonlar"
+      ],
+      "links": [
+        "https://shiftdelete.net/2027-asgari-ucret-ile-alinabilecek-telefonlar",
+        "https://www.webtekno.com/yeni-asgari-ucretle-alinabilecek-en-iyi-telefonlar-h231080.html"
+      ],
+      "ts": 1798040335712,
+      "score": 85,
+      "originality": 14,
+      "provider": "cloudflare",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-asgari-ucretle-alnabilecek-en-iyi.html",
+      "metaDescription": "2027 asgari ücretle alınabilecek en iyi telefonlar listesinde Samsung, HONOR, POCO, Xiaomi ve Nothing modelleri yer alıyor.",
+      "focusKeyword": "2027 asgari ücretle alınabilecek telefonlar"
     }
   ]
 }
