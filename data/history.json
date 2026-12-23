@@ -9109,6 +9109,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Suudi Arabistan Süper Kupa finalinde Al Ahli'yi 3-1 mağlup eden Al Nassr şampiyon oldu. Maçın detayları haberimizde.",
       "focusKeyword": "Suudi Arabistan Süper Kupa"
+    },
+    {
+      "title": "Bakan Ersoy'dan Moskova'da 2027 Turizm ve Uçuş Teması",
+      "srcTitles": [
+        "Bakan Ersoy'dan ikinci Moskova çıkarması",
+        "Bakan Ersoy’dan bir haftada ikinci Moskova çıkarması"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/turkiye-ile-rusya-arasinda-haftalik-750-ucus-gundeme-geldi-3937347",
+        "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-bir-haftada-ikinci-moskova-cikarmasi-43424694"
+      ],
+      "ts": 1798056114057,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-ersoydan-moskovada-2027-turizm-ve.html",
+      "metaDescription": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2027 sezonu hazırlıkları kapsamında Moskova'da uçuş kapasitesi ve vize muafiyeti görüşmeleri gerçekleştirdi",
+      "focusKeyword": "Bakan Ersoy"
+    },
+    {
+      "title": "Irak Başbakanı Zeydi'den komşu ülkelere saldırı mesajı",
+      "srcTitles": [
+        "Irak Başbakanı: Topraklarımızın komşu ülkelere yönelik saldırılar için kullanılmasına izin vermeyeceğiz",
+        "Irak Başbakanı: Topraklarımızın komşu ülkelere yönelik saldırılar için kullanılmasına izin vermeyeceğiz"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz-967684.html",
+        "https://www.aa.com.tr/tr/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz/4169144"
+      ],
+      "ts": 1798056122580,
+      "score": 80,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Irak Başbakanı Ali ez-Zeydi, topraklarının komşu ülkelere yönelik tehdit ve saldırılar için kullanılmasına izin vermeyeceklerini açıkladı.",
+      "focusKeyword": "komşu ülkelere yönelik saldırılar"
+    },
+    {
+      "title": "Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi'nde Son 16'da",
+      "srcTitles": [
+        "Galatasaray, Basketbol Şampiyonlar Ligi'nde son 16'da!",
+        "Galatasaray, Şampiyonlar Ligi'nde AEK deplasmanında"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/23/galatasaray-basketbol-sampiyonlar-liginde-son-16da",
+        "https://www.trthaber.com/haber/spor/galatasaray-sampiyonlar-liginde-aek-deplasmaninda-965818.html"
+      ],
+      "ts": 1798056134624,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-mct-technic-basketbol.html",
+      "metaDescription": "Galatasaray MCT Technic, Cibona Zagreb'i yenerek Basketbol Şampiyonlar Ligi'nde son 16 turuna yükseldi. Maçın detayları haberimizde.",
+      "focusKeyword": "Galatasaray MCT Technic"
+    },
+    {
+      "title": "Van Muradiye'deki Depremler Sonrası 205 Yaşam Konteyneri Sevk Edildi",
+      "srcTitles": [
+        "AFAD duyurdu: Van Muradiye'ye 205 yaşam konteyneri sevk edildi",
+        "AFAD: Van Muradiye'ye 205 yaşam konteyneri sevk edildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/afad-duyurdu-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-7728197",
+        "https://www.trthaber.com/haber/turkiye/afad-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-967680.html"
+      ],
+      "ts": 1798056143812,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/van-muradiyedeki-depremler-sonras-205.html",
+      "metaDescription": "Van Muradiye'de meydana gelen depremlerin ardından bölgeye sevk edilen 205 yaşam konteynerinin kurulum çalışmaları aralıksız devam ediyor.",
+      "focusKeyword": "yaşam konteyneri"
+    },
+    {
+      "title": "Hatay Belen'de sobadan sızan gaz nedeniyle 1 kişi öldü",
+      "srcTitles": [
+        "Hatay'da sobadan sızan gaz can aldı",
+        "Hatay’da sobadan sızan karbonmonoksit can aldı: 1 ölü, 1 yaralı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html",
+        "https://www.cumhuriyet.com.tr/turkiye/hatay-da-sobadan-sizan-karbonmonoksit-can-aldi-1-olu-1-yarali-2567611"
+      ],
+      "ts": 1798056150127,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Hatay Belen'de sobadan sızan karbonmonoksit gazından zehirlenen 73 yaşındaki Mahmut Culha hayatını kaybetti, eşi tedavi altında.",
+      "focusKeyword": "sobadan sızan gaz"
     }
   ]
 }
