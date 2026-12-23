@@ -8387,6 +8387,72 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turkiyenin-ruzgar-ve-gunes-enerjisi.html",
       "metaDescription": "Türkiye'nin rüzgar ve güneş enerjisi kurulu gücü 45 bin megavatı aşarak toplam kapasitenin yüzde 35,4'üne ulaştı. Detaylar haberimizde.",
       "focusKeyword": "rüzgar ve güneş enerjisi"
+    },
+    {
+      "title": "İran İHA'larında ABD Yapımı Nvidia Çipleri Bulundu İddiası",
+      "srcTitles": [
+        "İran'ın İHA'larında NVIDIA sürprizi! ABD çipleri nasıl ele geçirildi?",
+        "İran İHA'larında Nvidia çipler bulundu",
+        "NYT: İran dronlarında Nvidia çipleri bulundu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/dunya/iranin-ihalarinda-nvidia-surprizi-abd-cipleri-nasil-ele-gecirildi-3511308",
+        "https://www.haberturk.com/ekonomi/iran-iha-larinda-nvidia-cipler-bulundu-3937238",
+        "https://www.ntv.com.tr/dunya/nyt-iran-dronlarinda-nvidia-cipleri-bulundu-1756838"
+      ],
+      "ts": 1798036214625,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/iran-ihalarnda-abd-yapm-nvidia-cipleri.html",
+      "metaDescription": "ABD istihbarat incelemelerine göre, Orta Doğu'daki saldırılarda kullanılan İran İHA'larında Nvidia çipleri tespit edildi.",
+      "focusKeyword": "Nvidia çipleri"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan Büyükelçiler Konferansı Açıklaması",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan: Ülkemizin tuzağa çekilmesine fırsat vermedik",
+        "Başkan Erdoğan: Ülkemizin tuzağa çekilmesine izin vermedik",
+        "'Teyakkuz seviyemizi koruyoruz' Cumhurbaşkanı Erdoğan: Ülkemizin tuzağa çekilmesine fırsat vermedik"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-ulkemizin-tuzaga-cekilmesine-firsat-vermedik-1756908",
+        "https://www.sabah.com.tr/gundem/2026/12/23/17-buyukelciler-konferansi-baskan-erdogandan-onemli-mesajlar",
+        "https://www.hurriyet.com.tr/gundem/teyakkuz-seviyemizi-koruyoruz-cumhurbaskani-erdogan-ulkemizin-tuzaga-cekilmesine-firsat-vermedik-43424268"
+      ],
+      "ts": 1798036243179,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogandan-buyukelciler.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan 17. Büyükelçiler Konferansı'nda Türkiye'nin dış politikasını ve çatışma tuzaklarına karşı atılan adımları değerlendirdi.",
+      "focusKeyword": "Büyükelçiler Konferansı"
+    },
+    {
+      "title": "İspanya Pirene Dağları'nda Helikopter Düştü: 3 Ölü",
+      "srcTitles": [
+        "İspanya'daki Pirene Dağları'nda helikopter düştü. 3 ölü",
+        "İspanya'da helikopter düştü: 3 ölü",
+        "İspanya'da helikopter düştü: 3 kişi öldü"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/ispanyadaki-pirene-daglarinda-helikopter-dustu-3-olu-1756923",
+        "https://www.hurriyet.com.tr/dunya/ispanyada-helikopter-dustu-3-olu-43424469",
+        "https://www.trthaber.com/haber/dunya/ispanyada-helikopter-dustu-3-kisi-oldu-967651.html"
+      ],
+      "ts": 1798036249792,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İspanya'nın kuzeydoğusundaki Pirene Dağları'nda çığ riskini inceleyen helikopterin düşmesi sonucu 3 kişi hayatını kaybetti. Kazayla ilgili soruşturma ",
+      "focusKeyword": "İspanya'da helikopter düştü"
     }
   ]
 }
