@@ -8833,6 +8833,66 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Ankara 3. Sulh Ceza Hakimliği, Eyüpsultan Belediye Başkanı Mithat Bülent Özmen'in tutukluluk incelemesinin ardından tahliye kararını verdi. Başkan, 2 ",
       "focusKeyword": "Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi"
+    },
+    {
+      "title": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'dan Açıklamalar",
+      "srcTitles": [
+        "SON DAKİKA HABERİ: Sanayi ve Teknoloji Bakanı Kacır CNN TÜRK'te",
+        "Sanayi ve Teknoloji Bakanı Kacır'dan CNN Türk'te önemli açıklamalar"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/turkiye/son-dakika-haberi-bakan-kacir-cnn-turkte-3511415",
+        "https://www.hurriyet.com.tr/gundem/sanayi-ve-teknoloji-bakani-kacirdan-cnn-turkte-onemli-aciklamalar-43424691"
+      ],
+      "ts": 1798049100987,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/sanayi-ve-teknoloji-bakan-mehmet-fatih.html",
+      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, CNN Türk'te Avrupa ekonomisi, sanayi ve güncel gelişmeleri değerlendirdi.",
+      "focusKeyword": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır"
+    },
+    {
+      "title": "Basra Limanı'ndaki petrol tankerlerine İHA saldırısı",
+      "srcTitles": [
+        "Irak'ta Basra Petrol Limanı'ndaki Stella tankerine 2 İHA saldırısı düzenlendi",
+        "Irak'ın Basra Limanı'nda iki petrol tankerine İHA ile saldırı düzenlendi"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/irak-ta-basra-petrol-limani-ndaki-stella-tankerine-20555440-haberi/",
+        "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168780"
+      ],
+      "ts": 1798049117911,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Irak'ın güneyindeki Basra Limanı'nda bulunan petrol tankerlerine insansız hava araçlarıyla saldırı düzenlendi, can kaybı yaşanmadı.",
+      "focusKeyword": "Basra Limanı"
+    },
+    {
+      "title": "Myanmar'da Noel için 36 Saatlik Tek Taraflı Ateşkes",
+      "srcTitles": [
+        "Myanmar hükümetinden Noel için 36 saatlik tek taraflı ateşkes ilanı",
+        "Myanmar Devlet Başkanı Hlaing, Noel için 36 saatlik tek taraflı ateşkes ilan etti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html",
+        "https://www.haberler.com/guncel/myanmar-devlet-baskani-hlaing-noel-icin-36-saatlik-20555426-haberi/"
+      ],
+      "ts": 1798049129930,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/myanmarda-noel-icin-36-saatlik-tek.html",
+      "metaDescription": "Myanmar Devlet Başkanı Min Aung Hlaing, Noel dolayısıyla ülkede 36 saatlik tek taraflı ateşkes ilan edildiğini duyurdu.",
+      "focusKeyword": "tek taraflı ateşkes"
     }
   ]
 }
