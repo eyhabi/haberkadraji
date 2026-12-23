@@ -8453,6 +8453,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İspanya'nın kuzeydoğusundaki Pirene Dağları'nda çığ riskini inceleyen helikopterin düşmesi sonucu 3 kişi hayatını kaybetti. Kazayla ilgili soruşturma ",
       "focusKeyword": "İspanya'da helikopter düştü"
+    },
+    {
+      "title": "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü",
+      "srcTitles": [
+        "SON DAKİKA | ABD ekonomisi bu yılın üçüncü çeyreğinde yüzde 4,3 büyüdü",
+        "ABD ekonomisi üçüncü çeyrekte büyüdü",
+        "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/son-dakika-abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu-3511342",
+        "https://www.haberturk.com/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu-3937298",
+        "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757"
+      ],
+      "ts": 1798038115151,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abd-ekonomisi-ucuncu-ceyrekte-yuzde-43.html",
+      "metaDescription": "ABD ekonomisi 2026 yılı üçüncü çeyreğinde yüzde 4,3 büyüme kaydederek 2023'ten bu yana en yüksek seviyesine ulaştı. Detaylar haberimizde.",
+      "focusKeyword": "ABD ekonomisi"
+    },
+    {
+      "title": "Hyundai'den 1.130 km menzilli hidrojenli otobüs tanıtıldı",
+      "srcTitles": [
+        "Hyundai’den 1.130 km Menzilli Hidrojenli Otobüs: 16 Dakikada Yüzde 95’in Üzerinde Doluluk",
+        "Hyundai'den 1.130 km menzilli hidrojenli otobüs: 16 dakikada doluyor"
+      ],
+      "links": [
+        "https://www.webtekno.com/hyundai-1130-km-menzilli-hidrojenli-otobus-elec-city-h231115.html",
+        "https://www.donanimhaber.com/hyundai-den-1-130-km-menzilli-hidrojenli-otobus-16-dk-da-doluyor--214553"
+      ],
+      "ts": 1798038146130,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hyundaiden-1130-km-menzilli-hidrojenli.html",
+      "metaDescription": "Hyundai, 1.130 kilometre menzil sunan yeni hidrojenli otobüsü Elec City Fuel Cell modelini Güney Kore'de satışa çıkardı.",
+      "focusKeyword": "hidrojenli otobüs"
+    },
+    {
+      "title": "Özgür Özel, Menemen'de Kubilay'ın 96. Yıl Anma Etkinliğine Katıldı",
+      "srcTitles": [
+        "Yeni Parti Genel Başkanı Özel, şehit Asteğmen Kubilay'ı anma etkinliğine katıldı",
+        "Özel, Şehit Asteğmen Kubilay'ın anmasına katıldı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/yeni-parti-genel-baskani-ozel-sehit-astegmen-kubilayi-anma-etkinligine-katildi-43424553",
+        "https://www.haberturk.com/gundem/son-dakika-yeni-parti-genel-baskani-ozgur-ozel-sehit-astegmen-kubilay-in-anmasina-katildi-3937254"
+      ],
+      "ts": 1798038177543,
+      "score": 85,
+      "originality": 1,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ozgur-ozel-menemende-kubilayn-96-yl.html",
+      "metaDescription": "Yeni Parti Genel Başkanı Özgür Özel, Menemen'de Asteğmen Mustafa Fehmi Kubilay ve iki bekçinin şehit edilişlerinin 96. yılını anan yürüyüş ve anma tör",
+      "focusKeyword": "Özgür Özel"
+    },
+    {
+      "title": "Erdoğan: Suriye ziyareti için kesin takvim yok, en kısa sürede",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan: Suriye ziyareti en kısa zamanda",
+        "Cumhurbaşkanı Erdoğan'a Suriye ziyareti soruldu: 'En kısa sürede planlıyoruz'"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/turkiye/cumhurbaskani-erdogan-suriye-ziyareti-en-kisa-zamanda-3511258",
+        "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogana-suriye-ziyareti-soruldu-en-kisa-surede-planliyoruz-1111220970.html"
+      ],
+      "ts": 1798038222923,
+      "score": 85,
+      "originality": 5,
+      "provider": "openrouter",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/erdogan-suriye-ziyareti-icin-kesin.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, Suriye ziyareti için kesinleşmiş bir takvim bulunmadığını belirterek ziyaretin en kısa zamanda yapılmasının planlandığını söyle",
+      "focusKeyword": "Suriye ziyareti"
+    },
+    {
+      "title": "Samsunspor Ziraat Türkiye Kupası'nda Üst Tura Yükseldi",
+      "srcTitles": [
+        "\"Turu geçmeyi hak ettik\"",
+        "Nenad Bjelica: \"Turu geçmeyi hak ettik\""
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/nenad-bjelica-turu-gecmeyi-hak-ettik-3937301",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/23/nenad-bjelica-turu-gecmeyi-hak-ettik"
+      ],
+      "ts": 1798038389709,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/samsunspor-ziraat-turkiye-kupasnda-ust.html",
+      "metaDescription": "Samsunspor, Ziraat Türkiye Kupası 5. turunda Sivasspor'u deplasmanda 2-0 yenerek üst tura adını yazdırdı. Teknik Direktör Nenad Bjelica konuştu.",
+      "focusKeyword": "Ziraat Türkiye Kupası"
     }
   ]
 }
