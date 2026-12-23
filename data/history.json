@@ -8893,6 +8893,52 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/myanmarda-noel-icin-36-saatlik-tek.html",
       "metaDescription": "Myanmar Devlet Başkanı Min Aung Hlaing, Noel dolayısıyla ülkede 36 saatlik tek taraflı ateşkes ilan edildiğini duyurdu.",
       "focusKeyword": "tek taraflı ateşkes"
+    },
+    {
+      "title": "Casusluk davasında gazeteci Merdan Yanardağ tahliye edildi",
+      "srcTitles": [
+        "Casusluk davası: Gazeteci Merdan Yanardağ tahliye edildi",
+        "Gazeteci Merdan Yanardağ ev hapsi tedbiriyle tahliye edildi",
+        "Merdan Yanardağ tahliye edildi",
+        "Gazeteci Merdan Yanardağ tahliye edildi"
+      ],
+      "links": [
+        "https://www.dw.com/tr/casusluk-davası-gazeteci-merdan-yanardağ-tahliye-edildi/a-80289549?maca=tur-rss-tur-all-1495-rdf",
+        "https://www.hurriyet.com.tr/gundem/gazeteci-merdan-yanardag-ev-hapsi-tedbiriyle-tahliye-edildi-43424652",
+        "https://www.sabah.com.tr/yasam/merdan-yanardag-tahliye-edildi-7728124",
+        "https://www.dunya.com/gundem/gazeteci-merdan-yanardag-tahliye-edildi-haberi-852011"
+      ],
+      "ts": 1798050730073,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/casusluk-davasnda-gazeteci-merdan.html",
+      "metaDescription": "Siyasi casusluk davasında yargılanan gazeteci Merdan Yanardağ ev hapsi ve yurt dışı yasağı şartıyla tahliye edildi. İmamoğlu'nun tutukluluğu sürüyor.",
+      "focusKeyword": "Merdan Yanardağ"
+    },
+    {
+      "title": "Dışişleri Bakanı Fidan, Türk Diplomasi Tarihi Sergisi'ni Gezdi",
+      "srcTitles": [
+        "Dışişleri Bakanı Fidan, Türk Diplomasi Tarihi Sergisi'ni ziyaret etti",
+        "Bakan Fidan, Türk Diplomasi Tarihi Sergisi’ni ziyaret etti",
+        "Bakan Fidan, Türk Diplomasi Tarihi Sergisi’ni ziyaret etti"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/kultur/disisleri-bakani-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti/4169076",
+        "https://www.hurriyet.com.tr/gundem/bakan-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti-43424707",
+        "https://www.trthaber.com/foto-galeri/bakan-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti/79587.html"
+      ],
+      "ts": 1798050763494,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Cumhurbaşkanlığı Millet Kütüphanesi'nde yer alan Türk Diplomasi Tarihi Sergisi'ni ziyaret ederek incelemelerde bulundu.",
+      "focusKeyword": "Türk Diplomasi Tarihi Sergisi"
     }
   ]
 }
