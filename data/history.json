@@ -9459,6 +9459,48 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Çin'in Şansi eyaletindeki bir kimya fabrikasında meydana gelen patlamada en az 2 kişi hayatını kaybetti, 4-5 işçiden haber alınamıyor.",
       "focusKeyword": "Çin'de kimya fabrikasında patlama"
+    },
+    {
+      "title": "2027 en düşük emekli maaşı ne kadar olacak? Yeni zam tahminleri",
+      "srcTitles": [
+        "2027 MEMUR EMEKLİ ZAMMI NE KADAR OLACAK? Refah Payı ve Seyyanen Zam Gelecek Mi? En Düşük Emekli Maaşı Ne Kadar Olacak? SSK ve Bağ-Kur Maaş Hesaplaması",
+        "2027 En düşük emekli maaşı ne kadar olacak? SSK BAĞ-KUR emekli maaş zammı ne kadar, yüzde kaç olacak?",
+        "2027 EN DÜŞÜK EMEKLİ MAAŞI NE KADAR OLACAK? En düşük emekli maaşına yüzde kaç zam gelecek? Seyyanen zam gelecek mi?"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/2027-memur-emekli-zammi-ne-kadar-olacak-refah-payi-ve-seyyanen-zam-gelecek-mi-en-dusuk-emekli-maasi-ne-kadar-olacak-ssk-ve-bag-kur-3510536",
+        "https://www.cumhuriyet.com.tr/ekonomi/2027-en-dusuk-emekli-maasi-ne-kadar-olacak-ssk-bag-kur-emekli-maas-zammi-ne-kadar-yuzde-kac-olacak-2567667",
+        "https://www.cnnturk.com/ekonomi/2027-en-dusuk-emekli-maasi-ne-kadar-olacak-en-dusuk-emekli-maasina-yuzde-kac-zam-gelecek-seyyanen-zam-gelecek-mi-3511518"
+      ],
+      "ts": 1798095707055,
+      "score": 85,
+      "originality": 1,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-en-dusuk-emekli-maas-ne-kadar.html",
+      "metaDescription": "2027 yılı Ocak ayında uygulanacak en düşük emekli maaşı, yüzde 9,49‑10,43 zam aralığı ve olası refah payı ile 25 900‑26 008 TL arasında değişebilir. D",
+      "focusKeyword": "2027 en düşük emekli maaşı"
+    },
+    {
+      "title": "1 Ocak'tan itibaren yeni asgari ücretin birçok ödeme kalemine etkisi",
+      "srcTitles": [
+        "Asgari ücretteki artış birçok ödeme kalemini değiştirecek",
+        "Asgari ücretteki artış birçok ödeme kalemini etkileyecek"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html",
+        "https://www.aa.com.tr/tr/gundem/asgari-ucretteki-artis-bircok-odeme-kalemini-etkileyecek/4169358"
+      ],
+      "ts": 1798095716993,
+      "score": 80,
+      "originality": 2,
+      "provider": "groq",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Yeni asgari ücretin 1 Ocak 2027'de yürürlüğe girmesiyle işsizlik ödeneği, kıdem tazminatı, GSS primi ve staj ücretleri gibi birçok ödeme kalemi artaca",
+      "focusKeyword": "asgari ücret"
     }
   ]
 }
