@@ -45,7 +45,7 @@ jobs:
           BLOG_URL: ${{ vars.BLOG_URL }}
           PUBLISH: ${{ vars.PUBLISH || 'draft' }}
           MAX_POSTS: ${{ vars.MAX_POSTS || '2' }}
-          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '12' }}
+          MAX_PER_DAY: "100"
           MIN_SCORE: ${{ vars.MIN_SCORE || '75' }}
           MEDIA_MODE: ${{ inputs.media }}
           MULTI_SOURCE_ONLY: ${{ vars.MULTI_SOURCE_ONLY || '1' }}

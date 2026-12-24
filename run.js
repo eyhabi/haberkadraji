@@ -157,12 +157,28 @@ async function loadBlogRows() {
     return (j.feed?.entry || []).map((e) => ({ title: e.title?.$t || "", links: (e.link || []).filter((l) => l.rel === "alternate").map((l) => l.href), where: "blogunuzda yayında" }));
   } catch (e) { log("Blog akışı okunamadı (yalnızca geçmişle devam):", e.message); return []; }
 }
+// Farklı kelimelerle yazılmış aynı haberi yakalar (Türkçe ekler için kelimelerin ilk 5 harfi)
+function similarTitle(a, b) {
+  const st = (t) => new Set(HB.tokens(t).map((x) => x.slice(0, 5)));
+  const A = st(a), B = st(b);
+  let n = 0; A.forEach((x) => { if (B.has(x)) n++; });
+  if (n < 4) return false;
+  const j = n / (A.size + B.size - n), o = n / Math.min(A.size, B.size);
+  return j >= 0.5 || (n >= 5 && o >= 0.6 && j >= 0.38);
+}
+// Yapay zekânın yazdığı yeni başlığı son 72 saat ve blogdaki başlıklarla karşılaştırır
+function findTitleDup(title, hist, blogRows) {
+  const recent = hist.items.filter((h) => h.ts > Date.now() - 72 * 3600000);
+  const row = [...recent, ...blogRows].find((r) => r.title && similarTitle(title, r.title));
+  return row ? row.title : null;
+}
 function findDup(cluster, hist, blogRows) {
   const rows = [
     ...hist.items.map((h) => ({ title: h.title, alt: h.srcTitles || [], links: h.links || [], where: "daha önce üretildi" })),
     ...blogRows.map((b) => ({ ...b, alt: [] })),
   ];
   const links = new Set(cluster.items.map((i) => i.link));
+  if ((hist.skipped || []).some((l) => links.has(l))) return "daha önce tekrar olduğu için atlandı";
   const titles = cluster.items.map((i) => i.title);
   for (const row of rows) {
     if ((row.links || []).some((l) => links.has(l))) return `${row.title} (${row.where})`;
@@ -348,7 +364,7 @@ async function bloggerInsert(token, { title, content, labels, isDraft, metaDescr
 }
 
 /* ---------- bir olayı işle ---------- */
-async function processCluster(cluster, hist, token, stats) {
+async function processCluster(cluster, hist, token, stats, blogRows) {
   const top = cluster.items.slice(0, 4);
   const ctxs = await pool(top.map((it) => () => articleContext(it)), 3);
   const sources = top.map((it, i) => {
@@ -373,6 +389,12 @@ async function processCluster(cluster, hist, token, stats) {
   data.metaDescription = HB.stripHtml(String(data.metaDescription || "")).replace(/^(?:görsel|fotoğraf):[^()]*\([^)]*\)\s*/iu, "").trim().slice(0, 150);
   const payload = { ...data, labels, htmlBody: HB.sanitizeBodyHtml(data.htmlBody || "") };
 
+  const same = findTitleDup(data.title, hist, blogRows || []);
+  if (same) {
+    log("Tekrar haber, eklenmedi:", data.title, "≈", same);
+    hist.skipped = [...(hist.skipped || []), ...cluster.items.map((i) => i.link)].slice(-1000);
+    stats.skip.push("tekrar"); return false;
+  }
   const orig = originality(payload.htmlBody, sources);
   log(`Özgünlük: kaynakla örtüşme %${Math.round(orig * 100)}`);
   if (orig > ORIGINALITY_MAX) { stats.skip.push(`özgünlük düşük (%${Math.round(orig * 100)})`); return false; }
@@ -426,7 +448,7 @@ async function main() {
       if (done >= room || (mediaMode && done>=1)) break;
       const dup = findDup(c, hist, blogRows);
       if (dup) { stats.skip.push("mükerrer"); continue; }
-      try { if (await processCluster(c, hist, token, stats)) done++; }
+      try { if (await processCluster(c, hist, token, stats, blogRows)) done++; }
       catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message)); }
     }
   } finally { writeHist(hist); }
@@ -434,7 +456,7 @@ async function main() {
   log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
 }
 
-module.exports = { bloggerInsert, parseFeed, buildPrompt, composePost, findDup, ogImage, mainText, originality, relatedFor, SENSITIVE_RE, safeLog };
+module.exports = { similarTitle, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, ogImage, mainText, originality, relatedFor, SENSITIVE_RE, safeLog };
 if (require.main === module) {
   main().catch((e) => { console.error(safeLog(e.message)); process.exit(1); });
 }
