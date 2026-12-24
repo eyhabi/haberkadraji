@@ -9611,6 +9611,90 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD Senatörü Bernie Sanders, 24 Aralık 2026'da Washington'da İsrail'e 2,8 milyar dolarlık silah satışını engellemek için Kongre'de oylama başlatacağın",
       "focusKeyword": "İsrail'e 2,8 milyar silah satışı"
+    },
+    {
+      "title": "ABD ile Çin ticaret ateşkesi 6 ay daha uzatıldı",
+      "srcTitles": [
+        "ABD-Çin ticaret ateşkesi 6 ay uzadı",
+        "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
+        "ABD ile Çin, ticari ateşkesi 6 ay daha uzattı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027-ye-kadar-uzatma-konusunda-anlasti-3937456",
+        "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042",
+        "https://www.ntv.com.tr/dunya/abd-ile-cin-ticari-ateskesi-6-ay-daha-uzatti-1756958"
+      ],
+      "ts": 1798099289418,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abd-ile-cin-ticaret-ateskesi-6-ay-daha.html",
+      "metaDescription": "ABD ile Çin, Busan mutabakatını 10 Temmuz 2027 tarihine kadar uzatma kararı alarak ticaret ateşkesini altı ay uzattı.",
+      "focusKeyword": "ticaret ateşkesi"
+    },
+    {
+      "title": "OpenAI CEO'su Sam Altman'dan federal yapay zeka kurumu çağrısı",
+      "srcTitles": [
+        "OpenAI CEO'su Altman: Yapay zeka bazı açılardan insanları geçti, federal kurum kurulsun",
+        "OpenAI CEO'su Altman, yapay zeka için federal kurum kurulmasını önerdi",
+        "OpenAI CEO'su Altman, yapay zeka için federal kurum kurulmasını önerdi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/openai-ceosu-altman-yapay-zeka-bazi-acilardan-insanlari-gecti-federal-kurum-kurulsun-1757013",
+        "https://www.trthaber.com/haber/dunya/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi-967710.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/4169293"
+      ],
+      "ts": 1798099299531,
+      "score": 100,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/openai-ceosu-sam-altmandan-federal.html",
+      "metaDescription": "OpenAI CEO'su Sam Altman, yapay zeka modellerinin bazı açılardan insanları geçtiğini belirterek federal bir kurum kurulmasını önerdi.",
+      "focusKeyword": "yapay zeka"
+    },
+    {
+      "title": "Samsung Galaxy Fit 4 özellikleri ve fiyatı sızdırıldı",
+      "srcTitles": [
+        "Samsung Galaxy Fit 4 fiyatı ve özellikleri sızdırıldı",
+        "Galaxy Fit 4 fiyatı ve özellikleri sızdı"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/samsung-galaxy-fit-4-fiyati-ve-ozellikleri-sizdirildi--214595",
+        "https://shiftdelete.net/galaxy-fit-4-fiyati-ve-ozellikleri-sizdi"
+      ],
+      "ts": 1798099331268,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/samsung-galaxy-fit-4-ozellikleri-ve.html",
+      "metaDescription": "Samsung Galaxy Fit 4 özellikleri ve fiyatı perakende listelerinde ortaya çıktı. Yeni akıllı bileklik hakkında tüm detaylar haberimizde.",
+      "focusKeyword": "Samsung Galaxy Fit 4"
+    },
+    {
+      "title": "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu",
+      "srcTitles": [
+        "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu",
+        "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/24/turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu",
+        "https://www.aa.com.tr/tr/spor/turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu/4169460"
+      ],
+      "ts": 1798099341002,
+      "score": 80,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türk erkek basketbol takımlarının Basketbol Şampiyonlar Ligi ve FIBA Avrupa Kupası'ndaki üst tur rakipleri belli oldu. Detaylar haberimizde.",
+      "focusKeyword": "FIBA organizasyonlarındaki rakipleri"
     }
   ]
 }
