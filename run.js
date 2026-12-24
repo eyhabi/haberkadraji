@@ -245,7 +245,11 @@ async function runLLM(prompt) {
   const errors = [];
   for (const id of order) {
     if (cooldown[id] && cooldown[id] > Date.now()) { errors.push(`${id}: beklemede`); continue; }
-    try { return { data: await callWithRetry(id, prompt), provider: id }; }
+    try {
+      const data = await callWithRetry(id, prompt);
+      if (!data?.title?.trim() || !data?.htmlBody?.trim()) throw new Error("Eksik başlık veya içerik");
+      return { data, provider: id };
+    }
     catch (e) {
       const s = e.status || 0;
       const mins = s === 429 ? 20 : (s === 401 || s === 403) ? 120 : s >= 500 ? 3 : 1;
@@ -348,7 +352,7 @@ async function bloggerInsert(token, { title, content, labels, isDraft, metaDescr
 }
 
 /* ---------- bir olayı işle ---------- */
-async function processCluster(cluster, hist, token, stats) {
+async function processCluster(cluster, hist, token, stats, mode = "") {
   const top = cluster.items.slice(0, 4);
   const ctxs = await pool(top.map((it) => () => articleContext(it)), 3);
   const sources = top.map((it, i) => {
@@ -358,7 +362,7 @@ async function processCluster(cluster, hist, token, stats) {
   if (sources.length < 1) { stats.skip.push("yeterli kaynak metni yok"); return false; }
 
   const extra = HKMedia.render(sources);
-  if(mediaMode && !extra.labels.includes(mediaMode==="gallery"?"Foto Galeri":"Video Haber"))return false;
+  if(mode && !extra.labels.includes(mode==="gallery"?"Foto Galeri":"Video Haber"))return false;
   const { data, provider } = await runLLM(buildPrompt(cluster, sources));
   log(`Yazı üretildi (${provider}):`, safeLog(data.title || ""));
 
@@ -385,7 +389,7 @@ async function processCluster(cluster, hist, token, stats) {
 
   const sensitive = SENSITIVE_RE.test(`${cluster.title} ${data.title}`);
   const liveOk = PUBLISH === "live" && q.score >= LIVE_MIN_SCORE && !sensitive && new Set(sources.map(x=>x.source.replace(/^(TRT Haber|Ensonhaber) (Video|Galeri)$/,"$1"))).size >= 2 && orig <= 0.15;
-  const isDraft = !!mediaMode || !liveOk || extra.labels.includes("Foto Galeri");
+  const isDraft = !!mode || !liveOk || extra.labels.length > 0;
   if (sensitive) log("Hassas konu tespit edildi, taslakta bırakıldı:", data.title);
 
   const base = HB.sanitizeBodyHtml(payload.htmlBody);
@@ -398,43 +402,74 @@ async function processCluster(cluster, hist, token, stats) {
     url = res.url || "";
     log(`Blogger'a ${isDraft ? "TASLAK" : "YAYIN"} olarak eklendi:`, url || res.id);
   }
-  hist.items.push({ title: data.title, srcTitles: cluster.items.map((i) => i.title), links: cluster.items.map((i) => i.link), ts: Date.now(), score: q.score, originality: Math.round(orig * 100), provider, draft: isDraft, category: cluster.category, url, metaDescription: data.metaDescription || "", focusKeyword: data.focusKeyword || "" });
+  hist.items.push({ title: data.title, srcTitles: cluster.items.map((i) => i.title), links: cluster.items.map((i) => i.link), ts: Date.now(), score: q.score, originality: Math.round(orig * 100), provider, media: extra.labels, draft: isDraft, category: cluster.category, url, metaDescription: data.metaDescription || "", focusKeyword: data.focusKeyword || "" });
+  if(!DRY)writeHist(hist);
   stats[isDraft ? "draft" : "live"]++;
   return true;
 }
 
+const galleryLink = /\/(?:foto-)?galeri\//i;
+function plan(items, history, requested, multi, now = Date.now()) {
+  const media = {gallery: i=>galleryLink.test(i.link), video: i=>!!i.video};
+  const labels = {gallery:"Foto Galeri", video:"Video Haber"};
+  const list = [];
+  for(const mode of ["gallery","video"]) {
+    if(requested && requested!==mode)continue;
+    if(!requested && history.some(h=>h.ts>now-86400000 && (h.media?.includes(labels[mode]) ||
+      h.links?.some(u=>mode==="gallery"?galleryLink.test(u):/\/video(?:lar)?\//i.test(u)))))continue;
+    const candidates=HB.clusterItems(items.filter(media[mode]),0.45);
+    for(const c of candidates)list.push({c,mode});
+  }
+  if(!requested) {
+    for(const c of HB.clusterItems(items,0.45)) {
+      if(multi && c.sourceCount<2)continue;
+      if(c.items.some(i=>media.gallery(i)||media.video(i)))continue;
+      list.push({c,mode:""});
+    }
+  }
+  return list;
+}
+
 async function main() {
   if (!BLOG_ID && !DRY) throw new Error("BLOG_ID tanımlı değil.");
-  const hist = readHist();
+  const hist = require("./lib/history-merge")(readHist(),require("./data/recovery-20261221.json"));
   const today = hist.items.filter((h) => h.ts > Date.now() - 86400000).length;
   const room = Math.min(MAX_POSTS, MAX_PER_DAY - today);
   if (room <= 0) return log("Günlük üretim limiti doldu (", today, "). Çıkılıyor.");
 
   const items = await loadFeeds();
   log(`${items.length} haber başlığı toplandı.`);
-  const selected=mediaMode==="gallery"?items.filter(i=>/\/galeri\/|\/foto-galeri\//.test(i.link)):mediaMode==="video"?items.filter(i=>i.video):items;
-  let clusters = HB.clusterItems(selected, 0.45);
-  if (!mediaMode && MULTI_SOURCE_ONLY) clusters = clusters.filter((c) => c.sourceCount >= 2);
-  log(`${clusters.length} aday olay (kümelenmiş).`);
-
+  const queue = plan(items, hist.items, mediaMode, MULTI_SOURCE_ONLY);
+  log(queue.length, "aday olay");
   const blogRows = await loadBlogRows();
   const token = DRY ? "" : await accessToken();
   const stats = { draft: 0, live: 0, skip: [] };
   let done = 0;
   try {
-    for (const c of clusters) {
+    const completed = new Set(), tries = {gallery:0,video:0};
+    const stop = Date.now() + 8*60000;
+    for (const {c,mode} of queue) {
+      if(Date.now()>stop){log("Geçmiş kaydı için yeni aday işleme durduruldu.");break;}
+      if(mode && (completed.has(mode) || (!mediaMode && tries[mode]>=2)))continue;
       if (done >= room || (mediaMode && done>=1)) break;
       const dup = findDup(c, hist, blogRows);
       if (dup) { stats.skip.push("mükerrer"); continue; }
-      try { if (await processCluster(c, hist, token, stats)) done++; }
-      catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message)); }
+      if(mode)tries[mode]++;
+      try {
+        if (await processCluster(c, hist, token, stats, mode)) {
+          done++;
+          if(mode)completed.add(mode);
+        }
+      }
+      catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message)); if(/Tüm sağlayıcılar|Hiç AI anahtarı/.test(e.message))break; }
     }
-  } finally { writeHist(hist); }
+  } finally { if(!DRY)writeHist(hist); }
+  if(!done && (mediaMode || stats.skip.includes("hata")))log("::warning::Hiç içerik oluşturulmadı. Sağlayıcı ve kaynak günlüklerini kontrol edin.");
   const reasons = stats.skip.reduce((m, r) => (m[r] = (m[r] || 0) + 1, m), {});
   log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
 }
 
-module.exports = { bloggerInsert, parseFeed, buildPrompt, composePost, findDup, ogImage, mainText, originality, relatedFor, SENSITIVE_RE, safeLog };
+module.exports = { plan, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, ogImage, mainText, originality, relatedFor, SENSITIVE_RE, safeLog };
 if (require.main === module) {
   main().catch((e) => { console.error(safeLog(e.message)); process.exit(1); });
 }
