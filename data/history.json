@@ -10477,6 +10477,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Avustralya'daki Supre giyim markasına düzenlenen siber saldırıda 32 binden fazla müşterinin kart ve kişisel bilgileri ele geçirildi.",
       "focusKeyword": "siber saldırı"
+    },
+    {
+      "title": "Yunanistan'da grip ve Covid-19 salgınında 33 can kaybı",
+      "srcTitles": [
+        "Yunanistan'da kabus büyüyor! 1 haftada grip nedeniyle 33 kişi hayatını kaybetti",
+        "Yunanistan'da bir haftada Covid-19 ve gripten 33 kişi hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/yunanistanda-kabus-buyuyor-1-haftada-grip-nedeniyle-33-kisi-hayatini-kaybetti-7729349",
+        "https://www.ntv.com.tr/dunya/yunanistanda-bir-haftada-covid-19-ve-gripten-33-kisi-hayatini-kaybetti-1757102"
+      ],
+      "ts": 1798189292011,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Yunanistan'da 14-20 Aralık döneminde grip ve Covid-19 salgını nedeniyle 33 kişi hayatını kaybetti, hastane yatışları arttı.",
+      "focusKeyword": "grip ve Covid-19"
+    },
+    {
+      "title": "Milli sporcular 2026'da 6 bin 801 madalya kazandı",
+      "srcTitles": [
+        "Milli sporculardan 2026'da 6 bin 801 madalya",
+        "Milli sporcular 2026'da 2 bin 91'i altın olmak üzere 6 bin 801 madalya kazandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/spor/milli-sporculardan-2026da-6-bin-801-madalya-967863.html",
+        "https://www.aa.com.tr/tr/spor/milli-sporcular-2026da-2-bin-91i-altin-olmak-uzere-6-bin-801-madalya-kazandi/4170681"
+      ],
+      "ts": 1798189296771,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/milli-sporcular-2026da-6-bin-801.html",
+      "metaDescription": "Milli sporcular 2026 yılında uluslararası organizasyonlarda toplam 6 bin 801 madalya kazanarak önemli bir başarıya imza attı.",
+      "focusKeyword": "milli sporcular 2026'da 6 bin 801 madalya"
+    },
+    {
+      "title": "Bolu Belediyesi İrtikap Davasında Gerekçeli Karar Açıklandı",
+      "srcTitles": [
+        "Bolu Belediyesi'ne yönelik 'irtikap' davasında gerekçeli karar açıklandı",
+        "Bolu Belediyesine yönelik \"irtikap\" davasının gerekçeli kararı açıklandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/bolu-belediyesine-yonelik-irtikap-davasinda-gerekceli-karar-aciklandi-967862.html",
+        "https://www.sabah.com.tr/gundem/2026/12/25/bolu-belediyesine-yonelik-irtikap-davasinin-gerekceli-karari-aciklandi"
+      ],
+      "ts": 1798189302728,
+      "score": 75,
+      "originality": 20,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Bolu Belediyesi'ne yönelik irtikap davasında görevden uzaklaştırılan Tanju Özcan'ın da aralarında bulunduğu 19 sanık hakkındaki gerekçeli karar açıkla",
+      "focusKeyword": "Bolu Belediyesi"
+    },
+    {
+      "title": "Tüketici hakem heyeti başvuru limiti 237 bin TL oldu",
+      "srcTitles": [
+        "Tüketici hakem heyeti başvuru limiti artırıldı",
+        "Tüketici hakem heyeti başvuru sınırı artırıldı",
+        "Tüketici hakem heyeti başvuru sınırı artırıldı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-3937760",
+        "https://www.haberturk.com/ekonomi/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3937688",
+        "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797"
+      ],
+      "ts": 1798189306383,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tuketici-hakem-heyeti-basvuru-limiti.html",
+      "metaDescription": "Tüketici hakem heyeti başvuru limiti 2027 yılı için 237 bin liraya yükseltildi. Resmi Gazete'de yayımlanan tebliğ detayları haberimizde.",
+      "focusKeyword": "tüketici hakem heyeti başvuru limiti"
+    },
+    {
+      "title": "İtalya'da Solunum Yolu Enfeksiyonu Vakaları Arttı",
+      "srcTitles": [
+        "İtalya'da bir haftada yaklaşık 835 bin solunum yolu enfeksiyonu vakası bildirildi",
+        "İtalya'da bir haftada yaklaşık 835 bin solunum yolu enfeksiyonu vakası bildirildi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/italyada-bir-haftada-yaklasik-835-bin-solunum-yolu-enfeksiyonu-vakasi-bildirildi-967860.html",
+        "https://www.aa.com.tr/tr/dunya/italyada-bir-haftada-yaklasik-835-bin-solunum-yolu-enfeksiyonu-vakasi-bildirildi/4170748"
+      ],
+      "ts": 1798189313310,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İtalya'da 14-20 Aralık haftasında yaklaşık 835 bin solunum yolu enfeksiyonu vakası bildirildi. Kasım ortasından bu yana toplam sayı 5,5 milyona ulaştı",
+      "focusKeyword": "solunum yolu enfeksiyonu vakası"
     }
   ],
   "skipped": [
