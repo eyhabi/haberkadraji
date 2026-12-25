@@ -226,7 +226,7 @@ async function callGemini(prompt, key, model) {
   const req = () => fetchT(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-    body: JSON.stringify({ systemInstruction: { parts: [{ text: SYSTEM_TR }] }, contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.55, responseMimeType: "application/json" } })
+    body: JSON.stringify({ systemInstruction: { parts: [{ text: SYSTEM_TR }] }, contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json" } })
   }, 90000);
   const r = await req();
   const data = await r.json().catch(() => ({}));
@@ -240,8 +240,13 @@ async function callProvider(id, prompt) {
   const model = ENV[`${id.toUpperCase()}_MODEL`] || def.model;
   if (id === "gemini") {
     let last = null;
+    // Google bir modeli kapatırsa ya da kotası dolarsa sıradaki model, sonra sıradaki anahtar denenir
+    const models = [...new Set([ENV.GEMINI_MODEL || "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.1-flash-lite"])];
     for (const k of providerKeys(id)) {
-      try { return await callGemini(prompt, k, model); } catch (e) { last = e; if (e.status && ![403, 429, 503].includes(e.status) && e.status < 500) break; }
+      for (const m of models) {
+        try { return await callGemini(prompt, k, m); }
+        catch (e) { last = e; if (![404, 429, 503].includes(e.status)) break; }
+      }
     }
     throw last || new Error("Gemini anahtarı yok");
   }
@@ -299,7 +304,8 @@ async function hostImage(url, name) {
   const form = new URLSearchParams({ key: ENV.IMGBB_KEY, image: url, name: name.slice(0, 60) });
   const r = await fetchT("https://api.imgbb.com/1/upload", { method: "POST", body: form }, 30000);
   const j = await r.json().catch(() => ({}));
-  if (!r.ok || !j?.data?.url) throw new Error("ImgBB yükleme başarısız: " + (j?.error?.message || r.status));
+  // ImgBB sınıra takılırsa haber boşa gitmesin: kaynağın görsel adresi kullanılır
+  if (!r.ok || !j?.data?.url) { log("ImgBB yüklenemedi, kaynak görseli kullanılıyor:", j?.error?.message || r.status); return url; }
   return j.data.url;
 }
 
@@ -442,17 +448,26 @@ async function main() {
   const blogRows = await loadBlogRows();
   const token = DRY ? "" : await accessToken();
   const stats = { draft: 0, live: 0, skip: [] };
-  let done = 0;
+  let done = 0, aiFails = 0, aiDown = false;
   try {
     for (const c of clusters) {
       if (done >= room || (mediaMode && done>=1)) break;
       const dup = findDup(c, hist, blogRows);
       if (dup) { stats.skip.push("mükerrer"); continue; }
-      try { if (await processCluster(c, hist, token, stats, blogRows)) done++; }
-      catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message)); }
+      try { if (await processCluster(c, hist, token, stats, blogRows)) done++; aiFails = 0; }
+      catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message));
+        // Art arda 3 kez hiçbir yapay zekâ yanıt vermezse kalan adayları deneyip kotayı zorlama
+        if (e.message.startsWith("Tüm sağlayıcılar") && ++aiFails >= 3) { aiDown = true; break; }
+      }
     }
   } finally { writeHist(hist); }
   const reasons = stats.skip.reduce((m, r) => (m[r] = (m[r] || 0) + 1, m), {});
+  // ALARM: servisler çalışmıyor ve 3 saattir haber yoksa çalışma kırmızı olsun (GitHub e-posta gönderir)
+  const last = hist.items.length ? hist.items[hist.items.length - 1].ts : 0;
+  if (aiDown && !done && Date.now() - last > 3 * 3600000) {
+    log("::error::3 saatten uzun süredir haber üretilemiyor: yapay zekâ servislerinin hiçbiri yanıt vermiyor.");
+    process.exitCode = 1;
+  }
   log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
 }
 

@@ -51,6 +51,7 @@ jobs:
           MULTI_SOURCE_ONLY: ${{ vars.MULTI_SOURCE_ONLY || '1' }}
         run: node run.js
       - name: Geçmişi kaydet (mükerrer koruma için)
+        if: always()
         run: |
           git config user.name "haber-botu"
           git config user.email "haber-botu@users.noreply.github.com"
