@@ -11599,6 +11599,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/vincenzo-italiano-transfer-acklamas.html",
       "metaDescription": "Beşiktaş Teknik Direktörü Vincenzo Italiano transfer açıklaması yaparak ocak ayında stoper bölgesine takviye yapmayı öncelik haline getirdiklerini dil",
       "focusKeyword": "Vincenzo Italiano transfer açıklaması"
+    },
+    {
+      "title": "İran'dan Avustralya Deniz Kuvvetleri'ne terör örgütü kararı",
+      "srcTitles": [
+        "İran'dan misilleme. Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti",
+        "İran, Avustralya Deniz Kuvvetlerini terör örgütü ilan etti"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/irandan-misilleme-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1757240",
+        "https://www.trthaber.com/haber/dunya/iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-967887.html"
+      ],
+      "ts": 1798208695320,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran, Avustralya'nın Devrim Muhafızları Ordusu kararına misilleme olarak Avustralya Deniz Kuvvetleri'ni terör örgütü ilan etti.",
+      "focusKeyword": "Avustralya Deniz Kuvvetleri"
+    },
+    {
+      "title": "Mardin'de sokak ortasında vahşet: Esra Özkan hayatını kaybetti",
+      "srcTitles": [
+        "Mardin'de sokak ortasında katledildi: İki kardeşe önce araçla çarptı, sonra inip bıçakladı!",
+        "Yer Mardin! İki kardeşe kabusu yaşattı! Önce araçla çarptı ardından bıçakladı: Genç kadın sokak ortasında katledildi!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/mardin-de-sokak-ortasinda-katledildi-iki-kardese-once-aracla-carpti-sonra-inip-bicakladi-2568080",
+        "https://www.sabah.com.tr/yasam/yer-mardin-iki-kardese-kabusu-yasatti-once-aracla-carpti-ardindan-bicakladi-genc-kadin-sokak-ortasinda-katledildi-7729478"
+      ],
+      "ts": 1798208706643,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Mardin'in Artuklu ilçesinde iki kız kardeşe araçla çarpıp bıçaklı saldırıda bulunan şüpheli, 25 yaşındaki Esra Özkan'ın ölümüne neden oldu.",
+      "focusKeyword": "Esra Özkan"
+    },
+    {
+      "title": "Arda Güler La Liga'da Aralık Ayının En İyi 11'ine Seçildi",
+      "srcTitles": [
+        "Arda Güler, Aralık ayı en iyi 11’ine seçildi",
+        "Arda Güler, Marca’nın Aralık ayı en iyi 11’ine seçildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/25/arda-guler-aralik-ayi-en-iyi-11ine-secildi",
+        "https://www.hurriyet.com.tr/sporarena/arda-guler-marcanin-aralik-ayi-en-iyi-11ine-secildi-43426694"
+      ],
+      "ts": 1798208743072,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/arda-guler-la-ligada-aralk-aynn-en-iyi.html",
+      "metaDescription": "Real Madrid forması giyen Arda Güler, sergilediği performansla Radio Marca tarafından La Liga'da Aralık ayının en iyi 11'ine dahil edildi.",
+      "focusKeyword": "Arda Güler"
+    },
+    {
+      "title": "Türkiye, Selçuklu ve İlhanlı Dönemi Eserlerini İran'a İade Ediyor",
+      "srcTitles": [
+        "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
+        "Selçuklu ve İlhanlı dönemlerine ait İran kökenli 18 tarihî eser İran’a teslim edilecek"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/25/turkiye-selcuklu-ve-ilhanli-donemlerine-ait-18-eseri-irana-iade-ediyor",
+        "https://www.hurriyet.com.tr/gundem/selcuklu-ve-ilhanli-donemlerine-ait-iran-kokenli-18-tarihi-eser-irana-teslim-edilecek-43426703"
+      ],
+      "ts": 1798208746847,
+      "score": 95,
+      "originality": 18,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye, İstanbul'daki bir koleksiyonerin başvurusuyla ortaya çıkan Selçuklu ve İlhanlı dönemine ait 18 tarihi eseri İran'a iade ediyor.",
+      "focusKeyword": "Selçuklu ve İlhanlı dönemine ait 18 tarihî eser"
+    },
+    {
+      "title": "Rafadan Tayfa Gordion filminin Ankara galası düzenlendi",
+      "srcTitles": [
+        "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası Ankara'da yapıldı",
+        "Rafadan Tayfa Gordion filminin galası İstanbul'da yapıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373",
+        "https://www.trthaber.com/videolar/rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi-78368.html"
+      ],
+      "ts": 1798208753692,
+      "score": 100,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rafadan-tayfa-gordion-filminin-ankara.html",
+      "metaDescription": "TRT ve ISF Studios ortak yapımı Rafadan Tayfa Gordion animasyon filminin Ankara ön gösterimi yapıldı. İşte detaylar.",
+      "focusKeyword": "Rafadan Tayfa Gordion"
     }
   ],
   "skipped": [
