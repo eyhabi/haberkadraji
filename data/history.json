@@ -11739,6 +11739,48 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Pakistan'da cenaze saldırısı sonucu en az 27 kişi yaşamını yitirdi. Hayber Pahtunhva eyaletinde yaşanan patlamanın detayları ve tepkiler haberimizde.",
       "focusKeyword": "Pakistan'da cenaze saldırısı"
+    },
+    {
+      "title": "Ertuğrul Doğan'dan Hacıosmanoğlu'na Yanıt: Destek Yok",
+      "srcTitles": [
+        "Kulüpler Birliği Başkanı Doğan'dan Hacıosmanoğlu'na yanıt: 'Destek olan bir başkan yok'",
+        "Kulüpler Birliği'nden İbrahim Hacıosmanoğlu'nun sözlerine yanıt: 'Destek olan bir başkan yok'"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261225/kulupler-birligi-baskani-dogandan-haciosmanogluna-yanit-destek-olan-bir-baskan-yok-1111268913.html",
+        "https://www.cumhuriyet.com.tr/spor/kulupler-birligi-nden-ibrahim-haciosmanoglu-nun-sozlerine-yanit-destek-olan-bir-baskan-yok-2568073"
+      ],
+      "ts": 1798210888601,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ertugrul-dogandan-hacosmanogluna-yant.html",
+      "metaDescription": "Kulüpler Birliği Başkanı Ertuğrul Doğan, TFF Başkanı İbrahim Hacıosmanoğlu'nun yüzde 90 destek iddiasının gerçeği yansıtmadığını açıkladı.",
+      "focusKeyword": "Ertuğrul Doğan"
+    },
+    {
+      "title": "TUSAŞ Milli Muharip Uçak KAAN-1'in yeni görüntülerini paylaştı",
+      "srcTitles": [
+        "KAAN1'in yeni görüntüleri paylaşıldı",
+        "KAAN1'in yeni görüntüleri paylaşıldı",
+        "KAAN P1'in yeni görüntüleri yayınlandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/savunma/kaan-1in-yeni-goruntuleri-paylasildi-967901.html",
+        "https://www.trthaber.com/videolar/kaan-1in-yeni-goruntuleri-paylasildi-78381.html",
+        "https://www.ntv.com.tr/turkiye/video-kaan-p1in-yeni-goruntuleri-yayinlandi-1757168"
+      ],
+      "ts": 1798210895233,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türk Havacılık ve Uzay Sanayii AŞ, Milli Muharip Uçak KAAN-1'in yeni görüntülerini ve uçuş detaylarını resmi hesaplarından paylaştı.",
+      "focusKeyword": "KAAN-1"
     }
   ],
   "skipped": [
