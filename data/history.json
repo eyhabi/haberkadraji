@@ -10373,6 +10373,114 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Türkiye Ekonomi Politikaları Araştırma Vakfı bültenine göre gıda enflasyonu aralık ayında yükseldi ve yıllık oran yüzde 34,4 oldu.",
       "focusKeyword": "gıda enflasyonu"
+    },
+    {
+      "title": "İtalya'da Meloni hükümeti 2026'yı geride bıraktı",
+      "srcTitles": [
+        "İtalya'da Meloni hükümeti 2026'yı sınamalarla geçirdi, gözler 2027 seçimlerinde",
+        "Meloni hükümeti İtalya'da 2026'yı sınamalarla geçirdi, en uzun ömürlü hükümet oldu"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/italyada-meloni-hukumeti-2026yi-sinamalarla-gecirdi-gozler-2027-secimlerinde/4170736",
+        "https://www.haberler.com/guncel/meloni-hukumeti-italya-da-2026-yi-sinamalarla-20560624-haberi/"
+      ],
+      "ts": 1798187480419,
+      "score": 100,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/italyada-meloni-hukumeti-2026y-geride.html",
+      "metaDescription": "İtalya'da Giorgia Meloni liderliğindeki sağ koalisyon hükümeti 2026'yı geride bırakırken gözler 2027'deki genel seçimlere çevrildi.",
+      "focusKeyword": "Meloni hükümeti"
+    },
+    {
+      "title": "2026 Yılı Ekonomik Gelişmeleri ve Küresel Piyasalar",
+      "srcTitles": [
+        "Ekonomide 2026 böyle geçti",
+        "Finansal piyasalarda 2026 böyle geçti",
+        "Enerjide 2026 böyle geçti",
+        "Ekonomide 2026 böyle geçti"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/ekonomide-2026-boyle-gecti-3937751",
+        "https://www.aa.com.tr/tr/ekonomi/finansal-piyasalarda-2026-boyle-gecti/4170670",
+        "https://www.aa.com.tr/tr/ekonomi/enerjide-2026-boyle-gecti/4170666",
+        "https://www.aa.com.tr/tr/ekonomi/ekonomide-2026-boyle-gecti/4170660"
+      ],
+      "ts": 1798187491847,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2026-yl-ekonomik-gelismeleri-ve-kuresel.html",
+      "metaDescription": "2026 yılı ekonomik gelişmeleri, büyüme oranları, küresel piyasalardaki jeopolitik etkiler ve Türkiye'nin ekonomi politikaları.",
+      "focusKeyword": "ekonomik gelişmeleri"
+    },
+    {
+      "title": "El Nino 2026'da Rekor Sıcaklık ve Afetlere Yol Açtı",
+      "srcTitles": [
+        "El Nino hava olayı, 2026'da rekor sıcaklıklar ve afetlerle etkisini gösterdi",
+        "El Nino hava olayı, 2026'da rekor sıcaklıklar ve afetlerle etkisini gösterdi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi-967857.html",
+        "https://www.aa.com.tr/tr/gundem/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi/4170706"
+      ],
+      "ts": 1798187498802,
+      "score": 100,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/el-nino-2026da-rekor-scaklk-ve-afetlere.html",
+      "metaDescription": "2026 yılında etkisini gösteren El Nino hava olayı, küresel sıcaklık rekorları ve sel ile kuraklık gibi doğal afetleri beraberinde getirdi.",
+      "focusKeyword": "El Nino"
+    },
+    {
+      "title": "Kelechi Iheanacho 1. Lig'de İlk Yarının Gol Rekorunu Kırdı",
+      "srcTitles": [
+        "1. Lig'in ilk devresine Bursasporlu Iheanacho damga vurdu",
+        "1. Lig'in ilk devresine Bursasporlu Iheanacho damga vurdu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/25/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu",
+        "https://www.aa.com.tr/tr/spor/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu/4170680"
+      ],
+      "ts": 1798187562516,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kelechi-iheanacho-1-ligde-ilk-yarnn-gol.html",
+      "metaDescription": "Bursasporlu Kelechi Iheanacho, Trendyol 1. Lig'in ilk devresinde attığı 22 golle 2001-2002 sezonundan bu yana elde edilen en yüksek ilk yarı skoruna u",
+      "focusKeyword": "Kelechi Iheanacho"
+    },
+    {
+      "title": "Avustralya'da Supre'ye siber saldırı: Kart bilgileri çalındı",
+      "srcTitles": [
+        "Avustralya'da giyim markasına yönelik siber saldırıda binlerce müşterinin kart bilgileri ele geçirildi",
+        "Avustralya'da giyim markasına yönelik siber saldırıda binlerce müşterinin kart bilgileri ele geçirildi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi-967848.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi/4170586"
+      ],
+      "ts": 1798187566840,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Avustralya'daki Supre giyim markasına düzenlenen siber saldırıda 32 binden fazla müşterinin kart ve kişisel bilgileri ele geçirildi.",
+      "focusKeyword": "siber saldırı"
     }
+  ],
+  "skipped": [
+    "https://www.dunya.com/saglik/bakan-isikhan-duyurdu-66-ilac-daha-geri-odeme-listesinde-haberi-852192",
+    "https://www.sabah.com.tr/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-7729296"
   ]
 }
