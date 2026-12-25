@@ -11089,6 +11089,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "EPDK, 2027 yılında elektrik, doğalgaz, petrol ve LPG piyasalarında uygulanacak idari para cezalarını yüzde 27,83 oranında artırarak Resmi Gazete'de ya",
       "focusKeyword": "idari para cezaları"
+    },
+    {
+      "title": "Muğla'da bazaya sıkışarak hayatını kaybeden Erva öğretmen defnedildi",
+      "srcTitles": [
+        "Muğla'da Erva öğretmen son yolculuğuna uğurlandı",
+        "Erva öğretmen son yolculuğuna uğurlandı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/muglada-erva-ogretmen-son-yolculuguna-ugurlandi-3513183",
+        "https://www.sabah.com.tr/yasam/erva-ogretmen-son-yolculuguna-ugurlandi-7729406"
+      ],
+      "ts": 1798200079641,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/muglada-bazaya-sksarak-hayatn-kaybeden.html",
+      "metaDescription": "Muğla'da evinde bazaya sıkışarak vefat eden İngilizce öğretmeni Erva Özdemir memleketi Adana'da son yolculuğuna uğurlandı.",
+      "focusKeyword": "Erva öğretmen"
+    },
+    {
+      "title": "46 ilde sahte alkol operasyonu: 350 milyonluk vurgun",
+      "srcTitles": [
+        "İçişleri Bakanlığı duyurdu! 46 ilde sahte alkol operasyonu: 350 milyon TL'lik sahte içki ele geçirildi",
+        "46 ilde sahte içki operasyonu. 350 milyon liralık kaçak alkol ele geçirildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/icisleri-bakanligi-duyurdu-46-ilde-sahte-alkol-operasyonu-350-milyon-tllik-sahte-icki-ele-gecirildi-7729428",
+        "https://www.ntv.com.tr/turkiye/46-ilde-sahte-icki-operasyonu-350-milyon-liralik-kacak-alkol-ele-gecirildi-1757218"
+      ],
+      "ts": 1798200082877,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/46-ilde-sahte-alkol-operasyonu-350.html",
+      "metaDescription": "İçişleri Bakanlığı koordinesinde 46 ilde düzenlenen sahte alkol operasyonlarında 350 milyon TL değerinde kaçak ürün ele geçirildi, 148 şüpheli yakalan",
+      "focusKeyword": "sahte alkol operasyonu"
+    },
+    {
+      "title": "Aston Villa, Emiliano Buendia'nın Sözleşmesini Uzattı",
+      "srcTitles": [
+        "Aston Villa, Buendia'nın sözleşmesini uzattı!",
+        "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/aston-villa-emiliano-buendia-nin-sozlesmesini-uzatti-3937821",
+        "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941"
+      ],
+      "ts": 1798200087683,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/aston-villa-emiliano-buendiann.html",
+      "metaDescription": "Aston Villa, Fenerbahçe'nin transfer gündemindeki Emiliano Buendia ile 2029 yılına kadar yeni sözleşme imzaladığını duyurdu.",
+      "focusKeyword": "Emiliano Buendia"
+    },
+    {
+      "title": "Milli İstihbarat Akademisi ilk mezunlarını verdi",
+      "srcTitles": [
+        "Milli İstihbarat Akademisi ilk mezunlarını verdi",
+        "Milli İstihbarat Akademisi ilk mezunlarını verdi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/egitim/milli-istihbarat-akademisi-ilk-mezunlarini-verdi-967882.html",
+        "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910"
+      ],
+      "ts": 1798200091447,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/milli-istihbarat-akademisi-ilk.html",
+      "metaDescription": "Milli İstihbarat Akademisi ilk mezunlarını verdi. MİT Başkanı İbrahim Kalın, törende yaptığı konuşmada kavram üretmenin önemine dikkat çekti.",
+      "focusKeyword": "Milli İstihbarat Akademisi"
+    },
+    {
+      "title": "Finlandiya'da Düşürülen Cisim Rus Seyir Füzesi Çıktı",
+      "srcTitles": [
+        "Finlandiya Cumhurbaşkanı Stubb, düşürülen cismin Rus seyir füzesi olduğunu doğruladı",
+        "Finlandiya: Düşürülen nesne Rus seyir füzesi"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/finlandiya-cumhurbaskani-stubb-dusurulen-cismin-20561499-haberi/",
+        "https://www.bloomberght.com/finlandiya-dusurulen-nesne-rus-seyir-fuzesi-3798890"
+      ],
+      "ts": 1798200096076,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/finlandiyada-dusurulen-cisim-rus-seyir.html",
+      "metaDescription": "Finlandiya'da düşürülen hava cisminin Rus seyir füzesi olduğu doğrulandı. Cumhurbaşkanı Stubb askeri tehdit bulunmadığını açıkladı.",
+      "focusKeyword": "Rus seyir füzesi"
     }
   ],
   "skipped": [
