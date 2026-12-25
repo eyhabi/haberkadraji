@@ -10787,10 +10787,113 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/gumruk-birliginin-guncellenmesi-2027de.html",
       "metaDescription": "İKV Başkanı Ayhan Zeytinoğlu, Gümrük Birliği'nin güncellenmesi ve Made in Europe kapsamının 2027'de Türkiye-AB ilişkilerinde öne çıkacağını belirtti.",
       "focusKeyword": "Gümrük Birliği'nin güncellenmesi"
+    },
+    {
+      "title": "Ekrem İmamoğlu diploma davası 29 Ocak'a ertelendi",
+      "srcTitles": [
+        "SON DAKİKA... Ekrem İmamoğlu'na diploma davası 29 Ocak'a ertelendi",
+        "Ekrem İmamoğlu'nun diploma davası 29 Ocak'a ertelendi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-ekrem-imamogluna-diploma-davasi-29-ocaka-ertelendi-3513173",
+        "https://www.hurriyet.com.tr/gundem/ekrem-imamoglu-diploma-davasinda-6-kez-hakim-karsisinda-43426541"
+      ],
+      "ts": 1798194772957,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ekrem-imamoglu-diploma-davas-29-ocaka.html",
+      "metaDescription": "Ekrem İmamoğlu diploma davası Silivri'de görülen 6. duruşmanın ardından 29 Ocak tarihine ertelendi. Sanık 8 yıl 9 aya kadar hapisle yargılanıyor.",
+      "focusKeyword": "Ekrem İmamoğlu diploma davası"
+    },
+    {
+      "title": "Güney Kore'nin gümrük sistemine siber saldırı: 860 bin veri",
+      "srcTitles": [
+        "Güney Kore'nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir",
+        "Güney Kore'nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir/4170863",
+        "https://www.trthaber.com/haber/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir-967873.html"
+      ],
+      "ts": 1798194781271,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Güney Kore gümrük beyannamesi sistemine düzenlenen siber saldırı nedeniyle yaklaşık 860 bin kişinin kişisel verisi sızdırılmış olabilir.",
+      "focusKeyword": "Güney Kore'nin gümrük sistemine siber saldırı"
+    },
+    {
+      "title": "Trabzonspor'un Yeni Transferi Richarlison Tarihe Geçti",
+      "srcTitles": [
+        "Richarlison, Trabzonspor'un 210’uncu yabancısı oldu",
+        "Richarlison, Trabzonspor'un 210’uncu yabancısı oldu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/25/richarlison-trabzonsporun-210uncu-yabancisi-oldu",
+        "https://www.hurriyet.com.tr/sporarena/richarlison-trabzonsporun-210uncu-yabancisi-oldu-43426675"
+      ],
+      "ts": 1798194785087,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonsporun-yeni-transferi.html",
+      "metaDescription": "Trabzonspor'un yeni transferi Richarlison kulübün 210'uncu yabancı futbolcusu olurken, Brezilyalı oyuncu istatistiklerinde de 20. sıraya yerleşti.",
+      "focusKeyword": "Trabzonspor"
+    },
+    {
+      "title": "Trabzonspor Başkanı Ertuğrul Doğan'dan Richarlison açıklaması",
+      "srcTitles": [
+        "Ertuğrul Doğan'dan transfer müjdesi! \"Richarlison sadece başlangıç\"",
+        "Ertuğrul Doğan'dan transfer müjdesi: 'Richarlison yalnızca bir başlangıç'"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/25/ertugrul-dogandan-transfer-mujdesi-richarlison-sadece-baslangic",
+        "https://www.cumhuriyet.com.tr/spor/ertugrul-dogan-dan-transfer-mujdesi-richarlison-yalnizca-bir-baslangic-2567992"
+      ],
+      "ts": 1798194788202,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-baskan-ertugrul-dogandan_0231386520.html",
+      "metaDescription": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan, Richarlison transferinin yalnızca bir başlangıç olduğunu ve yeni sürprizlerin yolda bulunduğunu açıkladı.",
+      "focusKeyword": "Richarlison"
+    },
+    {
+      "title": "PFDK'den Süper Lig Kulüplerine Para ve Bloke Cezası Yağdı",
+      "srcTitles": [
+        "PFDK'den 4 Süper Lig kulübüne para cezası!",
+        "PFDK'den 4 Süper Lig kulübüne para cezası"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/pfdk-den-4-super-lig-kulubune-para-cezasi-3937789",
+        "https://www.aa.com.tr/tr/spor/pfdkden-4-super-lig-kulubune-para-cezasi/4170824"
+      ],
+      "ts": 1798194793074,
+      "score": 80,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye Futbol Federasyonu Profesyonel Futbol Disiplin Kurulu, Trendyol Süper Lig'in yanı sıra çeşitli liglerdeki kulüp ve isimlere cezalar açıkladı.",
+      "focusKeyword": "PFDK"
     }
   ],
   "skipped": [
     "https://www.dunya.com/saglik/bakan-isikhan-duyurdu-66-ilac-daha-geri-odeme-listesinde-haberi-852192",
-    "https://www.sabah.com.tr/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-7729296"
+    "https://www.sabah.com.tr/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-7729296",
+    "https://www.dw.com/tr/reuters-türkiye-s-400-leri-endonezya-ya-gönderiyor/a-80294464?maca=tur-rss-tur-all-1495-rdf",
+    "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
+    "https://tr.euronews.com/2026/12/25/reuters-turkiye-s-400leri-endonezyaya-gondermeye-hazirlaniyor"
   ]
 }
