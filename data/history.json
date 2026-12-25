@@ -11699,6 +11699,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/rafadan-tayfa-gordion-filminin-ankara.html",
       "metaDescription": "TRT ve ISF Studios ortak yapımı Rafadan Tayfa Gordion animasyon filminin Ankara ön gösterimi yapıldı. İşte detaylar.",
       "focusKeyword": "Rafadan Tayfa Gordion"
+    },
+    {
+      "title": "AK Parti'li Zorlu'dan KAAN ve Maturidi Vurgusu",
+      "srcTitles": [
+        "AK Parti Genel Başkan Yardımcısı Zorlu'dan KAAN için \"Türk aklının zaferi\" değerlendirmesi",
+        "AK Parti Genel Başkan Yardımcısı Zorlu'dan KAAN için \"Türk aklının zaferi\" değerlendirmesi:"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-kaan-icin-turk-aklinin-zaferi-degerlendirmesi/4171118",
+        "https://www.haberler.com/guncel/ak-parti-genel-baskan-yardimcisi-zorlu-dan-kaan-20562072-haberi/"
+      ],
+      "ts": 1798209078404,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ak-partili-zorludan-kaan-ve-maturidi.html",
+      "metaDescription": "AK Parti'li Kürşad Zorlu, Konya'daki Uluslararası Maturidi Araştırmaları Sempozyumu'nda milli muharip uçak KAAN ve Türk dünyası ilişkilerini değerlend",
+      "focusKeyword": "KAAN"
+    },
+    {
+      "title": "Pakistan'da Cenaze Saldırısı: En Az 27 Kişi Hayatını Kaybetti",
+      "srcTitles": [
+        "Pakistan'da cenaze törenine saldırı: 27 ölü",
+        "Pakistan'da cenaze namazına bombalı saldırı: 27 ölü, 52 yaralı"
+      ],
+      "links": [
+        "https://www.dw.com/tr/pakistan-da-cenaze-törenine-saldırı-27-ölü/a-80292048?maca=tur-rss-tur-all-1495-rdf",
+        "https://www.ntv.com.tr/dunya/pakistanda-cenaze-namazina-bombali-saldiri-27-olu-52-yarali-1757060"
+      ],
+      "ts": 1798209113134,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Pakistan'da cenaze saldırısı sonucu en az 27 kişi yaşamını yitirdi. Hayber Pahtunhva eyaletinde yaşanan patlamanın detayları ve tepkiler haberimizde.",
+      "focusKeyword": "Pakistan'da cenaze saldırısı"
     }
   ],
   "skipped": [
