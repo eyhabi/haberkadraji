@@ -11189,6 +11189,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/finlandiyada-dusurulen-cisim-rus-seyir.html",
       "metaDescription": "Finlandiya'da düşürülen hava cisminin Rus seyir füzesi olduğu doğrulandı. Cumhurbaşkanı Stubb askeri tehdit bulunmadığını açıkladı.",
       "focusKeyword": "Rus seyir füzesi"
+    },
+    {
+      "title": "Galaxy S27 serisi sızdırıldı: Dört yeni model geliyor",
+      "srcTitles": [
+        "Galaxy S27 serisinin özellikleri sızdırıldı: Dört model geliyor",
+        "Samsung Galaxy S27 Serisinin Özellikleri Sızdırıldı: Dört Model Geliyor"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/galaxy-s27-serisinin-ozellikleri-sizdirildi-dort-model-geliyor--214646",
+        "https://www.webtekno.com/samsung-galaxy-s27-serisinin-ozellikleri-sizdirildi-h231236.html"
+      ],
+      "ts": 1798201890797,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galaxy-s27-serisi-szdrld-dort-yeni.html",
+      "metaDescription": "Samsung Galaxy S27 serisinin işlemci, kamera ve ekran özellikleri sızdırıldı. Ocak sonu veya şubat başında dört yeni model tanıtılacak.",
+      "focusKeyword": "Galaxy S27 serisi"
+    },
+    {
+      "title": "AK Parti Sözcüsü Ömer Çelik'ten Suriye'deki saldırıya kınama",
+      "srcTitles": [
+        "AK Parti Sözcüsü Çelik: Suriyenin egemenliğine ve huzuruna dönük her türlü saldırının karşısındayız",
+        "AK Parti Sözcüsü Çelik: Suriye’nin huzuruna dönük her türlü saldırının karşısındayız"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-suriyenin-egemenligine-ve-huzuruna-donuk-her-turlu-saldirinin-karsisindayiz-967883.html",
+        "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-suriyenin-huzuruna-donuk-her-turlu-saldirinin-karsisindayiz-43426842"
+      ],
+      "ts": 1798201895405,
+      "score": 85,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AK Parti Sözcüsü Ömer Çelik, Suriye'nin başkenti Şam'da düzenlenen bombalı terör saldırısını lanetleyerek egemenlik vurgusu yaptı.",
+      "focusKeyword": "Ömer Çelik"
+    },
+    {
+      "title": "Dışişleri Bakanlığından Şam'daki Bombalı Saldırıya Kınama",
+      "srcTitles": [
+        "Dışişleri Bakanlığı, Suriye'deki saldırıyı kınadı",
+        "Dışişleri Bakanlığı, Suriye'deki bombalı saldırıyı en güçlü şekilde kınadı"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/disisleri-bakanligi-suriye-deki-bombali-saldiriyi-en-guclu-sekilde-kinadi-3937824",
+        "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938"
+      ],
+      "ts": 1798201903396,
+      "score": 85,
+      "originality": 27,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da gerçekleşen ve can kayıplarına yol açan bombalı saldırıyı en güçlü şekilde kınadı.",
+      "focusKeyword": "Dışişleri Bakanlığı"
+    },
+    {
+      "title": "Ekrem İmamoğlu'nun Kişisel Verileri Yayma Davası Başladı",
+      "srcTitles": [
+        "İmamoğlu'nun kişisel verileri hukuka aykırı olarak yaymak suçundan yargılanmasına başlandı",
+        "Ekrem İmamoğlu'nun \"kişisel verileri hukuka aykırı olarak yaymak\" suçundan yargılanmasına başlandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi-967880.html",
+        "https://www.aa.com.tr/tr/gundem/ekrem-imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi/4170917"
+      ],
+      "ts": 1798201908397,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Görevden uzaklaştırılan Ekrem İmamoğlu kişisel verileri hukuka aykırı yaymak suçuyla 7 yıla kadar hapis istemiyle hâkim karşısına çıktı.",
+      "focusKeyword": "kişisel verileri hukuka aykırı olarak yaymak"
+    },
+    {
+      "title": "ABD Başkanı Trump'tan çip ihracatı kısıtlamalarına onay",
+      "srcTitles": [
+        "Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalayacağını belirtti",
+        "Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalayacağını belirtti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti-967844.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti/4170565"
+      ],
+      "ts": 1798201913435,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abd-baskan-trumptan-cip-ihracat.html",
+      "metaDescription": "ABD Başkanı Donald Trump, çip sektörü ve iki ülke ilişkilerine dair çekincelere rağmen çip ihracatı kısıtlamalarını imzalayacağını duyurdu.",
+      "focusKeyword": "çip ihracatı"
     }
   ],
   "skipped": [
@@ -11196,6 +11296,9 @@
     "https://www.sabah.com.tr/ekonomi/bakan-isikhan-duyurdu-66-ilac-daha-sgknin-geri-odeme-listesinde-7729296",
     "https://www.dw.com/tr/reuters-türkiye-s-400-leri-endonezya-ya-gönderiyor/a-80294464?maca=tur-rss-tur-all-1495-rdf",
     "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
-    "https://tr.euronews.com/2026/12/25/reuters-turkiye-s-400leri-endonezyaya-gondermeye-hazirlaniyor"
+    "https://tr.euronews.com/2026/12/25/reuters-turkiye-s-400leri-endonezyaya-gondermeye-hazirlaniyor",
+    "https://www.ntv.com.tr/dunya/turkiyeden-samdaki-bombali-saldiriya-tepki-1757226",
+    "https://www.trthaber.com/haber/gundem/turkiyeden-suriyedeki-bombali-saldiriya-tepki-967881.html",
+    "https://www.hurriyet.com.tr/dunya/turkiyeden-samdaki-saldiriya-kinama-43426807"
   ]
 }
