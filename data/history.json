@@ -1,86 +1,6 @@
 {
   "items": [
     {
-      "title": "Trabzonspor Kızılyıldız maçı hazırlıklarına başladı",
-      "srcTitles": [
-        "Trabzonspor'da Kızılyıldız maçı mesaisi!",
-        "Trabzonspor'da Kızılyıldız mesaisi başladı!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/trabzonspor-da-kizilyildiz-maci-mesaisi-3934931",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/14/trabzonsporda-kizilyildiz-mesaisi-basladi"
-      ],
-      "ts": 1797265923866,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-kzlyldz-mac-hazrlklarna.html",
-      "metaDescription": "Trabzonspor, UEFA Konferans Ligi 6. haftasında Sırbistan'da oynayacağı Kızılyıldız maçı hazırlıklarına teknik direktör Thomas Reis yönetiminde başladı.",
-      "focusKeyword": "Kızılyıldız maçı"
-    },
-    {
-      "title": "Meta Çökmesi Sonrası Erişim Sorunları Giderildi",
-      "srcTitles": [
-        "Meta'dan kesinti açıklaması: Siber saldırı değil",
-        "Meta'dan kesinti açıklaması"
-      ],
-      "links": [
-        "https://www.bloomberght.com/meta-dan-kesinti-aciklamasi-siber-saldiri-degil-3797641",
-        "https://www.haberturk.com/ekonomi/meta-yasanan-kesintinin-siber-saldiri-kaynakli-olmadigini-bildirdi-3934914"
-      ],
-      "ts": 1797265932423,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Meta uygulamalarında yaşanan erişim sorunları giderildi. Şirket, kesintinin siber saldırı kaynaklı olmadığını açıkladı.",
-      "focusKeyword": "Meta"
-    },
-    {
-      "title": "Anthropic CEO'su Amodei: Yapay Zeka Nasıl Çalışıyor Bilmiyoruz",
-      "srcTitles": [
-        "Dünyayı değiştiriyorlar ama yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
-        "Anthropic: Yapay zeka modellerinin nasıl çalıştığını bilmiyoruz"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz--214175",
-        "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz-966466.html"
-      ],
-      "ts": 1797265941414,
-      "score": 90,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/anthropic-ceosu-amodei-yapay-zeka-nasl.html",
-      "metaDescription": "Anthropic CEO'su Dario Amodei, yapay zeka modellerinin iç işleyişini tam olarak bilmediklerini belirterek sürecin bitki yetiştirmeye benzediğini söyledi.",
-      "focusKeyword": "yapay zeka modellerinin nasıl çalıştığını"
-    },
-    {
-      "title": "Rusya'dan dondurulmuş varlık tepkisi: Kabul edilemez",
-      "srcTitles": [
-        "Rusya: AB’nin dondurulmuş Rus varlıklarının kullanma planı kabul edilemez",
-        "Rusya: AB'nin dondurulmuş Rus varlıklarını kullanma planları kabul edilemez"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/dunya/rusya-abnin-dondurulmus-rus-varliklarinin-kullanma-plani-kabul-edilemez-7722093",
-        "https://www.trthaber.com/haber/dunya/rusya-abnin-dondurulmus-rus-varliklarini-kullanma-planlari-kabul-edilemez-966526.html"
-      ],
-      "ts": 1797267694043,
-      "score": 80,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Rusya Dışişleri Bakanlığı, Avrupa Birliği'nin dondurulmuş Rus varlıkları gelirlerini Ukrayna'ya aktarma planına tepki gösterdi.",
-      "focusKeyword": "dondurulmuş Rus varlıkları"
-    },
-    {
       "title": "Beşiktaş ile Gaziantep FK Maçı 15. Hafta Süper Lig'de 20.00'de",
       "srcTitles": [
         "CANLI | Süper Lig’de Gaziantep FK - Beşiktaş maçı! İlk 11'ler belli oldu",
@@ -12673,6 +12593,86 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İsrail Başbakanı Gadi Eisenkot'un, Tahran'ın kimyasal silah programını öncelikli bir tehdit olarak görmediği bildirildi.",
       "focusKeyword": "kimyasal silah programını"
+    },
+    {
+      "title": "Konya'da Uluslararası Maturudi Araştırmaları Sempozyumu Sona Erdi",
+      "srcTitles": [
+        "Konya'da \"Uluslararası Maturudi Araştırmaları Sempozyumu\" sona erdi",
+        "Konya'da \"Uluslararası Maturudi Araştırmaları Sempozyumu\" sona erdi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/konyada-uluslararasi-maturudi-arastirmalari-sempozyumu-sona-erdi/4171756",
+        "https://www.haberler.com/guncel/konya-da-uluslararasi-maturudi-arastirmalari-20564212-haberi/"
+      ],
+      "ts": 1798288284647,
+      "score": 85,
+      "originality": 18,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Konya'da düzenlenen Uluslararası Maturudi Araştırmaları Sempozyumu bilimsel oturumlar ve sonuç bildirgesinin okunmasıyla tamamlandı.",
+      "focusKeyword": "Uluslararası Maturudi Araştırmaları Sempozyumu"
+    },
+    {
+      "title": "Çiğ süt tip sözleşmelerindeki yeni düzenleme memnuniyet yarattı",
+      "srcTitles": [
+        "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
+        "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun"
+      ],
+      "links": [
+        "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990",
+        "https://www.aa.com.tr/tr/ekonomi/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun/4171559"
+      ],
+      "ts": 1798288288746,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çiğ süt tip sözleşmeleri yenilendi. Tarım ve Bakanlığı düzenlemesiyle üretici fiyat dalgalanmalarından korunacak ve aracılar devre dışı kalacak.",
+      "focusKeyword": "çiğ süt tip sözleşmeleri"
+    },
+    {
+      "title": "Ankara'da bazı yollar yarın trafiğe kapatılacak",
+      "srcTitles": [
+        "Ankara'da yarın bazı yollar trafiğe kapatılacak",
+        "Ankaralılar dikkat: Yarın bazı yollar trafiğe kapatılacak"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/ankarada-yarin-bazi-yollar-trafige-kapatilacak-967981.html",
+        "https://anlatilaninotesi.com.tr/20261226/ankaralilar-dikkat-yarin-bazi-yollar-trafige-kapatilacak-1111278903.html"
+      ],
+      "ts": 1798288294245,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ankara'da Atatürk'ün Ankara'ya gelişinin 107. yıl dönümü etkinlikleri nedeniyle yarın bazı yollar çift yönlü olarak trafiğe kapatılacak.",
+      "focusKeyword": "Ankara'da bazı yollar yarın trafiğe kapatılacak"
+    },
+    {
+      "title": "Meta platformlarında erişim sorunu: Düzeldi mi?",
+      "srcTitles": [
+        "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
+        "Meta Çöktü mü? Facebook, Instagram ve WhatsApp'a Erişim Sorunu Yaşanıyor"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/teknoloji/sosyal-medyada-kuresel-kesinti-facebook-whatsapp-ve-instagramda-erisim-sorunlari-yasandi-1755394",
+        "https://www.hurriyet.com.tr/teknoloji/meta-coktu-mu-facebook-instagram-ve-whatsappa-erisim-sorunu-yasaniyor-43413385"
+      ],
+      "ts": 1798288299384,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/meta-platformlarnda-erisim-sorunu.html",
+      "metaDescription": "Instagram, Facebook ve WhatsApp'ta 14 Aralık 2026'da yaşanan erişim sorunu ve detayları. Meta'dan açıklama ve son durum.",
+      "focusKeyword": "erişim sorunu"
     }
   ],
   "skipped": [
