@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Andy Burnham: Kalıcı ateşkesi sağlayacak tek kişi Putin",
-      "srcTitles": [
-        "İngiltere: Ateşkesi sağlayacak tek Putin",
-        "İngiltere Başbakanı: Ukrayna'da kalıcı ateşkesi sağlayacak tek bir kişi var, o da Putin"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/ingiltere-ateskesi-saglayacak-tek-putin-3934954",
-        "https://www.aa.com.tr/tr/dunya/ingiltere-basbakani-ukraynada-kalici-ateskesi-saglayacak-tek-bir-kisi-var-o-da-putin/4158734"
-      ],
-      "ts": 1797276713846,
-      "score": 100,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/andy-burnham-kalc-ateskesi-saglayacak.html",
-      "metaDescription": "İngiltere Başbakanı Andy Burnham, Miami'deki G20 Zirvesi'nde Ukrayna savaşında kalıcı ateşkesi sağlayabilecek tek kişinin Putin olduğunu söyledi.",
-      "focusKeyword": "kalıcı ateşkes"
-    },
-    {
       "title": "Bakan Çiftçi'den Polis Akademisi Gölbaşı Yerleşkesine Ziyaret",
       "srcTitles": [
         "Bakan Çiftçi, Polis Akademisini ziyaret etti: “İlim ve irfan yuvasıdır”",
@@ -12675,6 +12655,28 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/hurmuz-bogaznda-mayna-carpan-petrol.html",
       "metaDescription": "Hürmüz Boğazı'nda seyreden iki petrol tankeri deniz mayınına çarparak alev aldı. Olayın detayları ve bölgedeki son gelişmeler haberimizde.",
       "focusKeyword": "Hürmüz Boğazı"
+    },
+    {
+      "title": "Isparta Merkezli Kaçak Medikal Ürün Operasyonu: 21 Gözaltı",
+      "srcTitles": [
+        "6 ilde eş zamanlı kaçak medikal ürün operasyonu: 21 gözaltı",
+        "Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11'i uzman doktor 21 gözaltı",
+        "Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11’i uzman doktor 21 gözaltı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/6-ilde-es-zamanli-kacak-medikal-urun-operasyonu-21-gozalti-7730158",
+        "https://www.ntv.com.tr/turkiye/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-1757389",
+        "https://www.hurriyet.com.tr/gundem/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-43428139"
+      ],
+      "ts": 1798306301991,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/isparta-merkezli-kacak-medikal-urun.html",
+      "metaDescription": "Isparta merkezli 6 ilde düzenlenen kaçak medikal ürün operasyonu kapsamında aralarında 11 uzman doktorun da yer aldığı 21 şüpheli gözaltına alındı.",
+      "focusKeyword": "kaçak medikal ürün operasyonu"
     }
   ],
   "skipped": [
@@ -12691,6 +12693,8 @@
     "https://www.haberler.com/spor/kadinlar-turkiye-kupasi-finalinde-yarin-fenerbahce-20564144-haberi/",
     "https://www.cnnturk.com/spor/basketbol/basketbol-turkiye-kupasi-finalinde-galatasaray-fenerbahce-derbisi-3513403",
     "https://www.cnnturk.com/turkiye/son-dakika-mitten-siber-suclulara-operasyon-yasa-disi-odeme-sistemi-altyapisi-desifre-edildi-3513965",
-    "https://www.hurriyet.com.tr/gundem/mitten-siber-suclulara-operasyon-2-supheli-yakalandi-18-internet-sitesi-devre-disi-birakildi-43428038"
+    "https://www.hurriyet.com.tr/gundem/mitten-siber-suclulara-operasyon-2-supheli-yakalandi-18-internet-sitesi-devre-disi-birakildi-43428038",
+    "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmirde-taksi-esnafiyla-gorustu-1757391",
+    "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-izmirde-taksi-esnafiyla-sohbet-etti-43428157"
   ]
 }
