@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Trump'tan G20 Zirvesi'nde İran ve Ukrayna Açıklaması",
-      "srcTitles": [
-        "Trump'tan G20'de İran mesajı",
-        "ABD Başkanı Trump'tan G20'de İran mesajı: Nükleer silaha sahip olamayacak"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/trumptan-g20de-iran-mesaji-3506993",
-        "https://www.sabah.com.tr/dunya/abd-baskani-trumptan-g20de-iran-mesaji-nukleer-silaha-sahip-olamayacak-7722087"
-      ],
-      "ts": 1797271302840,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-g20-zirvesinde-iran-ve-ukrayna.html",
-      "metaDescription": "ABD Başkanı Donald Trump, Miami'deki G20 Zirvesi açılışında İran'ın nükleer silaha sahip olamayacağını vurguladı ve ateşkes duyurdu.",
-      "focusKeyword": "G20 Zirvesi"
-    },
-    {
-      "title": "AK Parti Genel Başkan Yardımcısı Zorlu Kazakistan'da",
-      "srcTitles": [
-        "AK Parti Genel Başkan Yardımcısı Zorlu, Kazakistanda temaslarda bulundu",
-        "AK Parti Genel Başkan Yardımcısı Zorlu, bağımsızlığının 35. yılında Kazakistan’da temaslarda bulundu"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turk-dunyasi/ak-parti-genel-baskan-yardimcisi-zorlu-kazakistanda-temaslarda-bulundu-966536.html",
-        "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-bagimsizliginin-35-yilinda-kazakistan-da-temaslarda-bulundu/4158644"
-      ],
-      "ts": 1797271320446,
-      "score": 95,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ak-parti-genel-baskan-yardmcs-zorlu.html",
-      "metaDescription": "AK Parti Genel Başkan Yardımcısı Kürşad Zorlu, Kazakistan'ın bağımsızlığının 35. yılı dolayısıyla başkent Astana'da temaslarda bulundu.",
-      "focusKeyword": "Kürşad Zorlu"
-    },
-    {
-      "title": "2026 PUBG Mobile Dünya Şampiyonası İstanbul'da Tamamlandı",
-      "srcTitles": [
-        "PUBG Mobile Dünya Şampiyonası espor, müzik ve eğlence dünyasını İstanbul’da buluşturdu",
-        "PUBG Mobile Dünya Şampiyonası Espor, müzik ve eğlence dünyasını İstanbul'da buluşturdu"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/pubg-mobile-dunya-sampiyonasi-espor-muzik-ve-eglence-dunyasini-istanbulda-bulusturdu-43414265",
-        "https://www.haberturk.com/spor/pubg-mobile-dunya-sampiyonasi-espor-muzik-ve-eglence-dunyasini-istanbul-da-bulusturdu-3934906"
-      ],
-      "ts": 1797271327656,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2026-pubg-mobile-dunya-sampiyonas.html",
-      "metaDescription": "2026 PUBG Mobile Dünya Şampiyonası İstanbul'da sona erdi. Güney Koreli DK şampiyon olurken Türk ekibi Gaming Stars ikinci sırada yer aldı.",
-      "focusKeyword": "2026 PUBG Mobile Dünya Şampiyonası"
-    },
-    {
-      "title": "Abdullah Kiğılı son yolculuğuna uğurlandı",
-      "srcTitles": [
-        "Abdullah Kiğılı son yolculuğuna uğurlandı",
-        "İş insanı Abdullah Kiğılı son yolculuğuna uğurlandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/abdullah-kigili-son-yolculuguna-ugurlandi-966534.html",
-        "https://www.haberturk.com/ekonomi/is-insani-abdullah-kigili-hayatini-kaybetti-3934762"
-      ],
-      "ts": 1797271358839,
-      "score": 85,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abdullah-kigl-son-yolculuguna-ugurland.html",
-      "metaDescription": "İş insanı ve spor adamı Abdullah Kiğılı, İstanbul'da düzenlenen cenaze töreninin ardından son yolculuğuna uğurlandı.",
-      "focusKeyword": "Abdullah Kiğılı"
-    },
-    {
-      "title": "Hürmüz Boğazı'nda Petrol Tankeri Mayına Çarptı",
-      "srcTitles": [
-        "Hürmüz Boğazı'nda petrol tankeri alev aldı",
-        "İran: Hürmüz'de 6'ncı petrol tankeri alev aldı",
-        "İran: Hürmüz Boğazının doğusunda bir petrol tankeri deniz mayınına çarparak alev aldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/hurmuz-bogazinda-petrol-tankeri-alev-aldi-3506990",
-        "https://www.haberturk.com/dunya/iran-hurmuz-de-6-nci-petrol-tankeri-alev-aldi-3934952",
-        "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-966506.html"
-      ],
-      "ts": 1797273105409,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/hurmuz-bogaznda-petrol-tankeri-mayna.html",
-      "metaDescription": "Hürmüz Boğazı'nın doğusunda yasaklı bölgede seyreden bir petrol tankeri deniz mayınına çarparak alev aldı. Ayrıntılar haberimizde.",
-      "focusKeyword": "Hürmüz Boğazı"
-    },
-    {
       "title": "Rusya, Ukrayna'da Noel ve Yılbaşı Dolayısıyla Ateşkes İlan Etti",
       "srcTitles": [
         "Rusya, Noel ve yılbaşı dolayısıyla Ukrayna'da belirli tarihlerde ateşkes ilan etti",
@@ -12675,6 +12573,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İran Meclisi Komisyon Başkanı Azizi, ABD'ye güvenmenin bölgeye güvenlik getirmeyeceğini belirterek kağıttan duvar benzetmesi yaptı.",
       "focusKeyword": "İran'dan Irak'a ABD mesajı"
+    },
+    {
+      "title": "MİT Operasyonu: Yasa Dışı Ödeme Sistemleri Devre Dışı Bırakıldı",
+      "srcTitles": [
+        "MİT operasyonuyla yasa dışı ödeme hizmeti veren 18 site devre dışı bırakıldı",
+        "MİT 10'dan fazla yasa dışı ödeme altyapısını deşifre etti, 18 site devre dışı bırakıldı",
+        "Yasa dışı ödeme hizmeti sunan 18 internet sitesi devre dışı bırakıldı"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/mit-operasyonuyla-yasa-disi-odeme-hizmeti-veren-18-20564525-haberi/",
+        "https://www.haberler.com/guncel/mit-10-dan-fazla-yasa-disi-odeme-altyapisini-20564492-haberi/",
+        "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html"
+      ],
+      "ts": 1798295510561,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mit-operasyonu-yasa-ds-odeme-sistemleri.html",
+      "metaDescription": "MİT ve MASAK iş birliğiyle düzenlenen operasyonda yasa dışı ödeme sistemleri hedef alındı, 18 internet sitesi devre dışı bırakıldı.",
+      "focusKeyword": "yasa dışı ödeme sistemleri"
+    },
+    {
+      "title": "Otomatik Araçta El Freni Nasıl Çekilir ve Park Edilir?",
+      "srcTitles": [
+        "Otomatik vitesli araçta el freni nasıl çekilir",
+        "Otomatik Araçta El Freni Nasıl Kullanılır?"
+      ],
+      "links": [
+        "https://shiftdelete.net/otomatik-vitesli-aracta-el-freni-nasil-cekilir",
+        "https://www.webtekno.com/otomatik-arac-el-freni-nasil-kullanilir-h230752.html"
+      ],
+      "ts": 1798295515365,
+      "score": 95,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/otomatik-aracta-el-freni-nasl-cekilir.html",
+      "metaDescription": "Otomatik vitesli araçta el freni nasıl çekilir? Doğru park sıralaması, şanzımanı koruma yöntemleri ve P konumu ile el freni kullanım rehberi.",
+      "focusKeyword": "otomatik vitesli araçta el freni nasıl çekilir"
+    },
+    {
+      "title": "Ziraat Bankkart Efeler Ligi ilk devreyi lider kapattı",
+      "srcTitles": [
+        "Ziraat Bankkart, Efeler Ligi'nde ilk devreyi lider tamamladı",
+        "Efeler Ligi'nde ilk yarının lideri Ziraat Bankkart!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/ziraat-bankkart-efeler-ligi-nde-ilk-devreyi-lider-tamamladi-2568289",
+        "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/26/efeler-liginde-ilk-yarinin-lideri-ziraat-bankkart"
+      ],
+      "ts": 1798295518578,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ziraat-bankkart-efeler-ligi-ilk-devreyi.html",
+      "metaDescription": "Ziraat Bankkart, SMS Grup Efeler Ligi'nin 13. haftasında İstanbul Gençlikspor'u yenerek ilk devreyi lider tamamladı.",
+      "focusKeyword": "Efeler Ligi"
+    },
+    {
+      "title": "Finlandiya'dan Rus uçağı için hava sahası ihlali iddiası",
+      "srcTitles": [
+        "Finlandiya, füze sonrası Rus askeri uçağının hava sahasını ihlal ettiğini iddia etti",
+        "Finlandiya, Rus askeri uçağının hava sahasını ihlal ettiğinden şüpheleniyor"
+      ],
+      "links": [
+        "https://www.haberler.com/dunya/finlandiya-fuze-sonrasi-rus-askeri-ucaginin-hava-20564490-haberi/",
+        "https://tr.euronews.com/2026/12/26/finlandiya-rus-askeri-ucaginin-hava-sahasini-ihlal-ettiginden-supheleniyor"
+      ],
+      "ts": 1798295522678,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/finlandiyadan-rus-ucag-icin-hava-sahas.html",
+      "metaDescription": "Finlandiya, düşürülen füzenin ardından bir Rus askeri uçağının hava sahasını ihlal ettiği iddiasıyla soruşturma başlattı. Gelişmeler detaylarıyla habe",
+      "focusKeyword": "hava sahası ihlali"
+    },
+    {
+      "title": "Esnaf kredisi 210 milyar TL'yi aşacak",
+      "srcTitles": [
+        "Bakan Bolat açıkladı: Esnafa kullandırılan kredi 210 milyar TL'yi aşacak",
+        "Esnafa 210 milyar lirayı aşan kredi desteği! Bakan Bolat yıl sonu rakamını açıkladı"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/bakan-bolat-acikladi-esnafa-kullandirilan-kredi-210-milyar-tlyi-asacak-haberi-852292",
+        "https://www.sabah.com.tr/ekonomi/esnafa-210-milyar-lirayi-asan-kredi-destegi-bakan-bolat-yil-sonu-rakamini-acikladi-7730073"
+      ],
+      "ts": 1798295527086,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ticaret Bakanı Ömer Bolat, esnaf kredisi hacminin yıl sonunda 210 milyar TL'yi aşacağını duyurdu. Kredi şartları ve vadeler güncellendi.",
+      "focusKeyword": "esnaf kredisi"
     }
   ],
   "skipped": [
@@ -12689,6 +12689,8 @@
     "https://www.hurriyet.com.tr/sporarena/galatasaray-yoneticisi-mehmet-burak-kutlug-sonuc-galatasaraya-hayirli-olsun-43427003",
     "https://www.haberturk.com/spor/mehmet-burak-kutlug-sonuc-galatasaray-a-hayirli-olsun-3937838",
     "https://www.haberler.com/spor/kadinlar-turkiye-kupasi-finalinde-yarin-fenerbahce-20564144-haberi/",
-    "https://www.cnnturk.com/spor/basketbol/basketbol-turkiye-kupasi-finalinde-galatasaray-fenerbahce-derbisi-3513403"
+    "https://www.cnnturk.com/spor/basketbol/basketbol-turkiye-kupasi-finalinde-galatasaray-fenerbahce-derbisi-3513403",
+    "https://www.cnnturk.com/turkiye/son-dakika-mitten-siber-suclulara-operasyon-yasa-disi-odeme-sistemi-altyapisi-desifre-edildi-3513965",
+    "https://www.hurriyet.com.tr/gundem/mitten-siber-suclulara-operasyon-2-supheli-yakalandi-18-internet-sitesi-devre-disi-birakildi-43428038"
   ]
 }
