@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Bakan Çiftçi'den Polis Akademisi Gölbaşı Yerleşkesine Ziyaret",
-      "srcTitles": [
-        "Bakan Çiftçi, Polis Akademisini ziyaret etti: “İlim ve irfan yuvasıdır”",
-        "Bakan Çiftçi, Polis Akademisini ziyaret etti"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/14/bakan-ciftci-polis-akademisini-ziyaret-etti-ilim-ve-irfan-yuvasidir",
-        "https://www.trthaber.com/haber/gundem/bakan-ciftci-polis-akademisini-ziyaret-etti-966528.html"
-      ],
-      "ts": 1797276732532,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-ciftciden-polis-akademisi-golbas.html",
-      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, Polis Akademisi'nin Ankara Gölbaşı yerleşkesini ziyaret ederek eğitim faaliyetlerini inceledi.",
-      "focusKeyword": "Polis Akademisi"
-    },
-    {
       "title": "İstanbul Beyoğlu'nda metruk bina çöktü: 1 yaralı",
       "srcTitles": [
         "Beyoğlu'nda metruk bina çöktü",
@@ -12677,6 +12657,32 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/isparta-merkezli-kacak-medikal-urun.html",
       "metaDescription": "Isparta merkezli 6 ilde düzenlenen kaçak medikal ürün operasyonu kapsamında aralarında 11 uzman doktorun da yer aldığı 21 şüpheli gözaltına alındı.",
       "focusKeyword": "kaçak medikal ürün operasyonu"
+    },
+    {
+      "title": "MHP MYK yedek üyesi Mesut Gönül Bolu'da ATV kazasında öldü",
+      "srcTitles": [
+        "Mesut Gönül kimdir? MHP MYK yedek üyesi Mesut Gönül neden öldü?",
+        "MHP MYK yedek üyesi Mesut Gönül Bolu'da ATV kazasında hayatını kaybetti",
+        "MHP MYK yedek üyesi Mesut Gönül ATV kazasında yaşamını yitirdi",
+        "Bolu’da ATV kazası. MHP MYK yedek üyesi hayatını kaybetti",
+        "Bolu'da ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/mesut-gonul-kimdir-mhp-myk-yedek-uyesi-mesut-gonul-neden-oldu-2568336",
+        "https://www.trthaber.com/haber/gundem/mhp-myk-yedek-uyesi-mesut-gonul-boluda-atv-kazasinda-hayatini-kaybetti-967995.html",
+        "https://www.cumhuriyet.com.tr/turkiye/mhp-myk-yedek-uyesi-mesut-gonul-atv-kazasinda-yasamini-yitirdi-2568331",
+        "https://www.ntv.com.tr/turkiye/boluda-atv-kazasi-mhp-myk-yedek-uyesi-hayatini-kaybetti-1757398",
+        "https://www.aa.com.tr/tr/gundem/boluda-atv-kazasinda-mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti/4172019"
+      ],
+      "ts": 1798317069600,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Bolu Mudurnu'da karlı yolda kontrolden çıkan ATV'nin uçuruma yuvarlanması sonucu MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, bir kişi yaralandı",
+      "focusKeyword": "Mesut Gönül"
     }
   ],
   "skipped": [
