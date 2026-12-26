@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Serbest bölgelerden 11 ayda 12 milyar doları aşan rekor ihracat",
-      "srcTitles": [
-        "Serbest bölgelerde ihracat rekoru: 11 ayda 12 milyar doları aştı",
-        "Serbest bölgelerden 11 ayda 12 milyar doları aşan rekor ihracat"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/serbest-bolgelerde-ihracat-rekoru-11-ayda-12-milyar-dolari-asti-7721947",
-        "https://www.aa.com.tr/tr/ekonomi/serbest-bolgelerden-11-ayda-12-milyar-dolari-asan-rekor-ihracat/4157953"
-      ],
-      "ts": 1797267966626,
-      "score": 80,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye'deki 19 serbest bölgenin ocak-kasım dönemindeki ihracatı rekor kırarak 12 milyar doları aştı, ticaret hacmi 26,9 milyar dolara ulaştı.",
-      "focusKeyword": "serbest bölgeler"
-    },
-    {
       "title": "Hindistan'da Kömür Madeninde Patlama: 2 Ölü, 53 İşçi Mahsur",
       "srcTitles": [
         "Hindistan’da kömür madeninde korkunç patlama: 2 kişi öldü, 53 işçi mahsur kaldı",
@@ -12675,6 +12655,28 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Fenerbahçe Tarfin Erkek Basketbol Takımı, Türkiye Sigorta Basketbol Süper Ligi'nin 13. haftasında Yukatel Denizli Basket'i 98-74 mağlup etti.",
       "focusKeyword": "Fenerbahçe Tarfin"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan İzmir Valiliğine Ziyaret",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan, İzmir Valiliğini ziyaret etti",
+        "Başkan Erdoğan İzmir Valiliğini ziyaret etti",
+        "Cumhurbaşkanı Erdoğan, İzmir Valiliği'ni ziyaret etti"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti/4171815",
+        "https://www.sabah.com.tr/gundem/2026/12/26/baskan-erdogan-izmir-valiligini-ziyaret-etti",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html"
+      ],
+      "ts": 1798291875185,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni sonrasında İzmir Valiliğini ziyaret ederek bilgi aldı.",
+      "focusKeyword": "İzmir Valiliği"
     }
   ],
   "skipped": [
