@@ -1,124 +1,6 @@
 {
   "items": [
     {
-      "title": "Meta Platformlarında Küresel Erişim Sorunu Yaşandı",
-      "srcTitles": [
-        "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
-        "Instagram, Facebook ve WhatsApp’ta küresel erişim sorunu yaşanıyor",
-        "Meta’nın Üç Büyük Platformunda Küresel Kesinti: Instagram, WhatsApp ve Facebook’a Erişim Sorunu",
-        "WhatsApp, Instagram ve Facebook'ta erişim sorunu",
-        "Instagram, WhatsApp ve Facebook çöktü mü?"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/teknoloji/sosyal-medyada-kuresel-kesinti-facebook-whatsapp-ve-instagramda-erisim-sorunlari-yasandi-1755394",
-        "https://www.donanimhaber.com/instagram-facebook-ve-whatsapp-ta-kuresel-erisim-sorunu--214152",
-        "https://www.webtekno.com/instagram-whatsapp-ve-facebook-erisim-sorunu-h230539.html",
-        "https://www.haberturk.com/ekonomi/son-dakika-instagram-facebook-ve-whatsapp-coktu-mu-sosyal-medya-platformlarinda-kuresel-sorun-3934734",
-        "https://shiftdelete.net/instagram-whatsapp-facebook-coktu-mu-meta-kesintisi"
-      ],
-      "ts": 1797244760475,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Meta çatısı altındaki Instagram, WhatsApp, Facebook ve Threads platformlarında yaşanan küresel erişim sorunları çözüldü.",
-      "focusKeyword": "erişim sorunu"
-    },
-    {
-      "title": "DMM'den uçak hibe iddialarına yalanlama: Ticari satış",
-      "srcTitles": [
-        "'Türkiye’nin başka bir ülkeye uçak hibe ettiği' iddialarına DMM'den yalanlama",
-        "DMM'den 'Türkiyenin başka bir ülkeye uçak hibe ettiği' iddialarına yalanlama",
-        "DMM'den, \"Türkiye’nin başka bir ülkeye uçak hibe ettiği\" iddialarına yalanlama",
-        "DMM’den “Türkiye uçak hibe etti” iddialarına yalanlama!"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-dmmden-yalanlama-3506526",
-        "https://www.trthaber.com/haber/gundem/dmmden-turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-yalanlama-966441.html",
-        "https://www.ntv.com.tr/turkiye/dmmden-turkiyenin-baska-bir-ulkeye-ucak-hibe-ettigi-iddialarina-yalanlama-1755380",
-        "https://www.sabah.com.tr/gundem/2026/12/13/dmmden-turkiye-ucak-hibe-etti-iddialarina-yalanlama"
-      ],
-      "ts": 1797244775772,
-      "score": 80,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Dezenformasyonla Mücadele Merkezi, Türkiye'nin başka bir ülkeye uçak hibe ettiği iddialarını yalanlayarak bunun ticari bir satış olduğunu belirtti.",
-      "focusKeyword": "uçak hibe"
-    },
-    {
-      "title": "Rusya'da Telegram ve YouTube reklamlarına ceza dönemi",
-      "srcTitles": [
-        "Rusya’da YouTube ve Telegram reklamlarına sıkı denetim: Para cezası uygulanacak",
-        "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak",
-        "Rusya'da Telegram ve YouTube'da reklam verenlere para ceza",
-        "Rusya'da Telegram ve YouTube'da reklam verenlere para cezası uygulanacak"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/dunya/rusyada-youtube-ve-telegram-reklamlarina-siki-denetim-para-cezasi-uygulanacak-7721917",
-        "https://www.trthaber.com/haber/dunya/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak-966499.html",
-        "https://www.bloomberght.com/rusya-da-telegram-ve-youtube-da-reklam-verenlere-para-ceza-3797592",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/rusyada-telegram-ve-youtubeda-reklam-verenlere-para-cezasi-uygulanacak/4158104"
-      ],
-      "ts": 1797244783377,
-      "score": 80,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Rusya Federal Anti-Tekel Servisi, Telegram ve YouTube reklamları için 1 Ocak 2027'den itibaren para cezası uygulanacağını duyurdu.",
-      "focusKeyword": "Telegram ve YouTube reklamları"
-    },
-    {
-      "title": "Türkiye'nin 11 Aylık Fındık İhracatı 2,5 Milyar Doları Aştı",
-      "srcTitles": [
-        "Türkiye'nin fındık ihracatı 11 ayda 2,5 milyar doları aştı",
-        "Fındık ihracatı 11 ayda 2,5 milyar doları aştı",
-        "Türkiye'nin 11 aylık fındık ihracatı 2,5 milyar doları aştı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/turkiyenin-findik-ihracati-11-ayda-2-5-milyar-dolari-asti-3506704",
-        "https://www.trthaber.com/haber/ekonomi/findik-ihracati-11-ayda-25-milyar-dolari-asti-966494.html",
-        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-findik-ihracati-2-5-milyar-dolari-asti/4157952"
-      ],
-      "ts": 1797244798661,
-      "score": 80,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye'de ocak-kasım döneminde fındık ihracatı 2,5 milyar doları aşarken miktar azalsa da elde edilen toplam gelir artış gösterdi.",
-      "focusKeyword": "fındık ihracatı"
-    },
-    {
-      "title": "ABD'deki alışveriş merkezine silahlı saldırı: 1 ölü",
-      "srcTitles": [
-        "ABD'de alışveriş merkezine silahlı saldırı: 1 ölü",
-        "ABD’de alışveriş merkezine kanlı saldırı: 1 ölü",
-        "ABD'de alışveriş merkezine silahlı saldırı: 1 ölü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/abdde-alisveris-merkezine-silahli-saldiri-1-olu-3506695",
-        "https://www.sabah.com.tr/dunya/abdde-alisveris-merkezine-kanli-saldiri-1-olu-7721914",
-        "https://www.hurriyet.com.tr/dunya/abdde-alisveris-merkezine-silahli-saldiri-1-olu-43413401"
-      ],
-      "ts": 1797244805643,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD'nin Indiana eyaletinde bulunan bir alışveriş merkezine silahlı saldırı düzenlendi. Olayda 19 yaşındaki bir kişi yaşamını yitirdi.",
-      "focusKeyword": "silahlı saldırı"
-    },
-    {
       "title": "Cumhurbaşkanı Erdoğan'dan ABD'de Kritik G20 Temasları",
       "srcTitles": [
         "Cumhurbaşkanı Erdoğan'dan ABD'de diplomasi trafiği",
@@ -12715,6 +12597,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İsrail'in işgali kalıcı kılmak için 2023'ten bu yana Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdiği bildirildi.",
       "focusKeyword": "yasa dışı yerleşim yerinin adını değiştirdi"
+    },
+    {
+      "title": "Ünlü oyuncu Deniz Baysal'ın acı günü: Annesi vefat etti",
+      "srcTitles": [
+        "Ünlü oyuncu Deniz Baysal'ın acı günü",
+        "Deniz Baysal'ın acı günü"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261226/unlu-oyuncu-deniz-baysalin-aci-gunu-1111278164.html",
+        "https://www.haberturk.com/magazin/foto/deniz-baysal-in-aci-gunu-3937940"
+      ],
+      "ts": 1798281781942,
+      "score": 85,
+      "originality": 29,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Magazin",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ünlü oyuncu Deniz Baysal'ın uzun süredir kanser tedavisi gören annesi Canan İve hayatını kaybetti. Magazin dünyasından üzücü haber.",
+      "focusKeyword": "Deniz Baysal"
+    },
+    {
+      "title": "Alihan Kuriş Suç Örgütü Operasyonunda 14 Şüpheli Tutuklandı",
+      "srcTitles": [
+        "Alihan Kuriş örgütüne operasyon. 14 şüpheli tutuklandı",
+        "14 ilde Alihan Kuriş suç örgütüne operasyon: 14 şüpheli tutuklandı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/alihan-kuris-orgutune-operasyon-14-supheli-tutuklandi-1757253",
+        "https://www.trthaber.com/haber/gundem/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi-967924.html"
+      ],
+      "ts": 1798281806535,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/alihan-kuris-suc-orgutu-operasyonunda.html",
+      "metaDescription": "Alihan Kuriş suç örgütü soruşturması kapsamında 14 ilde düzenlenen operasyonlarda gözaltına alınan 26 kişiden 14'ü tutuklanarak cezaevine gönderildi.",
+      "focusKeyword": "Alihan Kuriş suç örgütü"
+    },
+    {
+      "title": "Irak'ın Babil Vilayetindeki Patlamada 5 Kişi Yaşamını Yitirdi",
+      "srcTitles": [
+        "Irak’ta yeni saldırı bilmecesi: 5 ölü",
+        "Irak'ta Ketaib Hizbullah'a saldırı: 5 ölü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/dunya/irakta-yeni-saldiri-bilmecesi-5-olu-3513369",
+        "https://www.haberturk.com/dunya/son-dakika-irak-ta-ketaib-hizbullah-a-saldiri-5-olu-3937654"
+      ],
+      "ts": 1798281810205,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Irak'ın Babil vilayetinde iki kamyonette meydana gelen patlama sonucu 5 kişi hayatını kaybetti. Bölgedeki saldırı iddiaları belirsizliğini koruyor.",
+      "focusKeyword": "Babil vilayetinde iki kamyonette meydana gelen patlama"
+    },
+    {
+      "title": "Batı Şeria'da Filistinlilere saldırı: Çiftçi darbedildi",
+      "srcTitles": [
+        "İşgalci İsrailliler Batı Şeria'da Filistinlilere saldırdı",
+        "Filistin topraklarını gasbeden İsrailliler Batı Şeria'da Filistinlilere saldırdı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bati-seriada-filistinlilere-saldirdi-967923.html",
+        "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-saldirdi/4171323"
+      ],
+      "ts": 1798281841207,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İşgal altındaki Batı Şeria'da Filistinlilere saldırı düzenleyen İsrailliler bir çiftçiyi yaraladı, ordunun Nablus baskınında gazdan etkilenenler oldu.",
+      "focusKeyword": "Batı Şeria'da Filistinlilere saldırı"
+    },
+    {
+      "title": "Bakan Ömer Bolat: AB ile Ticaret Ortaklığı Korunacak",
+      "srcTitles": [
+        "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
+        "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html",
+        "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264"
+      ],
+      "ts": 1798281883036,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-omer-bolat-ab-ile-ticaret-ortaklg.html",
+      "metaDescription": "Ticaret Bakanı Ömer Bolat, AB ile ticaret ortaklığı ve güçlü entegrasyonun devam etmesi için gerekli adımların atılacağını belirtti.",
+      "focusKeyword": "AB ile ticaret ortaklığı"
     }
   ],
   "skipped": [
