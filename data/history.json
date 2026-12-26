@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "title": "Erdoğan Miami'deki G20 Liderler Zirvesi'ne katıldı",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nde açıklamalarda bulunuyor",
-        "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nde aile fotoğrafı çekimine katıldı",
-        "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nde yoğun diplomasi yürütecek"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/cumhurbaskani-erdogan-g20-liderler-zirvesinde-aciklamalarda-bulunuyor-1755516",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinde-aile-fotografi-cekimine-katildi-966527.html",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinde-yogun-diplomasi-yurutecek-966520.html"
-      ],
-      "ts": 1797276691372,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/erdogan-miamideki-g20-liderler.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan, ABD'nin Miami kentinde düzenlenen 21. G20 Liderler Zirvesi'nin açılış oturumunda açıklamalarda bulundu ve aile fotoğrafında yer aldı.",
-      "focusKeyword": "G20 Liderler Zirvesi"
-    },
-    {
-      "title": "Turkcell Süper Kupa Organizasyon Toplantısı Gerçekleştirildi",
-      "srcTitles": [
-        "Süper Kupa'nın organizasyon toplantısı yapıldı!",
-        "Turkcell Süper Kupa organizasyon toplantısı yapıldı!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/turkcell-super-kupa-nin-organizasyon-toplantisi-yapildi-3934960",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/14/turkcell-super-kupa-organizasyon-toplantisi-yapildi"
-      ],
-      "ts": 1797276702368,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkcell-super-kupa-organizasyon.html",
-      "metaDescription": "Turkcell Süper Kupa organizasyon toplantısı Riva'da yapıldı. Turnuvanın maç takvimi, güvenlik önlemleri ve tüm ayrıntılar netleşti.",
-      "focusKeyword": "Turkcell Süper Kupa organizasyon toplantısı"
-    },
-    {
       "title": "Andy Burnham: Kalıcı ateşkesi sağlayacak tek kişi Putin",
       "srcTitles": [
         "İngiltere: Ateşkesi sağlayacak tek Putin",
@@ -12675,6 +12633,48 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/dusseldorf-havalimannda-bagaj-sistemi.html",
       "metaDescription": "Almanya Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle uçuşlar aksadı, terminalde uzun kuyruklar ve yüzlerce valizlik yığılma oluştu.",
       "focusKeyword": "Düsseldorf Havalimanı"
+    },
+    {
+      "title": "Van Muradiye Depremi Hasar Tespiti: 1308 Bağımsız Bölüm Yıkık",
+      "srcTitles": [
+        "Van’da deprem bilançosu: 1308 bağımsız bölüm ağır hasarlı veya yıkık",
+        "Van'daki depremin bilançosu netleşti…. 1308 bağımsız bölüm ağır hasarlı ve yıkık",
+        "Van Muradiye'deki depremlerde 1308 bağımsız bölüm ağır hasarlı ve yıkık çıktı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/van-da-deprem-bilancosu-1308-bagimsiz-bolum-agir-hasarli-veya-yikik-2568306",
+        "https://www.hurriyet.com.tr/gundem/vandaki-depremin-bilancosu-netlesti-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-43428119",
+        "https://www.haberler.com/guncel/van-muradiye-deki-depremlerde-1308-bagimsiz-bolum-20564655-haberi/"
+      ],
+      "ts": 1798300891589,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Van Muradiye'de gerçekleşen depremlerin ardından yapılan hasar tespit çalışmalarında 1308 bağımsız bölümün ağır hasarlı veya yıkık olduğu belirlendi.",
+      "focusKeyword": "Van Muradiye depremi"
+    },
+    {
+      "title": "Hürmüz Boğazı'nda mayına çarpan petrol tankerleri alev aldı",
+      "srcTitles": [
+        "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
+        "İran: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-43428092",
+        "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-967927.html"
+      ],
+      "ts": 1798300899603,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hurmuz-bogaznda-mayna-carpan-petrol.html",
+      "metaDescription": "Hürmüz Boğazı'nda seyreden iki petrol tankeri deniz mayınına çarparak alev aldı. Olayın detayları ve bölgedeki son gelişmeler haberimizde.",
+      "focusKeyword": "Hürmüz Boğazı"
     }
   ],
   "skipped": [
