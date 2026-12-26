@@ -12145,6 +12145,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Aksaray'da 4. kattaki pencereden düşerek hayatını kaybeden Özge Koca'nın ölümüne ilişkin soruşturma sürerken, olay öncesi yardım istediği ortaya çıktı",
       "focusKeyword": "Özge Koca"
+    },
+    {
+      "title": "İran Dışişleri Bakanı Erakçi: Ateşkes Girişimi Yok",
+      "srcTitles": [
+        "İran Dışişleri Bakanı Erakçi, ABD'den ateşkese dair ciddi girişim görmediğini söyledi",
+        "İran Dışişleri Bakanı Erakçi: Ateşkes konusunda ABD'den ciddi bir girişim görülmedi"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/iran-disisleri-bakani-erakci-abd-den-ateskese-dair-20563262-haberi/",
+        "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-ateskes-konusunda-abdden-ciddi-bir-girisim-gorulmedi/4171521"
+      ],
+      "ts": 1798272078068,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/iran-dsisleri-bakan-erakci-ateskes.html",
+      "metaDescription": "İran Dışişleri Bakanı Abbas Erakçi, ABD'den ateşkes konusunda ciddi bir girişim görülmediğini ve şu an müzakere olmadığını açıkladı.",
+      "focusKeyword": "İran Dışişleri Bakanı Erakçi"
+    },
+    {
+      "title": "Rusya Noel ateşkesi biter bitmez Kiev'i vurdu: 11 yaralı",
+      "srcTitles": [
+        "Rusya, Noel ateşkesi biter birmez Kiev'i vurdu: En az 11 kişi yaralandı",
+        "Noel ateşkesi bitti. Rusya Kiev'i füzelerle vurdu"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/26/rusya-noel-ateskesi-biter-birmez-kievi-vurdu-en-az-11-kisi-yaralandi",
+        "https://www.ntv.com.tr/dunya/noel-ateskesi-bitti-rusya-kievi-fuzelerle-vurdu-1757269"
+      ],
+      "ts": 1798272082374,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rusya-noel-ateskesi-biter-bitmez-kievi.html",
+      "metaDescription": "Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesi bitti. Rusya başkent Kiev'i balistik füzelerle vurdu, saldırılarda 11 kişi yaralandı.",
+      "focusKeyword": "Noel ateşkesi"
+    },
+    {
+      "title": "Bartın'daki maden faciasında can kaybı 5'e yükseldi",
+      "srcTitles": [
+        "Maden faciasında can kaybı 5'e yükseldi",
+        "Amasra'da maden ocağındaki parlamada can kaybı 5'e yükseldi"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/son-dakika-haber-maden-faciasinda-can-kaybi-5-e-yukseldi-bartin-haberleri-3937953",
+        "https://www.hurriyet.com.tr/gundem/amasrada-maden-ocagindaki-parlamada-can-kaybi-5e-yukseldi-43427550"
+      ],
+      "ts": 1798272085363,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bartndaki-maden-faciasnda-can-kayb-5e.html",
+      "metaDescription": "Bartın Amasra'daki maden ocağı parlamasında yaralanan işçi Hamza Derin'in vefatıyla maden faciası can kaybı 5'e yükseldi, 11 işçinin tedavisi sürüyor.",
+      "focusKeyword": "maden faciası"
+    },
+    {
+      "title": "KAAN P1 Uçuşunda HAVELSAN Grafik Kütüphanesi Kullanıldı",
+      "srcTitles": [
+        "HAVELSAN'ın geliştirdiği grafik kütüphanesi KAAN P1'in ilk uçuşunda kullanıldı",
+        "KAAN P1'in ilk uçuşunda HAVELSAN imzalı grafik kütüphanesi kullanıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/bilim-teknoloji/havelsanin-gelistirdigi-grafik-kutuphanesi-kaan-p1in-ilk-ucusunda-kullanildi/4171509",
+        "https://www.trthaber.com/haber/savunma/kaan-p1in-ilk-ucusunda-havelsan-imzali-grafik-kutuphanesi-kullanildi-967957.html"
+      ],
+      "ts": 1798272147085,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kaan-p1-ucusunda-havelsan-grafik.html",
+      "metaDescription": "Milli Muharip Uçak projesinin seri üretim prototipi KAAN P1 ilk uçuşunu yaparken, uçuşta HAVELSAN grafik kütüphanesi başarıyla kullanıldı.",
+      "focusKeyword": "HAVELSAN grafik kütüphanesi"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan bugün İzmir'de toplu açılış yapacak",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan İzmir'de konuşacak: Gündeminde hangi projeler var?",
+        "Cumhurbaşkanı Erdoğan İzmir'de konuşacak!"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmirde-konusacak-gundeminde-hangi-projeler-var-1757298",
+        "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-izmir-de-konusacak-izmir-e-yeni-yatirimlari-duyuracak-3937938"
+      ],
+      "ts": 1798272150834,
+      "score": 100,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-bugun-izmirde.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan bugün İzmir'de toplu açılış törenine katılarak kentsel dönüşüm, çevre yolu ve yeni projeler hakkında mesajlar verecek.",
+      "focusKeyword": "Cumhurbaşkanı Erdoğan İzmir'de"
     }
   ],
   "skipped": [
