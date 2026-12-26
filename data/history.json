@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Rusya, Ukrayna'da Noel ve Yılbaşı Dolayısıyla Ateşkes İlan Etti",
-      "srcTitles": [
-        "Rusya, Noel ve yılbaşı dolayısıyla Ukrayna'da belirli tarihlerde ateşkes ilan etti",
-        "Rusya 24-26 Aralık’ta Ukrayna’da ateşkes ilan etti"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/rusya-noel-ve-yilbasi-dolayisiyla-ukraynada-belirli-tarihlerde-ateskes-ilan-etti/4158452",
-        "https://www.sabah.com.tr/dunya/rusya-24-26-aralikta-ukraynada-ateskes-ilan-etti-7721998"
-      ],
-      "ts": 1797273282938,
-      "score": 85,
-      "originality": 18,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Rusya, Noel ve yılbaşı dolayısıyla Ukrayna'da belirli tarihlerde ateşkes uygulanacağını açıkladı. Ateşkes, Noel ve yılbaşı tatillerinde uygulanacak.",
-      "focusKeyword": "ateşkes"
-    },
-    {
-      "title": "İran'dan Kuveyt'teki ABD Üssüne İHA ve Füze Saldırısı",
-      "srcTitles": [
-        "Körfez’de alarm! İran Kuveyt’teki üssü hedef aldı: ABD'ye ait İHA radyo kontrol ve iletişim merkezi vuruldu…",
-        "İran Devrim Muhafızları: Kuveyt'te ABD'ye ait İHA radyo kontrol ve iletişim merkezi vuruldu"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/korfezde-alarm-iran-kuveytteki-ussu-hedef-aldi-abdye-ait-iha-radyo-kontrol-ve-iletisim-merkezi-vuruldu-3506657",
-        "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuveytte-abdye-ait-iha-radyo-kontrol-ve-iletisim-merkezi-vuruldu-966464.html"
-      ],
-      "ts": 1797273343957,
-      "score": 75,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran Devrim Muhafızları Ordusu, Kuveyt'teki Ali es-Salem Hava Üssü'nde bulunan ABD'ye ait İHA radyo kontrol ve iletişim merkezini füze ve İHA'larla vurdu.",
-      "focusKeyword": "Kuveyt'teki ABD üssü"
-    },
-    {
-      "title": "Eski Kanada Başbakanı Paul Martin 88 yaşında hayatını kaybetti",
-      "srcTitles": [
-        "Kanada’nın eski başbakanı Paul Martin, 88 yaşında hayatını kaybetti",
-        "Eski Kanada Başbakanı ve G20'nin babası Paul Martin 88 yaşında hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/kanadanin-eski-basbakani-paul-martin-88-yasinda-hayatini-kaybetti-3506621",
-        "https://www.trthaber.com/haber/dunya/eski-kanada-basbakani-ve-g20nin-babasi-paul-martin-88-yasinda-hayatini-kaybetti-966469.html"
-      ],
-      "ts": 1797273380672,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "G20'nin kurulmasında öncü rol oynayan eski Kanada Başbakanı Paul Martin 88 yaşında vefat etti. Siyasi kariyeri ve ayrıntılar haberimizde.",
-      "focusKeyword": "Paul Martin"
-    },
-    {
-      "title": "Anadolu Efes, EuroLeague'de Partizan'ı konuk edecek",
-      "srcTitles": [
-        "Anadolu Efes EuroLeague'de Partizan'ı konuk edecek",
-        "Anadolu Efes, Avrupa Ligi'nde yarın Partizan'ı konuk edecek"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/anadolu-efes-euroleaguede-partizani-konuk-edecek-43413757",
-        "https://www.aa.com.tr/tr/spor/anadolu-efes-avrupa-liginde-yarin-partizani-konuk-edecek/4157883"
-      ],
-      "ts": 1797273394401,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/anadolu-efes-euroleaguede-partizan.html",
-      "metaDescription": "Anadolu Efes, EuroLeague 17. haftasında yarın sahasında Sırbistan temsilcisi Partizan ile karşılaşacak. Maç detayları haberimizde.",
-      "focusKeyword": "Anadolu Efes"
-    },
-    {
-      "title": "Endonezya'dan S-400 Açıklaması: Satış Planı Yok",
-      "srcTitles": [
-        "Endonezya'dan S-400 açıklaması: 'Türkiye'den S-400 alma planımız yok'",
-        "Endonezya: 'Şu anda Türkiye'den S-400 alma kararımız veya planımız yok'",
-        "Endonezya: 'Türkiye'den S-400 alma planımız yok'"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/endonezya-dan-turkiye-nin-s-400-satisi-iddialarina-yanit--214195",
-        "https://tr.euronews.com/2026/12/14/endonezya-turkiyeden-s-400-alma-kararimiz-veya-planimiz-yok",
-        "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o?at_medium=RSS&at_campaign=rss"
-      ],
-      "ts": 1797274889571,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-acklamas-sats-plan.html",
-      "metaDescription": "Endonezya Savunma Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerini satacağı yönündeki iddiaları yalanlayarak herhangi bir planın olmadığını duyurdu.",
-      "focusKeyword": "S-400"
-    },
-    {
       "title": "Meteorolojiden Ege ve Doğu Akdeniz İçin Fırtına Uyarısı",
       "srcTitles": [
         "Meteorolojiden denizlerde fırtına uyarısı",
@@ -12675,6 +12573,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Ticaret Bakanı Ömer Bolat, esnaf kredisi hacminin yıl sonunda 210 milyar TL'yi aşacağını duyurdu. Kredi şartları ve vadeler güncellendi.",
       "focusKeyword": "esnaf kredisi"
+    },
+    {
+      "title": "Samsung Galaxy Store İçin Yapay Zeka Özeti Geliyor",
+      "srcTitles": [
+        "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
+        "Samsung Galaxy Store’a Yapay Zekâ Geliyor: Peki Ne İşe Yarayacak?"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
+        "https://www.webtekno.com/samsung-galaxy-store-yapay-zeka-geliyor-h231238.html"
+      ],
+      "ts": 1798297288981,
+      "score": 95,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/samsung-galaxy-store-icin-yapay-zeka.html",
+      "metaDescription": "Samsung Galaxy Store yapay zeka destekli uygulama özeti özelliği ile uzun açıklamaları kısaltarak kullanıcıların işini kolaylaştıracak.",
+      "focusKeyword": "yapay zeka destekli uygulama özeti"
+    },
+    {
+      "title": "Galatasaray MCT Technic Türk Telekom'u 87-75 Mağlup Etti",
+      "srcTitles": [
+        "Galatasaray MCT Technic, Türk Telekom'u İstanbul'da devirdi!",
+        "Galatasaray MCT Technic, Türk Telekom'u 87-75 yenerek ligde 7. galibiyetini aldı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/26/galatasaray-mct-technic-turk-telekomu-istanbulda-devirdi",
+        "https://www.haberler.com/spor/galatasaray-mct-technic-turk-telekom-u-87-75-20564578-haberi/"
+      ],
+      "ts": 1798297296702,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-mct-technic-turk-telekomu.html",
+      "metaDescription": "Galatasaray MCT Technic Türk Telekom maçı Türkiye Sigorta Basketbol Süper Ligi 13. haftasında oynandı ve sarı-kırmızılılar sahadan galip ayrıldı.",
+      "focusKeyword": "Galatasaray MCT Technic Türk Telekom"
+    },
+    {
+      "title": "Adıyaman'da Hafriyat Kamyonu Dere Yatağına Devrildi: 1 Yaralı",
+      "srcTitles": [
+        "Adıyaman'da kamyon dere yatağına devrildi: 1 yaralı",
+        "Hafriyat kamyonu Adıyaman'da dere yatağına devrildi, kazada bir kişi yaralandı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/adiyamanda-kamyon-dere-yatagina-devrildi-1-yarali-7730121",
+        "https://www.haberler.com/guncel/hafriyat-kamyonu-adiyaman-da-dere-yatagina-20564556-haberi/"
+      ],
+      "ts": 1798297302423,
+      "score": 75,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Adıyaman'da hafriyat kamyonu dere yatağına devrildi, 1 kişi yaralandı. Kaza yerine sevk edilen ekipler yaralıyı hastaneye kaldırdı.",
+      "focusKeyword": "hafriyat kamyonu"
+    },
+    {
+      "title": "Stockholm'de İsveç yönetimine İsrail protestosu",
+      "srcTitles": [
+        "Stockholm'de İsrail'e destek veren İsveç Başbakanı, rahibe eşi ve Dışişleri Bakanı protesto edildi",
+        "İsrail'e destek veren İsveç Başbakanı Kristersson, eşi ve Bakan Busch protesto edildi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/stockholmde-israile-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi/4171901",
+        "https://www.haberler.com/guncel/israil-e-destek-veren-isvec-basbakani-kristersson-20564566-haberi/"
+      ],
+      "ts": 1798297307743,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/stockholmde-isvec-yonetimine-israil.html",
+      "metaDescription": "İsveç'in başkenti Stockholm'de İsrail'e destek veren Başbakan Ulf Kristersson, rahibe eşi Birgitta Ed ve Dışişleri Bakanı Ebba Busch protesto edildi.",
+      "focusKeyword": "İsrail protestosu"
+    },
+    {
+      "title": "Aston Villa, Leeds United maçı sonrası puanını 28'e çıkardı",
+      "srcTitles": [
+        "Aston Villa, Leeds United’a takılmadı!",
+        "Aston Villa, Leeds United'ı 2 golle mağlup etti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/26/aston-villa-leeds-uniteda-takilmadi",
+        "https://www.cumhuriyet.com.tr/spor/aston-villa-leeds-united-i-2-golle-maglup-etti-2568292"
+      ],
+      "ts": 1798297310410,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/aston-villa-leeds-united-mac-sonras.html",
+      "metaDescription": "Aston Villa Leeds United maçı Premier Lig 17. haftasında 2-0 sona erdi. Ev sahibi ekip puanını 28 yaptı ve yenilmezlik serisini sürdürdü.",
+      "focusKeyword": "Aston Villa Leeds United"
     }
   ],
   "skipped": [
