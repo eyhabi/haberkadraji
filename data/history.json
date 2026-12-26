@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "Beşiktaş ile Gaziantep FK Maçı 15. Hafta Süper Lig'de 20.00'de",
-      "srcTitles": [
-        "CANLI | Süper Lig’de Gaziantep FK - Beşiktaş maçı! İlk 11'ler belli oldu",
-        "Beşiktaş, Süper Lig'de Gaziantep deplasmanında! Maçın heyecanı canlı sohbet ile Misli'de"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/14/canli-super-ligde-gaziantep-fk-besiktas-maci-ne-zaman-saat-kacta-hangi-kanalda",
-        "https://www.hurriyet.com.tr/sporarena/besiktas-super-ligde-gaziantep-deplasmaninda-macin-heyecani-canli-sohbet-ile-mislide-43413517"
-      ],
-      "ts": 1797267769079,
-      "score": 75,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Beşiktaş ile Gaziantep FK maçı, Süper Lig 15. haftada 20.00'de Gaziantep Büyükşehir Stadyumu'nda oynanacak; iki takımın puan durumu ve kadro detayları haberimizde.",
-      "focusKeyword": "Beşiktaş ile Gaziantep FK maçı"
-    },
-    {
-      "title": "Intellexa'nın ana tedarikçisi ABD'li Kryptos Logic çıktı",
-      "srcTitles": [
-        "Haaretz: Gazeteci ve siyasetçileri hedef alan İsrailli Intellexa'nın ana tedarikçisi ABD'li şirket çıktı",
-        "Haaretz: Gazeteci ve siyasetçileri hedef alan İsrailli Intellexa'nın ana tedarikçisi ABD'li şirket çıktı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/haaretz-gazeteci-ve-siyasetcileri-hedef-alan-israilli-intellexanin-ana-tedarikcisi-abdli-sirket-cikti-966514.html",
-        "https://www.aa.com.tr/tr/dunya/haaretz-gazeteci-ve-siyasetcileri-hedef-alan-israilli-intellexanin-ana-tedarikcisi-abdli-sirket-cikti/4158328"
-      ],
-      "ts": 1797267934698,
-      "score": 75,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Intellexa'nın ana tedarikçisi ABD'li Kryptos Logic çıktı haberi ile küresel casus yazılım ağının detayları ve tedarik zinciri gün yüzüne çıktı.",
-      "focusKeyword": "Intellexa'nın ana tedarikçisi ABD'li Kryptos Logic çıktı"
-    },
-    {
       "title": "Serbest bölgelerden 11 ayda 12 milyar doları aşan rekor ihracat",
       "srcTitles": [
         "Serbest bölgelerde ihracat rekoru: 11 ayda 12 milyar doları aştı",
@@ -12673,6 +12633,48 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/meta-platformlarnda-erisim-sorunu.html",
       "metaDescription": "Instagram, Facebook ve WhatsApp'ta 14 Aralık 2026'da yaşanan erişim sorunu ve detayları. Meta'dan açıklama ve son durum.",
       "focusKeyword": "erişim sorunu"
+    },
+    {
+      "title": "İzmir'de Yarısı Bizden Kampanyasının Detayları Belli Oldu",
+      "srcTitles": [
+        "İzmir'de Yarısı Bizden kampanyasının detayları belli oldu: Kimler yararlanabilecek?",
+        "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
+        "Bakan Kurum, İzmir'de başlatılan \"Yarısı Bizden\" kampanyasının detaylarını paylaştı"
+      ],
+      "links": [
+        "https://www.dunya.com/sektorler/emlak/izmirde-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-kimler-yararlanabilecek-haberi-852289",
+        "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html",
+        "https://www.aa.com.tr/tr/gundem/bakan-kurum-izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylarini-paylasti/4171779"
+      ],
+      "ts": 1798290091015,
+      "score": 85,
+      "originality": 22,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İzmir'de başlatılan Yarısı Bizden kampanyasının şartları ve destek tutarları netleşti. Konut ve iş yerleri için sağlanan finansal destek detayları.",
+      "focusKeyword": "Yarısı Bizden kampanyası"
+    },
+    {
+      "title": "Fenerbahçe Tarfin, Yukatel Denizli Basket'i Deplasmanda Yendi",
+      "srcTitles": [
+        "Fenerbahçe Tarfin deplasmanda farklı kazandı!",
+        "Fenerbahçe Tarfin deplasmanda farklı kazandı!"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/26/fenerbahce-tarfin-deplasmanda-farkli-kazandi",
+        "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-deplasmanda-farkli-kazandi-43427925"
+      ],
+      "ts": 1798290095281,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçe Tarfin Erkek Basketbol Takımı, Türkiye Sigorta Basketbol Süper Ligi'nin 13. haftasında Yukatel Denizli Basket'i 98-74 mağlup etti.",
+      "focusKeyword": "Fenerbahçe Tarfin"
     }
   ],
   "skipped": [
