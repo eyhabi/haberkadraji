@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "title": "Oğuz Kaan Salıcı CHP Genel Başkanlığına adaylığını açıkladı",
-      "srcTitles": [
-        "SON DAKİKA! Oğuz Kağan Salıcı açıkladı: \"CHP Genel Başkanlığına adayım\"",
-        "Oğuz Kaan Salıcı CHP Genel Başkanlığına adaylığını açıkladı",
-        "Oğuz Kaan Salıcı: 'CHP genel başkanlığına adaylığımı ilan ediyorum'",
-        "CHP'de adaylık hamlesi. Oğuz Kaan Salıcı resmen açıkladı",
-        "Oğuz Kaan Salıcı: CHP Genel Başkanlığı’na adaylığımı ilan ediyorum"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-oguz-kagan-salici-acikladi-chp-genel-baskanligina-adayim-3506693",
-        "https://www.dw.com/tr/oğuz-kaan-salıcı-chp-genel-başkanlığına-adaylığını-açıkladı/a-80216246?maca=tur-rss-tur-all-1495-rdf",
-        "https://www.bbc.com/turkce/articles/cw0k6lpd3zzlo?at_medium=RSS&at_campaign=rss",
-        "https://www.ntv.com.tr/turkiye/chpde-adaylik-hamlesi-oguz-kaan-salici-resmen-acikladi-1755395",
-        "https://www.hurriyet.com.tr/gundem/oguz-kaan-salici-chp-genel-baskanligina-adayligimi-ilan-ediyorum-43413630"
-      ],
-      "ts": 1797244375501,
-      "score": 80,
-      "provider": "gemini",
-      "draft": true,
-      "metaDescription": "CHP İstanbul Milletvekili Oğuz Kaan Salıcı, parti genel merkezinde düzenlediği basın toplantısıyla CHP Genel Başkanlığına aday olduğunu duyurdu."
-    },
-    {
-      "title": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
-      "srcTitles": [
-        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
-        "Siber Güvenlik Başkanlığı 255 personel alacak",
-        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
-        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
-        "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak!"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak--214168",
-        "https://www.trthaber.com/haber/ekonomi/siber-guvenlik-baskanligi-255-personel-alacak-966445.html",
-        "https://www.cnnturk.com/turkiye/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak-3506525",
-        "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak-1755381",
-        "https://www.sabah.com.tr/gundem/2026/12/13/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak"
-      ],
-      "ts": 1797244382718,
-      "score": 80,
-      "provider": "gemini",
-      "draft": true,
-      "metaDescription": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 255 sözleşmeli personel alımı yapacak. Başvurular 25 Aralık'a kadar Kariyer Kapısı üzerinden alınacak."
-    },
-    {
       "title": "Meta Platformlarında Küresel Erişim Sorunu Yaşandı",
       "srcTitles": [
         "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
@@ -12659,6 +12615,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/kamu-ve-ozel-sektorde-ust-duzey-atama.html",
       "metaDescription": "Kamu ve özel sektörde gerçekleşen üst düzey atama kararları kapsamında Sivil Havacılık ile Bellona'nın genel müdürlük makamlarına yeni isimler getiril",
       "focusKeyword": "üst düzey atama kararları"
+    },
+    {
+      "title": "Yiyecek ve İçecek Sektöründe 27 Teşebbüse Rekabet Soruşturması",
+      "srcTitles": [
+        "Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması",
+        "Yiyecek ve içecek sektörüne rekabet soruşturması"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html",
+        "https://www.bloomberght.com/yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi-3798984"
+      ],
+      "ts": 1798281078511,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yiyecek-ve-icecek-sektorunde-27.html",
+      "metaDescription": "Rekabet Kurulu yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında franchise ve fiyatlandırma iddialarıyla kapsamlı soruşturma başlatt",
+      "focusKeyword": "yiyecek ve içecek sektöründe 27 teşebbüse rekabet soruşturması"
+    },
+    {
+      "title": "Endonezya'dan S-400 Açıklaması: Satın Alma İddiaları Yalanlandı",
+      "srcTitles": [
+        "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı",
+        "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı"
+      ],
+      "links": [
+        "https://www.haberler.com/dunya/endonezya-turkiye-den-s-400-hava-savunma-sistemi-20563877-haberi/",
+        "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss"
+      ],
+      "ts": 1798281084045,
+      "score": 95,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-acklamas-satn-alma.html",
+      "metaDescription": "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alacağı yönündeki iddiaları yalanladı. Devre ilişkin haberlerin gerçeği yansıtmadığı duyuruldu",
+      "focusKeyword": "S-400 hava savunma sistemi"
+    },
+    {
+      "title": "Endonezya'dan S-400 yalanlaması: Sevkiyat iddiası reddedildi",
+      "srcTitles": [
+        "Endonezya S-400 iddialarını yalanladı",
+        "Endonezya, Türkiye'den S-400 alacağı iddialarını bir kez daha yalanladı"
+      ],
+      "links": [
+        "https://www.dunya.com/dunya/endonezya-s-400-iddialarini-yalanladi-haberi-852281",
+        "https://tr.euronews.com/2026/12/26/endonezya-turkiyeden-s-400-alacagi-iddialarini-bir-kez-daha-yalanladi"
+      ],
+      "ts": 1798281089179,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-yalanlamas-sevkiyat.html",
+      "metaDescription": "Endonezya Savunma Bakanlığı, Türkiye'nin elindeki S-400 hava savunma sistemlerinin ülkeye devredileceği yönündeki haberleri yalanladı.",
+      "focusKeyword": "S-400"
+    },
+    {
+      "title": "Süper Lig gol raporu açıklandı: Zirvede Gift Orban var",
+      "srcTitles": [
+        "Süper Lig'in gol raporu!",
+        "Süper Lig'de ilk yarının gol raporu"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/super-lig-in-gol-raporu-3937987",
+        "https://www.aa.com.tr/tr/spor/super-ligde-ilk-yarinin-gol-raporu/4171532"
+      ],
+      "ts": 1798281136627,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/super-lig-gol-raporu-ackland-zirvede.html",
+      "metaDescription": "Süper Lig gol raporu sonuçlarına göre geride kalan 16 haftada 429 gol atılırken Beşiktaş 40 golle en golcü takım, Gift Orban ise 16 golle zirvede yer ",
+      "focusKeyword": "Süper Lig gol raporu"
+    },
+    {
+      "title": "İsrail'den Batı Şeria'daki yasa dışı yerleşim hamlesi",
+      "srcTitles": [
+        "İsrail, 2023'ten bu yana Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi",
+        "İşgalci İsrail, Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/israil-2023ten-bu-yana-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-43427467",
+        "https://www.trthaber.com/haber/dunya/isgalci-israil-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-967940.html"
+      ],
+      "ts": 1798281142163,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail'in işgali kalıcı kılmak için 2023'ten bu yana Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdiği bildirildi.",
+      "focusKeyword": "yasa dışı yerleşim yerinin adını değiştirdi"
     }
   ],
   "skipped": [
