@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Hindistan'da Kömür Madeninde Patlama: 2 Ölü, 53 İşçi Mahsur",
-      "srcTitles": [
-        "Hindistan’da kömür madeninde korkunç patlama: 2 kişi öldü, 53 işçi mahsur kaldı",
-        "Hindistan'da kömür madeninde patlama: 2 kişi yaşamını yitirdi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/dunya/hindistanda-komur-madeninde-korkunc-patlama-2-kisi-oldu-53-isci-mahsur-kaldi-7721912",
-        "https://www.hurriyet.com.tr/dunya/hindistanda-komur-madeninde-patlama-2-kisi-yasamini-yitirdi-43413410"
-      ],
-      "ts": 1797268143303,
-      "score": 75,
-      "originality": 28,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hindistan'ın Batı Bengal eyaletindeki bir kömür madeninde meydana gelen patlamada 2 kişi öldü, 53 işçi madende mahsur kaldı. Patlamada metan gazı şüphesi bulunuyor.",
-      "focusKeyword": "Hindistan kömür madeninde patlama"
-    },
-    {
-      "title": "OpenAI ilk yapay zekâ cihazı özellikleri sızdırıldı",
-      "srcTitles": [
-        "OpenAI yapay zeka cihazının özellikleri sızdı",
-        "OpenAI’ın İlk Yapay Zekâ Cihazının Özellikleri Sızdırıldı: Tasarımı Çok Konuşulacak!"
-      ],
-      "links": [
-        "https://shiftdelete.net/openai-yapay-zeka-cihazi-ozellikleri-sizdi",
-        "https://www.webtekno.com/openai-ilk-yapay-zeka-cihazinin-ozellikleri-sizdirildi-h230581.html"
-      ],
-      "ts": 1797269553243,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/openai-ilk-yapay-zeka-cihaz-ozellikleri.html",
-      "metaDescription": "OpenAI ilk yapay zekâ cihazı özellikleri ve tasarımı sızdırıldı. Ekranı olmayan, kameralı halka şeklindeki cihaz 2027'de tanıtılacak.",
-      "focusKeyword": "yapay zekâ cihazı"
-    },
-    {
-      "title": "Windows 11 güncellemesi sonrası Windows.old klasörü nasıl silinir?",
-      "srcTitles": [
-        "Windows.old klasörü nedir, nasıl silinir?",
-        "Windows 11 güncellemesi sonrası oluşan Windows.old klasörü nasıl silinir?"
-      ],
-      "links": [
-        "https://shiftdelete.net/windows-old-klasoru-nedir-nasil-silinir",
-        "https://www.donanimhaber.com/windows-11-de-yer-acin-windows-old-klasoru-nasil-silinir--214164"
-      ],
-      "ts": 1797269611941,
-      "score": 75,
-      "originality": 4,
-      "provider": "groq",
-      "draft": true,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Windows 11 büyük güncellemelerinin ardından C: sürücüsünde oluşan Windows.old klasörü, gigabaytlarca alan kaplayabilir; güvenli silme adımları burada anlatılıyor.",
-      "focusKeyword": "Windows.old klasörü"
-    },
-    {
-      "title": "Çin'de 5,8 Deprem Gansu'da 61 Ölüm ve Binlerce Ev Hasar Gördü",
-      "srcTitles": [
-        "Çin'de 5,8 büyüklüğünde deprem. Ölü sayısı artıyor",
-        "Çin'de 5,8 büyüklüğünde deprem: En az 61 ölü"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/cinde-58-buyuklugunde-deprem-olu-sayisi-artiyor-1755385",
-        "https://www.dw.com/tr/çin-de-5-8-büyüklüğünde-deprem-en-az-61-ölü/a-80215277?maca=tur-rss-tur-all-1495-rdf"
-      ],
-      "ts": 1797269625510,
-      "score": 100,
-      "originality": 4,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çin'in Gansu eyaletinde 5,8 büyüklüğündeki deprem sabah saatlerinde 61 ölü, 121 yaralı ve 6 bin 300'den fazla evin hasar görmesine yol açtı.",
-      "focusKeyword": "Çin'de 5,8 Deprem"
-    },
-    {
-      "title": "Bakan Kurum'dan TOKİ konutları eleştirisine sert yanıt",
-      "srcTitles": [
-        "Bakan Kurum'dan \"Nerede bu TOKİ konutları?\" diyen milletvekiline sert cevap",
-        "Bakan Kurum’dan, “Nerede bu TOKİ Konutları?” diyen Selçuk Özdağ'a sert cevap: Bu kadar emeğe asla leke sürdürmem",
-        "Bakan Kurum’dan “Nerede bu TOKİ konutları?” diyen vekile sert cevap: “Geleceksin sahaya bakacaksın”"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bakan-kurumdan-nerede-bu-toki-konutlari-diyen-milletvekiline-sert-cevap-3506999",
-        "https://www.hurriyet.com.tr/gundem/bakan-kurumdan-nerede-bu-toki-konutlari-diyen-selcuk-ozdaga-sert-cevap-bu-kadar-emege-asla-leke-surdurmem-43414279",
-        "https://www.sabah.com.tr/gundem/2026/12/14/bakan-kurumdan-nerede-bu-toki-konutlari-diyen-vekile-sert-cevap-geleceksin-sahaya-bakacaksin"
-      ],
-      "ts": 1797271288459,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, TBMM'deki TOKİ konutları tartışmasında eleştirilere veri ve projelerle yanıt verdi.",
-      "focusKeyword": "TOKİ konutları"
-    },
-    {
       "title": "Trump'tan G20 Zirvesi'nde İran ve Ukrayna Açıklaması",
       "srcTitles": [
         "Trump'tan G20'de İran mesajı",
@@ -12677,6 +12575,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni sonrasında İzmir Valiliğini ziyaret ederek bilgi aldı.",
       "focusKeyword": "İzmir Valiliği"
+    },
+    {
+      "title": "Türkiye genelinde sahte içki operasyonu: 122 şüpheli",
+      "srcTitles": [
+        "Türkiye genelinde sahte içki operasyonu: 122 şüpheli hakkında işlem yapıldı",
+        "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/turkiye-genelinde-sahte-icki-operasyonu-122-supheli-hakkinda-islem-yapildi-3513963",
+        "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952"
+      ],
+      "ts": 1798293681762,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiye-genelinde-sahte-icki-operasyonu.html",
+      "metaDescription": "Türkiye genelinde gerçekleştirilen sahte içki operasyonu kapsamında 122 şüpheli hakkında adli işlem başlatıldı, çok sayıda malzeme ele geçirildi.",
+      "focusKeyword": "sahte içki operasyonu"
+    },
+    {
+      "title": "MİT'ten AlfaSystems Operasyonu: Siber Suç Altyapısı Çökertildi",
+      "srcTitles": [
+        "MİT'ten siber suçların finansal altyapısına operasyon",
+        "MİT'ten siber suçların finansal altyapısına operasyon"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/mitten-siber-suclarin-finansal-altyapisina-operasyon-1757386",
+        "https://www.trthaber.com/haber/ekonomi/mitten-siber-suclarin-finansal-altyapisina-operasyon-967986.html"
+      ],
+      "ts": 1798293715927,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mitten-alfasystems-operasyonu-siber-suc.html",
+      "metaDescription": "MİT'in düzenlediği AlfaSystems operasyonu ile siber suç gelirlerinin aktarıldığı finansal altyapı çökertildi, 2 şüpheli gözaltına alındı.",
+      "focusKeyword": "AlfaSystems operasyonu"
+    },
+    {
+      "title": "Zehra Güneş 2026 yılının en iyi 10 voleybolcusu arasında",
+      "srcTitles": [
+        "Zehra Güneş yılın en iyi 10 kadın voleybolcusu arasında!",
+        "Zehra Güneş, yılın en iyi 10 kadın voleybolcusu arasına girdi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/26/zehra-gunes-yilin-en-iyi-10-kadin-voleybolcusu-arasinda",
+        "https://www.aa.com.tr/tr/spor/zehra-gunes-yilin-en-iyi-10-kadin-voleybolcusu-arasina-girdi/4171800"
+      ],
+      "ts": 1798293721766,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/zehra-gunes-2026-ylnn-en-iyi-10.html",
+      "metaDescription": "Zehra Güneş 2026 yılının en iyi 10 kadın voleybolcusu listesinde ikinci sırada yer alarak uluslararası alanda büyük bir başarıya imza attı.",
+      "focusKeyword": "Zehra Güneş"
+    },
+    {
+      "title": "Sinop'ta feci kaza: Otomobil TIR'a çarptı, 1 kişi öldü",
+      "srcTitles": [
+        "Sinop’ta acı kaza! TIR ile otomobil çarpıştı: 18 yaşındaki Aleyna hayatını kaybetti!",
+        "Sinop'ta feci kaza! 18 yaşındaki Aleyna hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/sinopta-aci-kaza-tir-ile-otomobil-carpisti-18-yasindaki-aleyna-hayatini-kaybetti-7730092",
+        "https://www.cumhuriyet.com.tr/turkiye/sinop-ta-feci-kaza-18-yasindaki-aleyna-hayatini-kaybetti-2568270"
+      ],
+      "ts": 1798293753950,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Sinop'ta feci kaza meydana geldi. Boyabat'ta otomobilin TIR dorsesine çarpması sonucu 18 yaşındaki Aleyna Kalyoncu hayatını kaybetti.",
+      "focusKeyword": "Sinop'ta feci kaza"
+    },
+    {
+      "title": "İran'dan Irak'a ABD mesajı: Kağıttan duvara yaslanmak gibi",
+      "srcTitles": [
+        "İran'dan Irak'a ABD mesajı: 'Onlara güvenmek, kritik anlarda yıkılan kağıttan bir duvara yaslanmak gibi'",
+        "İranlı yetkiliden Irak'a \"ABD'ye güvenmek kağıttan bir duvara yaslanmak gibidir\" mesajı"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261226/irandan-iraka-abd-mesaji-onlara-guvenmek-kritik-anlarda-yikilan-kagittan-bir-duvara-yaslanmak-gibi-1111286825.html",
+        "https://www.aa.com.tr/tr/dunya/iranli-yetkiliden-iraka-abdye-guvenmek-kagittan-bir-duvara-yaslanmak-gibidir-mesaji/4171838"
+      ],
+      "ts": 1798293761264,
+      "score": 80,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran Meclisi Komisyon Başkanı Azizi, ABD'ye güvenmenin bölgeye güvenlik getirmeyeceğini belirterek kağıttan duvar benzetmesi yaptı.",
+      "focusKeyword": "İran'dan Irak'a ABD mesajı"
     }
   ],
   "skipped": [
