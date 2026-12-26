@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "title": "Cumhurbaşkanı Erdoğan'dan ABD'de Kritik G20 Temasları",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan'dan ABD'de diplomasi trafiği",
-        "Başkan Erdoğan'ın ABD'deki diplomasi trafiği başladı: Endonezya Cumhurbaşkanı ile neler görüşüldü?",
-        "Cumhurbaşkanı Erdoğan ABD'de",
-        "SON DAKİKA HABERİ: Cumhurbaşkanı Erdoğan, G20 Zirvesi için ABD'de",
-        "Cumhurbaşkanı Erdoğan ABD'de",
-        "Cumhurbaşkanı Erdoğan ABD'ye gitti",
-        "Cumhurbaşkanı Erdoğan ABD'ye hareket etti"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogandan-abdde-diplomasi-trafigi-3506834",
-        "https://www.sabah.com.tr/gundem/2026/12/14/baskan-erdoganin-abddeki-diplomasi-trafigi-basladi-endonezya-cumhurbaskani-ile-neler-gorusuldu",
-        "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-abd-ye-ulasti-3934718",
-        "https://www.cnnturk.com/dunya/son-dakika-haberi-cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-3506528",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abdde-966440.html",
-        "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-abd-ye-gitti-3934592",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abdye-hareket-etti-966392.html"
-      ],
-      "ts": 1797253635149,
-      "score": 95,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogandan-abdde-kritik.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi için gittiği ABD'nin Miami kentinde Endonezya Cumhurbaşkanı Subianto ile bir araya geldi.",
-      "focusKeyword": "G20 Liderler Zirvesi"
-    },
-    {
-      "title": "Türkiye'nin Elektrik Üretimi Ekim Ayında Yüzde 4,7 Artış Gösterdi",
-      "srcTitles": [
-        "Türkiye'nin elektrik üretimi ekimde yüzde 4,7 arttı: Tüketim 23,4 milyon megavatsaat oldu",
-        "Türkiye'nin elektrik üretimi ekimde arttı",
-        "Türkiye'nin elektrik üretimi ekimde yüzde 4,7 arttı",
-        "Elektrik üretimi ekimde yüzde 4,7 arttı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/turkiyenin-elektrik-uretimi-ekimde-yuzde-4-7-artti-tuketim-23-4-milyon-megavatsaat-oldu-3506675",
-        "https://www.haberturk.com/ekonomi/turkiye-nin-elektrik-uretimi-ekimde-yuzde-4-7-artti-3934613",
-        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-uretimi-ekimde-yuzde-4-7-artti/4157305",
-        "https://www.trthaber.com/haber/ekonomi/elektrik-uretimi-ekimde-yuzde-47-artti-966402.html"
-      ],
-      "ts": 1797253643348,
-      "score": 75,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye'nin lisanslı elektrik üretimi ekim ayında yüzde 4,7 artarak 26,6 milyon megavatsaate ulaştı. Tüketici sayısı ve kurulu güç verileri açıklandı.",
-      "focusKeyword": "elektrik üretimi"
-    },
-    {
-      "title": "Gaziantep FK - Beşiktaş Maçının VAR Hakemi Alan Kijas Oldu",
-      "srcTitles": [
-        "Gaziantep FK - Beşiktaş maçının VAR'ına Avusturyalı hakem",
-        "Gaziantep FK - Beşiktaş maçının VAR’ı belli oldu!",
-        "G.Antep-Beşiktaş maçının VAR'ı belli oldu"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/gaziantep-fk-besiktas-macinin-varina-avusturyali-hakem-3506792",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/14/gaziantep-fk-besiktas-macinin-vari-belli-oldu",
-        "https://www.haberturk.com/spor/gaziantep-fk-besiktas-macinin-var-hakemi-alan-kijas-oldu-3934821"
-      ],
-      "ts": 1797253670435,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/gaziantep-fk-besiktas-macnn-var-hakemi.html",
-      "metaDescription": "Trendyol Süper Lig 15. hafta kapanış maçında Gaziantep FK ile Beşiktaş kozlarını paylaşacak. Gaziantep FK Beşiktaş maçının VAR hakemi Alan Kijas oldu.",
-      "focusKeyword": "Gaziantep FK Beşiktaş maçının VAR hakemi"
-    },
-    {
-      "title": "Naim Süleymanoğlu'nun Türkiye'ye gelişinde rol oynayan Rasim Arda vefat etti",
-      "srcTitles": [
-        "\"Cep Herkülü\" Naim Süleymanoğlu'nu Türkiye'ye getiren Rasim Arda yaşamını yitirdi",
-        "\"Cep Herkülü Naim Süleymanoğlu'nun\" Türkiye'ye getirilmesini sağlamıştı: Rasim Arda evinde ölü bulundu!",
-        "Naim Süleymanoğlu'nun yurda gelmesini sağlamıştı: Rasim Arda yaşamını yitirdi"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/cep-herkulu-naim-suleymanoglunu-turkiyeye-getiren-rasim-arda-yasamini-yitirdi-1755501",
-        "https://www.sabah.com.tr/yasam/cep-herkulu-naim-suleymanoglunun-turkiyeye-getirilmesini-saglamisti-rasim-arda-evinde-olu-bulundu-7721971",
-        "https://www.hurriyet.com.tr/gundem/naim-suleymanoglunun-yurda-gelmesini-saglamisti-rasim-arda-yasamini-yitirdi-43414016"
-      ],
-      "ts": 1797253676826,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Naim Süleymanoğlu'nun Türkiye'ye getirilmesinde kritik rol oynayan Rasim Arda, Bursa'daki evinde 75 yaşında yaşamını yitirdi.",
-      "focusKeyword": "Rasim Arda"
-    },
-    {
-      "title": "29 ilde sahte içki operasyonu: 76 şüpheliye işlem yapıldı",
-      "srcTitles": [
-        "29 ilde sahte içki operasyonu. 76 şüpheli hakkında adli işlem yapıldı",
-        "Kaçak ve sahte içki operasyonlarında 76 şüpheli hakkında adli işlem yapıldı",
-        "29 ilde 'Alkollü İçki Kaçakçılığı' operasyonu: 76 şüpheli hakkında adli işlem yapıldı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/29-ilde-sahte-icki-operasyonu-76-supheli-hakkinda-adli-islem-yapildi-1755492",
-        "https://www.aa.com.tr/tr/gundem/kacak-ve-sahte-icki-operasyonlarinda-76-supheli-hakkinda-adli-islem-yapildi/4158285",
-        "https://www.sabah.com.tr/gundem/2026/12/14/29-ilde-alkollu-icki-kacakciligi-operasyonu-76-supheli-hakkinda-adli-islem-yapildi"
-      ],
-      "ts": 1797253685000,
-      "score": 85,
-      "originality": 28,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "29 ilde düzenlenen sahte içki operasyonu kapsamında 76 şüpheli hakkında adli işlem başlatıldı ve binlerce litre sahte alkol ele geçirildi.",
-      "focusKeyword": "sahte içki operasyonu"
-    },
-    {
       "title": "Manchester City'nin Kural İhlali Davası Temyiz Süreci Başladı",
       "srcTitles": [
         "Manchester City'nin kural ihlali davasında temyiz süreci başlıyor",
@@ -12697,6 +12577,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/bakan-omer-bolat-ab-ile-ticaret-ortaklg.html",
       "metaDescription": "Ticaret Bakanı Ömer Bolat, AB ile ticaret ortaklığı ve güçlü entegrasyonun devam etmesi için gerekli adımların atılacağını belirtti.",
       "focusKeyword": "AB ile ticaret ortaklığı"
+    },
+    {
+      "title": "TÜGİAD'dan AB'ye Made with Europe Stratejisi Çağrısı",
+      "srcTitles": [
+        "TÜGİAD'dan AB'ye \"Made with Europe\" çağrısı",
+        "TÜGİAD'dan AB'ye \"Made with Europe\" çağrısı",
+        "TÜGİAD'dan AB'ye \"Made in Europe\" yerine \"Made with Europe\" çağrısı"
+      ],
+      "links": [
+        "https://www.bloomberght.com/tugiad-dan-ab-ye-made-with-europe-cagrisi-3798989",
+        "https://www.haberturk.com/ekonomi/tugiad-dan-ab-ye-made-in-europe-yerine-made-with-europe-cagrisi-3938004",
+        "https://www.aa.com.tr/tr/ekonomi/tugiaddan-abye-made-in-europe-yerine-made-with-europe-cagrisi/4171645"
+      ],
+      "ts": 1798282886359,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tugiaddan-abye-made-with-europe.html",
+      "metaDescription": "Türkiye Genç İş İnsanları Derneği Başkanı Aykut Çakmaklı, Avrupa Birliği'ne Made with Europe çağrısında bulunarak ortak üretim vurgusu yaptı.",
+      "focusKeyword": "Made with Europe"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan: İzmir'i aklımızdan çıkarmadık",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan: İzmir'i kalbimizden hiçbir zaman çıkarmadık",
+        "Cumhurbaşkanı Erdoğan: İzmir'i aklımızdan da kalbimizden de çıkarmadık"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmiri-kalbimizden-hicbir-zaman-cikarmadik-1757349",
+        "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-izmiri-aklimizdan-da-kalbimizde-de-cikarmadik-1111280038.html"
+      ],
+      "ts": 1798282892381,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-izmiri-aklmzdan.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde İzmir'i aklımızdan ve kalbimizden hiçbir zaman çıkarmadık dedi.",
+      "focusKeyword": "İzmir"
+    },
+    {
+      "title": "Aydın Didim'de ağa takılan yavru Akdeniz foku kurtarıldı",
+      "srcTitles": [
+        "Aydın Didim'de ağa takılan yavru Akdeniz foku balıkçılarca denize bırakıldı",
+        "Aydın'da balıkçıların ağlarına yavru Akdeniz foku takıldı"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/aydin-didim-de-aga-takilan-yavru-akdeniz-foku-20563952-haberi/",
+        "https://www.aa.com.tr/tr/gundem/aydinda-balikcilarin-aglarina-yavru-akdeniz-foku-takildi/4171652"
+      ],
+      "ts": 1798282897511,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/aydn-didimde-aga-taklan-yavru-akdeniz.html",
+      "metaDescription": "Aydın'ın Didim ilçesinde balıkçıların ağlarına takılan yavru Akdeniz foku, teknedekilerin yardımıyla denize bırakılarak doğaya kazandırıldı.",
+      "focusKeyword": "yavru Akdeniz foku"
+    },
+    {
+      "title": "Bahçeşehir Koleji Trabzonspor Maçını 101-79 Kazandı",
+      "srcTitles": [
+        "Bahçeşehir Koleji, Trabzonspor'u farklı geçti",
+        "Bahçeşehir Koleji, Trabzonspor'u farklı yendi!"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/25/bahcesehir-koleji-trabzonsporu-farkli-gecti",
+        "https://www.hurriyet.com.tr/sporarena/bahcesehir-koleji-trabzonsporu-farkli-yendi-43427311"
+      ],
+      "ts": 1798282901841,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bahcesehir-koleji-trabzonspor-macn-101.html",
+      "metaDescription": "Bahçeşehir Koleji Trabzonspor maçı Türkiye Sigorta Basketbol Süper Ligi 13. haftasında 101-79 ev sahibi galibiyetiyle sonuçlandı.",
+      "focusKeyword": "Bahçeşehir Koleji Trabzonspor"
+    },
+    {
+      "title": "Bakan Kurum Gaziantep Kuzeyşehir afet konutlarını paylaştı",
+      "srcTitles": [
+        "Bakan Kurum'dan Gaziantep Kuzeyşehir'deki afet konutlarına ilişkin paylaşım",
+        "Bakan Kurum'dan Gaziantep Kuzeyşehir'deki afet konutlarına ilişkin paylaşım"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim-967919.html",
+        "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim/4171219"
+      ],
+      "ts": 1798282907627,
+      "score": 100,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kurum-gaziantep-kuzeysehir-afet.html",
+      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir afet konutlarında yaşayan vatandaşların görüntülü paylaşımını yayınlad",
+      "focusKeyword": "Gaziantep Kuzeyşehir"
     }
   ],
   "skipped": [
