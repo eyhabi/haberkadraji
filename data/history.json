@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Meteorolojiden Ege ve Doğu Akdeniz İçin Fırtına Uyarısı",
-      "srcTitles": [
-        "Meteorolojiden denizlerde fırtına uyarısı",
-        "Meteorolojiden denizlerde fırtına uyarısı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/meteorolojiden-denizlerde-firtina-uyarisi-7722146",
-        "https://www.aa.com.tr/tr/gundem/meteorolojiden-denizlerde-firtina-uyarisi/4158660"
-      ],
-      "ts": 1797274902138,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/meteorolojiden-ege-ve-dogu-akdeniz-icin.html",
-      "metaDescription": "Meteoroloji Genel Müdürlüğü Ege ve Doğu Akdeniz bölgeleri için fırtına uyarısında bulundu. Rüzgarın kuvveti ve etkili olacağı saatler açıklandı.",
-      "focusKeyword": "fırtına uyarısı"
-    },
-    {
-      "title": "Iğdır'da Fuhuş Operasyonu: 20 Şüpheli Yakalandı",
-      "srcTitles": [
-        "Iğdır’da fuhuş operasyonu: 18 şüpheli gözaltında",
-        "Iğdır’da fuhuş operasyonu: 18 şüpheli gözaltında!"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/igdirda-fuhus-operasyonu-18-supheli-gozaltinda-43414292",
-        "https://www.sabah.com.tr/yasam/igdirda-fuhus-operasyonu-18-supheli-gozaltinda-7722131"
-      ],
-      "ts": 1797274931827,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/igdrda-fuhus-operasyonu-20-supheli.html",
-      "metaDescription": "Iğdır'da düzenlenen eş zamanlı fuhuş operasyonunda 20 şüpheli gözaltına alındı, 14 kadın kurtarıldı ve 300 milyon TL'lik para hareketi belirlendi.",
-      "focusKeyword": "fuhuş operasyonu"
-    },
-    {
-      "title": "Gazze'de şiddetli yağmurlar çadırları tehdit ediyor",
-      "srcTitles": [
-        "Gazze'de şiddetli yağmurlar binlerce çadırı kanalizasyon suyunun altında bırakabilir",
-        "Gazze'de şiddetli yağmurlar binlerce çadırı kanalizasyon sularının altında bırakabilir"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/gazzede-siddetli-yagmurlar-binlerce-cadiri-kanalizasyon-suyunun-altinda-birakabilir-966533.html",
-        "https://www.aa.com.tr/tr/dunya/gazzede-siddetli-yagmurlar-binlerce-cadiri-kanalizasyon-sularinin-altinda-birakabilir/4158664"
-      ],
-      "ts": 1797274941786,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/gazzede-siddetli-yagmurlar-cadrlar.html",
-      "metaDescription": "Gazze'de şiddetli yağmurlar ve ağır kış şartları nedeniyle binlerce çadır kanalizasyon suyu altında kalma tehlikesiyle karşı karşıya.",
-      "focusKeyword": "şiddetli yağmurlar"
-    },
-    {
-      "title": "İngiltere'de AJ Bell ve New Look şirketlerine siber saldırı",
-      "srcTitles": [
-        "İngiltere'de iki şirkete daha siber saldırı yapıldı",
-        "İngiltere'de iki şirkete daha siber saldırı yapıldı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/ekonomi/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi/4158403",
-        "https://www.trthaber.com/haber/dunya/ingilterede-iki-sirkete-daha-siber-saldiri-yapildi-966516.html"
-      ],
-      "ts": 1797274974048,
-      "score": 100,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İngiltere'de yatırım platformu AJ Bell ve perakende şirketi New Look siber saldırıya uğradı. Müşteri bilgileri tehlikede mi? Son gelişmeler.",
-      "focusKeyword": "siber saldırı"
-    },
-    {
-      "title": "AP komitelerinden \"Made in EU\" düzenlemesine onay",
-      "srcTitles": [
-        "AP komiteleri 'Made in EU' düzenlemesini oyladı",
-        "AP komiteleri, \"Made in EU\" düzenlemesini oyladı",
-        "AP komiteleri, \"Made in EU\" düzenlemesini oyladı"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/ap-komiteleri-made-in-eu-duzenlemesini-oyladi-3934959",
-        "https://www.bloomberght.com/ap-komiteleri-made-in-eu-duzenlemesini-oyladi-3797675",
-        "https://www.aa.com.tr/tr/ekonomi/ap-komiteleri-made-in-eu-duzenlemesini-oyladi/4158843"
-      ],
-      "ts": 1797276680862,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ap-komitelerinden-made-in-eu.html",
-      "metaDescription": "Avrupa Parlamentosu komiteleri Made in EU düzenlemesini oyladı. Türkiye otomotiv sektöründe avantaj sağlanacak ülkeler arasında yer almadı.",
-      "focusKeyword": "Made in EU"
-    },
-    {
       "title": "Erdoğan Miami'deki G20 Liderler Zirvesi'ne katıldı",
       "srcTitles": [
         "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nde açıklamalarda bulunuyor",
@@ -12673,6 +12571,110 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/aston-villa-leeds-united-mac-sonras.html",
       "metaDescription": "Aston Villa Leeds United maçı Premier Lig 17. haftasında 2-0 sona erdi. Ev sahibi ekip puanını 28 yaptı ve yenilmezlik serisini sürdürdü.",
       "focusKeyword": "Aston Villa Leeds United"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan: 2027 Türkiye için çok daha iyi olacak",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
+        "Cumhurbaşkanı Erdoğan: 2027 çok daha iyi olacak",
+        "Cumhurbaşkanı Erdoğan: 2027, ülkemiz için inşallah çok daha iyi bir yıl olacak"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
+        "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-2027-cok-daha-iyi-olacak-1111288348.html",
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-ulkemiz-icin-insallah-cok-daha-iyi-bir-yil-olacak/4171820"
+      ],
+      "ts": 1798299083146,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-2027-turkiye-icin.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, 2027 yılında Türkiye ekonomisinde rüzgarın yatırım ve ihracattan yana eseceğini belirterek iyimser mesajlar verdi.",
+      "focusKeyword": "2027 Türkiye"
+    },
+    {
+      "title": "Türkiye'den Çad'daki terör saldırısına kınama",
+      "srcTitles": [
+        "Türkiye’den Çad'da düzenlenen terör saldırısına kınama",
+        "Türkiye, Çad'da düzenlenen terör saldırısını şiddetle kınadı",
+        "Türkiye'den Çad'daki terör saldırısına tepki"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/turkiyeden-cadda-duzenlenen-teror-saldirisina-kinama-43428107",
+        "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949",
+        "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html"
+      ],
+      "ts": 1798299167528,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'den Çad'daki terör saldırısına kınama mesajı yayımlandı. Dışişleri Bakanlığı, Boko Haram'ın Çad askerlerini hedef aldığı saldırıyı kınadı.",
+      "focusKeyword": "Türkiye'den Çad'daki terör saldırısına kınama"
+    },
+    {
+      "title": "Diyarbakır'da Silahlı Saldırı: 1 Ölü, 1 Yaralı",
+      "srcTitles": [
+        "Eski çalışandan fabrika sahiplerine silahlı saldırı: 1 ölü, 1 yaralı",
+        "Fabrika sahiplerine silahlı saldırı: 1 ölü"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/eski-calisandan-fabrika-sahiplerine-silahli-saldiri-1-olu-1-yarali-2568305",
+        "https://www.haberturk.com/gundem/diyarbakir-da-eski-calisanin-silahli-saldirisinda-iki-kardesten-biri-oldu-3938043"
+      ],
+      "ts": 1798299171278,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Diyarbakır'da eski bir çalışanın düzenlediği silahlı saldırıda fabrika sahibi yaralandı, kız kardeşi hayatını kaybetti.",
+      "focusKeyword": "Diyarbakır'da Silahlı Saldırı"
+    },
+    {
+      "title": "Kuzey Koreli hackerlar ABD yapay zeka modellerini kullandı",
+      "srcTitles": [
+        "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+        "İddiaya göre Kuzey Koreli hackerlar saldırılarda ABD yapay zeka modellerini kullandı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
+        "https://www.haberler.com/guncel/iddiaya-gore-kuzey-koreli-hackerlar-saldirilarda-20564638-haberi/"
+      ],
+      "ts": 1798299176254,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kuzey Koreli hackerların siber saldırılarda Amerikan yapay zeka modellerini kullandığı iddia edildi. 1400'den fazla kişi etkilendi.",
+      "focusKeyword": "Kuzey Koreli hackerlar"
+    },
+    {
+      "title": "Düsseldorf Havalimanı'nda bagaj sistemi arızası uçuşları aksattı",
+      "srcTitles": [
+        "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızalandı: Çok sayıda uçuş aksadı",
+        "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle çok sayıda uçuş aksadı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizalandi-cok-sayida-ucus-aksadi-7730134",
+        "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934"
+      ],
+      "ts": 1798299183683,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/dusseldorf-havalimannda-bagaj-sistemi.html",
+      "metaDescription": "Almanya Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle uçuşlar aksadı, terminalde uzun kuyruklar ve yüzlerce valizlik yığılma oluştu.",
+      "focusKeyword": "Düsseldorf Havalimanı"
     }
   ],
   "skipped": [
