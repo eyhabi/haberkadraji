@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "Manchester City'nin Kural İhlali Davası Temyiz Süreci Başladı",
-      "srcTitles": [
-        "Manchester City'nin kural ihlali davasında temyiz süreci başlıyor",
-        "M.City davasında temyiz süreci başlıyor",
-        "Manchester City'nin kural ihlali davasında temyiz süreci başlıyor"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor-43414078",
-        "https://www.haberturk.com/spor/manchester-city-nin-kural-ihlali-davasinda-temyiz-sureci-basliyor-3934853",
-        "https://www.aa.com.tr/tr/spor/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor/4158237"
-      ],
-      "ts": 1797265372741,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/manchester-citynin-kural-ihlali-davas.html",
-      "metaDescription": "İngiltere Premier Lig ekibi Manchester City'nin mali kuralları ihlal davasında temyiz duruşmaları Londra'da başladı. Karar 2027 başında bekleniyor.",
-      "focusKeyword": "Manchester City"
-    },
-    {
-      "title": "Trabzonspor Puan Kayıplarını Deplasmanda Yaşıyor",
-      "srcTitles": [
-        "Trabzonspor, tüm kayıplarını deplasmanda yaşadı",
-        "Trabzonspor, tüm kayıplarını deplasmanda yaşadı",
-        "Trabzonspor, tüm kayıplarını deplasmanda yaşadı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/trabzonspor-tum-kayiplarini-deplasmanda-yasadi-43413760",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/14/trabzonspor-tum-kayiplarini-deplasmanda-yasadi",
-        "https://www.aa.com.tr/tr/spor/trabzonspor-tum-kayiplarini-deplasmanda-yasadi/4157964"
-      ],
-      "ts": 1797265382082,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-puan-kayplarn-deplasmanda.html",
-      "metaDescription": "Trabzonspor, Süper Lig'in 15. haftasında Fenerbahçe'ye yenilerek tüm puan kayıplarını dış sahada yaşadı ve zirve yarışında yara aldı.",
-      "focusKeyword": "Trabzonspor"
-    },
-    {
-      "title": "T3 FPV Dron Akademisi Staj Programı Başvuruları Başladı",
-      "srcTitles": [
-        "Dron Akademisi'ne staj başvuruları başladı",
-        "T3 FPV Dron Akademisi Staj Programı için başvurular başladı",
-        "T3 FPV Dron Akademisi Staj Programı için başvurular başladı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/t3-vakfi-universite-ogrencilerine-yonelik-fpv-dron-akademisi-basvurularini-acti-3934538",
-        "https://www.trthaber.com/haber/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi-966374.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi/4157029"
-      ],
-      "ts": 1797265421964,
-      "score": 85,
-      "originality": 22,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "T3 FPV Dron Akademisi Staj Programı başvuruları üniversite öğrencileri için başladı. Son başvuru tarihi 21 Aralık 2026 olarak duyuruldu.",
-      "focusKeyword": "T3 FPV Dron Akademisi Staj Programı"
-    },
-    {
-      "title": "Borsa İstanbul BIST 100 endeksi günü yükselişle kapattı",
-      "srcTitles": [
-        "SON DAKİKA HABERİ: Borsa günü yükselişle tamamladı",
-        "Borsa günü yükselişle tamamladı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/borsa/son-dakika-haberi-borsa-gunu-yukselisle-tamamladi-3506978",
-        "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4158562"
-      ],
-      "ts": 1797265443571,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/borsa-istanbul-bist-100-endeksi-gunu.html",
-      "metaDescription": "Borsa İstanbul'da BIST 100 endeksi 14 Aralık 2026 tarihinde yüzde 1,04 değer kazanarak günü 10.888,30 puandan tamamladı.",
-      "focusKeyword": "BIST 100 endeksi"
-    },
-    {
-      "title": "TCDD 67 işçi alımı başvuruları başladı: Şartlar ve detaylar",
-      "srcTitles": [
-        "TCDD PERSONEL ALIMI 2026: İŞKUR Başvurusu Nasıl Yapılır? TCDD Engelli ve Eski Hükümlü İşçi Alımı Başvuru Şartları Neler?",
-        "TCDD işçi alımı 2026. TCDD 67 engelli ve eski hükümlü işçi alımı başvurusu nasıl yapılır?"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/tcdd-personel-alimi-2026-iskur-basvurusu-nasil-yapilir-tcdd-engelli-ve-eski-hukumlu-isci-alimi-basvuru-sartlari-neler-3506798",
-        "https://www.ntv.com.tr/turkiye/galeri-tcdd-isci-alimi-2026-tcdd-67-engelli-ve-eski-hukumlu-isci-alimi-basvurusu-nasil-yapilir-1755417"
-      ],
-      "ts": 1797265451718,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tcdd-67-isci-alm-basvurular-baslad.html",
-      "metaDescription": "TCDD 67 işçi alımı başvuru süreci İŞKUR üzerinden başladı. Engelli ve eski hükümlü personel alımı şartları, tarihleri ve kura detayları haberimizde.",
-      "focusKeyword": "TCDD 67 işçi alımı"
-    },
-    {
       "title": "Rusya ve Ukrayna arasında Noel ve yılbaşı geçici ateşkesi",
       "srcTitles": [
         "SON DAKİKA... Rusya-Ukrayna arasında Noel ve yılbaşı için ‘geçici ateşkes’",
@@ -12679,6 +12573,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kurum-gaziantep-kuzeysehir-afet.html",
       "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir afet konutlarında yaşayan vatandaşların görüntülü paylaşımını yayınlad",
       "focusKeyword": "Gaziantep Kuzeyşehir"
+    },
+    {
+      "title": "Şanlıurfa'da asansör boşluğuna düşen işçi hayatını kaybetti",
+      "srcTitles": [
+        "Şanlıurfa'da iş cinayeti: Asansör boşluğuna düşen 24 yaşındaki işçi hayatını kaybetti",
+        "Şanlıurfa'da asansör boşluğuna düşen 24 yaşındaki işçi 11 gün sonra yaşamını yitirdi"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/sanliurfa-da-is-cinayeti-asansor-bosluguna-dusen-24-yasindaki-isci-hayatini-kaybetti-2568247",
+        "https://www.haberler.com/guncel/sanliurfa-da-asansor-bosluguna-dusen-24-yasindaki-20564041-haberi/"
+      ],
+      "ts": 1798284667973,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Şanlıurfa'da inşaatta asansör boşluğuna düşerek yaralanan 24 yaşındaki işçi Bilal Tatlı, hastanedeki 11 günlük yaşam mücadelesini kaybetti.",
+      "focusKeyword": "asansör boşluğuna düşen işçi"
+    },
+    {
+      "title": "Belçika'da iktidar ortağı MR partisi siber saldırıya uğradı",
+      "srcTitles": [
+        "Belçika'da siber saldırıların hedefi olan kurum ve kuruluşlara iktidar ortağı MR de eklendi",
+        "Belçika'da siber saldırıların hedefi olan kurum ve kuruluşlara iktidar ortağı MR de eklendi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/belcikada-siber-saldirilarin-hedefi-olan-kurum-ve-kuruluslara-iktidar-ortagi-mr-de-eklendi-967978.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/belcikada-siber-saldirilarin-hedefi-olan-kurum-ve-kuruluslara-iktidar-ortagi-mr-de-eklendi/4171688"
+      ],
+      "ts": 1798284672711,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Belçika'da son haftalarda artan siber saldırılara iktidar ortağı Reformist Hareket MR partisi de eklendi, parti yöneticilerinin verileri sızdırıldı.",
+      "focusKeyword": "siber saldırı"
+    },
+    {
+      "title": "Merih Demiral'dan Fenerbahçe açıklaması ve çocukluk hayali",
+      "srcTitles": [
+        "Merih Demiral'dan F.Bahçe açıklaması!",
+        "Merih Demiral'dan Fenerbahçe açıklaması!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/merih-demiral-dan-ht-spor-a-ozel-aciklamalar-fenerbahce-milli-takim-al-ahli-3937893",
+        "https://www.hurriyet.com.tr/sporarena/merih-demiraldan-fenerbahce-aciklamasi-43427247"
+      ],
+      "ts": 1798284681431,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/merih-demiraldan-fenerbahce-acklamas-ve.html",
+      "metaDescription": "Al Ahli forması giyen Merih Demiral, Fenerbahçe iddiaları ve çocukluk hayalleri hakkında HT Spor'a önemli açıklamalarda bulundu.",
+      "focusKeyword": "Merih Demiral"
+    },
+    {
+      "title": "Suriye'de Devrik Rejimin Savunma Bakan Yardımcısı Yakalandı",
+      "srcTitles": [
+        "Suriye'de devrik rejimin Savunma Bakan Yardımcısı Talal Tlas ve oğlu yakalandı",
+        "Suriye'de devrik rejimin Savunma Bakan Yardımcısı Talal Tlas ve oğlu yakalandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi-967916.html",
+        "https://www.aa.com.tr/tr/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi/4171231"
+      ],
+      "ts": 1798284685855,
+      "score": 80,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Suriye İç Güvenlik Güçleri, devrik rejim döneminde Savunma Bakan Yardımcılığı yapan Talal Tlas ve oğlu Mustafa Tlas'ı gözaltına aldı.",
+      "focusKeyword": "Talal Tlas"
+    },
+    {
+      "title": "Ertuğrul Doğan: Süper Lig'de TFF'ye yüzde 90 destek yok",
+      "srcTitles": [
+        "\"TFF'ye yüzde 90 destek söz konusu değil\"",
+        "Ertuğrul Doğan: 'Kulüpler Birliği'nde, TFF'ye yüzde 90 destek şeklinde bir oran söz konusu değil'"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/ertugrul-dogan-dan-ibrahim-haciosmanoglu-na-yanit-super-lig-kulupler-birligi-nde-yuzde-90-seklinde-bir-oran-soz-konusu-degil-3937865",
+        "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-kulupler-birliginde-tffye-yuzde-90-destek-seklinde-bir-oran-soz-konusu-degil-43427098"
+      ],
+      "ts": 1798284690162,
+      "score": 100,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ertugrul-dogan-super-ligde-tffye-yuzde.html",
+      "metaDescription": "Kulüpler Birliği Vakfı Başkanı Ertuğrul Doğan, TFF Başkanı Hacıosmanoğlu'nun yüzde 90 destek açıklamasını yalanlayarak böyle bir oran olmadığını belir",
+      "focusKeyword": "Ertuğrul Doğan"
     }
   ],
   "skipped": [
