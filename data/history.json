@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "title": "Rusya ve Ukrayna arasında Noel ve yılbaşı geçici ateşkesi",
-      "srcTitles": [
-        "SON DAKİKA... Rusya-Ukrayna arasında Noel ve yılbaşı için ‘geçici ateşkes’",
-        "Ukrayna ile Rusya arasında Noel ve yılbaşı ateşkesi",
-        "Rusya ile Ukrayna arasında geçici ateşkes anlaşması"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/son-dakika-rusya-ukrayna-arasinda-noel-ve-yilbasi-icin-gecici-ateskes-3506862",
-        "https://www.trthaber.com/haber/dunya/ukrayna-ile-rusya-arasinda-noel-ve-yilbasi-ateskesi-966521.html",
-        "https://www.hurriyet.com.tr/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-anlasmasi-43414099"
-      ],
-      "ts": 1797265874150,
-      "score": 100,
-      "originality": 25,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Rusya ve Ukrayna arasında Noel ve yılbaşı tatillerini kapsayan geçici ateşkes ilan edildi. Çatışmalara verilecek aranın detayları açıklandı.",
-      "focusKeyword": "geçici ateşkes"
-    },
-    {
-      "title": "OPEC'in Günlük Ham Petrol Üretimi Kasımda Arttı",
-      "srcTitles": [
-        "OPEC'in petrol üretimi kasımda 447 bin varil arttı",
-        "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/opecin-petrol-uretimi-kasimda-447-bin-varil-artti-3506870",
-        "https://www.aa.com.tr/tr/ekonomi/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti/4158457"
-      ],
-      "ts": 1797265894945,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "OPEC'in kasım ayındaki günlük ham petrol üretimi 447 bin varil artarak 27 milyon 663 bin varile yükseldi, talep tahminleri revize edildi.",
-      "focusKeyword": "OPEC petrol üretimi"
-    },
-    {
       "title": "Trabzonspor Kızılyıldız maçı hazırlıklarına başladı",
       "srcTitles": [
         "Trabzonspor'da Kızılyıldız maçı mesaisi!",
@@ -12673,6 +12631,48 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/ertugrul-dogan-super-ligde-tffye-yuzde.html",
       "metaDescription": "Kulüpler Birliği Vakfı Başkanı Ertuğrul Doğan, TFF Başkanı Hacıosmanoğlu'nun yüzde 90 destek açıklamasını yalanlayarak böyle bir oran olmadığını belir",
       "focusKeyword": "Ertuğrul Doğan"
+    },
+    {
+      "title": "Bayraktar AKINCI, ŞAHİN-SOM-B1 Seyir Füzesi İle Hedefi Vurdu",
+      "srcTitles": [
+        "Bayraktar AKINCI, ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu",
+        "Bayraktar AKINCI, ŞAHİN-SOM-B1 Seyir Füzesi ile ilk atışta hedefi tam isabetle vurdu",
+        "Bayraktar AKINCI, ŞAHİN-SOM-B1 Seyir Füzesi ile ilk atışında tam isabet sağladı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/bayraktar-akinci-sahin-som-b1-seyir-fuzesiyle-ilk-atis-testinde-hedefi-tam-isabetle-vurdu-1757366",
+        "https://www.haberler.com/guncel/bayraktar-akinci-sahin-som-b1-seyir-fuzesi-ile-ilk-20564162-haberi/",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/bayraktar-akinci-sahin-som-b1-seyir-fuzesi-ile-ilk-atisinda-tam-isabet-sagladi/4171730"
+      ],
+      "ts": 1798286481048,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bayraktar-akinci-sahin-som-b1-seyir.html",
+      "metaDescription": "Bayraktar AKINCI TİHA, ŞAHİN-SOM-B1 seyir füzesiyle Konya'da gerçekleştirilen ilk atış testini başarıyla tamamladı.",
+      "focusKeyword": "ŞAHİN-SOM-B1"
+    },
+    {
+      "title": "İsrail Başbakanı Eisenkot'tan İran Tehdidi Değerlendirmesi",
+      "srcTitles": [
+        "\"Eisenkot, İran'ın kimyasal silah programını öncelikli tehdit görmüyor\"",
+        "İsrail devlet televizyonu: Eisenkot \"İran'ın kimyasal silah programını\" öncelikli tehdit olarak görmüyor"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/israil-devlet-televizyonu-eisenkot-iran-in-kimyasal-silah-programini-oncelikli-tehdit-olarak-gormuyor-3938022",
+        "https://www.aa.com.tr/tr/dunya/israil-devlet-televizyonu-eisenkot-iranin-kimyasal-silah-programini-oncelikli-tehdit-olarak-gormuyor/4171731"
+      ],
+      "ts": 1798286486778,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail Başbakanı Gadi Eisenkot'un, Tahran'ın kimyasal silah programını öncelikli bir tehdit olarak görmediği bildirildi.",
+      "focusKeyword": "kimyasal silah programını"
     }
   ],
   "skipped": [
@@ -12685,6 +12685,8 @@
     "https://www.trthaber.com/haber/gundem/turkiyeden-suriyedeki-bombali-saldiriya-tepki-967881.html",
     "https://www.hurriyet.com.tr/dunya/turkiyeden-samdaki-saldiriya-kinama-43426807",
     "https://www.hurriyet.com.tr/sporarena/galatasaray-yoneticisi-mehmet-burak-kutlug-sonuc-galatasaraya-hayirli-olsun-43427003",
-    "https://www.haberturk.com/spor/mehmet-burak-kutlug-sonuc-galatasaray-a-hayirli-olsun-3937838"
+    "https://www.haberturk.com/spor/mehmet-burak-kutlug-sonuc-galatasaray-a-hayirli-olsun-3937838",
+    "https://www.haberler.com/spor/kadinlar-turkiye-kupasi-finalinde-yarin-fenerbahce-20564144-haberi/",
+    "https://www.cnnturk.com/spor/basketbol/basketbol-turkiye-kupasi-finalinde-galatasaray-fenerbahce-derbisi-3513403"
   ]
 }
