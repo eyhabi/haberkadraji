@@ -12445,6 +12445,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Hazine ve Maliye Bakanlığı kararıyla terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu, 11 kişinin kararı kaldırıldı.",
       "focusKeyword": "mal varlığı donduruldu"
+    },
+    {
+      "title": "Beylikdüzü'nde 14 katlı binada yangın çıktı: 6 kişi kurtarıldı",
+      "srcTitles": [
+        "14 katlı binada yangın: 6 kişi kurtarıldı",
+        "Beylikdüzü'nde 14 katlı binada yangın: 6 kişi kurtarıldı"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/beylikduzu-nde-14-katli-binada-yangin-6-kisi-kurtarildi-3937982",
+        "https://www.hurriyet.com.tr/gundem/beylikduzunde-14-katli-binada-yangin-bolgeye-ekipler-sevk-edildi-43427695"
+      ],
+      "ts": 1798277474377,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/beylikduzunde-14-katl-binada-yangn-ckt.html",
+      "metaDescription": "İstanbul Beylikdüzü'nde 14 katlı apartmanın giriş katında çıkan Beylikdüzü'nde yangın nedeniyle 6 kişi kurtarıldı, 2 kişi hastaneye kaldırıldı.",
+      "focusKeyword": "Beylikdüzü'nde yangın"
+    },
+    {
+      "title": "Milli hızlı tren tüm testleri başarıyla tamamladı",
+      "srcTitles": [
+        "Ulaştırma ve Altyapı Bakanı Uraloğlu: Milli hızlı tren tüm testleri tamamladı",
+        "Milli hızlı tren tüm testleri başarıyla tamamladı"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261226/ulastirma-ve-altyapi-bakani-uraloglu-milli-hizli-tren-tum-testleri-tamamladi-1111277238.html",
+        "https://www.aa.com.tr/tr/ekonomi/milli-hizli-tren-tum-testleri-basariyla-tamamladi/4171574"
+      ],
+      "ts": 1798277480224,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Saatte 225 kilometre hız kapasitesine sahip milli hızlı tren projesinde tüm doğrulama testleri tamamlanarak belgelendirme aşamasına geçildi.",
+      "focusKeyword": "milli hızlı tren"
+    },
+    {
+      "title": "İzmir Kentsel Dönüşüm Desteği Resmi Gazete'de Yayımlandı",
+      "srcTitles": [
+        "Bu fotoğraftan bir hafta sonra: İzmir'e özel kentsel dönüşüm desteği yayımlandı, hibe ve kredi şartları belli oldu",
+        "İzmir'de kentsel dönüşüm için hibe ve kredi desteği kararı"
+      ],
+      "links": [
+        "https://www.dunya.com/sektorler/emlak/bu-fotograftan-bir-hafta-sonra-izmire-ozel-kentsel-donusum-destegi-yayimlandi-hibe-ve-kredi-sartlari-belli-oldu-haberi-852257",
+        "https://www.bloomberght.com/izmir-de-kentsel-donusum-icin-hibe-ve-kredi-destegi-karari-3798978"
+      ],
+      "ts": 1798277487027,
+      "score": 100,
+      "originality": 20,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İzmir kentsel dönüşüm desteği Resmi Gazete'de yayımlandı. Hak sahiplerine hibe, kredi ve tahliye desteklerinin şartları belli oldu.",
+      "focusKeyword": "İzmir kentsel dönüşüm desteği"
+    },
+    {
+      "title": "Suudi Arabistan'ın Yemen'e Hava Saldırısı Düzenlediği Öne Sürüldü",
+      "srcTitles": [
+        "Husiler: Suudi Arabistan, Sana ve Ras İsa Limanı'nı hava saldırılarıyla hedef aldı",
+        "Husiler: Suudi Arabistan, başkent Sana ve Ras İsa Limanı'nı hava saldırılarıyla hedef aldı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sana-ve-ras-isa-limanini-hava-saldirilariyla-hedef-aldi-967944.html",
+        "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-baskent-sana-ve-ras-isa-limanini-hava-saldirilariyla-hedef-aldi/4171206"
+      ],
+      "ts": 1798277515365,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Suudi Arabistan'ın Yemen'e hava saldırısı düzenlediğini iddia eden Husiler; Sana, Ras İsa Limanı ve elektrik santrallerinin hedef alındığını duyurdu.",
+      "focusKeyword": "Suudi Arabistan'ın Yemen'e hava saldırısı"
+    },
+    {
+      "title": "Margot Robbie yeni James Bond filminde rol alabilir",
+      "srcTitles": [
+        "Yeni Bond kızı RobbIe mi",
+        "Yeni 'Bond kızı' mı olacak?"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/yeni-bond-kizi-robbie-mi-43427447",
+        "https://www.haberturk.com/magazin/margot-robbie-yeni-bon-kizi-mi-olacak-3937558"
+      ],
+      "ts": 1798277546346,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Magazin",
+      "url": "https://haberkadraji.blogspot.com/2026/12/margot-robbie-yeni-james-bond-filminde.html",
+      "metaDescription": "Margot Robbie, Denis Villeneuve’ün yöneteceği yeni James Bond filminde Robert Pattinson ile başrolü paylaşmak üzere yapım şirketiyle görüşüyor.",
+      "focusKeyword": "Margot Robbie"
     }
   ],
   "skipped": [
