@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "title": "Son dakika deprem haberleri: 16 Aralık 2026 sarsıntıları",
-      "srcTitles": [
-        "SON DAKİKA ÇORUM DEPREM 16 ARALIK | Az Önce Deprem Mi Oldu, Nerede, Kaç Büyüklüğünde? AFAD-Kandilli Rasathanesi Son Depremler Listesi",
-        "Son dakika Balıkesir'de deprem mi oldu? Az önce deprem Balıkesir'de nerede oldu? Balıkesir deprem Kandilli ve AFAD son depremler listesi 16 Aralık 2026",
-        "Son dakika Malatya'da deprem mi oldu? Az önce deprem Malatya'da nerede oldu? Malatya deprem Kandilli ve AFAD son depremler listesi 16 Aralık 2026"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-deprem-16-aralik-az-once-deprem-mi-oldu-nerede-kac-buyuklugunde-afad-kandilli-rasathanesi-son-depremler-listesi-3507662",
-        "https://www.ntv.com.tr/turkiye/son-dakika-balikesirde-deprem-mi-oldu-az-once-deprem-balikesirde-nerede-oldu-balikesir-deprem-kandilli-ve-afad-son-depremler-listesi-16-aralik-2026-1755851",
-        "https://www.ntv.com.tr/turkiye/son-dakika-malatyada-deprem-mi-oldu-az-once-deprem-malatyada-nerede-oldu-malatya-deprem-kandilli-ve-afad-son-depremler-listesi-16-aralik-2026-1755828"
-      ],
-      "ts": 1797444316975,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/son-dakika-deprem-haberleri-16-aralk.html",
-      "metaDescription": "16 Aralık 2026 tarihinde meydana gelen son dakika deprem haberleri, AFAD ve Kandilli Rasathanesi son depremler listesi ile sarsıntı verileri.",
-      "focusKeyword": "son dakika deprem haberleri"
-    },
-    {
-      "title": "Gazze'den İsrail'in kış yardımı iddialarına yalanlama",
-      "srcTitles": [
-        "Gazze'deki hükümet, İsrail'in bölgeye kış yardımları ulaştırıldığı iddialarını yalanladı",
-        "Gazze'den İsrail'in 'kış yardımı' iddialarına yalanlama"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/gazzedeki-hukumet-israilin-bolgeye-kis-yardimlari-ulastirildigi-iddialarini-yalanladi-966826.html",
-        "https://www.sabah.com.tr/dunya/gazzeden-israilin-kis-yardimi-iddialarina-yalanlama-7723447"
-      ],
-      "ts": 1797444323995,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/gazzeden-israilin-ks-yardm-iddialarna.html",
-      "metaDescription": "Gazze'deki hükümet, İsrail'in bölgeye kış yardımları ulaştırıldığı ve sel etkilerinin giderildiği yönündeki iddialarını yalanladı.",
-      "focusKeyword": "kış yardımı"
-    },
-    {
       "title": "Ümit Özat, Erzincan Futbol Yatırımları ile sözleşme imzaladı",
       "srcTitles": [
         "Ümit Özat'tan Fenerbahçe maçı sözleri!",
@@ -12623,6 +12581,48 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/tuzla-toki-sosyal-konut-projesi-hak.html",
       "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, TOKİ'nin Tuzla'da inşa ettiği sosyal konut projesinin tamamlandığını duyurdu.",
       "focusKeyword": "Tuzla TOKİ sosyal konut projesi"
+    },
+    {
+      "title": "Fenerbahçe, Mert Hakan Yandaş ile Sözleşmesini Feshetti",
+      "srcTitles": [
+        "Fenerbahçe, Mert Hakan Yandaş ile yollarını ayırdı",
+        "Fenerbahçe, Mert Hakan Yandaş'ın sözleşmesini feshetti",
+        "Fenerbahçe'de Mert Hakan Yandaş ile yollar ayrıldı!"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi/4172548",
+        "https://www.haberler.com/guncel/fenerbahce-mert-hakan-yandasin-sozlesmesini-20566653-haberi/",
+        "https://www.hurriyet.com.tr/sporarena/fenerbahcede-mert-hakan-yandas-ile-yollar-ayrildi-43428873"
+      ],
+      "ts": 1798381912703,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-mert-hakan-yandas-ile.html",
+      "metaDescription": "Fenerbahçe, kaptanlık da yapan Mert Hakan Yandaş ile sözleşmesini karşılıklı anlaşarak feshetti. Tecrübeli futbolcu veda mesajı yayımladı.",
+      "focusKeyword": "Mert Hakan Yandaş"
+    },
+    {
+      "title": "Putin'den Donald Trump'a güven mesajı ve ortak çalışma vurgusu",
+      "srcTitles": [
+        "Putin'den Trump'a güven mesajı: Umarım o da bana güveniyordur",
+        "Putin: \"Başkan Trump'a güveniyorum, umarım o da bana güveniyordur\""
+      ],
+      "links": [
+        "https://www.dunya.com/dunya/putinden-trumpa-guven-mesaji-umarim-o-da-bana-guveniyordur-haberi-852347",
+        "https://www.aa.com.tr/tr/dunya/putin-baskan-trumpa-guveniyorum-umarim-o-da-bana-guveniyordur/4172546"
+      ],
+      "ts": 1798381919042,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/putinden-donald-trumpa-guven-mesaj-ve.html",
+      "metaDescription": "Rusya Devlet Başkanı Vladimir Putin, ABD Başkanı Donald Trump'a güvendiğini belirterek iki ülke arasındaki sorunların çözümünde ortak çalışma vurgusu ",
+      "focusKeyword": "Donald Trump"
     }
   ],
   "skipped": [
@@ -12667,6 +12667,9 @@
     "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/4172200",
     "https://www.hurriyet.com.tr/gundem/iletisim-baskani-burhanettin-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi-43428819",
     "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172480",
-    "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209"
+    "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209",
+    "https://www.ntv.com.tr/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-1757454",
+    "https://www.trthaber.com/haber/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968018.html",
+    "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html"
   ]
 }
