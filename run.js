@@ -360,7 +360,7 @@ function liveAllowed(gate){
 async function processCluster(cluster, hist, token, stats, blogRows, reviewCtx=null) {
   const top=cluster.items.slice(0,4);
   const ctxs=await pool(top.map(it=>()=>articleContext(it)),3);
-  const sources=top.map((it,i)=>({source:Rights.cleanText(it.source),title:Rights.cleanText(it.title),link:Rights.articleUrl(it.link),verified:ctxs[i].ok&&ctxs[i].v.verified===true,blocked:ctxs[i].ok&&ctxs[i].v.blocked===true,
+  const sources=top.map((it,i)=>({feedId:it.feedId||"",source:Rights.cleanText(it.source),title:Rights.cleanText(it.title),link:Rights.articleUrl(it.link),verified:ctxs[i].ok&&ctxs[i].v.verified===true,blocked:ctxs[i].ok&&ctxs[i].v.blocked===true,
     sourcePhotoCandidate:ctxs[i].ok?ctxs[i].v.sourcePhotoCandidate||"":"" ,
     text:Rights.cleanText([it.desc,ctxs[i].ok&&ctxs[i].v.text].filter(Boolean).join("\n")).slice(0,3800)
   })).filter(s=>!s.blocked&&Rights.hasEvidence(s));
