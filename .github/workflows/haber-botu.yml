@@ -27,15 +27,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Özgün kart motorunu hazırla (Cloud, ücretsiz)
-        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.media == 'normal')
-        continue-on-error: true
-        env:
-          HAS_IMGBB_KEY: ${{ secrets.IMGBB_KEY != '' }}
-        run: |
-          if [ "$HAS_IMGBB_KEY" != "true" ]; then echo "Görsel yükleme anahtarı tanımlı değil; kart motoru kurulmaz."; exit 0; fi
-          python3 -m pip install --disable-pip-version-check --only-binary=:all: --no-deps --require-hashes --target "$RUNNER_TEMP/hk-card-engine" -r requirements-card.txt
-          echo "PYTHONPATH=$RUNNER_TEMP/hk-card-engine" >> "$GITHUB_ENV"
       - name: Botu çalıştır
         env:
           BLOG_ID: ${{ secrets.BLOG_ID }}
@@ -64,7 +55,7 @@ jobs:
         run: |
           git config user.name "haber-botu"
           git config user.email "haber-botu@users.noreply.github.com"
-          git add data/history.json data/media-candidates.json
+          git add data/history.json
           if git diff --cached --quiet; then echo "Geçmişte değişiklik yok"; exit 0; fi
           git commit -m "bot: geçmiş güncellendi"
           # Sosyal paylaşım iş akışı main'e sık commit attığı için push reddedilebilir: getir, yeniden yaz, tekrar dene

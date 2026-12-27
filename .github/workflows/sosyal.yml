@@ -80,8 +80,8 @@ jobs:
                   if len(tags)==2: break
               hashtags=' '.join(tags.values())
               caption='\n\n'.join(filter(None,['<b>'+html.escape(clip(title,180),quote=False)+'</b>', ' · '.join(badges),html.escape(lead,quote=False),hashtags]))
-              # RSS image rights are not established (especially historical posts). Text/link only.
-              return caption,clip(title,120)+'\n\n'+hashtags
+              img=re.search(r"""<img\b[^>]*?\ssrc=["'](https://[^"']+)""",body,re.I)
+              return caption,html.unescape(img[1]) if img else '',clip(title,120)+'\n\n'+hashtags
 
           def publish(p,mid=None):
               url=next(l['href'] for l in p['link'] if l['rel']=='alternate')
@@ -90,12 +90,12 @@ jobs:
               if not data:
                   print('::warning::Özet bulunamadı',url)
                   return False
-              caption,share=data
+              caption,photo,share=data
               intent='https://x.com/intent/tweet?'+urlencode({'text':share,'url':url})
               args={'chat_id':e['CHANNEL'],'reply_markup':{'inline_keyboard':[[
                   {'text':'Haberi oku ↗','url':url},{'text':"X'te Paylaş",'url':intent}]]}}
-              if mid: return False  # Never modify or resend historical media during this safety rollout.
-              args['allow_paid_broadcast']=False
+              if mid: args['message_id']=mid
+              else: args['allow_paid_broadcast']=False
               def call(method,**kw):
                   try:
                       result=requests.post('https://api.telegram.org/bot'+e['BOT']+'/'+method,json={**args,**kw},timeout=25).json()
@@ -104,7 +104,11 @@ jobs:
                       return result.get('error_code')
                   except requests.RequestException:
                       return None
-              return call('sendMessage',text=caption,parse_mode='HTML',link_preview_options={'is_disabled':True})==200
+              if photo:
+                  media=dict(caption=caption,parse_mode='HTML')
+                  code=call('editMessageMedia',media=dict(type='photo',media=photo,**media)) if mid else call('sendPhoto',photo=photo,**media)
+                  if code!=400: return code==200
+              return call('editMessageText' if mid else 'sendMessage',text=caption,parse_mode='HTML',link_preview_options={'is_disabled':True})==200
           e = os.environ
           base = 'https://haberkadraji.blogspot.com/'
           r = requests.get(base+'feeds/posts/default?alt=json&max-results=100',timeout=25)
@@ -135,7 +139,37 @@ jobs:
               save()
               time.sleep(2)
 
-          # Keep existing channel posts untouched, including older image messages.
+          # Only verified original channel posts. Never resend during migration.
           if not state.get('summary_v1'):
-              state['summary_v1']={'edited':[],'skipped':'telif-guvenligi'}
+              previous={
+                  '2026/12/bakan-fidan-17-buyukelciler.html': 57,
+                  '2026/12/igdrda-uyusturucu-operasyonu-3-kilodan.html': 56,
+                  '2026/12/gronland-basbakan-nielsenden-kacrlma.html': 55,
+                  '2026/12/2027-milli-piyango-ylbas-bilet-fiyatlar.html': 54,
+                  '2026/12/the-economist-2026-ekonomi-sralamas.html': 53,
+                  '2026/12/fenerbahce-erzincan-mac-hazrlklarn.html': 52,
+                  '2026/12/cukurova-belediyesi-rusvet.html': 51,
+                  '2026/12/sakaryadaki-sa-sorusturmasnda-canl.html': 50,
+                  '2026/12/van-erciste-deprem-nedeniyle-egitime.html': 49,
+                  '2026/12/sanlurfada-silah-operasyonu-cok-sayda.html': 48,
+                  '2026/12/sakaryada-15-yllk-kayp-sorusturmasnda.html': 47,
+                  '2026/12/ankarada-402-internet-sitesine-erisim.html': 46,
+                  '2026/12/tff-olaganustu-toplant-22-aralk-sal.html': 45,
+                  '2026/12/gazze-bars-kurulu-toplants-yetkililerle.html': 44,
+                  '2026/12/roberto-martinez-abd-milli-takmnn-yeni.html': 43,
+                  '2026/12/kademeli-emeklilik-teklifi-mecliste.html': 42,
+                  '2026/12/anthropicten-yapay-zekann-dusunme.html': 41,
+                  '2026/12/egirdir-golunde-kritik-dusus-su.html': 40,
+                  '2026/12/numan-kurtulmus-yeni-anayasa-ile.html': 39,
+                  '2026/12/zonguldak-liman-evsel-atklar-ve-pet.html': 38,
+              }
+              done=[]
+              for uid,p in items.items():
+                  url=next((l['href'] for l in p['link'] if l['rel']=='alternate'),'')
+                  mid=previous.get(url.removeprefix(base))
+                  if mid and uid in state['TG'] and url.startswith(base):
+                      if publish(p,mid): done.append(mid)
+                      else: print('::warning::Mesaj güncellenemedi',mid)
+                      time.sleep(2)
+              state['summary_v1']={'edited':done}
               save()

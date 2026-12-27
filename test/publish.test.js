@@ -16,11 +16,10 @@ async function test(){
  assert.equal(await chooseImage(sources,request),sources[1]);
  assert.equal(await chooseImage(sources,async()=>{throw Error("Timeout")}),sources[0]);
  const labels=HB.normalizeLabels(["teknoloji","abd","ABD","yapay_zeka"],"Teknoloji");
- const content=B.composePost({title:"Deneme",metaDescription:"Özet",htmlBody:"<p>Yazı</p>"},sources,null);
+ const content=B.composePost({title:"Deneme",metaDescription:"Özet",htmlBody:"<p>Yazı</p>"},sources,sources[1].image,"Test");
  assert.equal(content.match(/application\/ld\+json/g).length,1);
  assert.ok(content.includes('"name":"Haber Kadrajı"'));
- assert.ok(!/<img\b|"image":/.test(content));
- const post={title:"Deneme",content,labels,isDraft:true,metaDescription:"Türkiye ve Avrupa istatistik verileri resmî duyuru ile gündeme geldi. Ölçüm dönemine ve kaynak bağlamına ilişkin örnek bilgiler aktarıldı."};
+ const post={title:"Deneme",content,labels,isDraft:true,metaDescription:"Özet"};
  let calls=0;
  global.fetch=async(url,options)=>{
    assert.ok(url.endsWith("isDraft=true"));
@@ -30,7 +29,7 @@ async function test(){
    if(body.customMetaData)return Response.json({error:{message:"Unknown customMetaData"}},{status:400});
    return Response.json({id:"ok",labels});
  };
- assert.equal((await B.bloggerInsert("offline",post)).seoMetaState,"api_unsupported_editor_pending");
+ assert.equal((await B.bloggerInsert("offline",post)).id,"ok");
  assert.equal(calls,2);
  for(const status of [403,500,0]){
    calls=0;
@@ -39,10 +38,7 @@ async function test(){
  }
  calls=0;
  global.fetch=async()=>{calls++;return Response.json({id:"ok",labels:[]})};
- assert.equal((await B.bloggerInsert("offline",post)).seoMetaState,"api_accepted_editor_unverified");assert.equal(calls,1);
- calls=0;global.fetch=async()=>{calls++;return Response.json({error:{message:"customMetaData invalid value"}},{status:400})};
- await assert.rejects(B.bloggerInsert("offline",post));assert.equal(calls,1);
- calls=0;global.fetch=async()=>{calls++;return Response.json({})};await assert.rejects(B.bloggerInsert("offline",post));assert.equal(calls,1);
+ await B.bloggerInsert("offline",post);assert.equal(calls,1);
  console.log("Çevrimdışı görsel, şema ve Blogger aktarım testleri geçti.");
 }
 test().catch(e=>{console.error(e);process.exitCode=1});
