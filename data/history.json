@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Erdoğan'dan G20 Zirvesi'nde Barış ve Enerji Yatırımı Vurgusu",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan: Tüm ülkeleri barışın tesisine yönelik çalışmalara destek sağlamaya davet ediyorum",
-        "Cumhurbaşkanı Erdoğan: Tüm ülkeleri barışın tesisine yönelik çalışmalara destek sağlamaya davet ediyorum"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum-966671.html",
-        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalara-destek-saglamaya-davet-ediyorum/4160190"
-      ],
-      "ts": 1797355900775,
-      "score": 80,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanı Erdoğan ABD'deki G20 Liderler Zirvesi'nde tüm ülkeleri barış çalışmalarına destek olmaya ve enerji yatırımlarını artırmaya çağırdı.",
-      "focusKeyword": "G20 Liderler Zirvesi"
-    },
-    {
-      "title": "Apple, iPhone 20 Pro’da Fiziksel SIM Kartı Kaldırıp eSIM’e Geçiyor",
-      "srcTitles": [
-        "Apple, iPhone 20 Pro serisinde fiziksel SIM kart yuvasını tamamen kaldırabilir",
-        "Apple, iPhone 20 Pro Serisinde Fiziksel SIM Kart Dönemini Bitirebilir"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/apple-iphone-20-pro-da-fiziksel-sim-kart-yuvasini-kaldirabilir--214236",
-        "https://www.webtekno.com/iphone-20-pro-fiziksel-sim-kart-esim-h230677.html"
-      ],
-      "ts": 1797355944608,
-      "score": 75,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Apple, iPhone 20 Pro serisini 2027'de yalnızca eSIM desteğiyle sunmayı planlıyor. Fiziksel SIM kart yuvası kaldırılarak küresel bir tasarım değişikliği hedefleniyor.",
-      "focusKeyword": "iPhone 20 Pro eSIM"
-    },
-    {
-      "title": "Kremlin'den S-400 açıklaması: Ankara ile temas halindeyiz",
-      "srcTitles": [
-        "Kremlin'den S-400 açıklaması: Türk ortaklarımızla temas halindeyiz",
-        "Kremlin'den S-400 açıklaması: Türk ortaklarımızla temas halindeyiz"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/kremlinden-s-400-aciklamasi-turk-ortaklarimizla-temas-halindeyiz-1755687",
-        "https://www.hurriyet.com.tr/dunya/abd-basinindan-dikkat-ceken-s-400-iddiasi-turkiye-harekete-gecti-43415011"
-      ],
-      "ts": 1797356145800,
-      "score": 100,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kremlinden-s-400-acklamas-ankara-ile.html",
-      "metaDescription": "Kremlin Sözcüsü Peskov, Türkiye'nin elindeki S-400 sistemlerinin geleceği konusunda Ankara ile temasların sürdüğünü bildirdi.",
-      "focusKeyword": "S-400"
-    },
-    {
-      "title": "İlyas Yalçıntaş'ın Cezası Belli Oldu: 1 Yıl 8 Ay Hapis",
-      "srcTitles": [
-        "Şarkıcı İlyas Yalçıntaş'ın cezası belli oldu",
-        "Şarkıcı İlyas Yalçıntaş’ın cezası belli oldu"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/sarkici-ilyas-yalcintasin-cezasi-belli-oldu-1755680",
-        "https://www.hurriyet.com.tr/gundem/sarkici-ilyas-yalcintas-uyusturucu-davasi-icin-adliyeye-geldi-43415069"
-      ],
-      "ts": 1797356249759,
-      "score": 85,
-      "originality": 22,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Şarkıcı İlyas Yalçıntaş, uyuşturucu madde kullanmak suçundan 1 yıl 8 ay hapis cezasına çarptırıldı. Hükmün açıklanması geri bırakıldı.",
-      "focusKeyword": "İlyas Yalçıntaş"
-    },
-    {
-      "title": "Trump, F-35 ve F-16'ların Türkiye’ye teslim edileceğini duyurdu",
-      "srcTitles": [
-        "Trump’tan Erdoğan’a: F-35 ve F-16'lar hazır",
-        "Trump'tan Erdoğan'a: F-35/F-16'lar hazır"
-      ],
-      "links": [
-        "https://www.dw.com/tr/trump-tan-erdoğan-a-f-35-ve-f-16-lar-hazır/a-80234093?maca=tur-rss-tur-all-1495-rdf",
-        "https://www.haberturk.com/dunya/son-dakika-trump-tan-erdogan-a-f-35f-16-lar-hazir-3935213"
-      ],
-      "ts": 1797357713781,
-      "score": 80,
-      "originality": 1,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD Başkanı Donald Trump, Miami'deki G20 Zirvesi'nde F-35 ve F-16'ların hazır olduğunu ve kısa sürede Türkiye'ye teslim edileceğini belirtti.",
-      "focusKeyword": "F-35 ve F-16'lar"
-    },
-    {
       "title": "Gazze Yakıt Krizi Aşamaya Ulaştı: Hastanelerde Stoklar Tükendi",
       "srcTitles": [
         "Gazze'deki Sağlık Bakanlığı: Yakıt krizi kritik bir aşamaya ulaştı, hastaların hayatı tehdit altında",
@@ -12655,6 +12555,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İsrail'in Lübnan'a düzenlediği hava saldırısında Hizbullah komutanı Bilal Ebu İsa öldürüldü. Bölgedeki gelişmeler ve ayrıntılar haberimizde.",
       "focusKeyword": "İsrail'in Lübnan'a düzenlediği saldırı"
+    },
+    {
+      "title": "Nijerya'da Noel Etkinliklerinde İzdiham: En Az 39 Ölü",
+      "srcTitles": [
+        "Nijerya’da Noel etkinliklerinde izdiham: En az 39 ölü",
+        "Nijerya'da Noel etkinliğinde izdiham: 20 ölü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/nijeryada-noel-etkinliklerinde-izdiham-en-az-39-olu-3514107",
+        "https://www.hurriyet.com.tr/dunya/nijeryada-noel-etkinliginde-izdiham-20-olu-43428142"
+      ],
+      "ts": 1798360269042,
+      "score": 75,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Nijerya'da son iki günde düzenlenen Noel etkinliklerinde meydana gelen iki ayrı izdihamda en az 39 kişi yaşamını yitirdi.",
+      "focusKeyword": "Nijerya'da Noel etkinliklerinde izdiham"
+    },
+    {
+      "title": "Pendik'te doğal gaz patlaması: 1'i ağır 2 yaralı",
+      "srcTitles": [
+        "Pendik'te gece yarısı doğal gaz patlaması! 1'i ağır 2 kişi yaralandı",
+        "İstanbul Pendik'te doğal gaz patlamasında 1'i ağır 2 kişi yaralandı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-pendikte-gece-yarisi-dogalgaz-patlamasi-yaralilar-var-3514016",
+        "https://www.haberler.com/3-sayfa/istanbul-pendik-te-dogal-gaz-patlamasinda-1-i-agir-20565702-haberi/"
+      ],
+      "ts": 1798360273825,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Pendik Kavakpınar Mahallesi'nde doğal gaz kaynaklı patlama meydana geldi. Olayda 1'i ağır 2 kişi yaralandı, bina tahliye edildi.",
+      "focusKeyword": "doğal gaz patlaması"
+    },
+    {
+      "title": "Ekvador'da Şiddetli Yağışlar ve Heyelan: 17 Kişi Öldü",
+      "srcTitles": [
+        "Ekvador’da sel ve heyelan: 17 can kaybı",
+        "Ekvador’da sel ve heyelan can aldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/ekvadorda-sel-ve-heyelan-17-can-kaybi-3514093",
+        "https://www.hurriyet.com.tr/dunya/ekvadorda-sel-ve-heyelan-can-aldi-43428298"
+      ],
+      "ts": 1798360277518,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ekvadorda-siddetli-yagslar-ve-heyelan.html",
+      "metaDescription": "Ekvador'un Esmeraldas eyaletinde El Nino hava olayının tetiklediği şiddetli yağışlar ve heyelanlar nedeniyle en az 17 kişi yaşamını yitirdi.",
+      "focusKeyword": "Ekvador'da şiddetli yağışlar"
+    },
+    {
+      "title": "Fon soruşturmasında tahliye: Ertan Aydın ev hapsinde",
+      "srcTitles": [
+        "Fon soruşturması: Erdoğan'ın eski danışmanı Ertan Aydın tahliye edildi",
+        "Fon soruşturması: Erdoğan'ın eski danışmanı Ertan Aydın serbest"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/27/fon-sorusturmasi-erdoganin-eski-danismani-ertan-aydin-tahliye-edildi",
+        "https://www.dw.com/tr/fon-soruşturması-erdoğan-ın-eski-danışmanı-ertan-aydın-serbest/a-80298509?maca=tur-rss-tur-all-1495-rdf"
+      ],
+      "ts": 1798360283066,
+      "score": 100,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/fon-sorusturmasnda-tahliye-ertan-aydn.html",
+      "metaDescription": "Fon soruşturması kapsamında tutuklu bulunan eski AKP milletvekili ve danışman Ertan Aydın, adli kontrol şartıyla ev hapsine mahkum edildi.",
+      "focusKeyword": "fon soruşturması"
+    },
+    {
+      "title": "İzmir İş Dünyası Buluşması ve Eyyüp Kadir İnan'ın Açıklamaları",
+      "srcTitles": [
+        "AK Parti'li İnan: İzmir iş dünyası, Cumhurbaşkanımızın yanında olduğunu göstermiştir",
+        "AK Partili Eyyüp Kadir İnan'dan 'İzmir iş dünyası' mesajı: Cumhurbaşkanımızın yanında olduğunu göstermiştir"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/ak-partili-inan-izmir-is-dunyasi-cumhurbaskanimizin-yaninda-oldugunu-gostermistir-43428487",
+        "https://www.sabah.com.tr/gundem/2026/12/27/ak-partili-eyyup-kadir-inandan-izmir-is-dunyasi-mesaji-cumhurbaskanimizin-yaninda-oldugunu-gostermistir"
+      ],
+      "ts": 1798360286316,
+      "score": 85,
+      "originality": 30,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, İzmir İş Dünyası Buluşması'nın ardından kentin yeni bir döneme girdiğini belirterek değerlendirmelerde bulu",
+      "focusKeyword": "İzmir İş Dünyası Buluşması"
     }
   ],
   "skipped": [
