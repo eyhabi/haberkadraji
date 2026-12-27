@@ -1,68 +1,6 @@
 {
   "items": [
     {
-      "title": "THY'den Üniversite Öğrencilerine Yarı Zamanlı İş Fırsatı",
-      "srcTitles": [
-        "THY'den üniversite öğrencilerine yarı zamanlı iş imkanı",
-        "THY'den öğrencilere yarı zamanlı iş imkanı",
-        "THY'den üniversite öğrencilerine yarı zamanlı iş imkanı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/ekonomi/thyden-universite-ogrencilerine-yari-zamanli-is-imkani/4161142",
-        "https://www.sabah.com.tr/ekonomi/thyden-ogrencilere-yari-zamanli-is-imkani-7723260",
-        "https://www.trthaber.com/haber/ekonomi/thyden-universite-ogrencilerine-yari-zamanli-is-imkani-966779.html"
-      ],
-      "ts": 1797442274301,
-      "score": 80,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türk Hava Yolları'nın Take-Off 101 yetenek programı başvuruları başladı. Üniversite öğrencileri eğitimleri sürerken yarı zamanlı çalışma imkanı bulacak.",
-      "focusKeyword": "Take-Off 101 yetenek programı"
-    },
-    {
-      "title": "Taksilerde yeni dönem ve vergi sistemi 2027'de başlıyor",
-      "srcTitles": [
-        "Taksilerde yeni dönem başlıyor",
-        "Taksilerde yeni dönem"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/turkiye/taksilerde-yeni-donem-basliyor-3508110",
-        "https://www.haberturk.com/ekonomi/taksilerde-yeni-donem-takside-kredi-kartina-sifir-komisyon-3935438"
-      ],
-      "ts": 1797442282244,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/taksilerde-yeni-donem-ve-vergi-sistemi.html",
-      "metaDescription": "Taksilerde yeni dönem 2027 yılında hayata geçiyor. Kredi kartı komisyonları kalkacak, dijital kayıt ve hasılat usulü vergi sistemi geliyor.",
-      "focusKeyword": "taksilerde yeni dönem"
-    },
-    {
-      "title": "Emine Erdoğan'dan G20 Miami Zirvesi ve Barış Mesajı",
-      "srcTitles": [
-        "Emine Erdoğan'dan G20 paylaşımı: \"Dünya barışına hizmet etmesini temenni ediyorum\"",
-        "Emine Erdoğan: G20'nin dünya barışına hizmet etmesini temenni ediyorum"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/emine-erdogandan-g20-paylasimi-dunya-barisina-hizmet-etmesini-temenni-ediyorum-3508092",
-        "https://www.sabah.com.tr/gundem/2026/12/16/emine-erdogan-g20nin-dunya-barisina-hizmet-etmesini-temenni-ediyorum"
-      ],
-      "ts": 1797442295845,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Emine Erdoğan, Miami'deki 21. G20 Liderler Zirvesi hakkında paylaşım yaparak zirvenin dünya barışına hizmet etmesini diledi.",
-      "focusKeyword": "G20 Miami Zirvesi"
-    },
-    {
       "title": "Uluslararası Barış ve Refah İçin Trump Yolu: Miami'de Açıklıyor",
       "srcTitles": [
         "İletişim Başkanı Duran'dan \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimine ilişkin paylaşım",
@@ -12627,6 +12565,66 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/bakan-yumakl-van-muradiyede.html",
       "metaDescription": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van Muradiye'de depremzedeleri ziyaret ederek incelemelerde bulundu ve çalışmaların süreceğini açıkladı.",
       "focusKeyword": "Bakan Yumaklı Van Muradiye'de depremzedeleri ziyaret etti"
+    },
+    {
+      "title": "Kongo'da Ebola salgınında vaka sayısı 14 bini aştı",
+      "srcTitles": [
+        "Kongo'daki Ebola salgınında vaka sayısı 14 bini aştı, can kaybı 7 bin 66'ya ulaştı",
+        "Kongo'da Ebola bilançosu ağırlaşıyor: Vaka sayısı 14 bin'i aştı, can kaybı 7 bin 66'ya yükseldi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/kongodaki-ebola-salgininda-vaka-sayisi-14-bini-asti-can-kaybi-7-bin-66ya-ulasti-1757506",
+        "https://anlatilaninotesi.com.tr/20261227/kongoda-ebola-bilancosu-agirlasiyor-vaka-sayisi-14-bini-asti-can-kaybi-7-bin-66ya-yukseldi-1111295621.html"
+      ],
+      "ts": 1798378284387,
+      "score": 100,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kongoda-ebola-salgnnda-vaka-says-14.html",
+      "metaDescription": "Kongo Demokratik Cumhuriyeti'ndeki Ebola salgınında vaka sayısı 14 bini geçerken, can kaybı 7 bin 66'ya ulaştı. Mücadele sürüyor.",
+      "focusKeyword": "Ebola salgınında vaka sayısı"
+    },
+    {
+      "title": "Şekip Mosturoğlu'ndan 3 Temmuz ve Takım Otobüsü Açıklaması",
+      "srcTitles": [
+        "Şekip Mosturoğlu'ndan 3 Temmuz açıklaması",
+        "Fenerbahçe'de Şekip Mosturoğlu'ndan 3 Temmuz açıklaması!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/sekip-mosturoglu-ndan-3-temmuz-aciklamasi-dava-ankara-ya-aliniyor-3938183",
+        "https://www.hurriyet.com.tr/sporarena/fenerbahcede-sekip-mosturoglundan-3-temmuz-aciklamasi-43428811"
+      ],
+      "ts": 1798378292129,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçe Yüksek Divan Kurulu Başkanı Şekip Mosturoğlu, 3 Temmuz sürecinin beraatle sonuçlanmasının beşinci yıl dönümünde açıklama yaptı.",
+      "focusKeyword": "Şekip Mosturoğlu"
+    },
+    {
+      "title": "Bakan Kacır: Lojistik Sektöründe Dijital Dönüşüm Programı Başlatıldı",
+      "srcTitles": [
+        "Bakan Kacır: Lojistik sektöründe Dijital Dönüşüm Programı başlatıyoruz",
+        "Bakan Kacır, lojistik sektörüne yönelik Dijital Dönüşüm Programı'nı başlattıklarını duyurdu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/bakan-kacir-lojistik-sektorunde-dijital-donusum-programi-baslatiyoruz-7730696",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacir-lojistik-sektorune-yonelik-dijital-donusum-programini-baslattiklarini-duyurdu/4172432"
+      ],
+      "ts": 1798378300025,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kacr-lojistik-sektorunde-dijital.html",
+      "metaDescription": "Sanayi ve Teknoloji Bakanlığı, lojistik sektöründe Dijital Dönüşüm Programı ile yatırımları ve dijitalleşmeyi teşvik ederek rekabet gücünü artırmayı a",
+      "focusKeyword": "Dijital Dönüşüm Programı"
     }
   ],
   "skipped": [
@@ -12668,6 +12666,9 @@
     "https://www.cnnturk.com/ekonomi/bakan-kurum-detaylari-acikladi-yarisi-bizden-kampanyasi-izmirde-3514167",
     "https://www.sabah.com.tr/ekonomi/son-dakika-bakan-kurum-acikladi-izmirde-yarisi-bizden-basliyor-7730561",
     "https://anlatilaninotesi.com.tr/20261227/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi-1111296161.html",
-    "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/4172200"
+    "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/4172200",
+    "https://www.hurriyet.com.tr/gundem/iletisim-baskani-burhanettin-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi-43428819",
+    "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172480",
+    "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209"
   ]
 }
