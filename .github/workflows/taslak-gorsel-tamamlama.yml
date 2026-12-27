@@ -1,0 +1,51 @@
+name: Taslak görselleri (elle ve kontrollü)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "inspect: salt okunur; apply: seçilmiş taslaklar"
+        type: choice
+        options: [inspect, apply]
+        default: inspect
+      selection:
+        description: "İnceleme çıktısındaki seçim kodları (virgülle)"
+        type: string
+        required: false
+      confirm:
+        description: "Sadece ayrı onayla apply için DRAFT_IMAGE_ONLY yaz"
+        type: string
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: haber-botu
+  cancel-in-progress: false
+jobs:
+  kontrollu:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Özgün kart motoru (yalnız uygulama)
+        if: inputs.mode == 'apply'
+        env:
+          KEY_READY: ${{ secrets.IMGBB_KEY != '' }}
+        run: |
+          if [ "$KEY_READY" != "true" ]; then exit 1; fi
+          python3 -m pip install --disable-pip-version-check --only-binary=:all: --no-deps --require-hashes --target "$RUNNER_TEMP/hk-card-engine" -r requirements-card.txt
+          echo "PYTHONPATH=$RUNNER_TEMP/hk-card-engine" >> "$GITHUB_ENV"
+      - name: Sınırlı taslak inceleme veya onaylı görsel ekleme
+        env:
+          BLOG_ID: ${{ secrets.BLOG_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          IMGBB_KEY: ${{ inputs.mode == 'apply' && secrets.IMGBB_KEY || '' }}
+          BACKFILL_MODE: ${{ inputs.mode }}
+          BACKFILL_SELECTION: ${{ inputs.selection }}
+          BACKFILL_CONFIRM: ${{ inputs.confirm }}
+        run: node backfill-draft-covers.js
