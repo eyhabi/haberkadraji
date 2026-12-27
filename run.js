@@ -11,6 +11,7 @@ const fs = require("fs");
 const path = require("path");
 const Rights = require("./lib/rights.js");
 const Card = require("./lib/editorial-cover.js");
+const Candidates = require("./lib/media-candidates.js");
 const HB = require("./lib/shared.js");
 
 const ENV = process.env;
@@ -29,6 +30,7 @@ const CONTENT_TYPE = ENV.CONTENT_TYPE || "haber";
 const SITE_NAME = /^https?:\/\/haberkadraji\.blogspot\.com$/i.test(BLOG_URL) ? "Haber Kadrajı" : (ENV.SITE_NAME || HB.DEFAULT_CFG.site.name);
 const DRY = ENV.DRY_RUN === "1";
 const HIST_FILE = path.join(__dirname, "data", "history.json");
+const CANDIDATE_FILE = path.join(__dirname,"data","media-candidates.json");
 // Hassas konular: otomatik yayın yerine taslakta bırakılır (kendi kararınızla genişletin)
 const SENSITIVE_RE = /saldır|bombalı|patlama|cinayet|intihar|tecavüz|istismar|terör|rehin|kaza.{0,20}(öl|hayat)|yangın.{0,20}(öl|hayat)|deprem.{0,20}(öl|enkaz)|ölü|hayatını kaybet/i;
 
@@ -109,7 +111,7 @@ async function articleContext(item) {
     const html=await r.text();
     const text=mainText(html).slice(0,3500);
     if(Rights.sourceTextBlocked(text)||Rights.sourceTextBlocked(item.desc||""))return {text:"",blocked:true};
-    return {text,verified:text.length>120};
+    return {text,verified:text.length>120,sourcePhotoCandidate:text.length>120?Candidates.extractSourcePhoto(html):""};
   }catch{return {text:""};}
 }
 
@@ -355,14 +357,16 @@ function liveCandidate({publish,score,sensitive,sourceCount,reviewedCount,orig,c
 function liveAllowed(gate){
   return liveCandidate(gate) && (!!Rights.approvedRecord(gate.image)||Card.isGeneratedCover(gate.image));
 }
-async function processCluster(cluster, hist, token, stats, blogRows) {
+async function processCluster(cluster, hist, token, stats, blogRows, reviewCtx=null) {
   const top=cluster.items.slice(0,4);
   const ctxs=await pool(top.map(it=>()=>articleContext(it)),3);
   const sources=top.map((it,i)=>({source:Rights.cleanText(it.source),title:Rights.cleanText(it.title),link:Rights.articleUrl(it.link),verified:ctxs[i].ok&&ctxs[i].v.verified===true,blocked:ctxs[i].ok&&ctxs[i].v.blocked===true,
+    sourcePhotoCandidate:ctxs[i].ok?ctxs[i].v.sourcePhotoCandidate||"":"" ,
     text:Rights.cleanText([it.desc,ctxs[i].ok&&ctxs[i].v.text].filter(Boolean).join("\n")).slice(0,3800)
   })).filter(s=>!s.blocked&&Rights.hasEvidence(s));
   if(!sources.length){stats.skip.push("yeterli kaynak metni yok");return false;}
-  let image=Rights.approvedImage(sources);
+  const approvedPhoto=Rights.approvedImageDetails(sources);
+  let image=approvedPhoto?.record||null;
   const {data,provider}=await runLLM(buildPrompt(cluster,sources));
   data.title=Rights.cleanText(data.title);
   data.focusKeyword=Rights.cleanText(data.focusKeyword);
@@ -391,6 +395,15 @@ async function processCluster(cluster, hist, token, stats, blogRows) {
   // may use free ImgBB capacity for a locally generated illustration. The verified real photo is always first; no draft uploads.
   const quality=imageRecord=>HB.validateDraft({...payload,imageAlt:imageRecord?.alt||""},{minWords:250,minH2:2,needFaq:false,hasImage:!!imageRecord,noSources:true});
   const expectedScore=quality({alt:"Haber Kadrajı özgün, temsili görsel; olay fotoğrafı değildir."}).score;
+  const newsRef=Candidates.newsReference(data.title,sources);
+  // Before B, queue the exact source photo and bounded Commons alternatives for human review.
+  // Discovered candidates cannot affect the media selected in this run. An independent B fallback stays available.
+  let candidateResult={added:0,calls:0};
+  if(reviewCtx&&!DRY&&!sensitive&&expectedScore>=MIN_SCORE){
+    try{candidateResult=await Candidates.discover(reviewCtx,{title:data.title,sources,selectedTier:approvedPhoto?.tier||"",newsReference:newsRef});}
+    catch(e){log("Görsel inceleme adayı atlandı:",safeLog(e.message).slice(0,160));}
+  }
+  if(candidateResult.added)log("Görsel inceleme kuyruğuna eklendi:",candidateResult.added,"— izin/onay yok; haberde kullanılmadı.");
   if(!image&&!DRY&&expectedScore>=MIN_SCORE&&liveCandidate({publish:PUBLISH,score:expectedScore,sensitive,sourceCount,reviewedCount,orig,copied})){
     image=await Card.createEditorialCover({title:data.title,category:cluster.category},ENV.IMGBB_KEY);
     if(!image)log("Özgün haber kartı üretilemedi/yüklenemedi; görselsiz taslak.");
@@ -412,7 +425,7 @@ async function processCluster(cluster, hist, token, stats, blogRows) {
     url = res.url || "";
     log(`Blogger'a ${isDraft ? "TASLAK" : "YAYIN"} olarak eklendi:`, url || res.id);
   }
-  hist.items.push({ title: data.title, srcTitles: cluster.items.map((i) => i.title), links: cluster.items.map((i) => i.link), ts: Date.now(), score: q.score, originality: Math.round(orig * 100), provider, draft: isDraft, category: cluster.category, url, metaDescription: data.metaDescription || "", focusKeyword: data.focusKeyword || "" });
+  hist.items.push({ title: data.title, srcTitles: cluster.items.map((i) => i.title), links: cluster.items.map((i) => i.link), ts: Date.now(), score: q.score, originality: Math.round(orig * 100), provider, draft: isDraft, category: cluster.category, url, metaDescription: data.metaDescription || "", focusKeyword: data.focusKeyword || "", newsReference: newsRef, visualTier:approvedPhoto?.tier||(Card.isGeneratedCover(image)?"B-original":"text-only"), candidateCount:candidateResult.added });
   stats[isDraft ? "draft" : "live"]++;
   return true;
 }
@@ -435,19 +448,30 @@ async function main() {
   const blogRows = await loadBlogRows();
   const token = DRY ? "" : await accessToken();
   const stats = { draft: 0, live: 0, skip: [] };
+  const reviewState=DRY?null:Candidates.loadState(CANDIDATE_FILE);
+  const reviewCtx=reviewState?Candidates.context(reviewState):null;
+  if(!DRY&&!reviewCtx)log("Görsel aday sicili okunamadı; keşif kapalı, mevcut izin kapısı ve B korunur.");
   let done = 0, aiFails = 0, aiDown = false;
   try {
     for (const c of clusters) {
       if (done >= room || (mediaMode && done>=1)) break;
       const dup = findDup(c, hist, blogRows);
       if (dup) { stats.skip.push("mükerrer"); continue; }
-      try { if (await processCluster(c, hist, token, stats, blogRows)) done++; aiFails = 0; }
+      try { if (await processCluster(c, hist, token, stats, blogRows, reviewCtx)) done++; aiFails = 0; }
       catch (e) { stats.skip.push("hata"); log("HATA:", safeLog(c.title), "-", safeLog(e.message));
         // Art arda 3 kez hiçbir yapay zekâ yanıt vermezse kalan adayları deneyip kotayı zorlama
         if (e.message.startsWith("Tüm sağlayıcılar") && ++aiFails >= 3) { aiDown = true; break; }
       }
     }
-  } finally { writeHist(hist); }
+  } finally {
+    writeHist(hist);
+    if(reviewCtx&&(reviewCtx.calls||reviewCtx.added)){
+      Candidates.saveState(CANDIDATE_FILE,reviewCtx.state);
+      const pending=reviewCtx.state.candidates.filter(c=>c.status==="review_pending").length;
+      log("Görsel inceleme: yeni",reviewCtx.added,"Commons sorgu",reviewCtx.calls,"bekleyen",pending);
+      if(ENV.GITHUB_STEP_SUMMARY)fs.appendFileSync(ENV.GITHUB_STEP_SUMMARY,"\n### Görsel inceleme kuyruğu\nYeni aday: "+reviewCtx.added+" · Commons sorgusu: "+reviewCtx.calls+" · Bekleyen: "+pending+"\n[İnceleme kuyruğu](https://github.com/eyhabi/haberkadraji/blob/main/data/media-candidates.json) (hiçbiri otomatik onaylanmadı)\n");
+    }
+  }
   const reasons = stats.skip.reduce((m, r) => (m[r] = (m[r] || 0) + 1, m), {});
   // ALARM: servisler çalışmıyor ve 3 saattir haber yoksa çalışma kırmızı olsun (GitHub e-posta gönderir)
   const last = hist.items.length ? hist.items[hist.items.length - 1].ts : 0;
