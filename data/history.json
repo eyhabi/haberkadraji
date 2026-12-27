@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "title": "Bursa'da Oto Tamirhanesinde Yangın: 1 Minibüs Hasar Gördü",
-      "srcTitles": [
-        "Bursa'da korkutan yangın! Oto tamirhanesindeki yangında 1 minibüs kullanılamaz hale geldi",
-        "Bursa'da oto tamirhanesinde yangın: 1 minibüs kullanılamaz hale geldi"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/bursada-korkutan-yangin-oto-tamirhanesindeki-yanginda-1-minibus-kullanilamaz-hale-geldi-43416655",
-        "https://www.sabah.com.tr/yasam/bursada-oto-tamirhanesinde-yangin-1-minibus-kullanilamaz-hale-geldi-7723427"
-      ],
-      "ts": 1797442497514,
-      "score": 75,
-      "originality": 19,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Bursa'da oto tamirhanesinde çıkan yangın itfaiye ekiplerince söndürülürken, 1 minibüs kullanılamaz hale geldi. Yangının çıkış nedeninin belirlenmesi için çalışma başlatıldı.",
-      "focusKeyword": "Bursa'da oto tamirhanesinde yangın"
-    },
-    {
-      "title": "Hürmüz Boğazı'nda Dört Petrol Tankerinde Patlama Meydana Geldi",
-      "srcTitles": [
-        "Hürmüz'de tansiyon yükseldi! 4 petrol tankerinde patlama",
-        "Hürmüz Boğazı’nda 4 petrol tankerinde patlama",
-        "İran: Hürmüz Boğazı’nın doğusunda ve batısında 4 petrol tankerinde patlama meydana geldi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/hurmuzde-tansiyon-yukseldi-4-petrol-tankerinde-patlama-3508120",
-        "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-4-petrol-tankerinde-patlama-43416686",
-        "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-dogusunda-ve-batisinda-4-petrol-tankerinde-patlama-meydana-geldi/4161786"
-      ],
-      "ts": 1797444085434,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda ve batısında yer alan dört petrol tankerinde patlama yaşandığını duyurdu.",
-      "focusKeyword": "Hürmüz Boğazı"
-    },
-    {
       "title": "Son dakika deprem haberleri: 16 Aralık 2026 sarsıntıları",
       "srcTitles": [
         "SON DAKİKA ÇORUM DEPREM 16 ARALIK | Az Önce Deprem Mi Oldu, Nerede, Kaç Büyüklüğünde? AFAD-Kandilli Rasathanesi Son Depremler Listesi",
@@ -12625,6 +12583,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turkan-bebek-tekirdagda-anld-42-yl.html",
       "metaDescription": "Bulgaristan Türklerinin direnişinin sembolü Türkan bebek, ölümünün 42. yılında Tekirdağ'da düzenlenen törenle anıldı.",
       "focusKeyword": "Türkan bebek"
+    },
+    {
+      "title": "Honor 800 serisinde geniş ekranlı model yer alabilir",
+      "srcTitles": [
+        "Honor 800 serisinde geniş ekranlı bir model yer alabilir",
+        "Honor 800 serisine geniş ekranlı model gelebilir"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/honor-800-serisinde-genis-ekranli-bir-model-yer-alabilir--214706",
+        "https://shiftdelete.net/honor-800-serisi-genis-ekranli-model"
+      ],
+      "ts": 1798380084646,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/honor-800-serisinde-genis-ekranl-model.html",
+      "metaDescription": "Honor 800 serisinde geniş ekranlı model yer alabilir iddiası teknoloji gündeminde. 2027'nin ilk yarısında tanıtılması beklenen cihazın detayları.",
+      "focusKeyword": "Honor 800 serisi"
+    },
+    {
+      "title": "Tuzla TOKİ Sosyal Konut Projesi Hak Sahiplerine Teslim Edildi",
+      "srcTitles": [
+        "Bakan Kurum, TOKİ'nin Tuzla'da inşa ettiği sosyal konutları paylaştı",
+        "Bakan Kurum, TOKİ'nin Tuzla'da inşa ettiği sosyal konutları paylaştı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/bakan-kurum-tokinin-tuzlada-insa-ettigi-sosyal-konutlari-paylasti-7730717",
+        "https://www.aa.com.tr/tr/gundem/bakan-kurum-tokinin-tuzlada-insa-ettigi-sosyal-konutlari-paylasti/4172508"
+      ],
+      "ts": 1798380089657,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tuzla-toki-sosyal-konut-projesi-hak.html",
+      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, TOKİ'nin Tuzla'da inşa ettiği sosyal konut projesinin tamamlandığını duyurdu.",
+      "focusKeyword": "Tuzla TOKİ sosyal konut projesi"
     }
   ],
   "skipped": [
