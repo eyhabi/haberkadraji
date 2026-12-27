@@ -9,6 +9,7 @@
  */
 const fs = require("fs");
 const path = require("path");
+const {randomBytes}=require("node:crypto");
 const Rights = require("./lib/rights.js");
 const Card = require("./lib/editorial-cover.js");
 const Candidates = require("./lib/media-candidates.js");
@@ -392,6 +393,15 @@ function liveCandidate({publish,score,sensitive,sourceCount,reviewedCount,orig,c
 function liveAllowed(gate){
   return liveCandidate(gate) && (!!Rights.approvedRecord(gate.image)||Card.isGeneratedCover(gate.image));
 }
+// A shared upload-attempt budget also counts failed/ambiguous hosting responses.
+// The fixed category and a random, headline-independent local seed are the only renderer inputs.
+async function maybeCreateCover({image,expectedScore,sensitive,category,stats,key=ENV.IMGBB_KEY,dry=DRY,create=Card.createEditorialCover}){
+  if(image||dry||mediaMode||!key||!Number.isFinite(expectedScore)||expectedScore<MIN_SCORE||
+      (stats.coverAttempts||0)>=5)return image||null;
+  stats.coverAttempts=(stats.coverAttempts||0)+1;
+  const safeCategory=!sensitive&&HB.CATS.includes(category)&&category!=="Son Dakika"?category:"Haber";
+  return await create({title:"Haber Kadrajı "+randomBytes(16).toString("hex"),category:safeCategory},key);
+}
 async function processCluster(cluster, hist, token, stats, blogRows, reviewCtx=null) {
   const top=cluster.items.slice(0,4);
   const ctxs=await pool(top.map(it=>()=>articleContext(it)),3);
@@ -435,31 +445,33 @@ async function processCluster(cluster, hist, token, stats, blogRows, reviewCtx=n
   if(copied){stats.skip.push("telif: uzun kaynak metni örtüşmesi");return false;}
   const reviewedCount=Rights.reviewedSourceCount(sources);
   const sourceCount=independentCount;
-  // The source rights gate is never relaxed. Only a fully eligible LIVE candidate
-  // may use free ImgBB capacity for a locally generated illustration. The verified real photo is always first; no draft uploads.
+  // Keep source-photo rights and publication eligibility unchanged. The independent
+  // category-only illustration can accompany an otherwise safe draft.
   const quality=imageRecord=>HB.validateDraft({...payload,imageAlt:imageRecord?.alt||""},{minWords:primaryOnly?120:250,minH2:primaryOnly?1:2,needFaq:false,hasImage:!!imageRecord,noSources:true});
   const expectedScore=quality({alt:"Haber Kadrajı özgün, temsili görsel; olay fotoğrafı değildir."}).score;
   const newsRef=Candidates.newsReference(data.title,sources);
+  // A stricter cover-specific sensitivity check includes evidence and model prose;
+  // the existing live gate is not relaxed; additional sensitivity keeps the post in draft.
+  const coverSensitive=sensitive||SENSITIVE_RE.test([payload.htmlBody,payload.metaDescription,...sources.map(s=>s.title+" "+s.text)].join(" "))||
+    /(?:şiddet|yaralı|yaralan|katliam|cinsel saldırı|vahşet|işkence|kaçırıl|\b(?:suicide|murder|fatal|injur|assault|victim|explosion|massacre|terror|abuse|rape))/i.test([cluster.title,payload.title,payload.htmlBody,payload.metaDescription,...sources.map(s=>s.title+" "+s.text)].join(" "));
   // Before B, queue the exact source photo and bounded Commons alternatives for human review.
   // Discovered candidates cannot affect the media selected in this run. An independent B fallback stays available.
   let candidateResult={added:0,calls:0};
-  if(reviewCtx&&!DRY&&!sensitive&&expectedScore>=MIN_SCORE){
+  if(reviewCtx&&!DRY&&!coverSensitive&&expectedScore>=MIN_SCORE){
     try{candidateResult=await Candidates.discover(reviewCtx,{title:data.title,sources,selectedTier:approvedPhoto?.tier||"",newsReference:newsRef});}
     catch(e){log("Görsel inceleme adayı atlandı:",safeLog(e.message).slice(0,160));}
   }
   if(candidateResult.added)log("Görsel inceleme kuyruğuna eklendi:",candidateResult.added,"— izin/onay yok; haberde kullanılmadı.");
-  if(!image&&!DRY&&!primaryOnly&&expectedScore>=MIN_SCORE&&liveCandidate({publish:PUBLISH,score:expectedScore,sensitive,sourceCount,reviewedCount,orig,copied,seoValid:seo.valid})){
-    image=await Card.createEditorialCover({title:data.title,category:seo.primary},ENV.IMGBB_KEY);
-    if(!image)log("Özgün haber kartı üretilemedi/yüklenemedi; görselsiz taslak.");
-  }
+  image=await maybeCreateCover({image,expectedScore,sensitive:coverSensitive,category:seo.primary,stats});
+  if(!image)log("Özgün kart şartları karşılanmadı veya üretilemedi; mevcut görselsiz taslak kuralı geçerli.");
   payload.imageAlt=image?.alt||"";
   const q=quality(image);
   log("Kalite puanı: "+q.score+"/100 — "+data.title);
   q.checks.filter(c=>!c.ok).forEach(c=>log("  eksik:",c.fix));
   if(q.score<MIN_SCORE){stats.skip.push("kalite düşük ("+q.score+")");return false;}
-  const isDraft=primaryOnly||!liveAllowed({publish:PUBLISH,score:q.score,sensitive,sourceCount,reviewedCount,orig,copied,image,seoValid:seo.valid});
+  const isDraft=primaryOnly||coverSensitive||!liveAllowed({publish:PUBLISH,score:q.score,sensitive,sourceCount,reviewedCount,orig,copied,image,seoValid:seo.valid});
   if(primaryOnly)log("Resmî tek birincil duyuru: yalnız taslak (bağımsız ikinci kaynak değil).");
-  if(sensitive)log("Hassas konu tespit edildi, taslakta bırakıldı:",data.title);
+  if(coverSensitive)log("Hassas konu tespit edildi, taslakta bırakıldı; özgün yedek görsel varsa nötr haber kartıdır.");
   if(!image)log("Telif kapısı: izinli görsel veya özgün kart yok, metin taslağı.");
   if(reviewedCount<2)log("Telif kapısı: iki kaynak için editörce kullanım koşulları incelenmemiş, taslak.");
   if(!seo.valid)log("SEO zorunlu kapı: açıklama, giriş veya kategori doğrulanamadı; yalnız taslak.");
@@ -542,7 +554,7 @@ async function main(testOptions={}) {
   return stats;
 }
 
-module.exports = { similarTitle, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, mainText, originality, relatedFor, SENSITIVE_RE, safeLog, liveAllowed, liveCandidate, articleContext, processCluster, main, eligibleCluster, prioritizeOfficial, loadFeeds };
+module.exports = { maybeCreateCover, similarTitle, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, mainText, originality, relatedFor, SENSITIVE_RE, safeLog, liveAllowed, liveCandidate, articleContext, processCluster, main, eligibleCluster, prioritizeOfficial, loadFeeds };
 if (require.main === module) {
   main().catch((e) => { console.error(safeLog(e.message)); process.exit(1); });
 }
