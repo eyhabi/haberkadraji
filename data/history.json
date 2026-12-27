@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "title": "Şehit aileleri yeni destek paketlerini Mecliste dinledi",
-      "srcTitles": [
-        "Bakan Göktaş: Şehitlerimizin aziz hatırasını daima yaşatacağız",
-        "Bakan Göktaş: Şehitlerimizin aziz hatırasını daima yaşatacağız",
-        "Bakan Göktaş: Bu geleceği inşa ederken şehitlerimizin aziz hatırasını daima yaşatacağız"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/16/bakan-goktas-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz",
-        "https://www.trthaber.com/haber/gundem/bakan-goktas-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz-966834.html",
-        "https://www.aa.com.tr/tr/gundem/bakan-goktas-bu-gelecegi-insa-ederken-sehitlerimizin-aziz-hatirasini-daima-yasatacagiz/4161831"
-      ],
-      "ts": 1797445914221,
-      "score": 75,
-      "originality": 1,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, şehit aileleri ve gazilere yönelik 53.179 kişilik istihdam, mobil uygulama ve yeni tanıtım kartı gibi hizmetleri açıkladı; 150 binden fazla ziyaret gerçekleştirildi.",
-      "focusKeyword": "şehit aileleri"
-    },
-    {
-      "title": "Türkiye'nin F-35 alımı İsrail basınında endişe yarattı",
-      "srcTitles": [
-        "Türkiye'nin F-35'leri alacak olması İsrail'i tedirgin etti",
-        "Türkiye’nin F-35’leri alacak olması İsrail’i rahatsız etti! Orta Doğu ve Doğu Akdeniz’de dengeleri değiştirecek",
-        "Türkiye'nin F-35'leri \"hızlı bir şekilde\" alacak olması İsrail'in gündeminde"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/turkiye-nin-f-35-leri-alacak-olmasi-israil-i-tedirgin-etti-3935520",
-        "https://www.sabah.com.tr/dunya/turkiyenin-f-35leri-alacak-olmasi-israili-rahatsiz-etti-orta-dogu-ve-dogu-akdenizde-dengeleri-degistirecek-7723384",
-        "https://www.aa.com.tr/tr/dunya/turkiyenin-f-35leri-hizli-bir-sekilde-alacak-olmasi-israilin-gundeminde-/4161543"
-      ],
-      "ts": 1797446059042,
-      "score": 80,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD Başkanı Trump'ın açıklaması sonrası Türkiye'nin F-35 savaş uçaklarını alacak olması İsrail'de askeri ve diplomatik endişelere yol açtı.",
-      "focusKeyword": "F-35 alımı"
-    },
-    {
       "title": "Bakan Güler'den Terörsüz Türkiye Süreci Açıklaması",
       "srcTitles": [
         "Bakan Güler: Atılan adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek",
@@ -12630,6 +12586,52 @@
       "newsReference": "2254b3a6c69c823a1ea14694",
       "visualTier": "text-only",
       "candidateCount": 0
+    },
+    {
+      "title": "Haydi Tenise Kulüpte uygulaması Zekeriyaköy'de başladı",
+      "srcTitles": [
+        "TTF’nin “Haydi Tenise” projesinde yeni aşama",
+        "TTF’nin “Haydi Tenise” projesinde yeni aşama"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/tenis/ttfnin-haydi-tenise-projesinde-yeni-asama-3514300",
+        "https://www.hurriyet.com.tr/sporarena/ttfnin-haydi-tenise-projesinde-yeni-asama-43428911"
+      ],
+      "ts": 1798394476334,
+      "score": 75,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Haydi Tenise projesinin yeni ayağı olan Haydi Tenise Kulüpte uygulaması Zekeriyaköy Spor Kulübü'nde hayata geçirildi.",
+      "focusKeyword": "Haydi Tenise Kulüpte",
+      "newsReference": "7767d96a5c29150942a26c9a",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Adana'da okul müdür yardımcısı evinde silahla öldürüldü",
+      "srcTitles": [
+        "Adana’da okul müdür yardımcısı öldürüldü",
+        "Okul müdür yardımcısı apartmanda öldürüldü"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/adanada-okul-mudur-yardimcisi-olduruldu-7730843",
+        "https://www.haberturk.com/gundem/adana-da-okul-mudur-yardimcisi-apartmanda-olduruldu-3938211"
+      ],
+      "ts": 1798394479858,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Adana'nın Ceyhan ilçesinde okul müdür yardımcısı Burak Çolak evinde öldürüldü. Okul müdür yardımcısı cinayeti şüphelisi O.A. gözaltına alındı.",
+      "focusKeyword": "okul müdür yardımcısı",
+      "newsReference": "d499eb9092706d819dad63d4",
+      "visualTier": "text-only",
+      "candidateCount": 0
     }
   ],
   "skipped": [
@@ -12677,6 +12679,8 @@
     "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209",
     "https://www.ntv.com.tr/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-1757454",
     "https://www.trthaber.com/haber/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968018.html",
-    "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html"
+    "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html",
+    "https://www.haberler.com/guncel/kadinlar-turkiye-kupasi-finalinde-oynanan-20567017-haberi/",
+    "https://www.haberturk.com/spor/canli-galatasaray-cagdas-faktoring-fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasi-finali-3938122"
   ]
 }
