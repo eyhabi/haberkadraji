@@ -1,0 +1,46 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {preview, parseCsv, parseLocal, getCsv, DATA_URL}=require('../lib/local-data-eshot');
+const h='HAT_NO;BASLIK;BASLAMA_TARIHI;BITIS_TARIHI\n';
+const now=Date.parse('2026-12-27T18:58:00Z');
+const a='46;46 NO.LU HATTIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİĞİ HAKKINDA;2026-12-25 10:00:00;2027-01-05 00:00:00';
+const b='475;475 NO.LU HATTIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİĞİ HAKKINDA;2026-12-25 10:20:00;2027-01-10 00:00:00';
+const c='778;778 GEÇİCİ SON DURAK DEĞİŞİKLİĞİ (YILBAŞI KERMESİ);2026-12-24 00:00:00;2026-12-30 00:00:00';
+const old='1;Eski kayıt;2026-12-20 00:00:00;2027-01-10 00:00:00';
+const expired='2;Biten kayıt;2026-12-25 00:00:00;2026-12-27 21:58:00';
+const future='3;Gelecek kayıt;2026-12-28 00:00:00;2027-01-10 00:00:00';
+const input=h+[a,b,c,old,expired,future,a].join('\n')+'\n';
+const p=preview(input,{now});
+assert.deepEqual(p.rows.map(x=>x.line),['46','475','778']);
+assert.equal(p.uniqueSourceRecords,6);
+assert.equal(p.recentActiveRecords,3);
+assert.equal(p.id,preview(h+[c,b,a].join('\r\n'),{now:now+1000}).id);
+assert.equal(preview(input,{now,seen:p.rows.map(x=>x.id)}),null);
+assert.deepEqual(preview(input,{now,seen:[p.rows[0].id]}).rows.map(x=>x.line),['475','778']);
+assert.equal(preview(h+[old,expired,future].join('\n'),{now}),null);
+assert.equal(preview(h,{now}),null);
+assert.equal(preview(h+'4;Sınır;2026-12-23 21:58:00;2027-01-10 00:00:00',{now}).rows.length,1);
+assert.equal(preview(h+'4;Eski;2026-12-23 21:57:59;2027-01-10 00:00:00',{now}),null);
+assert.throws(()=>preview(input.replace('HAT_NO','HAT'),{now}),/şeması/);
+assert.throws(()=>preview(input.replace('2026-12-25 10:00:00','2026-02-30 10:00:00'),{now}),/Geçersiz/);
+assert.throws(()=>preview(input.replace('2026-12-25 10:00:00','2026-12-25T10:00:00Z'),{now}),/Belirsiz/);
+assert.throws(()=>preview(input.replace('2027-01-05 00:00:00','2026-12-24 00:00:00'),{now}),/aralığı/);
+assert.throws(()=>preview(input.replace('GEÇİCİ','\u202eGEÇİCİ'),{now}),/alanı/);
+assert.equal(parseLocal('2026-12-27 21:58:00'),now);
+assert.equal(parseCsv('\uFEFF'+h+'10;"A; B ""X""";2026-12-25 00:00:00;2027-01-01 00:00:00')[0][1],'A; B "X"');
+const evil=preview(h+'8;<script>alert(1)</script>;2026-12-25 00:00:00;2027-01-01 00:00:00',{now});
+assert.ok(!evil.html.includes('<script>') && evil.html.includes('&lt;script&gt;'));
+assert.ok(p.html.includes('CC BY 4.0'));
+assert.ok(p.description.length>=115 && p.description.length<=155);
+async function testGet() {
+  assert.equal(await getCsv(async(url,opts)=>{
+    assert.equal(url,DATA_URL); assert.equal(opts.redirect,'error'); assert.equal(opts.credentials,'omit');
+    return new Response(h,{headers:{'content-type':'text/csv'}});
+  }),h);
+  await assert.rejects(()=>getCsv(async()=>new Response('<html>',{headers:{'content-type':'text/html'}})),/veri türü/);
+  await assert.rejects(()=>getCsv(async()=>new Response(h,{headers:{'content-type':'text/csv','content-length':'9999999'}})),/boyut/);
+  await assert.rejects(()=>getCsv(async()=>new Response('X'.repeat(524289),{headers:{'content-type':'text/csv'}})),/boyut/);
+  await assert.rejects(()=>getCsv(async()=>new Response(new Uint8Array([0xff]),{headers:{'content-type':'text/csv'}})));
+  console.log('ESHOT offline tests OK (freshness, duplicate, schema, timestamps, HTML, network guards)');
+}
+testGet().catch(e=>{console.error(e);process.exitCode=1});
