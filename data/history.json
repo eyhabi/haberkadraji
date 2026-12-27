@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Maymun Punch'ın Ölümü Sonrasında İhmal İddiaları ve Kampanya",
-      "srcTitles": [
-        "Maymun Punch'ın ölümünde 'ihmal' iddiaları: Sorulara yanıt talep edildi, imza kampanyası başlatıldı",
-        "Maymun Punch'ın ölümünde ihmal iddiası: İmza kampanyası başlatıldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/maymun-punchin-olumunde-ihmal-iddialari-sorulara-yanit-talep-edildi-imza-kampanyasi-baslatildi-3507884",
-        "https://www.hurriyet.com.tr/dunya/maymun-punchin-olumunde-ihmal-iddiasi-imza-kampanyasi-baslatildi-43415743"
-      ],
-      "ts": 1797422705940,
-      "score": 90,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Japonya'da peluş oyuncağıyla tanınan maymun Punch'ın ölümü sonrası ihmal iddialarıyla imza kampanyası başlatıldı.",
-      "focusKeyword": "maymun Punch"
-    },
-    {
-      "title": "Mardin'de hafif ticari araç ile motosiklet çarpıştı: 2 ölü, 2 yaralı",
-      "srcTitles": [
-        "Mardin’de feci kaza: Motosiklet ile hafif ticari araç çarpıştı! 2 ölü, 2 yaralı",
-        "Mardin'de hafif ticari araç ile motosiklet çarpıştı: 2 ölü, 2 yaralı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/mardinde-feci-kaza-motosiklet-ile-hafif-ticari-arac-carpisti-2-olu-2-yarali-7723305",
-        "https://www.hurriyet.com.tr/gundem/mardinde-hafif-ticari-arac-ile-motosiklet-carpisti-2-olu-2-yarali-43416321"
-      ],
-      "ts": 1797422721252,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Mardin Ömerli'de hafif ticari araç ile motosikletin çarpışması sonucu meydana gelen kazada iki kişi hayatını kaybetti, iki kişi yaralandı.",
-      "focusKeyword": "Mardin'de hafif ticari araç ile motosiklet çarpıştı"
-    },
-    {
-      "title": "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor",
-      "srcTitles": [
-        "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor",
-        "Esnafın dijital dönüşümü için yeni yol haritası çiziliyor"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor-966791.html",
-        "https://www.aa.com.tr/tr/ekonomi/esnafin-dijital-donusumu-icin-yeni-yol-haritasi-ciziliyor/4160949"
-      ],
-      "ts": 1797422731479,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/esnafn-dijital-donusumu-icin-yeni-yol.html",
-      "metaDescription": "Ticaret Bakanlığı koordinesinde hazırlanan ESSEP ile esnafın dijital dönüşümünün hızlandırılması ve finansmana erişimi amaçlanıyor.",
-      "focusKeyword": "Esnafın dijital dönüşümü"
-    },
-    {
-      "title": "İran Cumhurbaşkanı Pezeşkiyan'dan ABD ve diyalog açıklaması",
-      "srcTitles": [
-        "İran'dan \"ABD görüşmelere hazır\" açıklaması",
-        "İran'dan \"ABD görüşmelere hazır\" açıklaması",
-        "İran Cumhurbaşkanı Pezeşkiyan’dan \"ABD görüşmelere hazır\" açıklaması"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/irandan-abd-gorusmelere-hazir-aciklamasi-3507962",
-        "https://www.haberturk.com/dunya/iran-cumhurbaskani-pezeskiyan-dan-abd-gorusmelere-hazir-aciklamasi-3935444",
-        "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-dan-abd-gorusmelere-hazir-aciklamasi/4161233"
-      ],
-      "ts": 1797424276385,
-      "score": 85,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/iran-cumhurbaskan-pezeskiyandan-abd-ve.html",
-      "metaDescription": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD'nin görüşmelere hazır olduğunu ve kendilerinin diyaloğa inandığını ancak boyun eğmeyeceklerini belirtti.",
-      "focusKeyword": "Pezeşkiyan"
-    },
-    {
-      "title": "Asgari ücret 2027 için 3. toplantı haftaya yapılıyor",
-      "srcTitles": [
-        "SON DAKİKA | Asgari ücret 3. toplantı tarihi belli oldu!",
-        "Asgari ücrette 3. toplantı tarihi belli oldu"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/son-dakika-asgari-ucret-3-toplanti-tarihi-belli-oldu-3507774",
-        "https://www.bloomberght.com/asgari-ucrette-3-toplanti-tarihi-belli-oldu-3797870"
-      ],
-      "ts": 1797430028281,
-      "score": 85,
-      "originality": 6,
-      "provider": "openrouter",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/asgari-ucret-2027-icin-3-toplant.html",
-      "metaDescription": "Çalışma Bakanı Vedat Işıkhan, 2027 asgari ücreti belirleyecek komisyonun üçüncü toplantısının haftaya yapılacağını açıkladı; rakam henüz belli değil.",
-      "focusKeyword": "asgari ücret 2027"
-    },
-    {
       "title": "TCMB Başkanı Karahan Bankalar Birliği ile Görüştü",
       "srcTitles": [
         "Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi",
@@ -12641,6 +12539,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Van Muradiye'de meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından barınma ihtiyacı için konteynerlerin kurulumu sürüyor.",
       "focusKeyword": "Van'da konteynerlerin kurulumu sürüyor"
+    },
+    {
+      "title": "Gaziantep FK'nin eski futbolcusu Godfrey Bitok Stephen vefat etti",
+      "srcTitles": [
+        "Gaziantep FK'nin eski futbolcusu hayatını kaybetti",
+        "Gaziantep FK'nin eski futbolcusu Godfrey Bitok Stephen hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/27/gaziantep-fknin-eski-futbolcusu-hayatini-kaybetti",
+        "https://www.cumhuriyet.com.tr/spor/gaziantep-fk-nin-eski-futbolcusu-godfrey-bitok-stephen-hayatini-kaybetti-2568439"
+      ],
+      "ts": 1798372878997,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Gaziantep FK'nin eski futbolcusu Godfrey Bitok Stephen 26 yaşında antrenmanda fenalaşarak hayatını kaybetti. Spor camiasından başsağlığı mesajları.",
+      "focusKeyword": "Godfrey Bitok Stephen"
+    },
+    {
+      "title": "Ekonomi Koordinasyon Kurulu Cevdet Yılmaz Başkanlığında Toplanacak",
+      "srcTitles": [
+        "Ekonomi Koordinasyon Kurulu yarın toplanacak",
+        "Ekonomi Koordinasyon Kurulu yarın toplanacak"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-haberi-852339",
+        "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html"
+      ],
+      "ts": 1798372907719,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ekonomi-koordinasyon-kurulu-cevdet.html",
+      "metaDescription": "Ekonomi Koordinasyon Kurulu, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında küresel ticaret ve AB politikalarını görüşmek üzere toplanacak.",
+      "focusKeyword": "Ekonomi Koordinasyon Kurulu"
+    },
+    {
+      "title": "İran'ın nükleer çalışmaları kararlılıkla devam edecek",
+      "srcTitles": [
+        "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
+        "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html",
+        "https://www.aa.com.tr/tr/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-/4172377"
+      ],
+      "ts": 1798372934812,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/irann-nukleer-calsmalar-kararllkla.html",
+      "metaDescription": "İran Atom Enerjisi Kurumu Başkanı İslami, İran'ın nükleer çalışmaları konusunda vites düşürmeyeceklerini ve ajans denetimlerine şart getirildiğini duy",
+      "focusKeyword": "İran'ın nükleer çalışmaları"
+    },
+    {
+      "title": "91. Büyük Atatürk Koşusu Ankara'da Gerçekleştirildi",
+      "srcTitles": [
+        "91. Büyük Atatürk Koşusu yapıldı",
+        "91. Büyük Atatürk Koşusu yapıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-yapildi/4172355",
+        "https://www.trthaber.com/foto-galeri/91-buyuk-ataturk-kosusu-yapildi/79603.html"
+      ],
+      "ts": 1798372939673,
+      "score": 75,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Mustafa Kemal Atatürk'ün Ankara'ya gelişinin 107. yıl dönümünde düzenlenen 91. Büyük Atatürk Koşusu'nun kazananları belli oldu.",
+      "focusKeyword": "91. Büyük Atatürk Koşusu"
+    },
+    {
+      "title": "Süper Lig'de Beşiktaş'ın en hırçın futbolcusu Orkun Kökçü oldu",
+      "srcTitles": [
+        "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
+        "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu",
+        "https://www.aa.com.tr/tr/spor/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu/4172244"
+      ],
+      "ts": 1798372974429,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Süper Lig'in ilk bölümünde Beşiktaş'ın en hırçın futbolcusu 6 sarı kart gören Orkun Kökçü oldu. Siyah-beyazlı ekip 16 haftada kırmızı kart görmedi.",
+      "focusKeyword": "Beşiktaş'ın en hırçın futbolcusu"
     }
   ],
   "skipped": [
