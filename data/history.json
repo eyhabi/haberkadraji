@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Fransa Meta'ya 275 Milyon Euro Para Cezası Kesti",
-      "srcTitles": [
-        "Fransa’da Meta’ya 275 milyon euroluk para cezası",
-        "Fransa Rekabet Kurumu'ndan 'haksız rekabet' kararı: Meta’ya 275 milyon avroluk para cezası",
-        "Fransada Metaya 275 milyon euroluk para cezası"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/fransada-metaya-275-milyon-euroluk-para-cezasi-3507407",
-        "https://www.sabah.com.tr/dunya/fransa-rekabet-kurumundan-haksiz-rekabet-karari-metaya-275-milyon-avroluk-para-cezasi-7722621",
-        "https://www.trthaber.com/haber/dunya/fransada-metaya-275-milyon-euroluk-para-cezasi-966652.html"
-      ],
-      "ts": 1797341617737,
-      "score": 85,
-      "originality": 27,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fransa Rekabet Kurumu, Meta'ya reklamcılık alanında hakim konumunu kötüye kullandığı gerekçesiyle 275 milyon euro para cezası verdi.",
-      "focusKeyword": "Meta'ya para cezası"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan'dan G20 Zirvesi'nde Trump'a Teşekkür",
-      "srcTitles": [
-        "SON DAKİKA... Cumhurbaşkanı Erdoğan'dan G20 paylaşımı: Trump’a teşekkür ediyorum",
-        "Cumhurbaşkanı Erdoğan'dan G20 paylaşımı: Trump’a teşekkür ediyorum",
-        "Cumhurbaşkanı Erdoğan'dan Trump'a teşekkür"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-cumhurbaskani-erdogandan-g20-paylasimi-trumpa-tesekkur-ediyorum-3507401",
-        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-g20-paylasimi-trumpa-tesekkur-ediyorum-43415213",
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-trumpa-tesekkur-1755682"
-      ],
-      "ts": 1797341644513,
-      "score": 75,
-      "originality": 13,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'nde ABD Başkanı Donald Trump'a teşekkür etti ve küresel ekonomide açık, adil ve kurallara dayalı bir ticaret düzeninin önemini vurguladı.",
-      "focusKeyword": "G20 Zirvesi"
-    },
-    {
-      "title": "Dünya Türk Dili Ailesi Günü 15 Aralık'ta Türkiye'de Coşkulu Kutlandı",
-      "srcTitles": [
-        "MHP lideri Devlet Bahçeli'den “15 Aralık Dünya Türk Dili Ailesi Günü” mesajı",
-        "Bahçeli'den \"Dünya Türk Dili Ailesi Günü\" mesajı",
-        "MHP lideri Devlet Bahçeli'den '15 Aralık Dünya Türk Dili Ailesi Günü' mesajı",
-        "İletişim Başkanı Duran'dan 'Dünya Türk Dili Ailesi Günü' mesajı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/mhp-lideri-devlet-bahceliden-15-aralik-dunya-turk-dili-ailesi-gunu-mesaji-3507358",
-        "https://www.ntv.com.tr/turkiye/bahceliden-dunya-turk-dili-ailesi-gunu-mesaji-1755674",
-        "https://www.sabah.com.tr/gundem/2026/12/15/mhp-lideri-devlet-bahceliden-15-aralik-dunya-turk-dili-ailesi-gunu-mesaji",
-        "https://www.sabah.com.tr/gundem/2026/12/15/iletisim-baskani-durandan-dunya-turk-dili-ailesi-gunu-mesaji"
-      ],
-      "ts": 1797343331885,
-      "score": 75,
-      "originality": 6,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "15 Aralık 2026'da Dünya Türk Dili Ailesi Günü kutlandı; MHP lideri Devlet Bahçeli, Türk dilinin korunması ve gelecek nesillere aktarılması gerektiğini vurguladı.",
-      "focusKeyword": "Dünya Türk Dili Ailesi Günü"
-    },
-    {
-      "title": "VakıfBank Kadın Voleybol Takımı Dünya Şampiyonası'nı Kazandı",
-      "srcTitles": [
-        "Dünya şampiyonu VakıfBank Voleybol Takımı yurda döndü",
-        "Dünya şampiyonu VakıfBank, yurda döndü!",
-        "Dünya şampiyonu VakıfBank, yurda döndü"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/spor/dunya-sampiyonu-vakifbank-voleybol-takimi-yurda-dondu/4159845",
-        "https://www.haberturk.com/spor/kulupler-dunya-sampiyonu-vakifbank-yurda-dondu-3935127",
-        "https://www.hurriyet.com.tr/sporarena/dunya-sampiyonu-vakifbank-yurda-dondu-43415115"
-      ],
-      "ts": 1797343498686,
-      "score": 85,
-      "originality": 29,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "VakıfBank Kadın Voleybol Takımı, Brezilya'da düzenlenen 2026 FIVB Kulüpler Dünya Şampiyonası finalinde Eczacıbaşı Peron İstanbul'u 3-0 yenerek şampiyon oldu.",
-      "focusKeyword": "VakıfBank Kadın Voleybol Takımı"
-    },
-    {
-      "title": "Kasım Ayında 128 Bin 723 Taşıtın Trafiğe Kaydı Yapıldı",
-      "srcTitles": [
-        "Kasımda trafiğe 128 bin 723 yeni taşıt kaydedildi",
-        "Trafiğe kasımda 128 bin 723 taşıtın kaydı yapıldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/kasimda-trafige-128-bin-723-yeni-tasit-kaydedildi-3507341",
-        "https://www.aa.com.tr/tr/ekonomi/trafige-kasimda-128-bin-723-tasitin-kaydi-yapildi/4159376"
-      ],
-      "ts": 1797344036232,
-      "score": 75,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye İstatistik Kurumu verilerine göre kasım ayında trafiğe kaydedilen taşıt sayısı 128 bin 723 oldu. Toplam araç sayısı 35,3 milyona ulaştı.",
-      "focusKeyword": "trafiğe kaydı yapılan taşıt sayısı"
-    },
-    {
       "title": "Türkiye ile Mısır Arasında Savunma İş Birliği Yol Haritası İmzalandı",
       "srcTitles": [
         "Türkiye ile Mısır arasında 'Savunma İş Birliği Yol Haritası' imzalandı",
@@ -12673,6 +12563,112 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-denize-dusen-bebegi-genc.html",
       "metaDescription": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği suya atlayan Kadir Ö. kurtardı. Bebeğin hayati tehlikesi sürüyor.",
       "focusKeyword": "İstanbul'da denize düşen bebek"
+    },
+    {
+      "title": "EPDK'den OSB ve Endüstri Bölgeleri İçin 2027 Tarifesi",
+      "srcTitles": [
+        "OSB'ler için elektrik dağıtım bedelleri açıklandı",
+        "OSB'ler ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedelleri belirlendi",
+        "EPDK, OSB ve endüstri bölgeleri için 2027 elektrik dağıtım bedellerini belirledi",
+        "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/osbler-icin-elektrik-dagitim-bedelleri-aciklandi-7730554",
+        "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178",
+        "https://www.haberler.com/ekonomi/epdk-osb-ve-endustri-bolgeleri-icin-2027-elektrik-20565395-haberi/",
+        "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153"
+      ],
+      "ts": 1798354879163,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Enerji Piyasası Düzenleme Kurumu, OSB ve endüstri bölgelerinin 2027 elektrik dağıtım bedellerini Resmi Gazete'de yayımladı.",
+      "focusKeyword": "elektrik dağıtım bedelleri"
+    },
+    {
+      "title": "2027 Yılı Elektrik Serbest Tüketici Limiti Açıklandı",
+      "srcTitles": [
+        "EPDK açıkladı: 2027 için elektrikte serbest tüketici limiti belli oldu",
+        "Elektrikte serbest tüketici limiti 2027'de 300 kilovatsaat olacak",
+        "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261227/epdk-acikladi-2027-icin-elektrikte-serbest-tuketici-limiti-belli-oldu-1111292398.html",
+        "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155",
+        "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html"
+      ],
+      "ts": 1798354884737,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-yl-elektrik-serbest-tuketici.html",
+      "metaDescription": "Enerji Piyasası Düzenleme Kurumu kararıyla 2027 yılı elektrikte serbest tüketici limiti 300 kilovatsaat olarak Resmi Gazete'de yayımlandı.",
+      "focusKeyword": "serbest tüketici limiti"
+    },
+    {
+      "title": "Dominik Cumhuriyeti'nden Küba'ya giden gemide yakıt el koyma",
+      "srcTitles": [
+        "Dominik Cumhuriyeti, Küba'ya giden gemide 70 bin galon dizel yakıta el koydu",
+        "Dominik Cumhuriyeti, Haina Limanı'nda gemideki 70 bin galon dizel yakıta el koydu"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/dominik-cumhuriyeti-kubaya-giden-gemide-70-bin-galon-dizel-yakita-el-koydu/4172176",
+        "https://www.haberler.com/guncel/dominik-cumhuriyeti-haina-limani-nda-gemideki-70-20565390-haberi/"
+      ],
+      "ts": 1798354898104,
+      "score": 95,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/dominik-cumhuriyetinden-kubaya-giden.html",
+      "metaDescription": "Dominik Cumhuriyeti, Küba'ya gitmekte olan bir gemideki 70 bin galon dizel yakıta el koydu ve kaçakçılık soruşturması başlattı.",
+      "focusKeyword": "70 bin galon dizel yakıt"
+    },
+    {
+      "title": "27 Aralık 2026 Pazar TV yayın akışı ve dizileri açıklandı",
+      "srcTitles": [
+        "TV yayın akışı 27 Aralık Pazar! Bugün hangi kanalda ne var?",
+        "27 ARALIK 2026 PAZAR YAYIN AKIŞI: Bu akşam hangi diziler var?"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/tv-rehberi/tv-yayin-akisi-27-aralik-pazar-bugun-hangi-kanalda-ne-var-2568387",
+        "https://www.dunya.com/foto-galeri/aktuel/27-aralik-2026-pazar-yayin-akisi-bu-aksam-hangi-diziler-var-galeri-852305"
+      ],
+      "ts": 1798354907308,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/27-aralk-2026-pazar-tv-yayn-aks-ve.html",
+      "metaDescription": "27 Aralık 2026 Pazar günü TV yayın akışı açıklandı. Kanal D, ATV, Show TV, Star TV, TRT 1 ve TV8 ekranlarında yer alacak yapımlar netleşti.",
+      "focusKeyword": "TV yayın akışı"
+    },
+    {
+      "title": "2026 Dünya Spor Zirvesi yarın Dubai'de başlıyor",
+      "srcTitles": [
+        "Dünya Spor Zirvesi, Dubai'de başlayacak!",
+        "Dünya Spor Zirvesi yarın Dubai'de başlayacak"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/dunya-spor-zirvesi-dubai-de-baslayacak-3938117",
+        "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak/4172148"
+      ],
+      "ts": 1798354912405,
+      "score": 75,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "2026 Dünya Spor Zirvesi yarın Dubai'de kapılarını açıyor. Küresel spor dünyasının önde gelen isimleri bu zirvede buluşuyor.",
+      "focusKeyword": "2026 Dünya Spor Zirvesi"
     }
   ],
   "skipped": [
