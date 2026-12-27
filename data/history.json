@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "title": "Türkiye'de elektrikli otomobil sayısı 515 bini aştı",
-      "srcTitles": [
-        "Türkiye'de elektrikli otomobil sayısı 515 bini aştı",
-        "Elektrikli otomobil sayısı 515 bini aştı",
-        "Trafiğe kayıtlı elektrikli otomobil sayısı 515 bini aştı",
-        "Türkiye yollarındaki elektrikli otomobil sayısı 515 bini aştı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/turkiyede-elektrikli-otomobil-sayisi-515-bini-asti-3508269",
-        "https://www.haberturk.com/ekonomi/turkiye-yollarindaki-elektrikli-otomobil-sayisi-515-bini-asti-3935690",
-        "https://www.trthaber.com/haber/ekonomi/trafige-kayitli-elektrikli-otomobil-sayisi-515-bini-asti-966928.html",
-        "https://www.aa.com.tr/tr/ekonomi/turkiye-yollarindaki-elektrikli-otomobil-sayisi-515-bini-asti/4162266"
-      ],
-      "ts": 1797507082084,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyede-elektrikli-otomobil-says-515.html",
-      "metaDescription": "Türkiye'de kasım ayı itibarıyla trafiğe kayıtlı elektrikli otomobil sayısı yıllık bazda yüzde 47,7 artarak 515 bin 359'a ulaştı.",
-      "focusKeyword": "elektrikli otomobil sayısı"
-    },
-    {
       "title": "AK Parti Sözcüsü Çelik'ten İsrail'in Suriye'deki BM Saldırısına Tepki",
       "srcTitles": [
         "AK Parti Sözcüsü Çelik'ten İsrail'e tepki. \"Suriye'nin egemenliğine dönük saldırılar kabul edilemez\"",
@@ -12744,6 +12720,36 @@
       "metaDescription": "Avrupa Merkez Bankası, AB ihtiyati çerçeve reformuna yönelik somut önerilerini içeren yeni pozisyon belgesini yayımladı.",
       "focusKeyword": "Avrupa Merkez Bankası",
       "newsReference": "2c90e2a34a003784db638cac",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Bakan Tekin'den yarıyıl tatili ve sınav sistemi açıklaması",
+      "srcTitles": [
+        "Yarıyıl tatili ertelenecek mi? Bakan Tekin son noktayı koydu",
+        "Yarıyıl tatili ertelenecek mi? Bakan Tekin açıkladı!"
+      ],
+      "links": [
+        "https://www.haberler.com/haberler/yariyil-tatili-ertelenecek-mi-bakan-tekin-son-20567115-haberi/",
+        "https://www.sabah.com.tr/gundem/2026/12/27/yariyil-tatili-ertelenecek-mi-bakan-tekin-acikladi"
+      ],
+      "officialReleaseKeys": [],
+      "officialSources": [],
+      "primaryOnly": false,
+      "ts": 1798399916335,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Gündem",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatili ertelenme iddialarını yalanlayarak açıklanan akademik takvimin aynen uygulanacağını bildirdi.",
+      "focusKeyword": "yarıyıl tatili",
+      "newsReference": "7cad766700d51cd622bfa2f4",
       "visualTier": "text-only",
       "candidateCount": 0
     }
