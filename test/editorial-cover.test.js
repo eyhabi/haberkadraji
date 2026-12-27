@@ -13,7 +13,7 @@ const sources=[{source:"Birinci Kaynak",title:"Örnek",link:"https://source.exam
 const fake=Object.freeze({kind:"original-editorial-card",assetUrl:"https://i.ibb.co/test/forged.png",alt:"sahte"});
 assert.equal(Card.isGeneratedCover(fake),false);
 assert.equal(Card.figureHTML(fake),"");
-const input={publish:"live",score:100,sensitive:false,sourceCount:2,reviewedCount:2,orig:0.02,copied:false,image:fake};
+const input={seoValid:true,publish:"live",score:100,sensitive:false,sourceCount:2,reviewedCount:2,orig:0.02,copied:false,image:fake};
 assert.equal(B.liveAllowed(input),false);
 assert.equal(B.liveCandidate({...input,reviewedCount:0}),false);
 global.fetch=()=>{throw Error("No real network permitted")};
@@ -42,7 +42,7 @@ async function test(){
   for(const v of [{reviewedCount:0},{reviewedCount:1},{sourceCount:1},{score:80},{sensitive:true},{copied:true},{orig:0.2},{publish:"draft"}])
     assert.equal(B.liveAllowed({...input,image:cover,...v}),false);
   const rendered=B.composePost({title,metaDescription:"Özet",htmlBody:"<p>Haber.</p><img src='https://wire.example/protected.jpg'>"},sources,cover);
-  assert.ok(rendered.includes(cover.assetUrl)&&rendered.includes("Temsili, özgün illüstrasyon")&&!rendered.includes("wire.example"));
+  assert.ok(rendered.startsWith("<p>Haber.</p><figure")&&rendered.includes(cover.assetUrl)&&rendered.includes("Temsili, özgün illüstrasyon")&&!rendered.includes("wire.example"));
   assert.ok(!B.composePost({title,htmlBody:"<p>Haber</p>"},sources,fake).includes("forged.png"));
   for(const bad of [
     {url:"https://wire.example/protected.png",width:"1200",height:"630"},
