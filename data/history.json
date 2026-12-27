@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Zelenskiy Putin'in Moskova'daki müzakere davetini reddetti",
-      "srcTitles": [
-        "Zelenskiy Putin'in davetini reddetti",
-        "Zelenskiy, Putin'in Moskova davetini reddetti",
-        "Zelenskiy, Putin'in Moskova'da görüşme davetini reddetti",
-        "Zelenski, Putin'in Moskova davetini reddetti"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/ukrayna-devlet-baskani-zelenskiy-putin-in-moskova-da-gorusme-davetini-reddetti-3935578",
-        "https://www.sabah.com.tr/dunya/zelenskiy-putinin-moskova-davetini-reddetti-7723708",
-        "https://www.cnnturk.com/dunya/zelenskiy-putinin-moskovada-gorusme-davetini-reddetti-3508148",
-        "https://www.ntv.com.tr/dunya/zelenski-putinin-moskova-davetini-reddetti-1755882"
-      ],
-      "ts": 1797507143645,
-      "score": 100,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/zelenskiy-putinin-moskovadaki-muzakere.html",
-      "metaDescription": "Ukrayna Devlet Başkanı Zelenskiy, Putin'in Moskova'daki barış müzakeresi davetini reddetti. Görüşme için tarafsız ülkeler ve Türkiye'yi işaret etti.",
-      "focusKeyword": "Zelenskiy"
-    },
-    {
-      "title": "Davutoğlu'nun basın danışmanı Ufuk Karcı ameliyata alındı",
-      "srcTitles": [
-        "Ağır yaralanmıştı: Ahmet Davutoğlu'nun basın danışmanı Ufuk Karcı ameliyata alındı",
-        "Ahmet Davutoğlu'nun basın danışmanı Ufuk Karcı kazada ağır yaralanmıştı: Ameliyata alındı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/agir-yaralanmisti-ahmet-davutoglunun-basin-danismani-ufuk-karci-ameliyata-alindi-3508407",
-        "https://www.hurriyet.com.tr/gundem/ahmet-davutoglunun-basin-danismani-ufuk-karci-kazada-agir-yaralanmisti-ameliyata-alindi-43417479"
-      ],
-      "ts": 1797507257926,
-      "score": 75,
-      "originality": 3,
-      "provider": "openrouter",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ahmet Davutoğlu'nun basın danışmanı Ufuk Karcı, Gaziosmanpaşa'daki trafik kazasında ağır yaralanmasının ardından Sultangazi Haseki Hastanesi'nde ameliyata alındı.",
-      "focusKeyword": "Ufuk Karcı ameliyata alındı"
-    },
-    {
-      "title": "Pep Guardiola Filistin'e destek: Lajee Celtic formasını giydi",
-      "srcTitles": [
-        "Pep Guardiola'dan Filistin'e destek!",
-        "Pep Guardiola’dan Filistin’e anlamlı destek!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/pep-guardiola-lajee-celtic-formasi-giydi-filistin-e-destegini-gosterdi-3935725",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/17/pep-guardioladan-filistine-anlamli-destek"
-      ],
-      "ts": 1797507325906,
-      "score": 100,
-      "originality": 11,
-      "provider": "openrouter",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/pep-guardiola-filistine-destek-lajee.html",
-      "metaDescription": "Pep Guardiola Filistin'e destek verdi: İspanyol teknik direktör, Beytüllahim'deki Aida Mülteci Kampı'nda kurulan Lajee Celtic'in formasını giydi.",
-      "focusKeyword": "Pep Guardiola Filistin'e destek"
-    },
-    {
-      "title": "Milli Eğitim Akademisi hazırlık eğitimi adayları açıklandı",
-      "srcTitles": [
-        "Binlerce aday bekliyordu: Milli Eğitim Akademisi'nde hazırlık eğitimine alınacak öğretmen adayları açıklandı",
-        "Milli Eğitim Akademisinde hazırlık eğitimine alınacak öğretmen adayları açıklandı",
-        "Milli Eğitim Akademisi'ne alınacak 15 bin öğretmen adayı için sonuçlar açıklandı",
-        "Milli Eğitim Akademisi'nde hazırlık eğitimine alınacak adaylar belirlendi"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261217/binlerce-aday-bekliyordu-milli-egitim-akademisinde-hazirlik-egitimine-alinacak-ogretmen-adaylari-1111095690.html",
-        "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisinde-hazirlik-egitimine-alinacak-ogretmen-adaylari-aciklandi/4162694",
-        "https://www.hurriyet.com.tr/gundem/milli-egitim-akademisine-alinacak-15-bin-ogretmen-adayi-icin-sonuclar-aciklandi-43417531",
-        "https://www.trthaber.com/haber/egitim/milli-egitim-akademisinde-hazirlik-egitimine-alinacak-adaylar-belirlendi-966952.html"
-      ],
-      "ts": 1797508893094,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Milli Eğitim Akademisi hazırlık eğitimine alınacak 15 bin öğretmen adayı için asıl ve yedek listeler açıklandı. Sonuçlar MEB adresinde.",
-      "focusKeyword": "Milli Eğitim Akademisi hazırlık eğitimi"
-    },
-    {
-      "title": "İstanbul Havalimanı Avrupa'nın En Yoğun Havalimanı Oldu",
-      "srcTitles": [
-        "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
-        "Avrupa'nın en yoğun 10 havalimanından ikisi İstanbul'da",
-        "İstanbul Havalimanı günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/istanbul-havalimani-avrupanin-en-yogun-havalimani-oldu-1755994",
-        "https://www.trthaber.com/haber/turkiye/avrupanin-en-yogun-10-havalimanindan-ikisi-istanbulda-966942.html",
-        "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-gunluk-ortalama-1318-ucusla-avrupanin-en-yogun-havalimani/4162569"
-      ],
-      "ts": 1797508905370,
-      "score": 75,
-      "originality": 19,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul Havalimanı günlük 1318 uçuşla Avrupa'nın en yoğun havalimanı olurken, Sabiha Gökçen de ilk 10'da yer aldı.",
-      "focusKeyword": "İstanbul Havalimanı"
-    },
-    {
       "title": "Borsa İstanbul güne yükselişle ve artışla başladı",
       "srcTitles": [
         "Borsa güne yükselişle başladı",
@@ -12760,6 +12650,185 @@
       "newsReference": "0a4640b7cbb0d7c9ad6da323",
       "visualTier": "text-only",
       "candidateCount": 0
+    },
+    {
+      "title": "İzmir ESHOT: 46, 475 numaralı hatlarda geçici değişiklik duyurusu",
+      "srcTitles": [
+        "46 NO.LU HATTIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİĞİ HAKKINDA",
+        "475 NO.LU HATTIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİĞİ HAKKINDA"
+      ],
+      "links": [
+        "https://acikveri.bizizmir.com/tr/dataset/otobus-hattina-ait-duyurular",
+        "https://openfiles.izmir.bel.tr/211488/docs/eshot-otobus-hat-duyurulari.csv"
+      ],
+      "eshotRowIds": [
+        "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
+        "c5ff0ef67a73bcd6dfc32a600ba6d94c645e5b4d6e363fe877f35142a99f00ac"
+      ],
+      "eshotBatchId": "ddcb137867ee3984995500ec8d702a2ceb796ce0436dea3d7ac7322da2dbac00",
+      "sourceEvidenceSha256": "3cc69de454c800d159899e5f90ee6a88bdb43bc568a5ed89ec1c34b4f0628821",
+      "primaryOnly": true,
+      "officialSources": [
+        {
+          "id": "eshot-open-data",
+          "scope": "exact-dataset",
+          "articleUrl": "https://acikveri.bizizmir.com/tr/dataset/otobus-hattina-ait-duyurular",
+          "termsUrl": "https://acikveri.bizizmir.com/tr/license",
+          "accessDate": "2026-12-27T23:31:08.775Z",
+          "sourceDateKind": "record-start/end",
+          "recordDates": [
+            {
+              "start": "2026-12-25 10:00:00",
+              "end": "2027-01-05 00:00:00"
+            },
+            {
+              "start": "2026-12-25 10:20:00",
+              "end": "2027-01-10 00:00:00"
+            }
+          ]
+        }
+      ],
+      "ts": 1798414269968,
+      "provider": "deterministic-eshot",
+      "draft": false,
+      "category": "Yaşam",
+      "sourceCategory": "Yaşam",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "metaDescription": "İzmir ESHOT açık verilerinde son 4 günde başlayan ve kontrol zamanı itibarıyla süren duyuruların hat numaraları ve tarih aralıkları.",
+      "visualTier": "B-original",
+      "url": "https://haberkadraji.blogspot.com/2026/12/izmir-eshot-46-475-numaral-hatlarda.html"
+    },
+    {
+      "title": "Ege Denizi'nde peş peşe depremler: AFAD büyüklükleri açıkladı",
+      "srcTitles": [
+        "Ege Denizi'nde 5 büyüklüğünde deprem",
+        "AFAD, Ege Denizi'nde 4.8 ve 5.0 büyüklüğünde üç deprem olduğunu açıkladı",
+        "AFAD, Ege Denizi'nde Datça açıklarında 4,8 büyüklüğünde deprem olduğunu duyurdu",
+        "AFAD duyurdu: Datça açıklarında 4.8 büyüklüğünde deprem"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html",
+        "https://www.haberler.com/yerel/afad-ege-denizi-nde-4-8-ve-5-0-buyuklugunde-uc-20567355-haberi/",
+        "https://www.haberler.com/guncel/afad-ege-denizi-nde-datca-aciklarinda-4-8-20567322-haberi/",
+        "https://www.cumhuriyet.com.tr/turkiye/afad-duyurdu-datca-aciklarinda-4-8-buyuklugunde-deprem-2568553"
+      ],
+      "officialReleaseKeys": [],
+      "officialSources": [],
+      "primaryOnly": false,
+      "ts": 1798414283964,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Gündem",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Ege Denizi'nde 28 Aralık 2026 tarihinde meydana gelen depremler AFAD tarafından duyuruldu. Datça açıklarındaki sarsıntılar kaydedildi.",
+      "focusKeyword": "Ege Denizi'nde depremler",
+      "newsReference": "d771527223e79a4b33da7b73",
+      "visualTier": "B-original",
+      "candidateCount": 0
+    },
+    {
+      "title": "Arsenal, Crystal Palace deplasmanında puan kaybetti",
+      "srcTitles": [
+        "Arsenal'e Crystal Palace çelmesi!",
+        "Lider Arsenal'a Crystal Palace çelmesi!",
+        "Arsenal’a Crystal Palace şoku!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/crystal-palace-arsenal-mac-sonucu-iste-crystal-palace-arsenal-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3938245",
+        "https://www.cumhuriyet.com.tr/spor/lider-arsenal-a-crystal-palace-celmesi-2568551",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/27/arsenala-crystal-palace-soku"
+      ],
+      "officialReleaseKeys": [],
+      "officialSources": [],
+      "primaryOnly": false,
+      "ts": 1798414289753,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Spor",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "İngiltere Premier Lig'in 17. haftasında lider Arsenal, deplasmanda Crystal Palace ile 1-1 berabere kalarak puan kaybetti.",
+      "focusKeyword": "Arsenal",
+      "newsReference": "2bb5c2c104732a3db8e49495",
+      "visualTier": "B-original",
+      "candidateCount": 0
+    },
+    {
+      "title": "Bitlis'te BOTAŞ Kamulaştırma Davaları ve Süreç Başladı",
+      "srcTitles": [
+        "T.C. BİTLİS 1. ASLİYE HUKUK MAHKEMESİNDEN",
+        "T.C. BİTLİS 1. ASLİYE HUKUK MAHKEMESİNDEN",
+        "T.C. BİTLİS 1. ASLİYE HUKUK MAHKEMESİNDEN",
+        "T.C. BİTLİS 1. ASLİYE HUKUK MAHKEMESİ",
+        "T.C. BİTLİS 1. ASLİYE HUKUK MAHKEMESİ"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/resmi-ilan/2026/12/27/tc-bitlis-1-asliye-hukuk-mahkemesinden-1798408813",
+        "https://www.sabah.com.tr/resmi-ilan/2026/12/27/tc-bitlis-1-asliye-hukuk-mahkemesinden-1798407474",
+        "https://www.sabah.com.tr/resmi-ilan/2026/12/27/tc-bitlis-1-asliye-hukuk-mahkemesinden",
+        "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-bitlis-1-asliye-hukuk-mahkemesi-2568517",
+        "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-bitlis-1-asliye-hukuk-mahkemesi-2568518"
+      ],
+      "officialReleaseKeys": [],
+      "officialSources": [],
+      "primaryOnly": false,
+      "ts": 1798414301575,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Ekonomi",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "BOTAŞ tarafından Bitlis merkezdeki tarla vasıflı taşınmazlar için kamulaştırma bedel tespiti ve tescil davaları açıldı.",
+      "focusKeyword": "kamulaştırma",
+      "newsReference": "893634f559b5e60b9def7b29",
+      "visualTier": "B-original",
+      "candidateCount": 0
+    },
+    {
+      "title": "Uzaktan Hasta Değerlendirme Sistemi ile 336 Bin Muayene Yapıldı",
+      "srcTitles": [
+        "Bakan Memişoğlu: Uzaktan Hasta Değerlendirme Sistemi kapsamında 336 bin 489 muayene yapıldı",
+        "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı: 11 ayda 336 bin 489 muayene gerçekleştirdik"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/bakan-memisoglu-uzaktan-hasta-degerlendirme-sistemi-kapsaminda-336-bin-489-muayene-yapildi-968060.html",
+        "https://www.hurriyet.com.tr/gundem/bakan-memisoglundan-uzaktan-hasta-degerlendirme-sistemi-paylasimi-11-ayda-336-bin-489-muayene-gerceklestirdik-43429055"
+      ],
+      "officialReleaseKeys": [],
+      "officialSources": [],
+      "primaryOnly": false,
+      "ts": 1798414306041,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Gündem",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Sağlık Bakanı Kemal Memişoğlu, Uzaktan Hasta Değerlendirme Sistemi kapsamında 2026 yılının ilk 11 ayında 336 bin 489 muayene yapıldığını açıkladı.",
+      "focusKeyword": "Uzaktan Hasta Değerlendirme Sistemi",
+      "newsReference": "90a4e33dcde0e35bb8542c80",
+      "visualTier": "B-original",
+      "candidateCount": 0
     }
   ],
   "skipped": [
@@ -12811,6 +12880,12 @@
     "https://www.haberler.com/guncel/kadinlar-turkiye-kupasi-finalinde-oynanan-20567017-haberi/",
     "https://www.haberturk.com/spor/canli-galatasaray-cagdas-faktoring-fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasi-finali-3938122",
     "https://www.ntv.com.tr/turkiye/sosyal-medya-duzenlemesi-bakan-goktas-cocuklarimizi-dijital-dunyada-da-korumaliyiz-1757537",
-    "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html"
+    "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html",
+    "https://www.haberler.com/guncel/kuba-devlet-baskani-diaz-canel-abd-saldirisina-20567363-haberi/",
+    "https://tr.euronews.com/2026/12/27/kuba-devlet-baskani-diaz-canel-abdnin-olasi-saldirisina-teslim-olmayacagiz"
+  ],
+  "eshotSeen": [
+    "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
+    "c5ff0ef67a73bcd6dfc32a600ba6d94c645e5b4d6e363fe877f35142a99f00ac"
   ]
 }
