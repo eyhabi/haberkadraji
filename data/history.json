@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Uluslararası Barış ve Refah İçin Trump Yolu: Miami'de Açıklıyor",
-      "srcTitles": [
-        "İletişim Başkanı Duran'dan \"Uluslararası Barış ve Refah İçin Trump Yolu\" girişimine ilişkin paylaşım",
-        "İletişim Başkanı Duran'dan \"Uluslararası Barış ve Refah İçin Trump Yolu\" ve G20 Liderler Zirvesi'ne ilişkin paylaşım"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/iletisim-baskani-durandan-uluslararasi-baris-ve-refah-icin-trump-yolu-girisimine-iliskin-paylasim-43416687",
-        "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-uluslararasi-baris-ve-refah-icin-trump-yolu-ve-g20-liderler-zirvesine-iliskin-paylasim/4161802"
-      ],
-      "ts": 1797442338702,
-      "score": 75,
-      "originality": 18,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Miami'de gerçekleşen 21. G20 Liderler Zirvesi'nde 'Uluslararası Barış ve Refah İçin Trump Yolu' girişimini duyurdu, Güney Kafkasya'da kalıcı barış umutlarını vurguladı.",
-      "focusKeyword": "Uluslararası Barış ve Refah İçin Trump Yolu"
-    },
-    {
       "title": "Bursa'da Oto Tamirhanesinde Yangın: 1 Minibüs Hasar Gördü",
       "srcTitles": [
         "Bursa'da korkutan yangın! Oto tamirhanesindeki yangında 1 minibüs kullanılamaz hale geldi",
@@ -12625,6 +12605,26 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kacr-lojistik-sektorunde-dijital.html",
       "metaDescription": "Sanayi ve Teknoloji Bakanlığı, lojistik sektöründe Dijital Dönüşüm Programı ile yatırımları ve dijitalleşmeyi teşvik ederek rekabet gücünü artırmayı a",
       "focusKeyword": "Dijital Dönüşüm Programı"
+    },
+    {
+      "title": "Türkan bebek Tekirdağ'da anıldı: 42. yıl dönümü",
+      "srcTitles": [
+        "Bulgaristan Türklerinin direnişinin sembolü Türkan bebek Tekirdağ’da anıldı",
+        "Cumhurbaşkanı Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü 'Türkan bebek' paylaşımı"
+      ],
+      "links": [
+        "https://www.haberler.com/yerel/bulgaristan-turklerinin-direnisinin-sembolu-turkan-20566566-haberi/",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html"
+      ],
+      "ts": 1798379112155,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkan-bebek-tekirdagda-anld-42-yl.html",
+      "metaDescription": "Bulgaristan Türklerinin direnişinin sembolü Türkan bebek, ölümünün 42. yılında Tekirdağ'da düzenlenen törenle anıldı.",
+      "focusKeyword": "Türkan bebek"
     }
   ],
   "skipped": [
