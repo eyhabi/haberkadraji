@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Fenerbahçe Tarfin, Münih'te Hapoel Tel Aviv'i yendi",
-      "srcTitles": [
-        "Fenerbahçe Tarfin, İsrail ekibi Hapoel Tel Aviv'i mağlup etti",
-        "Fenerbahçe Tarfin, Münih'te Hapoel Tel Aviv'i mağlup etti"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/basketbol/fenerbahce-tarfin-israil-ekibi-hapoel-tel-avivi-maglup-etti-3507656",
-        "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-munihte-hapoel-tel-avivi-maglup-etti/4160609"
-      ],
-      "ts": 1797400891646,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-tarfin-munihte-hapoel-tel.html",
-      "metaDescription": "Fenerbahçe Tarfin, EuroLeague 17. hafta maçında Hapoel Tel Aviv'i 75-65 mağlup ederek organizasyondaki 12. galibiyetini aldı.",
-      "focusKeyword": "Fenerbahçe Tarfin"
-    },
-    {
-      "title": "İhracat ve istihdam için 2 milyar avroluk finansman desteği",
-      "srcTitles": [
-        "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı",
-        "Reel sektörde ihracat ve istihdam artışı için 2 milyar avroluk yeni finansman imkanı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/reel-sektorde-ihracat-ve-istihdam-artisi-icin-2-milyar-avroluk-yeni-finansman-imkani-966724.html",
-        "https://www.aa.com.tr/tr/ekonomi/reel-sektorde-ihracat-ve-istihdam-artisi-icin-2-milyar-avroluk-yeni-finansman-imkani/4160757"
-      ],
-      "ts": 1797400901642,
-      "score": 80,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hazine ve Maliye Bakanlığı, ihracat ve istihdam artışı sağlamak amacıyla firmalara yönelik 2 milyar avroluk yeni finansman imkanı oluşturdu.",
-      "focusKeyword": "2 milyar avroluk yeni finansman imkanı"
-    },
-    {
-      "title": "Akaryakıtta ÖTV düzenlemesi: Pompa fiyatları değişmeyecek",
-      "srcTitles": [
-        "Akaryakıtta ÖTV düzenlemesi",
-        "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/akaryakitta-otv-duzenlemesi-benzin-ve-motorin-fiyatlari-degisecek-mi-3935280",
-        "https://www.sabah.com.tr/ekonomi/akaryakitta-otv-duzenlemesi-resmi-gazetede-7722967"
-      ],
-      "ts": 1797400915130,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Benzin ve motorinde ÖTV tutarları yeniden düzenlendi. Yeni ÖTV oranları pompa fiyatlarına artış olarak yansımayacak.",
-      "focusKeyword": "Akaryakıtta ÖTV düzenlemesi"
-    },
-    {
-      "title": "Zengezur Koridoru İçin Miami'de Tarihi İmzalar Atıldı",
-      "srcTitles": [
-        "Zengezur Koridoru’nda 6 lider imza attı... Erdoğan: Bilfiil katkı sunmaya hazırız",
-        "Cumhurbaşkanı Erdoğan: Zengezur Koridoru'na katkı sunmaya hazırız"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/zengezur-koridorunda-6-lider-imza-atti-erdogan-bilfiil-katki-sunmaya-haziriz-43415653",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-zengezur-koridoruna-katki-sunmaya-haziriz-966668.html"
-      ],
-      "ts": 1797400924867,
-      "score": 100,
-      "originality": 18,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Zengezur Koridoru olarak bilinen Trump Yolu imza töreni Miami'de gerçekleştirildi. Cumhurbaşkanı Erdoğan projeye katkı sunmaya hazır olduklarını belirtti.",
-      "focusKeyword": "Zengezur Koridoru"
-    },
-    {
-      "title": "Çin Lideri Şi'den Yapay Zeka İçin Kontrol Edilebilirlik Çağrısı",
-      "srcTitles": [
-        "Çin Devlet Başkanı Şi'den yapay zekanın insan odaklı ve kontrol edilebilir olması çağrısı",
-        "Çin Devlet Başkanı Şi'den yapay zekanın insan odaklı ve kontrol edilebilir olması çağrısı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/cin-devlet-baskani-siden-yapay-zekanin-insan-odakli-ve-kontrol-edilebilir-olmasi-cagrisi/4160745",
-        "https://www.trthaber.com/haber/dunya/cin-devlet-baskani-siden-yapay-zekanin-insan-odakli-ve-kontrol-edilebilir-olmasi-cagrisi-966704.html"
-      ],
-      "ts": 1797400932393,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cin-lideri-siden-yapay-zeka-icin.html",
-      "metaDescription": "Çin Devlet Başkanı Şi Cinping, yapay zeka teknolojilerinin insan odaklı, güvenilir ve kontrol edilebilir olmasını vurguladı.",
-      "focusKeyword": "yapay zeka"
-    },
-    {
       "title": "Özgür Özel'den Ahmet Türk'e Ziyaret: Biz Hiç Masadan Kalkmadık",
       "srcTitles": [
         "Özgür Özel'den Ahmet Türk'e ziyaret: Biz hiç masadan kalkmadık",
@@ -12651,6 +12551,116 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Jordan Loyd, Anadolu Efes'ten ayrılarak Yunanistan ekibi Olympiakos ile 2028 yazına kadar süren bir sözleşme imzaladı.",
       "focusKeyword": "Jordan Loyd"
+    },
+    {
+      "title": "Van'ın Muradiye İlçesi Afet Bölgesi İlan Edildi",
+      "srcTitles": [
+        "SON DAKİKA! Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
+        "Van Muradiye afet bölgesi ilan edildi",
+        "Muradiye, afet bölgesi ilan edildi",
+        "Son dakika... Depremin vurduğu Muradiye için yeni karar: Afet bölgesi ilan edildi",
+        "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
+        "Van’ın Muradiye ilçesi afet bölgesi ilan edildi",
+        "Muradiye, afet bölgesi ilan edildi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-3514130",
+        "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+        "https://www.haberturk.com/gundem/son-dakika-muradiye-afet-bolgesi-ilan-edildi-3938144",
+        "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
+        "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
+        "https://www.dunya.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-852331",
+        "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi"
+      ],
+      "ts": 1798365678563,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/vann-muradiye-ilcesi-afet-bolgesi-ilan.html",
+      "metaDescription": "Van'ın Muradiye ilçesi, 20 ve 21 Aralık'ta yaşanan depremlerin ardından genel hayata etkili afet bölgesi ilan edildi. Detaylar haberimizde.",
+      "focusKeyword": "Muradiye"
+    },
+    {
+      "title": "İsrail Başbakanı Eisenkot'tan Gazze ve Lübnan Açıklaması",
+      "srcTitles": [
+        "İsrail Başbakanı Eisenkot'tan Gazze ve Lübnan'da saldırıların süreceği mesajı",
+        "İsrail Başbakanı Eisenkot, Gazze ve Lübnan'daki saldırıların süreceği mesajını verdi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkottan-gazze-ve-lubnanda-saldirilarin-surecegi-mesaji/4172361",
+        "https://www.haberler.com/guncel/israil-basbakani-eisenkot-gazze-ve-lubnan-daki-20565978-haberi/"
+      ],
+      "ts": 1798365686718,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail Başbakanı Gadi Eisenkot, İsrail Başbakanı Eisenkot'un Gazze ve Lübnan'daki saldırıların devam edeceğini bildirdiğini açıkladı.",
+      "focusKeyword": "İsrail Başbakanı Eisenkot"
+    },
+    {
+      "title": "Galatasaray'da en çok kart gören oyuncular Sanchez ve Sallai",
+      "srcTitles": [
+        "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+        "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
+        "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291"
+      ],
+      "ts": 1798365693750,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Trendyol Süper Lig'in ilk bölümünde Galatasaray'da Davinson Sanchez ile Roland Sallai en çok kart gören futbolcular oldu.",
+      "focusKeyword": "Galatasaray"
+    },
+    {
+      "title": "Fenerbahçe'de Ligin İlk Bölümünün Kart Raporu Açıklandı",
+      "srcTitles": [
+        "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+        "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown",
+        "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294"
+      ],
+      "ts": 1798365699560,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Trendyol Süper Lig'in 2026-2027 sezonu ilk yarısında Fenerbahçe'nin kart raporu ve hırçın oyuncusu Archie Brown detayları haberimizde.",
+      "focusKeyword": "Fenerbahçe"
+    },
+    {
+      "title": "Üniversitelerde yapay zeka temalı projeler 4 bine dayandı",
+      "srcTitles": [
+        "Üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı",
+        "Üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/bilim-teknoloji/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti/4172309",
+        "https://www.trthaber.com/haber/egitim/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti-968024.html"
+      ],
+      "ts": 1798365708085,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'deki üniversitelerde yapay zeka temalı proje sayısı 2025 yılında 4 bine yaklaştı. YÖK raporuna göre projelerin detayları haberimizde.",
+      "focusKeyword": "yapay zeka temalı proje sayısı"
     }
   ],
   "skipped": [
@@ -12685,6 +12695,9 @@
     "https://www.ntv.com.tr/turkiye/devlet-bahceli-2027-baris-yili-olsun-1757453",
     "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html",
     "https://www.cumhuriyet.com.tr/dunya/sirbistan-da-erken-cumhurbaskani-secimi-icin-oy-verme-islemi-basladi-2568410",
-    "https://www.aa.com.tr/tr/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-oy-verme-islemi-basladi/4172185"
+    "https://www.aa.com.tr/tr/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-oy-verme-islemi-basladi/4172185",
+    "https://www.haberler.com/guncel/istiklal-marsi-nin-yazari-mehmet-akif-ersoy-90-20565984-haberi/",
+    "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html",
+    "https://www.aa.com.tr/tr/kultur/mehmet-akif-ersoy-istanbulda-kabri-basinda-anildi/4172342"
   ]
 }
