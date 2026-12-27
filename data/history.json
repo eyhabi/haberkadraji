@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "title": "Fenerbahçe Kasımpaşa maçı hazırlıklarını sürdürüyor",
-      "srcTitles": [
-        "Fenerbahçe'de Kasımpaşa mesaisi devam etti!",
-        "Fenerbahçe'de Kasımpaşa mesaisi!"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/16/fenerbahcede-kasimpasa-mesaisi-devam-etti",
-        "https://www.haberturk.com/spor/fenerbahce-kasimpasa-mesaisine-basladi-3935423"
-      ],
-      "ts": 1797444598313,
-      "score": 75,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fenerbahçe, Süper Lig'in 16. haftasında Kasımpaşa ile oynayacağı maçın hazırlıklarına devam etti. İşte detaylar.",
-      "focusKeyword": "Kasımpaşa maçı"
-    },
-    {
-      "title": "ABD, Tom Barrack'ın Özel Temsilcilik Süresini Uzattı",
-      "srcTitles": [
-        "ABD, Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı",
-        "ABD, Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı",
-        "ABD, Tom Barrackın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/abd-tom-barrackin-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti-3508124",
-        "https://www.aa.com.tr/tr/dunya/abd-tom-barrack-in-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti/4161846",
-        "https://www.trthaber.com/haber/dunya/abd-tom-barrackin-suriye-ve-irak-ozel-temsilcisi-olarak-gorev-suresini-uzatti-966832.html"
-      ],
-      "ts": 1797445872163,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD yönetimi, Ankara Büyükelçisi Tom Barrack'ın Suriye ve Irak Özel Temsilcisi olarak görev süresini altı ay daha uzattığını duyurdu.",
-      "focusKeyword": "Tom Barrack"
-    },
-    {
       "title": "Şehit aileleri yeni destek paketlerini Mecliste dinledi",
       "srcTitles": [
         "Bakan Göktaş: Şehitlerimizin aziz hatırasını daima yaşatacağız",
@@ -12626,6 +12584,52 @@
       "newsReference": "782abb33fc0af2dfe7a4c1c7",
       "visualTier": "text-only",
       "candidateCount": 1
+    },
+    {
+      "title": "Bakan Göktaş'tan 15 yaş altı sosyal medya düzenlemesi açıklaması",
+      "srcTitles": [
+        "Bakan Göktaş'tan 15 yaş altına yönelik sosyal medya düzenlemesine ilişkin paylaşım",
+        "Bakan Göktaş, 15 yaş altı sosyal medya düzenlemesine ilişkin videolu mesaj yayımladı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/bakan-goktastan-15-yas-altina-yonelik-sosyal-medya-duzenlemesine-iliskin-paylasim-43428981",
+        "https://www.haberler.com/guncel/bakan-goktas-15-yas-alti-sosyal-medya-20566968-haberi/"
+      ],
+      "ts": 1798392748960,
+      "score": 75,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, 15 yaş altı sosyal medya düzenlemesi hakkında değerlendirmelerde bulundu.",
+      "focusKeyword": "15 yaş altı sosyal medya düzenlemesi",
+      "newsReference": "f0136b4b5e172a49d179c1f2",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Türkşeker 259 Sürekli İşçi Alacak: Başvurular Başlıyor",
+      "srcTitles": [
+        "Türkşeker 259 sürekli işçi alacak",
+        "Türkşeker 259 sürekli işçi alacak: Başvurular 28 Aralık'ta başlıyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html",
+        "https://www.dunya.com/ekonomi/turkseker-259-surekli-isci-alacak-basvurular-28-aralikta-basliyor-haberi-852355"
+      ],
+      "ts": 1798392755014,
+      "score": 75,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye Şeker Fabrikaları AŞ bünyesinde istihdam edilmek üzere Türkşeker 259 sürekli işçi alacak. Başvuru tarihleri ve detayları açıklandı.",
+      "focusKeyword": "Türkşeker 259 sürekli işçi alacak",
+      "newsReference": "2254b3a6c69c823a1ea14694",
+      "visualTier": "text-only",
+      "candidateCount": 0
     }
   ],
   "skipped": [
