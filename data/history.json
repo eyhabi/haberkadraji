@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "title": "Bakan Gürlek: İstanbul'u Önde Gelen Tahkim Merkezi Yapacağız",
-      "srcTitles": [
-        "Bakan Gürlek: İstanbul'u, dünyanın önde gelen tahkim merkezlerinden biri haline getireceğiz",
-        "Bakan Gürlek: İstanbul'u dünyanın önde gelen tahkim merkezlerinden biri haline getireceğiz",
-        "Bakan Gürlek'ten İstanbul için yeni hedef: Dünyanın tahkim merkezlerinden biri olacak",
-        "Bakan Gürlek: İstanbul'u dünyanın önde gelen tahkim merkezlerinden biri yapacağız"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/17/bakan-gurlek-istanbulu-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-haline-getirecegiz",
-        "https://www.ntv.com.tr/turkiye/bakan-gurlek-istanbulu-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-haline-getirecegiz-1755949",
-        "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-istanbul-icin-yeni-hedef-dunyanin-tahkim-merkezlerinden-biri-olacak-43417152",
-        "https://www.trthaber.com/haber/gundem/bakan-gurlek-istanbulu-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-yapacagiz-966905.html"
-      ],
-      "ts": 1797505314526,
-      "score": 90,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Adalet Bakanı Akın Gürlek, İstanbul'u dünyanın önde gelen tahkim merkezlerinden biri haline getireceklerini açıkladı.",
-      "focusKeyword": "İstanbul'u dünyanın önde gelen tahkim merkezlerinden biri haline getireceğiz"
-    },
-    {
       "title": "Türkiye'de elektrikli otomobil sayısı 515 bini aştı",
       "srcTitles": [
         "Türkiye'de elektrikli otomobil sayısı 515 bini aştı",
@@ -12727,6 +12703,47 @@
       "metaDescription": "Avrupa Merkez Bankası, ECB yeni başkanı olarak öne çıkan Pablo Hernández de Cos ve iki yeni Yönetim Kurulu üyesinin adaylığına olumsuz bir görüş sunmadı.",
       "focusKeyword": "ECB yeni başkanı",
       "newsReference": "7b4435b12def6db81e2e9123",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Avrupa Merkez Bankası AB ihtiyati çerçeve reformunu açıkladı",
+      "srcTitles": [
+        "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework"
+      ],
+      "links": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+      ],
+      "officialReleaseKeys": [
+        "official-ecb-press:/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+      ],
+      "officialSources": [
+        {
+          "id": "official-ecb-press",
+          "scope": "ecb-press-releases",
+          "sourceDate": "2026-12-21T11:00:00.000Z",
+          "sourceDateKind": "published",
+          "accessDate": "2026-12-27",
+          "articleUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+          "termsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+          "releaseEvidenceSha256": "d54fe327aa8d62551a0da54011ccb9b4d8eb39d27b54d7bdd97de1ce7e97c706"
+        }
+      ],
+      "primaryOnly": true,
+      "ts": 1798398097418,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Ekonomi",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Avrupa Merkez Bankası, AB ihtiyati çerçeve reformuna yönelik somut önerilerini içeren yeni pozisyon belgesini yayımladı.",
+      "focusKeyword": "Avrupa Merkez Bankası",
+      "newsReference": "2c90e2a34a003784db638cac",
       "visualTier": "text-only",
       "candidateCount": 0
     }
