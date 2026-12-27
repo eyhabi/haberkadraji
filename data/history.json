@@ -1,114 +1,6 @@
 {
   "items": [
     {
-      "title": "Bakan Güler'den Terörsüz Türkiye Süreci Açıklaması",
-      "srcTitles": [
-        "Bakan Güler: Atılan adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek",
-        "Bakan Güler: Terörsüz Türkiye sürecinde atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek",
-        "Bakan Güler: Atılan tüm adımlar şehitlerimizin aziz hatırasına asla leke düşürmeyecek niteliktedir"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/bakan-guler-atilan-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-966824.html",
-        "https://www.hurriyet.com.tr/gundem/bakan-guler-terorsuz-turkiye-surecinde-atilan-tum-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-43416682",
-        "https://www.aa.com.tr/tr/gundem/bakan-guler-atilan-tum-adimlar-sehitlerimizin-aziz-hatirasina-asla-leke-dusurmeyecek-niteliktedir/4161790"
-      ],
-      "ts": 1797446092976,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Milli Savunma Bakanı Yaşar Güler, Terörsüz Türkiye sürecinde atılan adımların şehit hatırasına leke düşürmeyeceğini belirtti.",
-      "focusKeyword": "Terörsüz Türkiye"
-    },
-    {
-      "title": "PSG, Mamelodi Sundowns'ı yenerek FIFA Kıtalararası Kupa'yı kazandı",
-      "srcTitles": [
-        "FIFA Kıtalararası Kupa PSG'nin!",
-        "2026 FIFA Kıtalararası Kupa'nın sahibi PSG oldu",
-        "FIFA Kıtalararası Kupa’da şampiyon PSG!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/paris-saint-germain-psg-2-mamelodi-sundowns-0-mac-sonucu-ve-ozeti-3935539",
-        "https://anlatilaninotesi.com.tr/20261216/2026-fifa-kitalararasi-kupanin-sahibi-psg-oldu-1111078579.html",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/16/fifa-kitalararasi-kupada-sampiyon-psg"
-      ],
-      "ts": 1797447715107,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/psg-mamelodi-sundowns-yenerek-fifa.html",
-      "metaDescription": "Paris Saint-Germain, Mamelodi Sundowns'ı 2-0 yenerek FIFA Kıtalararası Kupa şampiyonu oldu. Maç detayları ve turnuvanın geçmişi haberimizde.",
-      "focusKeyword": "FIFA Kıtalararası Kupa"
-    },
-    {
-      "title": "İçişleri Bakanı Çiftçi'den Şehit ve Gazi Ailelerine Vefa Mesajı",
-      "srcTitles": [
-        "Bakan Çiftçi: \"Şehitlerimizin emaneti vicdanımızın pusulasıdır\"",
-        "Bakan Çiftçi: Şehitlerimizin emaneti attığımız her adımda vicdanımızın pusulası olacak",
-        "Bakan Çiftçi: Şehitlerimizin emaneti, attığımız her adımda vicdanımızın pusulası olacaktır"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/16/bakan-ciftci-sehitlerimizin-emaneti-vicdanimizin-pusulasidir",
-        "https://www.trthaber.com/haber/gundem/bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacak-966829.html",
-        "https://www.hurriyet.com.tr/gundem/bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacaktir-43416696"
-      ],
-      "ts": 1797451312446,
-      "score": 80,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, şehit ve gazilerin emanetinin vicdan pusulası olduğunu belirterek terörle mücadelenin kesintisiz süreceğini vurguladı.",
-      "focusKeyword": "İçişleri Bakanı Mustafa Çiftçi"
-    },
-    {
-      "title": "Sağlık Bakanlığı 38 bin personel alımı kadro dağılımı",
-      "srcTitles": [
-        "Sağlık Bakanlığı 38 bin personel alımı yapacak! İşte kadro dağılımı",
-        "Sağlık Bakanlığı 38 Bin Personel Alımı Kadro Dağılımı Açıklandı! Başvurular Ne Zaman? Şartları Neler?",
-        "Sağlık Bakanlığı 8 bin 939 işçi alımı yapacak. Başvurular ne zaman, şartlar neler?"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/saglik-bakanligi-38-bin-personel-alimi-yapacak-iste-kadro-dagilimi-3507883",
-        "https://www.habergazetesi.com.tr/saglik-bakanligi-38-bin-personel-alimi-kadro-dagilimi-aciklandi-basvurular-ne-zaman-sartlari-neler",
-        "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-8-bin-939-isci-alimi-yapacak-basvurular-ne-zaman-sartlar-neler-1755831"
-      ],
-      "ts": 1797451318399,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/saglk-bakanlg-38-bin-personel-alm-kadro.html",
-      "metaDescription": "Sağlık Bakanlığı 38 bin personel alımı kadro dağılımı açıklandı. 29 bin 61 sözleşmeli ve 8 bin 939 sürekli işçi alınacak.",
-      "focusKeyword": "Sağlık Bakanlığı 38 bin personel alımı"
-    },
-    {
-      "title": "Arap Koalisyonu: Husiler Cazan'daki santrale saldırdı",
-      "srcTitles": [
-        "Arap Koalisyonu: Suudi Arabistan'daki elektrik üretim santraline Husiler saldırdı",
-        "Arap Koalisyonu: Husiler, Suudi Arabistan'ın Cazan kentindeki elektrik santralini hedef aldı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistandaki-elektrik-uretim-santraline-husiler-saldirdi-966842.html",
-        "https://www.aa.com.tr/tr/dunya/-arap-koalisyonu-husiler-suudi-arabistanin-cazan-kentindeki-elektrik-santralini-hedef-aldi/4161877"
-      ],
-      "ts": 1797485925866,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Arap Koalisyonu, Yemen'deki Husilerin Suudi Arabistan'ın Cazan kentindeki elektrik santraline saldırı düzenlediğini açıkladı.",
-      "focusKeyword": "Arap Koalisyonu"
-    },
-    {
       "title": "Bakan Gürlek: İstanbul'u Önde Gelen Tahkim Merkezi Yapacağız",
       "srcTitles": [
         "Bakan Gürlek: İstanbul'u, dünyanın önde gelen tahkim merkezlerinden biri haline getireceğiz",
@@ -12630,6 +12522,211 @@
       "metaDescription": "Adana'nın Ceyhan ilçesinde okul müdür yardımcısı Burak Çolak evinde öldürüldü. Okul müdür yardımcısı cinayeti şüphelisi O.A. gözaltına alındı.",
       "focusKeyword": "okul müdür yardımcısı",
       "newsReference": "d499eb9092706d819dad63d4",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Avrupa Merkez Bankası Makro İhtiyati Politika Stratejisini Güncelledi",
+      "srcTitles": [
+        "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers"
+      ],
+      "links": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+      ],
+      "officialReleaseKeys": [
+        "official-ecb-press:/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+      ],
+      "officialSources": [
+        {
+          "id": "official-ecb-press",
+          "scope": "ecb-press-releases",
+          "sourceDate": "2026-12-21T11:00:00.000Z",
+          "sourceDateKind": "published",
+          "accessDate": "2026-12-27",
+          "articleUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+          "termsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+          "releaseEvidenceSha256": "0e7edc03c4626ba7e83c700bf0be0cdd58a7dd929c22c3196ca501420b8f07e9"
+        }
+      ],
+      "primaryOnly": true,
+      "ts": 1798396280287,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "sourceCategory": "Ekonomi",
+      "seoCategoryState": "matched",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Avrupa Merkez Bankası, bankacılık sektörü dayanıklılığını artırmak amacıyla makro ihtiyati politika stratejisini güncelleyerek sermaye tamponlarına odaklandı.",
+      "focusKeyword": "makro ihtiyati politika stratejisi",
+      "newsReference": "aaba20ec8e029012b100ac10",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Avrupa Merkez Bankası Ekim 2026 ödemeler dengesi verilerini duyurdu",
+      "srcTitles": [
+        "Euro area monthly balance of payments: October 2026"
+      ],
+      "links": [
+        "https://www.ecb.europa.eu/press/stats/bop/2026/html/ecb.bp261218~1f96d514d0.en.html"
+      ],
+      "officialReleaseKeys": [
+        "official-ecb-stat:/press/stats/bop/2026/html/ecb.bp261218~1f96d514d0.en.html"
+      ],
+      "officialSources": [
+        {
+          "id": "official-ecb-stat",
+          "scope": "ecb-statistical-press-releases",
+          "sourceDate": "2026-12-18T09:00:00.000Z",
+          "sourceDateKind": "published",
+          "accessDate": "2026-12-27",
+          "articleUrl": "https://www.ecb.europa.eu/press/stats/bop/2026/html/ecb.bp261218~1f96d514d0.en.html",
+          "termsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+          "releaseEvidenceSha256": "7c2025a3e36dc297766659593787136ac63601f1eae234cd585fe43260330b92"
+        }
+      ],
+      "primaryOnly": true,
+      "ts": 1798396293103,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Ekonomi",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "lead",
+      "url": "",
+      "metaDescription": "Avrupa Merkez Bankası, Ekim 2026 dönemine ilişkin aylık ödemeler dengesi istatistiklerini 18 Aralık 2026 tarihinde yayımlayarak kamuoyuyla paylaştı.",
+      "focusKeyword": "Avrupa Merkez Bankası",
+      "newsReference": "0d15c769e8477e677eae3b46",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Avrupa Merkez Bankası Ücret Takipçisi Verileri Açıkladı",
+      "srcTitles": [
+        "ECB wage tracker at 2.7% in 2027"
+      ],
+      "links": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+      ],
+      "officialReleaseKeys": [
+        "official-ecb-press:/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+      ],
+      "officialSources": [
+        {
+          "id": "official-ecb-press",
+          "scope": "ecb-press-releases",
+          "sourceDate": "2026-12-18T09:00:00.000Z",
+          "sourceDateKind": "published",
+          "accessDate": "2026-12-27",
+          "articleUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+          "termsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+          "releaseEvidenceSha256": "ed0c24497ea83fb9a80010a02b92931040b98361a25fc9ddb252da815b3347d9"
+        }
+      ],
+      "primaryOnly": true,
+      "ts": 1798396299789,
+      "score": 90,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "sourceCategory": "Ekonomi",
+      "seoCategoryState": "matched",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Avrupa Merkez Bankası 2027 yılı ücret takipçisi verilerini yayımladı. 2027 yılı öngörülen ücret artışı yüzde 2,7 olarak açıklandı.",
+      "focusKeyword": "ücret takipçisi",
+      "newsReference": "03f5dbef690fd52d5a57d57e",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Avrupa Merkez Bankası faiz oranlarını artırdı",
+      "srcTitles": [
+        "Monetary policy decisions"
+      ],
+      "links": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      ],
+      "officialReleaseKeys": [
+        "official-ecb-press:/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      ],
+      "officialSources": [
+        {
+          "id": "official-ecb-press",
+          "scope": "ecb-press-releases",
+          "sourceDate": "2026-12-17T13:15:00.000Z",
+          "sourceDateKind": "published",
+          "accessDate": "2026-12-27",
+          "articleUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "termsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+          "releaseEvidenceSha256": "268e57b55cd9ec5477e50bf3ed5743238a72045d05c8aa8c16e1e43dd617e619"
+        }
+      ],
+      "primaryOnly": true,
+      "ts": 1798396304677,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": null,
+      "sourceCategory": "Ekonomi",
+      "seoCategoryState": "review_pending",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Avrupa Merkez Bankası, kalıcı enerji şoku ve enflasyon baskıları nedeniyle temel faiz oranlarını 25 baz puan artırma kararı aldı.",
+      "focusKeyword": "Avrupa Merkez Bankası",
+      "newsReference": "8354ca1a5c976a509e98569a",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "ECB yeni başkanı ve Yönetim Kurulu üyeleri için onay verdi",
+      "srcTitles": [
+        "ECB adopts opinions on appointment of its future President and two Executive Board members"
+      ],
+      "links": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+      ],
+      "officialReleaseKeys": [
+        "official-ecb-press:/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+      ],
+      "officialSources": [
+        {
+          "id": "official-ecb-press",
+          "scope": "ecb-press-releases",
+          "sourceDate": "2026-12-14T15:00:00.000Z",
+          "sourceDateKind": "published",
+          "accessDate": "2026-12-27",
+          "articleUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "termsUrl": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+          "releaseEvidenceSha256": "95e47bf41ff75e7f5a3104b7764b05cad41b84dcddcf81d4bcdd523f830c5bf9"
+        }
+      ],
+      "primaryOnly": true,
+      "ts": 1798396364608,
+      "score": 90,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "sourceCategory": "Ekonomi",
+      "seoCategoryState": "matched",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Avrupa Merkez Bankası, ECB yeni başkanı olarak öne çıkan Pablo Hernández de Cos ve iki yeni Yönetim Kurulu üyesinin adaylığına olumsuz bir görüş sunmadı.",
+      "focusKeyword": "ECB yeni başkanı",
+      "newsReference": "7b4435b12def6db81e2e9123",
       "visualTier": "text-only",
       "candidateCount": 0
     }
