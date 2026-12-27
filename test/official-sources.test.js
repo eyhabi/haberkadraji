@@ -51,10 +51,21 @@ const badFeed={...e,url:"https://evil.example/feed"};
 assert.equal(O.parseOfficialFeed(atom("Turkey statistical update",EuroLink),badFeed).length,0);
 assert.equal(B.eligibleCluster({sourceCount:1,items:a},true),true);
 assert.equal(B.eligibleCluster({sourceCount:1,items:[{title:"Generic single source",link:"https://news.example/item"}]},true),false);
-assert.ok(B.prioritizeOfficial([{sourceCount:3,items:[]},{sourceCount:1,items:g}])[0].items[0].officialSourceId===gov.id);
+const regular={sourceCount:3,items:[],ts:Date.now()}, gcl={sourceCount:1,items:g,ts:Date.now()},ecl={sourceCount:1,items:a,ts:Date.now()-1000};
+assert.equal(B.prioritizeOfficial([regular,gcl,ecl])[0],regular);
+assert.equal(B.prioritizeOfficial([regular,gcl,ecl])[1],gcl);
+assert.equal(B.prioritizeOfficial([regular,gcl,ecl],{items:[{primaryOnly:true,officialSources:[{id:gov.id}]}]})[1],ecl);
+const testNow=Date.parse("2026-12-27T18:30:00Z");
+assert.equal(O.parseOfficialFeed(rss("ECB press release",Press,"2026-12-21T11:00:00Z"),pr,testNow).length,0);
+assert.equal(O.parseOfficialFeed(rss("ECB press release",Press,"2026-12-24T18:30:00Z"),pr,testNow).length,1);
+assert.equal(O.parseOfficialFeed(rss("ECB press release",Press,"2026-12-24T18:29:59Z"),pr,testNow).length,0);
 const sourceText="The official release describes Turkey and European statistical data for a defined measurement period. The published value is presented in percentage points and the text states the exact measurement period. This synthetic fixture is not an actual statistic and is only used to test a factual draft.";
 const html="<html><head><meta property='og:image' content='https://evil.example/forbidden.jpg'></head><body><main><article><p>"+sourceText+"</p></article></main></body></html>";
 const accepted=O.verifyArticle(a[0],EuroCanonical,html,B.mainText);
+const updated={...a[0],sourceDateKind:"updated"};
+assert.equal(O.verifyArticle(updated,EuroCanonical,html,B.mainText),null);
+assert.equal(O.verifyArticle(updated,EuroCanonical,html.replace("<head>","<head><meta property='article:published_time' content='2020-01-01'>"),B.mainText),null);
+assert.ok(O.verifyArticle(updated,EuroCanonical,html.replace("<head>","<head><meta property='article:published_time' content='"+date+"'>"),B.mainText));
 assert.ok(accepted.verified&&accepted.official);
 assert.equal(accepted.sourcePhotoCandidate,"");
 assert.equal(accepted.official.termsUrl,O.DEFINITIONS[0].termsUrl);
@@ -117,7 +128,8 @@ async function test(){
  global.fetch=async(url,options)=>{
   const u=String(url);visited.push(u);
   if(u===e.url)return new Response(atom("Turkey statistical update",EuroLink));
-  if(u===ecb.url||u===pr.url||u===gov.url||HB.FEEDS.some(f=>f.url===u))return new Response("<rss><channel></channel></rss>");
+  if(u===pr.url)return new Response(rss("ECB banking sector fixture second event",Press,new Date(Date.parse(date)-1000).toISOString()));
+  if(u===ecb.url||u===gov.url||HB.FEEDS.some(f=>f.url===u))return new Response("<rss><channel></channel></rss>");
   if(u===EuroLink)return new Response("",{status:302,headers:{location:EuroCanonical}});
   if(u===EuroCanonical)return new Response(html);
   if(u.startsWith("https://generativelanguage.googleapis.com/")){
@@ -135,8 +147,25 @@ async function test(){
  assert.ok(hist.items[0].links.includes(EuroLink)&&hist.items[0].links.includes(EuroCanonical));
  assert.ok(hist.items[0].officialReleaseKeys.length===1);
  assert.equal(visited.filter(u=>u===EuroCanonical).length,1);
+ assert.equal(stats.primaryAttempts,1);
+ assert.ok(stats.skip.includes("tek resmî kaynak çalışma sınırı"));
+ assert.ok(!visited.includes(Press),"second single official skipped before article fetch");
  assert.ok(!visited.some(u=>/imgbb|commons\.wikimedia|blogger|api\.telegram/.test(u)));
+ // Exact processCluster regression: observed misleading appointment wording stops before Blogger/history.
+ const appointUrl="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html";
+ const appointItems=O.parseOfficialFeed(rss("ECB adopts opinions on appointment of its future President and two Executive Board members",appointUrl,date),pr);
+ let modelCalls=0;
+ global.fetch=async(url,options)=>{
+  const u=String(url);
+  if(u===appointUrl)return new Response("<html><main><article>The Governing Council had no objection to the proposed candidates. The European Council will appoint the President and members after the opinions. This test reproduces the modality only, without historical or private information.</article></main></html>");
+  if(u.startsWith("https://generativelanguage.googleapis.com/")){modelCalls++;return Response.json({candidates:[{content:{parts:[{text:JSON.stringify({title:"ECB yeni başkanı ve Yönetim Kurulu üyeleri için onay verdi",focusKeyword:"ECB",metaDescription:"ECB Yönetim Konseyi, adayların atanması konusunda olumsuz görüş bildirmedi ve önerilen adayların değerlendirilmesine ilişkin kararını duyurdu.",htmlBody:"<p>ECB adaylara itiraz etmedi. Avrupa Konseyi atamaları daha sonra yapacak.</p><h2>Görüş</h2><p>Kurul adaylara itiraz etmedi.</p>",labels:["Ekonomi","ECB"]})}]}}]});}
+  throw Error("Unexpected URL "+u);
+ };
+ const modalHist={items:[]},modalStats={draft:0,live:0,skip:[]};
+ assert.equal(await B.processCluster(HB.clusterItems(appointItems)[0],modalHist,"",modalStats,[],null),false);
+ assert.equal(modelCalls,1);assert.equal(modalHist.items.length,0);
+ assert.ok(modalStats.skip.includes("resmî beyan: kesinlik/sınırlama uyuşmazlığı"));
  assert.equal(trueNetwork,0);
- console.log("P0d: gerçek resmî URL kapsamı, Atom/RSS, redirect, tarih/atıf, lineage, kaynak sicili ve main DRY_RUN tek birincil taslak geçti.");
+ console.log("P0d/P1: gerçek resmî URL kapsamı, Atom/RSS, redirect, güncellik, dengeli sıralama, tek birincil taslak ve yanlış kesinlik reddi geçti.");
 }
 test().catch(e=>{console.error(e);process.exitCode=1;});
