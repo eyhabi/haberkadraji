@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Hatay'da 3.9 Büyüklüğünde Deprem Meydana Geldi",
-      "srcTitles": [
-        "AFAD duyurdu: Hatay'da 3.9 büyüklüğünde deprem",
-        "Hatay'da 3.9 büyüklüğünde deprem",
-        "Hatay'da 3.9 büyüklüğünde deprem"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/afad-duyurdu-hatayda-39-buyuklugunde-deprem-7723040",
-        "https://www.ntv.com.tr/turkiye/hatayda-39-buyuklugunde-deprem-1755731",
-        "https://www.hurriyet.com.tr/gundem/hatayda-3-9-buyuklugunde-deprem-43415667"
-      ],
-      "ts": 1797399067926,
-      "score": 75,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hatay'ın Kırıkhan ilçesinde AFAD verilerine göre 3.9 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre olumsuzluk yaşanmadı.",
-      "focusKeyword": "Hatay'da deprem"
-    },
-    {
-      "title": "Gazzeli Emel Bebek Türkiye'de Tedavi Altına Alındı",
-      "srcTitles": [
-        "Gazzeli Emel bebek tedavi için Türkiye’de",
-        "Türkiye'ye getirilen Gazzeli Emel bebek tedavi altına alındı",
-        "Gazzeli Emel bebek tedavi için İstanbul'da"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/gazzeli-emel-bebek-tedavi-icin-turkiyede-43415594",
-        "https://www.ntv.com.tr/turkiye/turkiyeye-getirilen-gazzeli-emel-bebek-tedavi-altina-alindi-1755694",
-        "https://www.trthaber.com/haber/gundem/gazzeli-emel-bebek-tedavi-icin-istanbulda-966663.html"
-      ],
-      "ts": 1797399076942,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/gazzeli-emel-bebek-turkiyede-tedavi.html",
-      "metaDescription": "Kafatasında sıvı birikmesi olan 9 aylık Gazzeli Emel bebek, Türkiye'nin koordinasyonuyla İstanbul'da hastanede tedavi altına alındı.",
-      "focusKeyword": "Emel bebek"
-    },
-    {
-      "title": "Rusya'dan Güvenlik Açıklaması: Müzakerelere Açığız",
-      "srcTitles": [
-        "Rusya: Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazırız",
-        "Rusya: Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazırız",
-        "Rusya: Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazırız"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/rusya-ukrayna-ve-avrupa-dahil-herkesin-guvenlik-cikarlarini-dikkate-almaya-haziriz-966696.html",
-        "https://www.ntv.com.tr/dunya/rusya-ukrayna-ve-avrupa-dahil-herkesin-guvenlik-cikarlarini-dikkate-almaya-haziriz-1755715",
-        "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-ve-avrupa-dahil-herkesin-guvenlik-cikarlarini-dikkate-almaya-haziriz/4160700"
-      ],
-      "ts": 1797399086928,
-      "score": 95,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/rusyadan-guvenlik-acklamas-muzakerelere.html",
-      "metaDescription": "Rusya Dışişleri Bakanı Sergey Lavrov, Ukrayna ve Avrupa dahil herkesin güvenlik çıkarlarını dikkate almaya hazır olduklarını açıkladı.",
-      "focusKeyword": "güvenlik çıkarlarını"
-    },
-    {
-      "title": "Gazze Barış Kurulu'ndan Trump'ın Barış Planı'na bağlılık mesajı",
-      "srcTitles": [
-        "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi",
-        "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi",
-        "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi-966694.html",
-        "https://www.hurriyet.com.tr/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi-43415658",
-        "https://www.aa.com.tr/tr/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi/4160741"
-      ],
-      "ts": 1797399117558,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Gazze Barış Kurulu, ABD Başkanı Donald Trump'ın Kapsamlı Barış Planı'na ve Hamas'ın silahsızlandırılmasına bağlılığını yineledi.",
-      "focusKeyword": "Gazze Barış Kurulu"
-    },
-    {
-      "title": "TCMB'den Kredi ve KMH Zorunlu Karşılık Uygulamalarına Uzatma",
-      "srcTitles": [
-        "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
-        "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
-        "TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarını uzattı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti-43415645",
-        "https://www.aa.com.tr/tr/ekonomi/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti/4160652",
-        "https://www.bloomberght.com/tcmb-kredi-buyumesine-bagli-zorunlu-karsilik-uygulamalarini-uzatti-3797823"
-      ],
-      "ts": 1797399131155,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tcmbden-kredi-ve-kmh-zorunlu-karslk.html",
-      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası, kredi büyümesi ve KMH limitlerindeki artışa dayalı zorunlu karşılık uygulamasının süresini uzattı.",
-      "focusKeyword": "zorunlu karşılık"
-    },
-    {
       "title": "Fenerbahçe Tarfin, Münih'te Hapoel Tel Aviv'i yendi",
       "srcTitles": [
         "Fenerbahçe Tarfin, İsrail ekibi Hapoel Tel Aviv'i mağlup etti",
@@ -12659,6 +12549,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/taykonot-cu-yangcu-cinin-uzayda-en-uzun.html",
       "metaDescription": "Çin'in Tiengong Uzay İstasyonu'nda 217 günü geride bırakan Taykonot Cu Yangcu, ülkesinin uzayda en uzun süre kalma rekorunu resmen kırdı.",
       "focusKeyword": "Taykonot Cu Yangcu"
+    },
+    {
+      "title": "Türkiye'nin Altın Üretimi 2027'de 40 Tona Yaklaşabilir",
+      "srcTitles": [
+        "Türkiye'nin altın üretimi 2027'de 40 tona yaklaşabilir",
+        "Türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
+        "Türkiye'nin altın üretimi 2027'de 40 tona yaklaşabilir"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/turkiye-nin-altin-uretimi-2027-de-40-tona-yaklasabilir-3938150",
+        "https://www.trthaber.com/haber/ekonomi/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-968028.html",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-altin-uretimi-2027de-40-tona-yaklasabilir/4172252"
+      ],
+      "ts": 1798363879872,
+      "score": 100,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyenin-altn-uretimi-2027de-40-tona.html",
+      "metaDescription": "Küresel dalgalanmaların ardından Türkiye'nin altın üretiminin 2027 yılında 35 ila 40 ton seviyelerine yaklaşabileceği öngörülüyor.",
+      "focusKeyword": "altın üretimi"
+    },
+    {
+      "title": "İnsan hayvanat bahçesinde sergilenen Molko'nun torunu konuştu",
+      "srcTitles": [
+        "\"Paris'te 'vahşi' diye sergilenen o kadının torunuyum\" dedi, CNN TÜRK'e konuştu: İnsan hayvanat bahçeleri gerçeğini anlattı",
+        "Paris'te 'vahşi' diye sergilenen kadının torunu CNN Türk'te: İnsan hayvanat bahçeleri gerçeğini anlattı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/dunya/pariste-vahsi-diye-sergilenen-o-kadinin-torunuyum-dedi-cnn-turke-konustu-insan-hayvanat-bahceleri-gercegini-anlatti-3514110",
+        "https://www.hurriyet.com.tr/dunya/pariste-vahsi-diye-sergilenen-kadinin-torunu-cnn-turkte-insan-hayvanat-bahceleri-gercegini-anlatti-43428497"
+      ],
+      "ts": 1798363885056,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/insan-hayvanat-bahcesinde-sergilenen.html",
+      "metaDescription": "Paris'te insan hayvanat bahçesinde sergilenen Kali'na halkından Molko'nun torunu Corinne Toka-Devilliers, naaşların iade sürecini anlattı.",
+      "focusKeyword": "insan hayvanat bahçesi"
+    },
+    {
+      "title": "İzmir Bornova'da kaçak akaryakıt operasyonu: 1,1 ton yakalandı",
+      "srcTitles": [
+        "İzmir Bornova'da operasyonda bir iş yerinde 1,1 ton kaçak akaryakıt ele geçirildi",
+        "İzmir'de 1,1 ton kaçak akaryakıt ele geçirildi"
+      ],
+      "links": [
+        "https://www.haberler.com/3-sayfa/izmir-bornova-da-operasyonda-bir-is-yerinde-1-1-20565905-haberi/",
+        "https://www.trthaber.com/haber/turkiye/izmirde-11-ton-kacak-akaryakit-ele-gecirildi-968019.html"
+      ],
+      "ts": 1798363888237,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/izmir-bornovada-kacak-akaryakt.html",
+      "metaDescription": "İzmir'in Bornova ilçesinde düzenlenen kaçak akaryakıt operasyonunda 1,1 ton yasa dışı ürün ele geçirildi, 1 şüpheli hakkında adli işlem başlatıldı.",
+      "focusKeyword": "kaçak akaryakıt"
+    },
+    {
+      "title": "Küresel birleşme ve satın almalar 5,61 trilyon dolara ulaştı",
+      "srcTitles": [
+        "Küresel birleşme ve satın almalar tarihi zirvesine yaklaştı",
+        "Küresel birleşme ve satın almalar 5,61 trilyon dolarla tarihi zirvesine yaklaştı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/kuresel-birlesme-ve-satin-almalar-tarihi-zirvesine-yaklasti-7730624",
+        "https://www.aa.com.tr/tr/ekonomi/kuresel-birlesme-ve-satin-almalar-5-61-trilyon-dolarla-tarihi-zirvesine-yaklasti/4172247"
+      ],
+      "ts": 1798363897799,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-birlesme-ve-satn-almalar-561.html",
+      "metaDescription": "Küresel birleşme ve satın almalar, yapay zeka yatırımları ve büyük ölçekli işlemlerle 2026 yılında 5,61 trilyon dolarlık büyüklüğe ulaştı.",
+      "focusKeyword": "küresel birleşme ve satın almalar"
+    },
+    {
+      "title": "Jordan Loyd, Olympiakos ile 2028 yazına kadar sözleşme imzaladı",
+      "srcTitles": [
+        "Olympiakos, Anadolu Efes'ten ayrılan Jordan Loyd'u renklerine bağladı",
+        "Olympiakos, Anadolu Efes'ten ayrılan Jordan Loyd'u 2028 yazına kadar kadrosuna kattı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/olympiakos-anadolu-efesten-ayrilan-jordan-loydu-renklerine-bagladi/4172317",
+        "https://www.haberler.com/spor/olympiakos-anadolu-efes-ten-ayrilan-jordan-loyd-u-20565875-haberi/"
+      ],
+      "ts": 1798363992738,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Jordan Loyd, Anadolu Efes'ten ayrılarak Yunanistan ekibi Olympiakos ile 2028 yazına kadar süren bir sözleşme imzaladı.",
+      "focusKeyword": "Jordan Loyd"
     }
   ],
   "skipped": [
