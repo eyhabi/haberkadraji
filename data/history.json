@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "Özgür Özel'den Ahmet Türk'e Ziyaret: Biz Hiç Masadan Kalkmadık",
-      "srcTitles": [
-        "Özgür Özel'den Ahmet Türk'e ziyaret: Biz hiç masadan kalkmadık",
-        "Özel’den Ahmet Türk’e ziyaret: ‘Biz hiç masadan kalkmadık’"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/ozgur-ozelden-ahmet-turke-ziyaret-biz-hic-masadan-kalkmadik-3507686",
-        "https://www.hurriyet.com.tr/gundem/ozelden-ahmet-turke-ziyaret-biz-hic-masadan-kalkmadik-43415634"
-      ],
-      "ts": 1797402704235,
-      "score": 85,
-      "originality": 19,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yeni Parti Genel Başkanı Özgür Özel, görevine iade edilen Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü makamında ziyaret etti.",
-      "focusKeyword": "Özgür Özel"
-    },
-    {
-      "title": "Ankara’da sahte içki operasyonu: 5 şüpheli gözaltına alındı",
-      "srcTitles": [
-        "Ankara’da sahte içki operasyonu: 5 kişi gözaltına alındı",
-        "Ankara'da sahte içki operasyonu"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/ankarada-sahte-icki-operasyonu-5-kisi-gozaltina-alindi-43415669",
-        "https://www.trthaber.com/haber/turkiye/ankarada-sahte-icki-operasyonu-966715.html"
-      ],
-      "ts": 1797402754075,
-      "score": 75,
-      "originality": 12,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Sahte içki operasyonu kapsamında Ankara’da 15 Aralık’ta 15 adrese eş zamanlı baskın gerçekleştirildi; 5 şüpheli gözaltına alındı, 3.316 lt etil alkol, dolum tankları ve damıtma motoru ele geçirildi.",
-      "focusKeyword": "sahte içki operasyonu"
-    },
-    {
-      "title": "Kaşif Kozinoğlu soruşturmasında 2 oyuncu gözaltına alındı",
-      "srcTitles": [
-        "Kaşif Kozinoğlu soruşturmasında 2 oyuncu gözaltına alındı",
-        "Kaşif Kozinoğlu soruşturması. Oyuncu Erdem Ergüney ve Adnan Erdoğan gözaltına alındı",
-        "Kaşif Kozinoğlu'nun ölümü soruşturmasında 2 oyuncu gözaltında",
-        "SON DAKİKA | Kaşif Kozinoğlu soruşturmasında yeni gelişme: Kurtlar Vadisi Pusu oyuncuları Erdem Ergüney ve Adnan Erdoğan gözaltına alındı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/kasif-kozinoglu-sorusturmasinda-2-oyuncu-gozaltina-alindi-3507701",
-        "https://www.ntv.com.tr/turkiye/galeri-kasif-kozinoglu-sorusturmasi-oyuncu-erdem-erguney-ve-adnan-erdogan-gozaltina-alindi-1755762",
-        "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html",
-        "https://www.sabah.com.tr/gundem/2026/12/16/son-dakika-kasif-kozinoglu-sorusturmasinda-yeni-gelisme-kurtlar-vadisi-pusu-oyunculari-erdem-erguney-ve-adnan-erdogan-gozaltina-alindi"
-      ],
-      "ts": 1797404486299,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kasif-kozinoglu-sorusturmasnda-2-oyuncu.html",
-      "metaDescription": "Eski MİT görevlisi Kaşif Kozinoğlu soruşturması kapsamında Kurtlar Vadisi Pusu oyuncuları Erdem Ergüney ile Adnan Erdoğan gözaltına alındı.",
-      "focusKeyword": "Kaşif Kozinoğlu soruşturması"
-    },
-    {
-      "title": "The New York Times ile Google Arasında Yapay Zeka Anlaşması",
-      "srcTitles": [
-        "New York Times ile Google'dan yapay zeka anlaşması",
-        "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı",
-        "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/new-york-times-ile-googledan-yapay-zeka-anlasmasi-43415750",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti/4160785",
-        "https://www.trthaber.com/haber/dunya/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti-966728.html"
-      ],
-      "ts": 1797404496630,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/the-new-york-times-ile-google-arasnda.html",
-      "metaDescription": "ABD merkezli The New York Times gazetesi, içeriklerinin Google yapay zeka ürünlerinde kullanılması için kapsamlı bir lisans anlaşması imzaladı.",
-      "focusKeyword": "The New York Times"
-    },
-    {
-      "title": "PMI verileri küresel piyasalarda risk iştahını düşürdü",
-      "srcTitles": [
-        "Küresel piyasalar PMI verilerine odaklandı",
-        "Küresel piyasalar dünya genelinde açıklanacak PMI verilerine odaklandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-pmi-verilerine-odaklandi-966734.html",
-        "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-dunya-genelinde-aciklanacak-pmi-verilerine-odaklandi/4160769"
-      ],
-      "ts": 1797404546785,
-      "score": 80,
-      "originality": 6,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "16 Aralık 2026'da ABD makro verileri enflasyon baskısının sürdüğünü gösterdi, risk iştahını azalttı ve küresel yatırımcıların dikkatini PMI verilerine çevirdi.",
-      "focusKeyword": "PMI verileri"
-    },
-    {
       "title": "16 Aralık 2026 Altın Fiyatları: Gram ve Çeyrek Ne Kadar Oldu?",
       "srcTitles": [
         "ALTIN FİYATLARI 16 ARALIK 2026: Bugün Gram, Çeyrek, Cumhuriyet Ne Kadar? Kapalıçarşı Altın Fiyatları Ne Durumda?",
@@ -12661,6 +12555,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Türkiye'deki üniversitelerde yapay zeka temalı proje sayısı 2025 yılında 4 bine yaklaştı. YÖK raporuna göre projelerin detayları haberimizde.",
       "focusKeyword": "yapay zeka temalı proje sayısı"
+    },
+    {
+      "title": "Müzelere Bu Yıl 11 Bin 300 Eser Kazandırıldı",
+      "srcTitles": [
+        "Müzelere bu yıl 11 bin 300 eser daha kazandırıldı",
+        "Müzelere bu yıl 11 bin 300 eser kazandırıldı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/kultur-sanat/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi-968032.html",
+        "https://www.aa.com.tr/tr/kultur/muzelere-bu-yil-11-bin-300-eser-kazandirildi/4172316"
+      ],
+      "ts": 1798367484411,
+      "score": 80,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2026 yılında Türkiye genelinde 795 arkeolojik kazı ve araştırma yapıldığını ve müzelere 11 bin 300 eser kaz",
+      "focusKeyword": "Müzelere bu yıl 11 bin 300 eser kazandırıldı"
+    },
+    {
+      "title": "TOKİ Bu Yıl 199.623 Konut Teslim Etti: Toplam Sayı 1,7 Milyona Ulaştı",
+      "srcTitles": [
+        "TOKİ bu yıl 199.623 konut teslim etti",
+        "TOKİ, bu sene 199 bin 623 konutu teslim etti"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/toki-bu-yil-199-623-konut-teslim-etti-3938158",
+        "https://www.aa.com.tr/tr/gundem/toki-bu-sene-199-bin-623-konutu-teslim-etti/4172365"
+      ],
+      "ts": 1798367492020,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 2026 yılında TOKİ ile 199.623 konutun teslim edildiğini ve toplam konut sayısının 1.770.000'e çıktığ",
+      "focusKeyword": "TOKİ"
+    },
+    {
+      "title": "İsrail'in Gazze saldırılarında can kaybı arttı",
+      "srcTitles": [
+        "Katil İsrail'in Gazze'ye düzenlediği saldırılarda biri çocuk 3 Filistinli hayatını kaybetti",
+        "İsrail'in Gazze'ye düzenlediği saldırılarda biri çocuk 4 Filistinli hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-3-filistinli-hayatini-kaybetti-968033.html",
+        "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-4-filistinli-hayatini-kaybetti/4172231"
+      ],
+      "ts": 1798367500429,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail'in ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda aralarında çocukların da olduğu siviller hayatını kaybetti ve yaralandı.",
+      "focusKeyword": "Gazze saldırıları"
+    },
+    {
+      "title": "Melissa Vargas yılın kadın voleybolcusu seçildi",
+      "srcTitles": [
+        "Melissa Vargas, yılın kadın voleybolcusu seçildi!",
+        "Melissa Vargas yılın kadın voleybolcusu seçildi"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/foto/melissa-vargas-a-buyuk-onur-yilin-kadin-voleybolcusu-secildi-3938146",
+        "https://www.aa.com.tr/tr/spor/melissa-vargas-yilin-kadin-voleybolcusu-secildi/4172297"
+      ],
+      "ts": 1798367517409,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/melissa-vargas-yln-kadn-voleybolcusu.html",
+      "metaDescription": "Melissa Vargas yılın kadın voleybolcusu seçildi. A Milli Takım ve Fenerbahçe'nin yıldızı, Volleyball World sıralamasında zirvede yer aldı.",
+      "focusKeyword": "Melissa Vargas yılın kadın voleybolcusu seçildi"
+    },
+    {
+      "title": "Küba lideri Diaz-Canel: ABD müdahalesine hazırız",
+      "srcTitles": [
+        "Küba lideri Diaz-Canel: Olası müdahaleye karşı hazırlıklıyız",
+        "Küba lideri Diaz-Canel: ABD'nin olası müdahalesine karşı hazırlık yapıyoruz"
+      ],
+      "links": [
+        "https://www.dunya.com/dunya/kuba-lideri-diaz-canel-olasi-mudahaleye-karsi-hazirlikliyiz-haberi-852313",
+        "https://www.ntv.com.tr/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahalesine-karsi-hazirlik-yapiyoruz-1757425"
+      ],
+      "ts": 1798367532777,
+      "score": 75,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Küba lideri Diaz-Canel, ABD'nin olası müdahale tehditlerine karşı hazırlıklı olduklarını ve ekonomik reformların önemini vurguladı.",
+      "focusKeyword": "Küba lideri"
     }
   ],
   "skipped": [
