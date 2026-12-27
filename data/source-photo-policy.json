@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "checkedDate": "2026-12-27",
+  "scope": "Mevcut GH botunun 80 yapılandırılmış feed girdisi, 22 yayıncı. Politika izin kaydı değildir.",
+  "publishers": [
+    {
+      "publisher": "Ensonhaber",
+      "aliases": [
+        "Ensonhaber",
+        "Ensonhaber Galeri"
+      ],
+      "feedIds": [
+        "esh-ensonhaber",
+        "esh-mansetler",
+        "esh-gundem",
+        "esh-politika",
+        "esh-ekonomi",
+        "esh-dunya",
+        "esh-saglik",
+        "esh-otomobil",
+        "esh-kultur-sanat",
+        "esh-teknoloji",
+        "esh-medya",
+        "esh-yasam",
+        "esh-kralspor",
+        "esh-3-sayfa",
+        "esh-magazin",
+        "esh-kadin",
+        "hk-eshg"
+      ],
+      "feedHosts": [
+        "www.ensonhaber.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.ensonhaber.com/gizlilik-sozlesmesi"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Ticari fotoğraf yeniden kullanımı yazılı izin gerektiriyor.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Cumhuriyet",
+      "aliases": [
+        "Cumhuriyet"
+      ],
+      "feedIds": [
+        "hk-cum"
+      ],
+      "feedHosts": [
+        "www.cumhuriyet.com.tr"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.cumhuriyet.com.tr/kunye",
+        "https://www.cumhuriyet.com.tr/gizlilik-politikasi"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Telif hakları saklı; gizlilik politikasına göre atıf yapılsa bile fotoğrafın yeniden yayımı yazılı izin gerektirir.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Dünya Gazetesi",
+      "aliases": [
+        "Dünya Gazetesi"
+      ],
+      "feedIds": [
+        "hk-dun"
+      ],
+      "feedHosts": [
+        "www.dunya.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.dunya.com/p/kunye"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Kaynak gösterme dahi izinsiz yeniden kullanımı meşru kılmıyor.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Haberler.com",
+      "aliases": [
+        "Haberler.com"
+      ],
+      "feedIds": [
+        "hk-hbr"
+      ],
+      "feedHosts": [
+        "rss.haberler.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.haberler.com/haberler/kullanim-sartlari/"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Başlık/spot/link için sınırlı istisna; ortak fotoğraf/video yazılı izin gerektirir, kendi fotoğrafı için genel izin yok.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "TRT Haber",
+      "aliases": [
+        "TRT Haber",
+        "TRT Haber Video",
+        "TRT Haber Galeri"
+      ],
+      "feedIds": [
+        "trt-son",
+        "trt-gundem",
+        "trt-ekonomi",
+        "trt-spor",
+        "trt-tekno",
+        "trt-dunya",
+        "trt-saglik",
+        "trt-kultur",
+        "hk-trtv",
+        "hk-trtg"
+      ],
+      "feedHosts": [
+        "www.trthaber.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.trthaber.com/kullanim-sartlari.html"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Kullanım şartları 1.2/1.4: fotoğraf dahil yeniden kullanım kısıtlı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "NTV",
+      "aliases": [
+        "NTV"
+      ],
+      "feedIds": [
+        "ntv-gundem",
+        "ntv-ekonomi",
+        "ntv-spor",
+        "ntv-tekno",
+        "ntv-dunya",
+        "ntv-saglik"
+      ],
+      "feedHosts": [
+        "www.ntv.com.tr"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.ntv.com.tr/kurumsal/izinli-veri"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "İzinli veri koşulları md.14: görseller için ayrı izin gerekir.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Hürriyet",
+      "aliases": [
+        "Hürriyet"
+      ],
+      "feedIds": [
+        "hur-gundem",
+        "hur-ekonomi",
+        "hur-spor",
+        "hur-dunya",
+        "hur-tekno",
+        "hur-magazin",
+        "hur-saglik"
+      ],
+      "feedHosts": [
+        "www.hurriyet.com.tr"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.hurriyet.com.tr/kullanim-kosullari/"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Kullanım koşulları md.12 kapsamında genel fotoğraf yeniden kullanım izni yok.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Sabah",
+      "aliases": [
+        "Sabah"
+      ],
+      "feedIds": [
+        "sabah-gundem",
+        "sabah-ekonomi",
+        "sabah-spor",
+        "sabah-dunya",
+        "sabah-tekno",
+        "sabah-magazin",
+        "sabah-yasam"
+      ],
+      "feedHosts": [
+        "www.sabah.com.tr"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.sabah.com.tr/gizlilik-bildirimi"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Medya materyalinin izinsiz yeniden kullanımı kısıtlı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "CNN Türk",
+      "aliases": [
+        "CNN Türk"
+      ],
+      "feedIds": [
+        "cnn-genel",
+        "cnn-dunya",
+        "cnn-ekonomi",
+        "cnn-spor",
+        "cnn-tekno",
+        "cnn-saglik"
+      ],
+      "feedHosts": [
+        "www.cnnturk.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.cnnturk.com/yasal-uyari/",
+        "https://www.cnnturk.com/kullanim-ve-gizlilik-sartlari/"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Yasal uyarı ve kullanım şartları görseller için izinsiz kullanım kısıtları.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Habertürk",
+      "aliases": [
+        "Habertürk"
+      ],
+      "feedIds": [
+        "htk-gundem",
+        "htk-ekonomi",
+        "htk-spor",
+        "htk-dunya",
+        "htk-tekno",
+        "htk-magazin"
+      ],
+      "feedHosts": [
+        "www.haberturk.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.haberturk.com/kullanim-kosullari"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "md.8–9 görsel ve otomatik bot/scraper kullanımına izin gerektiriyor.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı.",
+      "separateTextAutomationReview": "Otomatik bot/scraper yazılı izni de gerekiyor; ayrı inceleme ve kullanıcı onayıyla askıya alma değerlendirilmeli."
+    },
+    {
+      "publisher": "Anadolu Ajansı",
+      "aliases": [
+        "Anadolu Ajansı"
+      ],
+      "feedIds": [
+        "aa-gundem",
+        "aa-ekonomi",
+        "aa-spor",
+        "aa-dunya",
+        "aa-tekno",
+        "aa-saglik",
+        "aa-kultur"
+      ],
+      "feedHosts": [
+        "www.aa.com.tr"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://f.aa.com.tr/tr/p/yasal-uyari"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Yayın hakları abonelik/sözleşme koşullarına bağlı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "BBC Türkçe",
+      "aliases": [
+        "BBC Türkçe"
+      ],
+      "feedIds": [
+        "bbc"
+      ],
+      "feedHosts": [
+        "feeds.bbci.co.uk"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_31March2022english.pdf#page=11"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "BBC genel kullanım koşulları ticari yeniden kullanım izni vermez; Türkçe site doğrudan kontrolü engellendi.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "DW Türkçe",
+      "aliases": [
+        "DW Türkçe"
+      ],
+      "feedIds": [
+        "dw"
+      ],
+      "feedHosts": [
+        "rss.dw.com"
+      ],
+      "status": "unknown",
+      "evidence": [
+        "https://amp.dw.com/en/about-gns/a-65945240"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Almanca haber servisi özel ortaklık; Türkçe makale fotoğrafına genel ticari izin doğrulanmadı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Euronews Türkçe",
+      "aliases": [
+        "Euronews Türkçe"
+      ],
+      "feedIds": [
+        "euronews"
+      ],
+      "feedHosts": [
+        "tr.euronews.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://tr.euronews.com/terms-and-conditions"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Fotoğraf ve diğer materyaller kişisel kullanım; başka kullanım hak sahibinin iznine bağlı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "T24",
+      "aliases": [
+        "T24"
+      ],
+      "feedIds": [
+        "t24"
+      ],
+      "feedHosts": [
+        "t24.com.tr"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://t24.com.tr/sayfalar/t24-uyelik-ve-kullanici-sozlesmesi"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Kullanıcı sözleşmesi m.6: atıf yapılsa dahi izinsiz yayın/reprodüksiyon yasak.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Bloomberg HT",
+      "aliases": [
+        "Bloomberg HT"
+      ],
+      "feedIds": [
+        "bloomberght"
+      ],
+      "feedHosts": [
+        "www.bloomberght.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.bloomberght.com/kullanimkosullari"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "m.8/9 kapsamında fotoğraf kullanımı izin gerektirir; otomatik veri çekimi de yazılı izne bağlı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı.",
+      "separateTextAutomationReview": "Otomatik çekim yazılı izin gerektirir; ayrı inceleme ve kullanıcı onayıyla askıya alma değerlendirilmeli."
+    },
+    {
+      "publisher": "Webtekno",
+      "aliases": [
+        "Webtekno"
+      ],
+      "feedIds": [
+        "webtekno"
+      ],
+      "feedHosts": [
+        "www.webtekno.com"
+      ],
+      "status": "unknown",
+      "evidence": [
+        "https://www.webtekno.com/hakkimizda"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Ücretsiz ziyaretçi erişimi belirtiliyor; genel fotoğraf yeniden kullanım izni doğrulanmadı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "ShiftDelete.Net",
+      "aliases": [
+        "ShiftDelete.Net"
+      ],
+      "feedIds": [
+        "sdn"
+      ],
+      "feedHosts": [
+        "shiftdelete.net"
+      ],
+      "status": "unknown",
+      "evidence": [
+        "https://shiftdelete.net/site-kullanim-kosullari",
+        "https://shiftdelete.net/alinti-sartlari"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Koşullu alıntı/bağlantı veya değiştirilmemiş yeniden basım ifadeleri var; bağımsız fotoğrafın ticari kullanımına net izin doğrulanmadı.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "DonanımHaber",
+      "aliases": [
+        "DonanımHaber"
+      ],
+      "feedIds": [
+        "dh"
+      ],
+      "feedHosts": [
+        "www.donanimhaber.com"
+      ],
+      "status": "unknown",
+      "evidence": [
+        "https://www.donanimhaber.com/yazim-yonergeleri-yonetmeligi",
+        "https://www.donanimhaber.com/hakkimizda"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Telif uyumu ve logo medya kiti; haber fotoğrafını ticari sitede kullanma izni değil.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Al Jazeera",
+      "aliases": [
+        "Al Jazeera"
+      ],
+      "feedIds": [
+        "aljazeera-en"
+      ],
+      "feedHosts": [
+        "www.aljazeera.com"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.aljazeera.com/terms-and-conditions"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Önceden yazılı izin gerektiren kullanım şartları.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Sputnik Türkiye",
+      "aliases": [
+        "Sputnik Türkiye"
+      ],
+      "feedIds": [
+        "sputnik-tr"
+      ],
+      "feedHosts": [
+        "sputniknews.com.tr"
+      ],
+      "status": "unknown",
+      "evidence": [
+        "https://anlatilaninotesi.com.tr/docs/kullanim_sartlari.html"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Bağlantılı koşullarda atıf/değişiklik kısıtları var; mevcut RSS yayıncısı, ticari kullanım ve üçüncü taraf hakları kesinleştirilmedi.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    },
+    {
+      "publisher": "Haber Gazetesi (Samsun merkezli, Amasya bölümü var)",
+      "aliases": [
+        "Haber Gazetesi (Samsun merkezli, Amasya bölümü var)"
+      ],
+      "feedIds": [
+        "habergazetesi"
+      ],
+      "feedHosts": [
+        "www.habergazetesi.com.tr"
+      ],
+      "status": "restricted",
+      "evidence": [
+        "https://www.habergazetesi.com.tr/kunye"
+      ],
+      "checkedDate": "2026-12-27",
+      "scope": "Yasal izin olmadan fotoğraf kullanımı yasak.",
+      "limits": "Makale OG/RSS ve kaynak gösterme izin değildir; yalnız dosya bazlı doğrulanmış hak kaydı."
+    }
+  ]
+}
