@@ -27,6 +27,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Özgün kart motorunu hazırla (Cloud, ücretsiz)
+        if: vars.PUBLISH == 'live'
+        continue-on-error: true
+        run: |
+          if ! node -e 'const a=require("./data/source-rights.json");process.exit(Array.isArray(a) && a.filter(r=>r.approved===true && r.factsOnly===true && r.commercialEditorialUseChecked===true).length>=2 ? 0 : 1)'; then echo "Kaynak sicili hazır değil; kart motoru kurulmaz."; exit 0; fi
+          python3 -m pip install --disable-pip-version-check --only-binary=:all: --no-deps --require-hashes --target "$RUNNER_TEMP/hk-card-engine" -r requirements-card.txt
+          echo "PYTHONPATH=$RUNNER_TEMP/hk-card-engine" >> "$GITHUB_ENV"
       - name: Botu çalıştır
         env:
           BLOG_ID: ${{ secrets.BLOG_ID }}

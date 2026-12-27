@@ -10,6 +10,7 @@
 const fs = require("fs");
 const path = require("path");
 const Rights = require("./lib/rights.js");
+const Card = require("./lib/editorial-cover.js");
 const HB = require("./lib/shared.js");
 
 const ENV = process.env;
@@ -297,8 +298,8 @@ function composePost(data,sources,imageRecord,related=[]) {
   const safeSources=sources.filter(s=>Rights.articleUrl(s.link)&&Rights.cleanText(s.title)&&Rights.cleanText(s.source));
   const r=Rights.approvedImage(safeSources);
   // Ignore injected or forged media records. Only the exact checked-in registry choice is eligible.
-  const image=r && imageRecord && r.assetUrl===imageRecord.assetUrl ? r : null;
-  const figure=Rights.figureHtml(image);
+  const image=r && imageRecord && r.assetUrl===imageRecord.assetUrl ? r : Card.isGeneratedCover(imageRecord)?imageRecord:null;
+  const figure=Card.isGeneratedCover(image)?Card.figureHTML(image):Rights.figureHtml(image);
   const body=Rights.cleanModelBody(data.htmlBody);
   const relInner=(Array.isArray(related)?related:[]).filter(r=>Rights.articleUrl(r.url)&&r.url.startsWith(BLOG_URL+"/"))
     .map(r=>"<p style=\"margin:8px 0\"><a href=\""+HB.esc(r.url)+"\" style=\""+LINK_STYLE+"\">"+HB.esc(Rights.cleanText(r.title))+"</a></p>").join("");
@@ -348,8 +349,11 @@ async function bloggerInsert(token, { title, content, labels, isDraft, metaDescr
 }
 
 /* ---------- bir olayı işle ---------- */
-function liveAllowed({publish,score,sensitive,sourceCount,reviewedCount,orig,copied,image}){
-  return publish==="live" && score>=LIVE_MIN_SCORE && !sensitive && sourceCount>=2 && reviewedCount>=2 && Number.isFinite(orig) && orig<=0.15 && copied===false && !!Rights.approvedRecord(image);
+function liveCandidate({publish,score,sensitive,sourceCount,reviewedCount,orig,copied}){
+  return publish==="live" && score>=LIVE_MIN_SCORE && !sensitive && sourceCount>=2 && reviewedCount>=2 && Number.isFinite(orig) && orig<=0.15 && copied===false;
+}
+function liveAllowed(gate){
+  return liveCandidate(gate) && (!!Rights.approvedRecord(gate.image)||Card.isGeneratedCover(gate.image));
 }
 async function processCluster(cluster, hist, token, stats, blogRows) {
   const top=cluster.items.slice(0,4);
@@ -358,7 +362,7 @@ async function processCluster(cluster, hist, token, stats, blogRows) {
     text:Rights.cleanText([it.desc,ctxs[i].ok&&ctxs[i].v.text].filter(Boolean).join("\n")).slice(0,3800)
   })).filter(s=>!s.blocked&&Rights.hasEvidence(s));
   if(!sources.length){stats.skip.push("yeterli kaynak metni yok");return false;}
-  const image=Rights.approvedImage(sources);
+  let image=Rights.approvedImage(sources);
   const {data,provider}=await runLLM(buildPrompt(cluster,sources));
   data.title=Rights.cleanText(data.title);
   data.focusKeyword=Rights.cleanText(data.focusKeyword);
@@ -378,19 +382,27 @@ async function processCluster(cluster, hist, token, stats, blogRows) {
   log(`Özgünlük: kaynakla örtüşme %${Math.round(orig * 100)}`);
   if (orig > ORIGINALITY_MAX) { stats.skip.push(`özgünlük düşük (%${Math.round(orig * 100)})`); return false; }
 
-  // Kaynak bölümü bu aşamada henüz eklenmedi (composePost ekliyor); bu yüzden noSources: true
-  const q = HB.validateDraft(payload, { minWords: 250, minH2: 2, needFaq: false, hasImage: !!image, noSources: true });
-  log(`Kalite puanı: ${q.score}/100 — ${data.title}`);
-  q.checks.filter((c) => !c.ok).forEach((c) => log("  eksik:", c.fix));
-  if (q.score < MIN_SCORE) { stats.skip.push(`kalite düşük (${q.score})`); return false; }
-
   const sensitive=SENSITIVE_RE.test(cluster.title+" "+data.title);
   const copied=Rights.copiedRun(payload.htmlBody,sources);
   if(copied){stats.skip.push("telif: uzun kaynak metni örtüşmesi");return false;}
   const reviewedCount=Rights.reviewedSourceCount(sources);
-  const isDraft=!liveAllowed({publish:PUBLISH,score:q.score,sensitive,sourceCount:Rights.independentSources(sources),reviewedCount,orig,copied,image});
+  const sourceCount=Rights.independentSources(sources);
+  // The source rights gate is never relaxed. Only a fully eligible LIVE candidate
+  // may use free ImgBB capacity for a locally generated illustration. The verified real photo is always first; no draft uploads.
+  const quality=imageRecord=>HB.validateDraft({...payload,imageAlt:imageRecord?.alt||""},{minWords:250,minH2:2,needFaq:false,hasImage:!!imageRecord,noSources:true});
+  const expectedScore=quality({alt:"Haber Kadrajı özgün, temsili görsel; olay fotoğrafı değildir."}).score;
+  if(!image&&!DRY&&expectedScore>=MIN_SCORE&&liveCandidate({publish:PUBLISH,score:expectedScore,sensitive,sourceCount,reviewedCount,orig,copied})){
+    image=await Card.createEditorialCover({title:data.title,category:cluster.category},ENV.IMGBB_KEY);
+    if(!image)log("Özgün haber kartı üretilemedi/yüklenemedi; görselsiz taslak.");
+  }
+  payload.imageAlt=image?.alt||"";
+  const q=quality(image);
+  log("Kalite puanı: "+q.score+"/100 — "+data.title);
+  q.checks.filter(c=>!c.ok).forEach(c=>log("  eksik:",c.fix));
+  if(q.score<MIN_SCORE){stats.skip.push("kalite düşük ("+q.score+")");return false;}
+  const isDraft=!liveAllowed({publish:PUBLISH,score:q.score,sensitive,sourceCount,reviewedCount,orig,copied,image});
   if(sensitive)log("Hassas konu tespit edildi, taslakta bırakıldı:",data.title);
-  if(!image)log("Telif kapısı: izinli görsel kaydı yok, metin taslağı.");
+  if(!image)log("Telif kapısı: izinli görsel veya özgün kart yok, metin taslağı.");
   if(reviewedCount<2)log("Telif kapısı: iki kaynak için editörce kullanım koşulları incelenmemiş, taslak.");
   const content=composePost(payload,sources,image,relatedFor(cluster.category,hist));
   let url = "";
@@ -446,7 +458,7 @@ async function main() {
   log(`Özet: ${stats.draft} taslak, ${stats.live} yayın. Atlanan: ${JSON.stringify(reasons)}`);
 }
 
-module.exports = { similarTitle, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, mainText, originality, relatedFor, SENSITIVE_RE, safeLog, liveAllowed, articleContext, processCluster, main };
+module.exports = { similarTitle, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, mainText, originality, relatedFor, SENSITIVE_RE, safeLog, liveAllowed, liveCandidate, articleContext, processCluster, main };
 if (require.main === module) {
   main().catch((e) => { console.error(safeLog(e.message)); process.exit(1); });
 }
