@@ -1,74 +1,6 @@
 {
   "items": [
     {
-      "title": "Bakan Işıkhan'dan Emekli Zammı ve Asgari Ücret Açıklaması",
-      "srcTitles": [
-        "SON DAKİKA | Bakan Işıkhan'dan asgari ücret ve emekli zammı açıklaması",
-        "Bakan Işıkhan'dan maaş zammı açıklaması",
-        "Bakan Işıkhan'dan emekli maaşı açıklaması",
-        "Bakan Işıkhan'dan asgari ücret zammı açıklaması"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/son-dakika-bakan-isikhandan-asgari-ucret-ve-emekli-zammi-aciklamasi-3508111",
-        "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517",
-        "https://www.trthaber.com/haber/ekonomi/bakan-isikhandan-emekli-maasi-aciklamasi-966821.html",
-        "https://www.hurriyet.com.tr/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-43416660"
-      ],
-      "ts": 1797440550199,
-      "score": 100,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-iskhandan-emekli-zamm-ve-asgari.html",
-      "metaDescription": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, TBMM bütçe görüşmelerinde emekli zammı ve asgari ücret görüşmeleri hakkında açıklamalarda bulundu.",
-      "focusKeyword": "emekli zammı ve asgari ücret"
-    },
-    {
-      "title": "Apple ve Micron çip anlaşmasıyla ABD’de 8,5 milyar dolarlık yatırım",
-      "srcTitles": [
-        "Apple ve Micron'dan 8,5 milyar dolarlık çip anlaşması",
-        "Apple ile Micron’dan 8,5 milyar dolarlık çip anlaşması",
-        "Apple ile Micron, ABD üretimi bellek çipleri için 8,5 milyar dolarlık anlaşmaya vardı"
-      ],
-      "links": [
-        "https://www.bloomberght.com/apple-ve-micron-dan-8-5-milyar-dolarlik-cip-anlasmasi-3797940",
-        "https://www.hurriyet.com.tr/dunya/apple-ile-microndan-8-5-milyar-dolarlik-cip-anlasmasi-43416627",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/apple-ile-micron-abd-uretimi-bellek-cipleri-icin-8-5-milyar-dolarlik-anlasmaya-vardi/4161702"
-      ],
-      "ts": 1797440586908,
-      "score": 85,
-      "originality": 9,
-      "provider": "groq",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/apple-ve-micron-cip-anlasmasyla-abdde.html",
-      "metaDescription": "Apple ve Micron çip anlaşması kapsamında iki şirket, ABD’de 8,5 milyar dolarlık yatırımla 2028’de LPDDR5X bellek çipi üretimini başlatacak.",
-      "focusKeyword": "Apple ve Micron çip anlaşması"
-    },
-    {
-      "title": "Emine Erdoğan'dan G20 Miami Zirvesi'ne Dünya Barışı Dileği",
-      "srcTitles": [
-        "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım",
-        "Emine Erdoğan'dan G20 Liderler Zirvesi paylaşımı",
-        "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/emine-erdogandan-g20-liderler-zirvesine-iliskin-paylasim/4161670",
-        "https://www.trthaber.com/haber/gundem/emine-erdogandan-g20-liderler-zirvesi-paylasimi-966817.html",
-        "https://www.hurriyet.com.tr/gundem/emine-erdogandan-g20-zirvesi-aciklamasi-43416596"
-      ],
-      "ts": 1797440597411,
-      "score": 80,
-      "originality": 10,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Emine Erdoğan, sosyal medya üzerinden G20 Miami Zirvesi'nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesini temenni etti.",
-      "focusKeyword": "G20 Miami Zirvesi"
-    },
-    {
       "title": "THY'den Üniversite Öğrencilerine Yarı Zamanlı İş Fırsatı",
       "srcTitles": [
         "THY'den üniversite öğrencilerine yarı zamanlı iş imkanı",
@@ -12635,6 +12567,66 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-yalanlamas-alm-plan.html",
       "metaDescription": "Endonezya Savunma Bakanlığı, Türkiye'den S-400 hava savunma sistemleri alacağı yönündeki iddiaları ve haberleri resmi olarak yalanladı.",
       "focusKeyword": "S-400"
+    },
+    {
+      "title": "Konya'da çöken bina raporu: Beton kalitesi ve hata",
+      "srcTitles": [
+        "Üç kişi hayatını kaybetmişti: Konya'da çöken binaya ilişkin ilk bilirkişi raporu ortaya çıktı",
+        "Konya'da çöken binada üç kişi can vermişti. İlk bilirkişi raporu ortaya çıktı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/uc-kisi-hayatini-kaybetmisti-konya-da-coken-binaya-iliskin-ilk-bilirkisi-raporu-ortaya-cikti-2568456",
+        "https://www.ntv.com.tr/turkiye/galeri-konyada-coken-binada-uc-kisi-can-vermisti-ilk-bilirkisi-raporu-ortaya-cikti-1757475"
+      ],
+      "ts": 1798376486480,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Konya'da üç kişinin hayatını kaybettiği Talha Sitesi'nin çökmesine ilişkin hazırlanan ilk bilirkişi raporunun detayları açıklandı.",
+      "focusKeyword": "çöken bina raporu"
+    },
+    {
+      "title": "Üsküdar'da Kızgın Yağ Cinayetinde Karar: 16 Yıl 8 Ay Hapis",
+      "srcTitles": [
+        "Kocasını kızgın yağ ile öldürmüştü. Cezası belli oldu",
+        "Üsküdar'daki kızgın yağ cinayetinde karar çıktı! 25 yıllık kocasını öldürmüştü: O kadının cezası belli oldu!"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/kocasini-kizgin-yag-ile-oldurmustu-cezasi-belli-oldu-1757502",
+        "https://www.sabah.com.tr/yasam/uskudardaki-kizgin-yag-cinayetinde-karar-cikti-25-yillik-kocasini-oldurmustu-o-kadinin-cezasi-belli-oldu-7730677"
+      ],
+      "ts": 1798376501844,
+      "score": 80,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Üsküdar'da eşinin üzerine kızgın yağ dökerek ölümüne neden olan sanık Zeynep Gürsül'ün yargılandığı davada karar açıklandı.",
+      "focusKeyword": "kızgın yağ cinayeti"
+    },
+    {
+      "title": "Bakan Yumaklı Van Muradiye'de Depremzedeleri Ziyaret Etti",
+      "srcTitles": [
+        "Bakan Yumaklı Van'da depremden etkilenen aileleri ziyaret etti!",
+        "Bakan Yumaklı, Van'da depremden etkilenen aileleri ziyaret etti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/27/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti",
+        "https://www.trthaber.com/haber/gundem/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti-968041.html"
+      ],
+      "ts": 1798376507097,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-yumakl-van-muradiyede.html",
+      "metaDescription": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van Muradiye'de depremzedeleri ziyaret ederek incelemelerde bulundu ve çalışmaların süreceğini açıkladı.",
+      "focusKeyword": "Bakan Yumaklı Van Muradiye'de depremzedeleri ziyaret etti"
     }
   ],
   "skipped": [
