@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "AJet'ten Yurt Dışı Uçuşlarda İndirimli Bilet Kampanyası",
-      "srcTitles": [
-        "AJet'ten yurt dışı uçuşlarda indirimli bilet kampanyası",
-        "AJet'ten yurt dışı uçuşlarda büyük indirim! Bilet fiyatları 29 dolardan başlıyor",
-        "AJet’ten yurt dışı bilet kampanyası"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/ekonomi/ajetten-yurt-disi-ucuslarda-indirimli-bilet-kampanyasi/4159523",
-        "https://www.sabah.com.tr/ekonomi/ajetten-yurt-disi-ucuslarda-buyuk-indirim-bilet-fiyatlari-29-dolardan-basliyor-7722507",
-        "https://www.haberturk.com/ekonomi/ajetten-yurt-disi-bilet-kampanyasi-3935079"
-      ],
-      "ts": 1797354117646,
-      "score": 80,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "AJet, Türkiye çıkışlı ve varışlı yurt dışı uçuşlar için indirimli bilet kampanyası başlattı. Kampanya detayları ve bilet fiyatları haberimizde.",
-      "focusKeyword": "AJet'ten yurt dışı uçuşlarda indirimli bilet kampanyası"
-    },
-    {
-      "title": "Avro Bölgesi sanayi üretimi ekimde %0,2 artış gösterdi",
-      "srcTitles": [
-        "Avro Bölgesi'nde sanayi üretimi beklentilerin aksine arttı",
-        "Avro Bölgesi'nde sanayi üretimi ekimde beklentinin aksine arttı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/avro-bolgesinde-sanayi-uretimi-beklentilerin-aksine-artti-3507472",
-        "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-sanayi-uretimi-ekimde-beklentinin-aksine-artti/4159936"
-      ],
-      "ts": 1797354151095,
-      "score": 80,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Eurostat'ın verilerine göre Avro Bölgesi sanayi üretimi ekimde %0,2 artarak piyasa beklentilerini aştı; yıllık bazda %0,2 azaldı.",
-      "focusKeyword": "Avro Bölgesi sanayi üretimi"
-    },
-    {
-      "title": "Zengezur Koridoru İmzalandı: Trump'tan F-35 ve F-16 Hazır",
-      "srcTitles": [
-        "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
-        "Zengezur Koridoru'nun imza töreninde konuşan Trump'tan Türkiye'ye: 'F-35 ve F-16'larınız hazır'"
-      ],
-      "links": [
-        "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss",
-        "https://tr.euronews.com/2026/12/15/zengezur-koridorunun-imza-toreninde-konusan-trumptan-turkiyeye-f-35-ve-f-16lariniz-hazir"
-      ],
-      "ts": 1797354161125,
-      "score": 90,
-      "originality": 6,
-      "provider": "groq",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/zengezur-koridoru-imzaland-trumptan-f.html",
-      "metaDescription": "15 Aralık 2026'da Miami'de gerçekleştirilen imza töreninde Zengezur Koridoru projesi onaylandı; ABD Başkanı Trump, F-35 ve F-16 uçaklarının teslimata hazır olduğunu duyurdu.",
-      "focusKeyword": "Zengezur Koridoru"
-    },
-    {
-      "title": "Kolombiya Küba ve Nikaragua ile İlişkilerini Kesti",
-      "srcTitles": [
-        "Kolombiya, Küba ve Nikaragua ile diplomatik ilişkilerini kesti",
-        "Kolombiya, Küba ve Nikaragua ile diplomatik ilişkilerini kesti"
-      ],
-      "links": [
-        "https://tr.euronews.com/2026/12/15/kolombiya-kuba-ve-nikaragua-ile-diplomatik-iliskilerini-kesti",
-        "https://www.cnnturk.com/dunya/kolombiya-kuba-ve-nikaragua-ile-diplomatik-iliskilerini-kesti-3507236"
-      ],
-      "ts": 1797354454576,
-      "score": 75,
-      "originality": 13,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Kolombiya, Küba ve Nikaragua ile diplomatik ilişkilerini kesti. Kolombiya Cumhurbaşkanı Abelardo de la Espriella, iki ülkeyi otoriter rejimler olarak nitelendirdi.",
-      "focusKeyword": "Kolombiya Küba ve Nikaragua"
-    },
-    {
-      "title": "Açıklamalı Kazakça-Türkçe Sözlük Ankara'da Tanıtıldı",
-      "srcTitles": [
-        "Açıklamalı KazakçaTürkçe Sözlük Ankara'da tanıtıldı",
-        "7 ciltlik \"Açıklamalı Kazakça-Türkçe Sözlük\" Ankara'da tanıtıldı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turk-dunyasi/aciklamali-kazakca-turkce-sozluk-ankarada-tanitildi-966651.html",
-        "https://www.aa.com.tr/tr/kultur/7-ciltlik-aciklamali-kazakca-turkce-sozluk-ankarada-tanitildi/4159632"
-      ],
-      "ts": 1797354597448,
-      "score": 100,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/acklamal-kazakca-turkce-sozluk-ankarada.html",
-      "metaDescription": "Ahmet Yesevi Üniversitesi tarafından hazırlanan Açıklamalı Kazakça-Türkçe Sözlük, 15 Aralık Dünya Türk Dili Ailesi Günü'nde Ankara'da tanıtıldı.",
-      "focusKeyword": "Açıklamalı Kazakça-Türkçe Sözlük"
-    },
-    {
       "title": "Erdoğan'dan G20 Zirvesi'nde Barış ve Enerji Yatırımı Vurgusu",
       "srcTitles": [
         "Cumhurbaşkanı Erdoğan: Tüm ülkeleri barışın tesisine yönelik çalışmalara destek sağlamaya davet ediyorum",
@@ -12657,6 +12555,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/mhp-lideri-bahceliden-2027-yl-icin-bars.html",
       "metaDescription": "MHP Genel Başkanı Devlet Bahçeli, Barış 2027 vizyon belgesini yayımlayarak Türkiye, bölge ve dünya genelinde kalıcı barış çağrısında bulundu.",
       "focusKeyword": "Barış çağrısı"
+    },
+    {
+      "title": "Sırbistan'da halk erken cumhurbaşkanlığı seçimi için sandık başında",
+      "srcTitles": [
+        "Sırbistan’da halk cumhurbaşkanı seçimi için sandık başında",
+        "Sırbistan'da halk erken cumhurbaşkanı seçimi için bugün sandık başında"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/sirbistanda-halk-cumhurbaskani-secimi-icin-sandik-basinda-3514077",
+        "https://www.ntv.com.tr/dunya/sirbistanda-halk-erken-cumhurbaskani-secimi-icin-bugun-sandik-basinda-1757416"
+      ],
+      "ts": 1798358488149,
+      "score": 95,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/srbistanda-halk-erken-cumhurbaskanlg.html",
+      "metaDescription": "Sırbistan'da seçmenler, Aleksandar Vucic'in istifasının ardından yeni cumhurbaşkanını belirlemek üzere bugün sandık başına gidiyor.",
+      "focusKeyword": "Sırbistan'da cumhurbaşkanı seçimi"
+    },
+    {
+      "title": "Meteoroloji'den Yılbaşı ve Hafta Sonu Hava Durumu Tahmini",
+      "srcTitles": [
+        "Tahminler açıklandı: Yılbaşında hava nasıl olacak? Kar var mı?",
+        "Yılın son haftası için tahminler netleşiyor. Yılbaşında hava nasıl olacak?"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261227/tahminler-aciklandi-yilbasinda-hava-nasil-olacak-kar-var-mi-1111293189.html",
+        "https://www.ntv.com.tr/turkiye/galeri-yilin-son-haftasi-icin-tahminler-netlesiyor-yilbasinda-hava-nasil-olacak-1757419"
+      ],
+      "ts": 1798358521268,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Meteoroloji'nin son tahminlerine göre yılbaşında ve hafta sonu yurt genelinde hava sıcaklıkları düşüyor, sağanak yağış bekleniyor.",
+      "focusKeyword": "hava durumu"
+    },
+    {
+      "title": "İsrail'in Lübnan'a Saldırısında Üst Düzey Komutan Öldü",
+      "srcTitles": [
+        "İsrail'den Hizbullah'a yeni saldırı! Üst düzey komutan hayatını kaybetti",
+        "Hizbullah duyurdu: Üst düzey komutan İsrail saldırısında öldürüldü"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/israilden-hizbullaha-yeni-saldiri-ust-duzey-komutan-hayatini-kaybetti-43428478",
+        "https://www.cumhuriyet.com.tr/dunya/hizbullah-duyurdu-ust-duzey-komutan-israil-saldirisinda-olduruldu-2568397"
+      ],
+      "ts": 1798358525377,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail'in Lübnan'ın Cebel-i Lübnan bölgesine düzenlediği hava saldırısında üst düzey Hizbullah komutanı Muhammed Ali Şeref hayatını kaybetti.",
+      "focusKeyword": "İsrail'in Lübnan'a Saldırısında Üst Düzey Komutan Öldü"
+    },
+    {
+      "title": "Mehmet Akif Ersoy vefatının 90. yılında anılıyor",
+      "srcTitles": [
+        "Mehmet Akif Ersoy'u andı",
+        "Bir dava adamı: Mehmet Akif Ersoy"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/tbmm-baskani-numan-kurtulmus-tan-mehmet-akif-ersoy-u-anma-mesaji-3938130",
+        "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html"
+      ],
+      "ts": 1798358534316,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mehmet-akif-ersoy-vefatnn-90-ylnda.html",
+      "metaDescription": "İstiklal Marşı şairi Mehmet Akif Ersoy vefatının 90. yılında anılıyor. TBMM Başkanı Kurtulmuş ve devlet erkânından mesajlar yayımlandı.",
+      "focusKeyword": "Mehmet Akif Ersoy"
+    },
+    {
+      "title": "İsrail'in Lübnan'daki Hava Saldırısında Hizbullah Komutanı Öldürüldü",
+      "srcTitles": [
+        "İsrail'in Lübnan'a düzenlediği saldırıda Hizbullah'ın üst düzey komutanı öldürüldü",
+        "İsrail’den Lübnan’a hava saldırısı: Hizbullah komutanı öldürüldü"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/27/israilin-lubnana-duzenledigi-saldirida-hizbullahin-ust-duzey-komutani-olduruldu",
+        "https://www.dunya.com/dunya/israilden-lubnana-hava-saldirisi-hizbullah-komutani-olduruldu-haberi-852318"
+      ],
+      "ts": 1798358538350,
+      "score": 95,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail'in Lübnan'a düzenlediği hava saldırısında Hizbullah komutanı Bilal Ebu İsa öldürüldü. Bölgedeki gelişmeler ve ayrıntılar haberimizde.",
+      "focusKeyword": "İsrail'in Lübnan'a düzenlediği saldırı"
     }
   ],
   "skipped": [
@@ -12684,6 +12682,11 @@
     "https://www.trthaber.com/haber/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi-967987.html",
     "https://www.aa.com.tr/tr/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi/4171866",
     "https://www.ntv.com.tr/turkiye/van-muradiyede-hasar-tespit-calismalari-tamamlandi-1757444",
-    "https://www.trthaber.com/haber/gundem/vanda-hasar-tespit-calismalari-tamamlandi-968016.html"
+    "https://www.trthaber.com/haber/gundem/vanda-hasar-tespit-calismalari-tamamlandi-968016.html",
+    "https://www.haberler.com/guncel/istanbul-pendik-te-5-katli-binadaki-patlamada-biri-20565576-haberi/",
+    "https://anlatilaninotesi.com.tr/20261227/pendikte-5-katli-binada-patlama-1i-agir-4-kisi-yaralandi-1111291047.html",
+    "https://www.ntv.com.tr/turkiye/pendikte-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-1757407",
+    "https://www.ntv.com.tr/turkiye/devlet-bahceli-2027-baris-yili-olsun-1757453",
+    "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html"
   ]
 }
