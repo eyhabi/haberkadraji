@@ -17,6 +17,7 @@ const XML = require("./lib/feed-xml.js");
 const Official = require("./lib/official-sources.js");
 const HB = require("./lib/shared.js");
 const SEO = require("./lib/seo.js");
+const Eshot = require("./lib/local-data-eshot.js");
 
 const ENV = process.env;
 const mediaMode=["gallery","video"].includes(ENV.MEDIA_MODE)?ENV.MEDIA_MODE:"";
@@ -150,7 +151,9 @@ function originality(html, sources) {
 
 /* ---------- geçmiş ve mükerrer koruma ---------- */
 function readHist() {
-  try { return JSON.parse(fs.readFileSync(HIST_FILE, "utf8")); } catch (e) { return { items: [] }; }
+  const state=JSON.parse(fs.readFileSync(HIST_FILE,"utf8"));
+  if(!state||!Array.isArray(state.items)||(state.pendingInsert!==undefined&&!Array.isArray(state.pendingInsert)))throw new Error("Haber geçmişi okunamadı; mükerrer kaydı önlemek için işlem durduruldu.");
+  return state;
 }
 function writeHist(h) {
   h.items = h.items.slice(-600);
@@ -387,20 +390,36 @@ async function bloggerInsert(token, { title, content, labels, isDraft, metaDescr
 }
 
 /* ---------- bir olayı işle ---------- */
-function liveCandidate({publish,score,sensitive,sourceCount,reviewedCount,orig,copied,seoValid}){
-  return seoValid===true && publish==="live" && score>=LIVE_MIN_SCORE && !sensitive && sourceCount>=2 && reviewedCount>=2 && Number.isFinite(orig) && orig<=0.15 && copied===false;
+function liveCandidate({publish,score,sensitive,sourceCount,reviewedCount,orig,copied,seoValid,singleOfficialApproved=false}){
+  const sourceGate=(sourceCount>=2&&reviewedCount>=2)||(sourceCount===1&&reviewedCount===1&&singleOfficialApproved===true);
+  return seoValid===true && publish==="live" && score>=LIVE_MIN_SCORE && !sensitive && sourceGate && Number.isFinite(orig) && orig<=0.15 && copied===false;
+}
+function approvedSingleOfficial(sources,primaryOnly,reviewedCount){
+  if(!primaryOnly||reviewedCount!==1)return false;
+  // Only open-license official scopes, with the matching release-specific
+  // approval already verified by reviewedSourceCount. The ECB's conditional
+  // policy and normal media publishers do not enter this exception.
+  return sources.length===1&&sources[0].verified===true&&["official-eurostat-atom","official-govuk-turkiye"].includes(sources[0].official?.id)
+    &&sources[0].official.sourceDateKind==="published";
 }
 function liveAllowed(gate){
   return liveCandidate(gate) && (!!Rights.approvedRecord(gate.image)||Card.isGeneratedCover(gate.image));
 }
 // A shared upload-attempt budget also counts failed/ambiguous hosting responses.
 // The fixed category and a random, headline-independent local seed are the only renderer inputs.
-async function maybeCreateCover({image,expectedScore,sensitive,category,stats,key=ENV.IMGBB_KEY,dry=DRY,create=Card.createEditorialCover}){
-  if(image||dry||mediaMode||!key||!Number.isFinite(expectedScore)||expectedScore<MIN_SCORE||
-      (stats.coverAttempts||0)>=5)return image||null;
-  stats.coverAttempts=(stats.coverAttempts||0)+1;
+async function maybeCreateCover({image,expectedScore,sensitive,category,stats,key=ENV.IMGBB_KEY,dry=DRY,create=Card.createEditorialCover,fallback=Card.createStaticCover}){
+  if(image||dry||mediaMode||!Number.isFinite(expectedScore)||expectedScore<MIN_SCORE)return image||null;
   const safeCategory=!sensitive&&HB.CATS.includes(category)&&category!=="Son Dakika"?category:"Haber";
-  return await create({title:"Haber Kadrajı "+randomBytes(16).toString("hex"),category:safeCategory},key);
+  if(key&&!stats.coverUploadDisabled&&(stats.coverAttempts||0)<5){
+    stats.coverAttempts=(stats.coverAttempts||0)+1;
+    const cover=await create({title:"Haber Kadrajı "+randomBytes(16).toString("hex"),category:safeCategory},key,undefined,reason=>log("Özgün kart tanısı:",reason));
+    if(cover)return cover;
+    stats.coverUploadDisabled=true;
+  }
+  const result=await fallback(safeCategory);
+  if(result)log("Özgün sabit yedek kart doğrulandı:",safeCategory);
+  else log("Özgün sabit yedek kart doğrulanamadı.");
+  return result;
 }
 async function processCluster(cluster, hist, token, stats, blogRows, reviewCtx=null) {
   const top=cluster.items.slice(0,4);
@@ -469,11 +488,12 @@ async function processCluster(cluster, hist, token, stats, blogRows, reviewCtx=n
   log("Kalite puanı: "+q.score+"/100 — "+data.title);
   q.checks.filter(c=>!c.ok).forEach(c=>log("  eksik:",c.fix));
   if(q.score<MIN_SCORE){stats.skip.push("kalite düşük ("+q.score+")");return false;}
-  const isDraft=primaryOnly||coverSensitive||!liveAllowed({publish:PUBLISH,score:q.score,sensitive,sourceCount,reviewedCount,orig,copied,image,seoValid:seo.valid});
-  if(primaryOnly)log("Resmî tek birincil duyuru: yalnız taslak (bağımsız ikinci kaynak değil).");
+  const singleOfficialApproved=approvedSingleOfficial(sources,primaryOnly,reviewedCount);
+  const isDraft=coverSensitive||!liveAllowed({publish:PUBLISH,score:q.score,sensitive,sourceCount,reviewedCount,orig,copied,image,seoValid:seo.valid,singleOfficialApproved});
+  if(primaryOnly)log(singleOfficialApproved?"Resmî açık lisanslı duyuru: tekil kaynak incelemesi tamamlandı.":"Resmî tek birincil duyuru: yalnız taslak (tekil açık lisanslı yayın incelemesi yok).");
   if(coverSensitive)log("Hassas konu tespit edildi, taslakta bırakıldı; özgün yedek görsel varsa nötr haber kartıdır.");
   if(!image)log("Telif kapısı: izinli görsel veya özgün kart yok, metin taslağı.");
-  if(reviewedCount<2)log("Telif kapısı: iki kaynak için editörce kullanım koşulları incelenmemiş, taslak.");
+  if(reviewedCount<2&&!singleOfficialApproved)log("Telif kapısı: iki kaynak için editörce kullanım koşulları incelenmemiş, taslak.");
   if(!seo.valid)log("SEO zorunlu kapı: açıklama, giriş veya kategori doğrulanamadı; yalnız taslak.");
   const content=composePost(payload,sources,image,seo.primary?relatedFor(seo.primary,hist):[]);
   let url = "",seoMetaState=seo.meta?"dry_run_editor_unverified":"missing_review_pending";
@@ -500,6 +520,48 @@ async function processCluster(cluster, hist, token, stats, blogRows, reviewCtx=n
   return true;
 }
 
+// Deterministic CC BY 4.0 official dataset: no LLM, no publisher photo, no
+// invented second source. Separate, narrowly verified source and dedup ledger.
+async function processEshot(hist,token,stats,blogRows,{candidate=Eshot.productionCandidate,cover=Card.createStaticCover,insert=bloggerInsert,publish=PUBLISH,dry=DRY}={}){
+  if(dry||publish!=="live"||mediaMode)return false; // do not generate additional drafts when live is disabled
+  const p=await candidate(hist);
+  if(!p)return false;
+  if(p.status!=="VERIFIED_ESHOT_OPEN_DATA"||p.source.dataset!==Eshot.DATASET_URL||
+     p.source.url!==Eshot.DATA_URL||p.source.licenseUrl!==Eshot.LICENSE_URL||
+     p.source.license!=="CC BY 4.0"||p.category!=="Yaşam"||
+     !/^[a-f0-9]{64}$/.test(p.sourceEvidenceSha256)||!p.rows?.length||
+     !SEO.validDescription(p.description,"İzmir ESHOT")||!SEO.leadingParagraph(Rights.cleanModelBody(p.html)))return false;
+  if(findTitleDup(p.title,hist,blogRows||[])||(hist.pendingInsert||[]).some(x=>similarTitle(x.title||"",p.title)))return false;
+  // No public use until the exact deterministic candidate passes the source and card checks.
+  const image=await cover("Yaşam");
+  if(!Card.isGeneratedCover(image)){stats.skip.push("ESHOT: doğrulanmış özgün kart yok");return false;}
+  const body=p.html.replace(/<p>Kaynak:[\s\S]*?<\/p>$/,"")+
+    "<p>Kaynak veriler CC BY 4.0 kapsamında kullanılmıştır. Kayıtlar tekilleştirilmiş, tarih filtresi uygulanmış ve özgün bir özet hazırlanmıştır.</p>";
+  const src=[
+    {source:"ESHOT / İzmir Büyükşehir Belediyesi",title:"Otobüs hattına ait duyurular",link:Eshot.DATASET_URL},
+    {source:"ESHOT açık veri dosyası",title:"Duyuru kayıtları (CSV)",link:Eshot.DATA_URL},
+    {source:"İzmir Büyükşehir Belediyesi",title:"Açık veri kullanım lisansı (CC BY 4.0)",link:Eshot.LICENSE_URL}
+  ];
+  const content=composePost({title:p.title,htmlBody:body,metaDescription:p.description,primaryCategory:p.category},src,image,relatedFor(p.category,hist));
+  if(!content.includes(image.assetUrl)||!content.includes(Eshot.LICENSE_URL)||!content.includes(Eshot.DATA_URL))throw Error("ESHOT kaynak/görsel aktarımı doğrulanamadı");
+  const pending={newsReference:p.id,title:p.title,eshotRowIds:p.rows.map(r=>r.id),ts:Date.now(),state:"editor_reconciliation_pending"};
+  function rememberPending(){
+    hist.pendingInsert=hist.pendingInsert||[];
+    if(!hist.pendingInsert.some(x=>x.newsReference===pending.newsReference))hist.pendingInsert.push(pending);
+    Eshot.rememberSeen(hist,pending);
+  }
+  let res;
+  try{res=await insert(token,{title:p.title,content,labels:["Yaşam","İzmir","ESHOT"],isDraft:false,metaDescription:p.description});}
+  catch(e){if(e.definiteRejected!==true)rememberPending();throw e;}
+  const url=Rights.articleUrl(res.url);
+  if(!url||!url.startsWith(BLOG_URL+"/")){rememberPending();throw Error("ESHOT yayın sonucu URL ile doğrulanamadı; yeniden gönderilmeyecek.");}
+  const entry=Eshot.historyEntry(p,{isDraft:false,url,visualTier:"B-original",seoMetaState:res.seoMetaState});
+  Eshot.rememberSeen(hist,entry);hist.items.push(entry);
+  stats.live++;
+  log("ESHOT açık veri yayını kaydedildi:",url);
+  return true;
+}
+
 async function main(testOptions={}) {
   if(mediaMode){log("Telif kapısı: otomatik galeri/video kapalı; API çağrısı yapılmadı.");return;}
   if (!BLOG_ID && !DRY) throw new Error("BLOG_ID tanımlı değil.");
@@ -523,6 +585,10 @@ async function main(testOptions={}) {
   if(!DRY&&!reviewCtx)log("Görsel aday sicili okunamadı; keşif kapalı, mevcut izin kapısı ve B korunur.");
   let done = 0, aiFails = 0, aiDown = false;
   try {
+    if(!DRY&&PUBLISH==="live"&&done<room){
+      try{if(await processEshot(hist,token,stats,blogRows))done++;}
+      catch(e){stats.skip.push("ESHOT güvenli durduruldu");log("ESHOT güvenli durduruldu:",safeLog(e.message).slice(0,180));}
+    }
     for (const c of clusters) {
       if (done >= room || (mediaMode && done>=1)) break;
       if(officialOnlyCluster(c)&&(stats.primaryAttempts||0)>=1){stats.skip.push("tek resmî kaynak çalışma sınırı");continue;}
@@ -554,7 +620,8 @@ async function main(testOptions={}) {
   return stats;
 }
 
-module.exports = { maybeCreateCover, similarTitle, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, mainText, originality, relatedFor, SENSITIVE_RE, safeLog, liveAllowed, liveCandidate, articleContext, processCluster, main, eligibleCluster, prioritizeOfficial, loadFeeds };
+module.exports = { processEshot, approvedSingleOfficial, maybeCreateCover, similarTitle, bloggerInsert, parseFeed, buildPrompt, composePost, findDup, mainText, originality, relatedFor, SENSITIVE_RE, safeLog, liveAllowed, liveCandidate, articleContext, processCluster, main, eligibleCluster, prioritizeOfficial, loadFeeds };
 if (require.main === module) {
   main().catch((e) => { console.error(safeLog(e.message)); process.exit(1); });
 }
+

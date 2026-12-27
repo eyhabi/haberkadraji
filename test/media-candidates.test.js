@@ -154,7 +154,7 @@ async function test(){
  assert.equal(await B.processCluster(cluster,h,"fake",stats,[],cctx),true);
  assert.equal(stats.draft,1);assert.equal(stats.live,0);assert.equal(h.items[0].visualTier,"text-only");
  assert.ok(cctx.state.candidates.every(c=>c.approved===false&&c.newsReference===h.items[0].newsReference));
- assert.ok(calls.every(u=>u===sources[0].link||u===sources[1].link||u.startsWith("https://generativelanguage.googleapis.com/")||u.startsWith("https://commons.wikimedia.org/w/api.php?")||u.startsWith("https://www.googleapis.com/blogger/")));
+ assert.ok(calls.every(u=>u===sources[0].link||u===sources[1].link||u.startsWith("https://generativelanguage.googleapis.com/")||u.startsWith("https://commons.wikimedia.org/w/api.php?")||u.startsWith("https://www.googleapis.com/blogger/")||u.startsWith("https://raw.githubusercontent.com/eyhabi/haberkadraji/f324ac2ad1e6cb99858f834069e087e8b0ab6d01/assets/editorial-fallback/")));
  assert.equal(cctx.calls,1);
  assert.equal(liveCalls,0);
  console.log("P0c: kaynak fotoğrafı / onaylı alternatif / B kapısı, strict Commons metadata, aday kuyruğu, cache/dedup, Retry-After, taslak ilişki ve mock end-to-end geçti.");

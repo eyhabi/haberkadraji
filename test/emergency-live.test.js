@@ -1,0 +1,33 @@
+"use strict";
+const assert=require("node:assert/strict"), fs=require("node:fs");
+process.env.PUBLISH="live";delete process.env.DRY_RUN;process.env.BLOG_URL="https://haberkadraji.blogspot.com";process.env.BLOG_ID="offline";
+const B=require("../run"),C=require("../lib/editorial-cover"),E=require("../lib/local-data-eshot");
+const png=fs.readFileSync(require("node:path").join(__dirname,"../assets/editorial-fallback/yasam.png"));
+const fixture="HAT_NO;BASLIK;BASLAMA_TARIHI;BITIS_TARIHI\n46;46 NO.LU HATTIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİĞİ HAKKINDA;2026-12-25 10:00:00;2027-01-05 00:00:00\n";
+const now=Date.parse("2026-12-28T00:00:00+03:00");
+const mock=async(url)=>{if(url===E.METADATA_URL)return Response.json({success:true,result:{name:"otobus-hattina-ait-duyurular",organization:{name:"eshot"},license_id:"Izmir-Metropolitan-Municipality-License",license_url:E.LICENSE_URL,resources:[{url:E.DATA_URL,format:"CSV"}]}});if(url===E.LICENSE_URL)return new Response("Creative Commons Atıf 4.0 Uluslararası Lisansı; ticari amaç da dahil",{headers:{"content-type":"text/html"}});if(url===E.DATA_URL)return new Response(fixture,{headers:{"content-type":"text/csv"}});throw Error("unexpected");};
+const candidate=hist=>E.productionCandidate(hist,{now,fetcher:mock});
+async function run(){
+  const valid=await C.createStaticCover("Yaşam",async(url,opts)=>{assert.ok(url.endsWith("/yasam.png"));assert.equal(opts.redirect,"error");return new Response(png,{headers:{"content-type":"image/png"}})});
+  assert.ok(C.isGeneratedCover(valid));assert.ok(!C.isGeneratedCover({...valid}));
+  assert.equal(await C.createStaticCover("Spor",async()=>new Response(png,{headers:{"content-type":"image/png"}})),null);
+  const cover=async()=>valid;
+  const gate={publish:"live",score:100,sensitive:false,sourceCount:1,reviewedCount:1,orig:0,copied:false,image:valid,seoValid:true};
+  assert.equal(B.liveAllowed(gate),false);assert.equal(B.liveAllowed({...gate,singleOfficialApproved:true}),true);
+  assert.equal(B.liveAllowed({...gate,singleOfficialApproved:true,reviewedCount:0}),false);
+  assert.equal(B.approvedSingleOfficial([{verified:true,official:{id:"official-ecb-press",sourceDateKind:"published"}}],true,1),false);
+  assert.equal(B.approvedSingleOfficial([{verified:true,official:{id:"official-govuk-turkiye",sourceDateKind:"published"}}],true,1),true);
+  let posts=0;
+  const insert=async(token,p)=>{posts++;assert.equal(p.isDraft,false);assert.ok(p.content.includes(E.LICENSE_URL)&&p.content.includes(E.DATA_URL)&&p.content.includes(valid.assetUrl));assert.ok(p.labels.includes("Yaşam"));return{url:"https://haberkadraji.blogspot.com/2026/12/eshot-test.html",seoMetaState:"api_accepted_editor_unverified"}};
+  const hist={items:[]},stats={live:0,skip:[]};
+  assert.equal(await B.processEshot(hist,"test",stats,[],{candidate,cover,insert,publish:"draft"}),false);
+  assert.equal(await B.processEshot(hist,"test",stats,[],{candidate,cover:async()=>null,insert}),false);assert.equal(posts,0);
+  assert.equal(await B.processEshot(hist,"test",stats,[],{candidate,cover,insert}),true);
+  assert.equal(stats.live,1);assert.equal(hist.eshotSeen.length,1);assert.equal(hist.items[0].draft,false);
+  assert.equal(await B.processEshot(hist,"test",stats,[],{candidate,cover,insert}),false);assert.equal(posts,1);
+  const pending={items:[]};
+  await assert.rejects(B.processEshot(pending,"test",{live:0,skip:[]},[],{candidate,cover,insert:async()=>{throw Error("timeout")}}));
+  assert.equal(pending.pendingInsert.length,1);assert.equal(await B.processEshot(pending,"test",{live:0,skip:[]},[],{candidate,cover,insert}),false);
+  console.log("Emergency tests passed: immutable verified cover, single official gate, ESHOT live, pending dedup.");
+}
+run().catch(e=>{console.error(e);process.exitCode=1});
