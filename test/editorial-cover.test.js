@@ -42,7 +42,7 @@ async function test(){
   for(const v of [{reviewedCount:0},{reviewedCount:1},{sourceCount:1},{score:80},{sensitive:true},{copied:true},{orig:0.2},{publish:"draft"}])
     assert.equal(B.liveAllowed({...input,image:cover,...v}),false);
   const rendered=B.composePost({title,metaDescription:"Özet",htmlBody:"<p>Haber.</p><img src='https://wire.example/protected.jpg'>"},sources,cover);
-  assert.ok(rendered.includes(cover.assetUrl)&&rendered.includes("Temsili, özgün haber kartı")&&!rendered.includes("wire.example"));
+  assert.ok(rendered.includes(cover.assetUrl)&&rendered.includes("Temsili, özgün illüstrasyon")&&!rendered.includes("wire.example"));
   assert.ok(!B.composePost({title,htmlBody:"<p>Haber</p>"},sources,fake).includes("forged.png"));
   for(const bad of [
     {url:"https://wire.example/protected.png",width:"1200",height:"630"},

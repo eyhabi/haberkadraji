@@ -388,9 +388,9 @@ async function processCluster(cluster, hist, token, stats, blogRows) {
   const reviewedCount=Rights.reviewedSourceCount(sources);
   const sourceCount=Rights.independentSources(sources);
   // The source rights gate is never relaxed. Only a fully eligible LIVE candidate
-  // may use free ImgBB capacity for a locally generated illustration. No draft uploads.
+  // may use free ImgBB capacity for a locally generated illustration. The verified real photo is always first; no draft uploads.
   const quality=imageRecord=>HB.validateDraft({...payload,imageAlt:imageRecord?.alt||""},{minWords:250,minH2:2,needFaq:false,hasImage:!!imageRecord,noSources:true});
-  const expectedScore=quality({alt:"Haber Kadrajı özgün, temsili haber kartı"}).score;
+  const expectedScore=quality({alt:"Haber Kadrajı özgün, temsili görsel; olay fotoğrafı değildir."}).score;
   if(!image&&!DRY&&expectedScore>=MIN_SCORE&&liveCandidate({publish:PUBLISH,score:expectedScore,sensitive,sourceCount,reviewedCount,orig,copied})){
     image=await Card.createEditorialCover({title:data.title,category:cluster.category},ENV.IMGBB_KEY);
     if(!image)log("Özgün haber kartı üretilemedi/yüklenemedi; görselsiz taslak.");

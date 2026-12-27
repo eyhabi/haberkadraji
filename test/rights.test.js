@@ -41,16 +41,32 @@ const sources=[
  {source:"İkinci Kaynak", title:"Kurul haberi",link:"https://second.example/news-2",text,verified:true,media:{mp4:"https://wire.example/protected.mp4"}}
 ];
 assert.equal(R.approvedImage(sources),null);
-const approved={kind:"image",approved:true,embedPermission:true,commercialUse:true,assetUrl:"https://licensed.example/cover.jpg",
+const approved={kind:"image",visualType:"photo",approved:true,embedPermission:true,commercialUse:true,photoRelevant:true,otherRightsChecked:true,relation:"archive",photoDate:"2020",contextEvidence:"Editör fotoğrafın aynı yerle ilişkisini belgeledi.",contextEvidenceUrl:"https://licensed.example/context",filePageUrl:"https://licensed.example/file-page",assetUrl:"https://licensed.example/cover.jpg",
  sourceUrl:sources[0].link,evidenceUrl:"https://licensed.example/rights",licenseUrl:"https://creativecommons.org/licenses/by/4.0/",
  license:"CC-BY-4.0",author:"Örnek Eser Sahibi",alt:"Doğrulanmış örnek kapak",approvedBy:"Test Editörü",approvedDate:"2020-01-01"};
 assert.equal(R.approvedImage(sources,[approved]).assetUrl,approved.assetUrl);
 for(const bad of [{...approved,approved:false},{...approved,commercialUse:false},{...approved,embedPermission:false},{...approved,author:""},
- {...approved,sourceUrl:"https://unrelated.example/news"},{...approved,license:"CC-BY-NC-4.0"},{...approved,licenseUrl:"http://invalid.example"},{...approved,assetUrl:"https://wire.example/protected.mp4"}]){
+ {...approved,sourceUrl:"https://unrelated.example/news"},{...approved,license:"CC-BY-NC-4.0"},{...approved,licenseUrl:"http://invalid.example"},{...approved,assetUrl:"https://wire.example/protected.mp4"},
+ {...approved,photoRelevant:false},{...approved,otherRightsChecked:false},{...approved,visualType:"illustration"},{...approved,relation:"current-event"},
+ {...approved,contextEvidence:""},{...approved,contextEvidenceUrl:""},{...approved,filePageUrl:""},{...approved,photoDate:"2020-02-31"}]){
  assert.equal(R.approvedImage(sources,[bad]),null);
 }
+assert.equal(R.approvedImage(sources.map(s=>({...s,verified:false})),[approved]),null);
+const commons={...approved,filePageUrl:"https://commons.wikimedia.org/wiki/File:Sample-city.jpg",
+ assetUrl:"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sample-city.jpg/1280px-Sample-city.jpg",
+ evidenceUrl:"https://commons.wikimedia.org/wiki/File:Sample-city.jpg",
+ license:"CC0-1.0",licenseUrl:"https://creativecommons.org/publicdomain/zero/1.0/"};
+assert.ok(R.approvedRecord(commons));
+assert.equal(R.approvedRecord({...commons,assetUrl:"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Other.jpg/1280px-Other.jpg"}),null);
+assert.equal(R.approvedRecord({...commons,assetUrl:"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sample-city.jpg/1280px-Other.jpg"}),null);
+assert.equal(R.approvedRecord({...commons,assetUrl:"https://not-wikimedia.example/Sample-city.jpg"}),null);
+const current={...approved,relation:"current-event",photoDate:"2020-01-01",eventDate:"2020-01-01"};
+assert.equal(R.approvedImage(sources,[approved,current]).relation,"current-event");
+assert.equal(R.approvedRecord({...current,eventDate:"2020-01-02"}),null);
 const credit=R.figureHtml(approved);
-assert.ok(credit.includes(approved.author)&&credit.includes(approved.licenseUrl)&&credit.includes(approved.evidenceUrl));
+assert.ok(credit.includes(approved.author)&&credit.includes(approved.licenseUrl)&&credit.includes(approved.evidenceUrl)&&credit.includes(approved.filePageUrl));
+assert.ok(credit.includes("Arşiv fotoğrafı")&&credit.includes("Çekim: 2020"));
+assert.ok(R.figureHtml({...approved,relation:"representative",photoDate:""}).includes("Temsili fotoğraf · Çekim tarihi belirtilmedi"));
 const body=B.composePost({title:"Örnek",metaDescription:"Özet",htmlBody:html},sources,approved,[],html,html,html);
 assert.ok(!/wire\.example|licensed\.example|<(?:img|video|iframe|svg|picture|object)|"image":/.test(body));
 assert.ok(body.includes(sources[0].link)&&body.includes(sources[1].link)&&body.includes("Kaynaklar"));

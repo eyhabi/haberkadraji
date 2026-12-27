@@ -1,30 +1,33 @@
 """Original 1200x630 Haber Kadrajı editorial card. Local raster only; no network."""
 import io
+import hashlib
 import json
 import sys
 import unicodedata
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, __version__ as PIL_VERSION
+from PIL import Image, ImageDraw, ImageFont, ImageOps, __version__ as PIL_VERSION
 if PIL_VERSION != "13.0.0":
     raise RuntimeError("Pillow 13.0.0 required for deterministic card rendering")
 
 W, H = 1200, 630
 FONT = Path(__file__).resolve().parents[1] / "assets" / "fonts" / "HKEditorialSans-Bold.ttf"
+# Each palette is (dark base, deep category tint, pale accent, original geometry).
 PALETTES = {
-    "Gündem": ("#AC2538", "#F8E6E6", "newspaper"),
-    "Son Dakika": ("#B51F31", "#FAE2E6", "clock"),
-    "Ekonomi": ("#176950", "#E4F3EA", "economy"),
-    "Spor": ("#A64B18", "#FCEBDD", "sport"),
-    "Teknoloji": ("#3C50A1", "#E8EDFA", "chip"),
-    "Dünya": ("#186C80", "#E1F2F4", "globe"),
-    "Sağlık": ("#21736B", "#E4F3F0", "pulse"),
-    "Kültür-Sanat": ("#88531F", "#F7ECDD", "book"),
-    "Magazin": ("#923B73", "#F8E7F1", "spark"),
-    "Yaşam": ("#556B31", "#EDF1DF", "leaf"),
-    "Amasya": ("#66512D", "#F0E9D9", "landscape"),
+    "Gündem": ("#101B2D","#58263E","#F3B4C7","newspaper"),
+    "Son Dakika": ("#151B29","#692331","#FFC1C5","clock"),
+    "Ekonomi": ("#13251F","#1A5445","#B1E8CD","economy"),
+    "Spor": ("#271D19","#693820","#FFD2A6","sport"),
+    "Teknoloji": ("#171C35","#34396C","#BFCBFF","chip"),
+    "Dünya": ("#102331","#1C5266","#ABDFEC","globe"),
+    "Sağlık": ("#152B2B","#20564F","#B7EAE0","pulse"),
+    "Kültür-Sanat": ("#292218","#674A2A","#FFE0A6","book"),
+    "Magazin": ("#291C32","#603253","#F3C0E1","spark"),
+    "Yaşam": ("#20291B","#485B30","#D3E7AF","leaf"),
+    "Amasya": ("#2B261C","#5D482D","#F1DAAE","landscape"),
 }
-DEFAULT = ("#334A5D", "#E9F0F2", "newspaper")
-BG, INK, SUB, BRAND = "#FCFAF7", "#192431", "#425364", "#A72738"
+DEFAULT = ("#182332","#354C5C","#D1E0EA","newspaper")
+LABEL_BOX=(465,32,735,86)
+ICON_BOX=(472,108,728,363)
 
 def font(size):
     return ImageFont.truetype(str(FONT), size)
@@ -41,30 +44,6 @@ def clean(value, limit=180):
     if any(unicodedata.category(c) in ("Cc", "Cf", "Cs") for c in value) or "<" in value or ">" in value:
         return ""
     return value
-
-def txt(draw, point, value, size, fill=INK):
-    draw.text(point, value, font=font(size), fill=fill, anchor="lt")
-
-def wrap_title(draw, value, max_width=720):
-    for size in (58, 54, 50, 46, 42, 38):
-        f = font(size)
-        lines, line = [], ""
-        for word in value.split(" "):
-            proposed = f"{line} {word}".strip()
-            if draw.textlength(proposed, font=f) <= max_width:
-                line = proposed
-            elif line and draw.textlength(word, font=f) <= max_width:
-                lines.append(line)
-                line = word
-            else:
-                lines = []
-                line = ""
-                break
-        if line:
-            lines.append(line)
-        if 1 <= len(lines) <= 4 and " ".join(lines) == value:
-            return size, lines
-    return 44, ["Haberin ayrıntıları", "Haber Kadrajı'nda"]
 
 def icon(draw, kind, color):
     # Original geometric pictograms, intentionally non-photographic and non-data-bearing.
@@ -125,42 +104,36 @@ def icon(draw, kind, color):
 def render_card(payload):
     if not isinstance(payload, dict):
         raise ValueError("invalid card input")
-    title = clean(payload.get("title"))
-    category = clean(payload.get("category"), 32)
+    title=clean(payload.get("title"))
+    category=clean(payload.get("category"),32)
     if not title:
         raise ValueError("unsupported title")
-    if category not in PALETTES:
-        category = "Haber"
-    accent, pale, kind = PALETTES.get(category, DEFAULT)
-    image = Image.new("RGB", (W,H), BG)
-    draw = ImageDraw.Draw(image)
-    draw.rectangle((0,0,W,10), fill=BRAND)
-    draw.rounded_rectangle((846,53,1152,577), radius=32, fill=pale)
-    draw.line((874,132,1124,132), fill=accent, width=3)
-    draw.line((874,460,1124,460), fill=accent, width=3)
-    icon(draw,kind,accent)
-    # Plain original brand typography: no downloaded logo or third-party media.
-    txt(draw,(57,49),"HABER",32,BRAND)
-    txt(draw,(196,49),"KADRAJI",32,INK)
-    draw.line((58,92,775,92), fill="#D9DCE0", width=2)
-    badge_font=font(22)
-    # Use category itself (with original Turkish spelling) for display.
-    badge=category
-    badge_width=int(draw.textlength(badge,font=badge_font))+36
-    draw.rounded_rectangle((58,126,58+badge_width,169),radius=16,fill=accent)
-    txt(draw,(76,137),badge,22,"#FFFFFF")
-    size, lines=wrap_title(draw,title)
-    top=202 if len(lines)>=3 else 227
-    f=font(size)
-    for i,line in enumerate(lines):
-        point=(58,top+i*(size+14))
-        draw.text(point,line,font=f,fill=INK,anchor="lt")
-        assert draw.textbbox(point,line,font=f,anchor="lt")[2] <= 810
-    draw.line((58,514,775,514),fill="#D9DCE0",width=2)
-    txt(draw,(58,535),"TEMSİLİ • ÖZGÜN HABER KARTI",23,SUB)
-    txt(draw,(872,485),"HABER",21,accent)
-    txt(draw,(872,516),"KADRAJI",21,accent)
-    # No EXIF/source claims; deterministic raster generated entirely in memory.
+    base,tint,accent,kind=PALETTES.get(category,DEFAULT)
+    # Headline is used only as a deterministic seed, never rasterized. The existing site theme draws titles and brand.
+    seed=hashlib.sha256(title.encode("utf-8")).digest()
+    field=Image.linear_gradient("L").resize((W,H)).rotate(180)
+    image=ImageOps.colorize(field,black=base,white=tint)
+    # Soft geometry, not a photograph, map, chart or statistic. The lower area stays dark for theme overlays.
+    halo=Image.radial_gradient("L").resize((W,H),Image.Resampling.BICUBIC)
+    halo=ImageOps.invert(halo).point(lambda v: v*0.16)
+    layer=Image.new("RGB",(W,H),accent)
+    image.paste(layer,(0,0),halo)
+    draw=ImageDraw.Draw(image,"RGBA")
+    for i in range(3):
+        inset=30+i*86+(seed[i+2]%15)
+        draw.line((inset,0,inset+280,410),fill=(*Image.new("RGB",(1,1),accent).getpixel((0,0)),16),width=2)
+    # Category symbol above title overlay safe zone, horizontally centered for narrow center crop.
+    symbol=Image.new("RGBA",(W,H),(0,0,0,0))
+    icon(ImageDraw.Draw(symbol),kind,accent)
+    cropped=symbol.crop((890,165,1146,420))
+    image.paste(cropped,(ICON_BOX[0],ICON_BOX[1]),cropped)
+    # Explicit representative label, in the upper center common to landscape and center-cropped cards.
+    draw=ImageDraw.Draw(image)
+    draw.rounded_rectangle(LABEL_BOX,radius=17,fill="#111B27",outline=accent,width=2)
+    label="TEMSİLİ GÖRSEL"
+    f=font(25)
+    draw.text((600,59),label,font=f,fill="#FFFFFF",anchor="mm")
+    # No text headline, logo, category word or event claim. Article figcaption repeats the representative status.
     out=io.BytesIO();image.save(out,format="PNG",compress_level=8)
     return out.getvalue()
 
