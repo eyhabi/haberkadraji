@@ -1,120 +1,6 @@
 {
   "items": [
     {
-      "title": "İstanbul Beyoğlu'nda metruk bina çöktü: 1 yaralı",
-      "srcTitles": [
-        "Beyoğlu'nda metruk bina çöktü",
-        "Beyoğlu'nda metruk bina çöktü",
-        "Beyoğlu'nda 3 katlı metruk bina çöktü: 1 kişiyi arama çalışmaları sürüyor",
-        "Beyoğlu'nda metruk bina çöktü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/beyoglunda-metruk-bina-coktu-3507342",
-        "https://www.ntv.com.tr/turkiye/beyoglunda-metruk-bina-coktu-1755661",
-        "https://www.hurriyet.com.tr/gundem/beyoglunda-3-katli-metruk-bina-coktu-1-kisiyi-arama-calismalari-suruyor-43415001",
-        "https://www.trthaber.com/haber/turkiye/beyoglunda-metruk-bina-coktu-966637.html"
-      ],
-      "ts": 1797332491872,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/istanbul-beyoglunda-metruk-bina-coktu-1.html",
-      "metaDescription": "İstanbul Beyoğlu Çukur Mahallesi'nde 3 katlı metruk bina çöktü. Mahsur kalan bir kişi ekiplerin çalışmasıyla kurtarılarak hastaneye kaldırıldı.",
-      "focusKeyword": "metruk bina çöktü"
-    },
-    {
-      "title": "Emine Erdoğan, Miami'deki G20 Zirvesi'nde Lider Eşleriyle Buluştu",
-      "srcTitles": [
-        "G20 Zirvesi! Emine Erdoğan, Melania Trump'ın yemeğine katıldı",
-        "Emine Erdoğan Melania Trump'ın yemeğine katıldı",
-        "Emine Erdoğan, Melania Trump'ın ev sahipliğinde düzenlenen yemeğe katıldı",
-        "Emine Erdoğan, Melania Trump'ın düzenlediği etkinliğe katıldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/g20-zirvesi-emine-erdogan-melania-trumpin-yemegine-katildi-3507257",
-        "https://www.haberturk.com/dunya/emine-erdogan-g20-liderler-zirvesi-kapsaminda-melania-trump-in-ev-sahipliginde-duzenlenen-yemege-katildi-3935064",
-        "https://www.trthaber.com/haber/gundem/emine-erdogan-melania-trumpin-ev-sahipliginde-duzenlenen-yemege-katildi-966605.html",
-        "https://www.ntv.com.tr/dunya/emine-erdogan-melania-trumpin-duzenledigi-etkinlige-katildi-1755543"
-      ],
-      "ts": 1797332497756,
-      "score": 85,
-      "originality": 23,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Emine Erdoğan, ABD'nin Miami kentindeki G20 Liderler Zirvesi kapsamında Melania Trump'ın ev sahipliğinde düzenlenen öğle yemeğine katıldı.",
-      "focusKeyword": "Emine Erdoğan"
-    },
-    {
-      "title": "66 ilde yasa dışı bahis operasyonu: 1012 şüpheli yakalandı",
-      "srcTitles": [
-        "Bakan Çiftçi ile Bakan Gürlek açıkladı: 66 ilde yasa dışı bahis operasyonu! 1012 şüpheli yakalandı",
-        "66 ilde yasa dışı bahis operasyonlarında 1012 şüpheli yakalandı",
-        "66 ilde yasa dışı bahis operasyonu! Bakan Çiftçi ile Bakan Gürlek'ten açıklama: 77 milyar 200 milyon TL işlem hacmi tespit edildi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bakan-ciftci-ile-bakan-gurlek-acikladi-66-ilde-yasa-disi-bahis-operasyonu-1012-supheli-yakalandi-3507255",
-        "https://www.aa.com.tr/tr/gundem/66-ilde-yasa-disi-bahis-operasyonlarinda-1012-supheli-yakalandi/4159606",
-        "https://www.hurriyet.com.tr/gundem/66-ilde-yasa-disi-bahis-operasyonu-bin-12-supheli-yakalandi-bakan-ciftci-ile-bakan-gurlekten-aciklama-43414799"
-      ],
-      "ts": 1797332505984,
-      "score": 85,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/66-ilde-yasa-ds-bahis-operasyonu-1012.html",
-      "metaDescription": "Türkiye genelinde 66 ilde gerçekleştirilen yasa dışı bahis operasyonunda 1012 şüpheli yakalanırken, 77,2 milyar TL işlem hacmi tespit edildi.",
-      "focusKeyword": "yasa dışı bahis operasyonu"
-    },
-    {
-      "title": "Selçuk İnan'dan Kocaelispor'da kariyer rekoru",
-      "srcTitles": [
-        "Selçuk İnan'dan Kocaelispor'da kariyer rekoru",
-        "Selçuk İnan'dan kariyer rekoru!",
-        "Selçuk İnan'dan Kocaelispor'da kariyer rekoru"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/selcuk-inandan-kocaelisporda-kariyer-rekoru-43414770",
-        "https://www.haberturk.com/spor/kocaelispor-da-selcuk-inan-dan-kariyer-rekoru-3935086",
-        "https://www.aa.com.tr/tr/spor/selcuk-inandan-kocaelisporda-kariyer-rekoru/4159459"
-      ],
-      "ts": 1797332526886,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/selcuk-inandan-kocaelisporda-kariyer.html",
-      "metaDescription": "Kocaelispor teknik direktörü Selçuk İnan, 7 maçlık yenilmezlik serisiyle kariyer rekoru kırarken takımını Süper Lig'de üst sıralara taşıdı.",
-      "focusKeyword": "Selçuk İnan"
-    },
-    {
-      "title": "2027 Asgari Ücret İkinci Toplantısı Gerçekleştirildi",
-      "srcTitles": [
-        "ASGARİ ÜCRET İKİNCİ TOPLANTISI BUGÜN MÜ? 2027 Asgari Ücret Ne Kadar Olacak? İlk Toplantı Sona Erdi, Gözler İkinci Toplantıda",
-        "Asgari Ücret Tespit Komisyonu ikinci toplantısı sona erdi",
-        "Asgari Ücret Tespit Komisyonu ikinci toplantısını yaptı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/asgari-ucret-ikinci-toplanti-ne-zaman-2027-asgari-ucret-ne-kadar-olacak-ilk-toplanti-sona-erdi-gozler-ikinci-toplantida-3505951",
-        "https://www.trthaber.com/haber/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisi-sona-erdi-966609.html",
-        "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-yapti/4159291"
-      ],
-      "ts": 1797332548488,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2027-asgari-ucret-ikinci-toplants.html",
-      "metaDescription": "2027 asgari ücret belirleme çalışmaları kapsamında Asgari Ücret Tespit Komisyonu ikinci toplantısını tamamladı. Detaylar haberimizde.",
-      "focusKeyword": "2027 asgari ücret"
-    },
-    {
       "title": "Yunan Basınında: Türkiye'nin F-35 Programına Dönüşü Ege'yi Etkiler",
       "srcTitles": [
         "Yunan basını: Türkiye'nin F-35 programına dönüşü Ege'de gücünü artıracak",
@@ -12683,6 +12569,112 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Bolu Mudurnu'da karlı yolda kontrolden çıkan ATV'nin uçuruma yuvarlanması sonucu MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, bir kişi yaralandı",
       "focusKeyword": "Mesut Gönül"
+    },
+    {
+      "title": "İstanbul Sarıyer'de Üç Otomobilin Karıştığı Kazada 9 Kişi Yaralandı",
+      "srcTitles": [
+        "İstanbul'da üç otomobilin karıştığı kazada 9 kişi yaralandı",
+        "Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı",
+        "Sarıyer'de kavşaktan çıkan otomobilin neden olduğu kazada 9 kişi yaralandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html",
+        "https://www.hurriyet.com.tr/gundem/sariyerde-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-43428353",
+        "https://www.haberler.com/3-sayfa/sariyer-de-kavsaktan-cikan-otomobilin-neden-oldugu-20565258-haberi/"
+      ],
+      "ts": 1798349475822,
+      "score": 80,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Sarıyer'de üç otomobilin karıştığı zincirleme trafik kazasında 9 kişi yaralandı. Yaralılar hastaneye kaldırıldı.",
+      "focusKeyword": "İstanbul Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı"
+    },
+    {
+      "title": "ABD'de bıçaklı saldırı: 3 çocuk ve bir kadın öldü",
+      "srcTitles": [
+        "ABD'de bıçaklı saldırı. 3 çocuk ile bir kadın öldü",
+        "ABD'de bıçaklı saldırı: 3'ü çocuk 4 kişi hayatını kaybetti",
+        "ABD'de bıçaklı saldırı: 4 kişi hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/abdde-bicakli-saldiri-3-cocuk-ile-bir-kadin-oldu-1757408",
+        "https://www.hurriyet.com.tr/dunya/abdde-bicakli-saldiri-3u-cocuk-4-kisi-hayatini-kaybetti-43428280",
+        "https://www.sabah.com.tr/dunya/abdde-bicakli-saldiri-4-kisi-hayatini-kaybetti-7730294"
+      ],
+      "ts": 1798349492687,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin Florida eyaletinde gerçekleşen bıçaklı saldırıda 3 çocuk ve bir kadın yaşamını yitirdi, 2 çocuk yaralandı.",
+      "focusKeyword": "ABD'de bıçaklı saldırı"
+    },
+    {
+      "title": "Kayserispor'da Ömer Erdoğan dönemi: Prensip anlaşması sağlandı",
+      "srcTitles": [
+        "Kayserispor'da Ömer Erdoğan dönemi!",
+        "Kayserispor Ömer Erdoğan ile anlaştı!",
+        "Kayserispor'da Ömer Erdoğan dönemi!"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/kayserispor-teknik-direktor-omer-erdogan-ile-prensipte-anlasti-3938082",
+        "https://www.hurriyet.com.tr/sporarena/kayserispor-omer-erdogan-ile-anlasti-43428203",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi"
+      ],
+      "ts": 1798349497771,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kayserisporda-omer-erdogan-donemi.html",
+      "metaDescription": "Trendyol 1. Lig ekibi Kayserispor, teknik direktör Ömer Erdoğan ile prensipte anlaştı. 1,5 yıllık sözleşme imzalanması beklenen Erdoğan kampa katılıyo",
+      "focusKeyword": "Kayserispor"
+    },
+    {
+      "title": "İzmir'de yeni hizmet seferberliği başlatıldı",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan 7 projeyi açıkladı: İzmir’de hizmet seferberliği başlatıyoruz",
+        "İzmir'de hizmet seferberliği başlatıyoruz"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-7-projeyi-acikladi-izmirde-hizmet-seferberligi-baslatiyoruz-43428293",
+        "https://www.sabah.com.tr/gundem/2026/12/27/izmirde-hizmet-seferberligi-baslatiyoruz"
+      ],
+      "ts": 1798349506792,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/izmirde-yeni-hizmet-seferberligi.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, İzmir'de yeni bir hizmet seferberliği başlatıldığını duyurarak eğitim, sağlık ve kentsel dönüşüm projelerini açıkladı.",
+      "focusKeyword": "İzmir'de yeni hizmet seferberliği"
+    },
+    {
+      "title": "Netanyahu'nun Çağrısıyla İsrail'de Protestolar Tırmandı",
+      "srcTitles": [
+        "Netanyahu İsrail’de sokakları karıştırdı",
+        "Soykırımcı Netanyahu yandaşları İsrail'i karıştırdı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/netanyahu-israilde-sokaklari-karistirdi-43428320",
+        "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-yandaslari-israili-karistirdi-968007.html"
+      ],
+      "ts": 1798349542807,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/netanyahunun-cagrsyla-israilde.html",
+      "metaDescription": "Eski İsrail Başbakanı Netanyahu'nun çağrısıyla Tel Aviv'de düzenlenen hükümet karşıtı protestolarda 123 kişi yaralandı, 29 kişi gözaltına alındı.",
+      "focusKeyword": "İsrail protestoları"
     }
   ],
   "skipped": [
