@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Ümit Özat, Erzincan Futbol Yatırımları ile sözleşme imzaladı",
-      "srcTitles": [
-        "Ümit Özat'tan Fenerbahçe maçı sözleri!",
-        "Erzincan Teknik Direktörü Ümit Özat'tan Fenerbahçe maçı açıklaması"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/16/umit-ozattan-fenerbahce-maci-sozleri",
-        "https://www.hurriyet.com.tr/sporarena/erzincan-teknik-direktoru-umit-ozat-fenerbahce-maci-festival-niteliginde-olacak-43416598"
-      ],
-      "ts": 1797444544827,
-      "score": 100,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/umit-ozat-erzincan-futbol-yatrmlar-ile.html",
-      "metaDescription": "Ümit Özat, Erzincan Futbol Yatırımları ile 1,5 yıllık sözleşme imzalayarak göreve başladı. Detaylar ve Fenerbahçe maçı açıklamaları haberimizde.",
-      "focusKeyword": "Ümit Özat"
-    },
-    {
       "title": "Fenerbahçe Kasımpaşa maçı hazırlıklarını sürdürüyor",
       "srcTitles": [
         "Fenerbahçe'de Kasımpaşa mesaisi devam etti!",
@@ -12623,6 +12603,29 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/putinden-donald-trumpa-guven-mesaj-ve.html",
       "metaDescription": "Rusya Devlet Başkanı Vladimir Putin, ABD Başkanı Donald Trump'a güvendiğini belirterek iki ülke arasındaki sorunların çözümünde ortak çalışma vurgusu ",
       "focusKeyword": "Donald Trump"
+    },
+    {
+      "title": "Kerem Aktürkoğlu'ndan Mert Hakan Yandaş'a veda mesajı",
+      "srcTitles": [
+        "Kerem Aktürkoğlu’ndan Mert Hakan Yandaş’a veda paylaşımı!",
+        "Kerem Aktürkoğlu'ndan Mert Hakan Yandaş'a duygulandıran mesaj"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/27/kerem-akturkoglundan-mert-hakan-yandasa-veda-paylasimi",
+        "https://www.haberler.com/spor/kerem-akturkoglundan-mert-hakan-yandasa-20566905-haberi/"
+      ],
+      "ts": 1798390878601,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kerem Aktürkoğlu, Fenerbahçe'den ayrılan Mert Hakan Yandaş için sosyal medya hesabından bir veda paylaşımı yaptı ve başarı diledi.",
+      "focusKeyword": "Kerem Aktürkoğlu",
+      "newsReference": "782abb33fc0af2dfe7a4c1c7",
+      "visualTier": "text-only",
+      "candidateCount": 1
     }
   ],
   "skipped": [
