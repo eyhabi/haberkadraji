@@ -44,16 +44,17 @@ async function test(){
  // Budget counts attempts, including hosting errors, and never calls the uploader for dry,
  // below quality, already covered, or missing key cases.
  let attempts=0;const budget={};
- const input={image:null,expectedScore:90,sensitive:false,category:"Ekonomi",stats:budget,key:"offline",dry:false,create:async(d,k)=>{
+ const input={image:null,expectedScore:90,sensitive:false,category:"Ekonomi",stats:budget,key:"offline",dry:false,fallback:async()=>null,create:async(d,k)=>{
   attempts++;assert.equal(d.category,"Ekonomi");assert.match(d.title,/^Haber Kadrajı [a-f0-9]{32}$/);assert.equal(k,"offline");return null;
  }};
  for(const v of [{dry:true},{expectedScore:0},{key:""},{image:{already:true}}])await B.maybeCreateCover({...input,...v});
  assert.equal(attempts,0);
  for(let i=0;i<8;i++)await B.maybeCreateCover(input);
- assert.equal(attempts,5);assert.equal(budget.coverAttempts,5);
+ assert.equal(attempts,1);assert.equal(budget.coverAttempts,1);assert.equal(budget.coverUploadDisabled,true);
  assert.equal(await B.maybeCreateCover({...input,stats:{},category:null,create:async(d)=>{assert.equal(d.category,"Haber");return null;}}),null);
  assert.equal(await B.maybeCreateCover({...input,stats:{},sensitive:true,create:async(d)=>{assert.equal(d.category,"Haber");return null;}}),null);
  assert.equal(B.liveAllowed({seoValid:true,publish:"live",score:100,sensitive:false,sourceCount:1,reviewedCount:0,orig:0,copied:false,image:{kind:"original-editorial-card"}}),false);
  console.log("Taslak B görseli, tek resmî kaynak taslakta kalır; mükerrer, güvenli kategori, deneme üst sınırı ve yayın kapısı geçti.");
 }
 test().catch(e=>{console.error(e);process.exitCode=1;});
+
