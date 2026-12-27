@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "title": "AK Parti Sözcüsü Çelik'ten İsrail'in Suriye'deki BM Saldırısına Tepki",
-      "srcTitles": [
-        "AK Parti Sözcüsü Çelik'ten İsrail'e tepki. \"Suriye'nin egemenliğine dönük saldırılar kabul edilemez\"",
-        "SON DAKİKA | AK Parti Sözcüsü Ömer Çelik'ten Katil İsrail'e tepki: Suriye’nin egemenliğine dönük saldırılar kabul edilemez",
-        "Ömer Çelik: Suriye'nin egemenliğine dönük saldırılar kabul edilemez",
-        "AK Parti Sözcüsü Çelik'ten İsrail'e tepki: Suriye’nin egemenliğine dönük saldırılar kabul edilemez"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/ak-parti-sozcusu-celikten-israile-tepki-suriyenin-egemenligine-donuk-saldirilar-kabul-edilemez-1755939",
-        "https://www.sabah.com.tr/gundem/2026/12/17/son-dakika-ak-parti-sozcusu-omer-celikten-katil-israile-tepki-suriyenin-egemenligine-donuk-saldirilar-kabul-edilemez",
-        "https://www.trthaber.com/haber/gundem/omer-celik-suriyenin-egemenligine-donuk-saldirilar-kabul-edilemez-966895.html",
-        "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-israile-tepki-suriyenin-egemenligine-donuk-saldirilar-kabul-edilemez-43417048"
-      ],
-      "ts": 1797507110579,
-      "score": 85,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "AK Parti Sözcüsü Çelik ve İletişim Başkanı Duran, İsrail'in Suriye'deki BM barış gücü yerleşkesine düzenlediği saldırıya tepki gösterdi.",
-      "focusKeyword": "AK Parti Sözcüsü Çelik"
-    },
-    {
       "title": "Zelenskiy Putin'in Moskova'daki müzakere davetini reddetti",
       "srcTitles": [
         "Zelenskiy Putin'in davetini reddetti",
@@ -12750,6 +12726,38 @@
       "metaDescription": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatili ertelenme iddialarını yalanlayarak açıklanan akademik takvimin aynen uygulanacağını bildirdi.",
       "focusKeyword": "yarıyıl tatili",
       "newsReference": "7cad766700d51cd622bfa2f4",
+      "visualTier": "text-only",
+      "candidateCount": 0
+    },
+    {
+      "title": "Fenerbahçe ve Galatasaray'dan olaylı kupa finali açıklaması",
+      "srcTitles": [
+        "Olaylı derbi sonrası Fenerbahçe ve Galatasaray arasındaki gerilim devam ediyor",
+        "Galatasaray'dan olaylı derbi sonrası Fenerbahçe'ye cevap!",
+        "Fenerbahçe'den olaylı derbi sonrası ilk açıklama!"
+      ],
+      "links": [
+        "https://www.haberler.com/spor/olayli-derbi-sonrasi-fenerbahce-ve-galatasaray-20567324-haberi/",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/27/galatasaraydan-olayli-derbi-sonrasi-fenerbahceye-cevap",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/27/fenerbahceden-olayli-derbi-sonrasi-ilk-aciklama"
+      ],
+      "officialReleaseKeys": [],
+      "officialSources": [],
+      "primaryOnly": false,
+      "ts": 1798410685397,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "sourceCategory": "Gündem",
+      "seoCategoryState": "matched",
+      "seoMetaState": "api_accepted_editor_unverified",
+      "seoDescriptionSource": "generated",
+      "url": "",
+      "metaDescription": "Kadınlar Basketbol Türkiye Kupası finalinde yaşanan olaylı derbi sonrası Fenerbahçe ve Galatasaray'dan karşılıklı açıklamalar geldi.",
+      "focusKeyword": "olaylı kupa finali",
+      "newsReference": "0a4640b7cbb0d7c9ad6da323",
       "visualTier": "text-only",
       "candidateCount": 0
     }
