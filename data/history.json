@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "title": "Yunan Basınında: Türkiye'nin F-35 Programına Dönüşü Ege'yi Etkiler",
-      "srcTitles": [
-        "Yunan basını: Türkiye'nin F-35 programına dönüşü Ege'de gücünü artıracak",
-        "Yunan basını: Türkiye'nin F35 programına dönüşü Ege'de gücünü artıracak",
-        "Yunan basını: Türkiye'nin F-35 programına dönüşü Ege'de gücünü artıracak"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/yunan-basini-turkiyenin-f-35-programina-donusu-egede-gucunu-artiracak-1755666",
-        "https://www.trthaber.com/haber/dunya/yunan-basini-turkiyenin-f-35-programina-donusu-egede-gucunu-artiracak-966639.html",
-        "https://www.aa.com.tr/tr/gundem/yunan-basini-turkiyenin-f-35-programina-donusu-egede-gucunu-artiracak/4159713"
-      ],
-      "ts": 1797334271718,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/yunan-basnnda-turkiyenin-f-35-programna.html",
-      "metaDescription": "G20 Zirvesi'nde Türkiye'nin F-35 programına dönüşü Yunan basınında geniş yankı uyandırdı. Gelişmenin Ege'deki dengelere etkisi değerlendiriliyor.",
-      "focusKeyword": "Türkiye'nin F-35 programına dönüşü"
-    },
-    {
-      "title": "KKTC Cumhurbaşkanı Erhürman: Liman önerisi Maraş'ı kapsamıyor",
-      "srcTitles": [
-        "KKTC Cumhurbaşkanı Erhürman: Liman önerisi Maraş'la ilgili değil",
-        "KKTC Cumhurbaşkanı Erhürman'dan 'liman önerisi' açıklaması: Maraş ile ilgisi yok!",
-        "KKTC Cumhurbaşkanı Erhürman, liman önerisinin Maraş ile ilgisi olmadığını söyledi"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/kktc-cumhurbaskani-erhurman-liman-onerisi-marasla-ilgili-degil-43414810",
-        "https://www.sabah.com.tr/gundem/2026/12/15/kktc-cumhurbaskani-erhurmandan-liman-onerisi-aciklamasi-maras-ile-ilgisi-yok",
-        "https://www.aa.com.tr/tr/dunya/kktc-cumhurbaskani-erhurman-liman-onerisinin-maras-ile-ilgisi-olmadigini-soyledi/4159437"
-      ],
-      "ts": 1797334280968,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kktc-cumhurbaskan-erhurman-liman.html",
-      "metaDescription": "KKTC Cumhurbaşkanı Erhürman, liman önerisinin Maraş ile ilgisi olmadığını belirterek tüzük ve liman adımlarının karşılıklı olduğunu vurguladı.",
-      "focusKeyword": "liman önerisi"
-    },
-    {
       "title": "Fransa Meta'ya 275 Milyon Euro Para Cezası Kesti",
       "srcTitles": [
         "Fransa’da Meta’ya 275 milyon euroluk para cezası",
@@ -12675,6 +12631,48 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/netanyahunun-cagrsyla-israilde.html",
       "metaDescription": "Eski İsrail Başbakanı Netanyahu'nun çağrısıyla Tel Aviv'de düzenlenen hükümet karşıtı protestolarda 123 kişi yaralandı, 29 kişi gözaltına alındı.",
       "focusKeyword": "İsrail protestoları"
+    },
+    {
+      "title": "Husilerden Açıklama: Suudi Arabistan Sana'yı Hedef Aldı",
+      "srcTitles": [
+        "Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı: 7 yaralı",
+        "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı",
+        "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-7-yarali-43428343",
+        "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html",
+        "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi/4171886"
+      ],
+      "ts": 1798351287144,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/husilerden-acklama-suudi-arabistan.html",
+      "metaDescription": "Yemen'deki Husiler, Suudi Arabistan'ın Sana'daki Cumhurbaşkanlığı Sarayı'na saldırı düzenlediğini ve 7 kişinin yaralandığını duyurdu.",
+      "focusKeyword": "Sana"
+    },
+    {
+      "title": "İstanbul'da denize düşen bebeği genç kurtardı",
+      "srcTitles": [
+        "Denize düşen bebeği suya atlayan genç kurtardı",
+        "İstanbul'da denize düşen bebeği suya atlayan genç kurtardı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/denize-dusen-bebegi-suya-atlayan-genc-kurtardi-7730501",
+        "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html"
+      ],
+      "ts": 1798351301215,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-denize-dusen-bebegi-genc.html",
+      "metaDescription": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği suya atlayan Kadir Ö. kurtardı. Bebeğin hayati tehlikesi sürüyor.",
+      "focusKeyword": "İstanbul'da denize düşen bebek"
     }
   ],
   "skipped": [
