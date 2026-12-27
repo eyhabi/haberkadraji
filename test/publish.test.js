@@ -16,9 +16,10 @@ async function test(){
  assert.equal(await chooseImage(sources,request),sources[1]);
  assert.equal(await chooseImage(sources,async()=>{throw Error("Timeout")}),sources[0]);
  const labels=HB.normalizeLabels(["teknoloji","abd","ABD","yapay_zeka"],"Teknoloji");
- const content=B.composePost({title:"Deneme",metaDescription:"Özet",htmlBody:"<p>Yazı</p>"},sources,sources[1].image,"Test");
+ const content=B.composePost({title:"Deneme",metaDescription:"Özet",htmlBody:"<p>Yazı</p>"},sources,null);
  assert.equal(content.match(/application\/ld\+json/g).length,1);
  assert.ok(content.includes('"name":"Haber Kadrajı"'));
+ assert.ok(!/<img\b|"image":/.test(content));
  const post={title:"Deneme",content,labels,isDraft:true,metaDescription:"Özet"};
  let calls=0;
  global.fetch=async(url,options)=>{
