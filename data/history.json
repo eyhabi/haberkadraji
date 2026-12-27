@@ -1,80 +1,6 @@
 {
   "items": [
     {
-      "title": "Antalya'ya gelen Rus uçaklarına bomba ihbari asılsız çıktı",
-      "srcTitles": [
-        "Rus yolcu uçağına bomba ihbarı! Antalya'ya indi",
-        "Antalya'da ikinci Rus uçağına bomba ihbarı",
-        "Rus uçağına ikinci bomba ihbarı!",
-        "SON DAKİKA | Antalya'ya gelen Rus uçağına bomba ihbarı! Valilikten açıklama geldi",
-        "Antalya'ya gelen ikinci Rus uçağı için bomba ihbarı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/rus-yolcu-ucagina-bomba-ihbari-antalyaya-indi-3507882",
-        "https://www.ntv.com.tr/turkiye/antalyada-ikinci-rus-ucagina-bomba-ihbari-1755820",
-        "https://www.haberturk.com/gundem/rus-ucagina-havada-bomba-ihbari-3935401",
-        "https://www.sabah.com.tr/yasam/son-dakika-antalyaya-gelen-rus-ucagina-bomba-ihbari-7723251",
-        "https://www.hurriyet.com.tr/dunya/antalyaya-gelen-rus-ucaginda-bomba-ihbari-43416129"
-      ],
-      "ts": 1797420708658,
-      "score": 80,
-      "originality": 3,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Antalya'ya gelen Rus uçaklarına yapılan bomba ihbari, güvenlik ekiplerinin müdahalesiyle asılsız çıktı; 164 yolcu ve 10 mürettebat bir şekilde tahliye edildi.",
-      "focusKeyword": "Antalya'ya gelen Rus uçaklarına bomba ihbari"
-    },
-    {
-      "title": "PFDK sevkleri: Süper Lig'den 11 kulüp kurula gönderildi",
-      "srcTitles": [
-        "PFDK sevkleri açıklandı! Süper Lig'den 11 kulüp...",
-        "Süper Lig'den 11 kulüp PFDK'ye sevk edildi!",
-        "11 kulüp PFDK'ye sevk edildi",
-        "Süper Lig'den 11 kulüp PFDK'da!",
-        "Süper Lig'den 11 kulüp PFDK'ye sevk edildi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/pfdk-sevkleri-aciklandi-super-ligden-11-kulup-3507838",
-        "https://www.hurriyet.com.tr/sporarena/super-ligden-11-kulup-pfdkye-sevk-edildi-43415934",
-        "https://www.trthaber.com/haber/spor/11-kulup-pfdkye-sevk-edildi-966746.html",
-        "https://www.haberturk.com/spor/super-lig-den-11-kulup-pfdk-ya-sevk-edildi-3935337",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/16/super-ligden-11-kulup-pfdkye-sevk-edildi"
-      ],
-      "ts": 1797422517631,
-      "score": 75,
-      "originality": 18,
-      "provider": "groq",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye Futbol Federasyonu, 15. hafta ihlallerinin ardından Süper Lig'den 11 kulübü ve üç futbolcuyu Profesyonel Futbol Disiplin Kuruluna (PFDK) sevk etti. PFDK sevkleri futbol dünyasını yakından etkiliyor.",
-      "focusKeyword": "PFDK sevkleri"
-    },
-    {
-      "title": "Bolu Dağı'nda Yoğun Sis: Görüş Mesafesi 15 Metreye Düştü",
-      "srcTitles": [
-        "Bolu Dağı'nda sis nedeniyle görüş mesafesi 15 metreye düştü",
-        "Bolu Dağı'nda yoğun sis: Görüş mesafesi 15 metreye düştü",
-        "Bolu Dağı'nda yoğun sis"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bolu-daginda-sis-nedeniyle-gorus-mesafesi-15-metreye-dustu-3507776",
-        "https://www.hurriyet.com.tr/gundem/bolu-daginda-yogun-sis-gorus-mesafesi-15-metreye-dustu-43415973",
-        "https://www.haberturk.com/gundem/bolu-dagi-nda-yogun-sis-3935349"
-      ],
-      "ts": 1797422611267,
-      "score": 75,
-      "originality": 22,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Bolu Dağı'nda etkili olan yoğun sis nedeniyle görüş mesafesi yaklaşık 15 metreye düştü. Sürücüler, görüş mesafesinin düşmesi nedeniyle güzergah üzerinde hızlarını düşürerek ilerledi.",
-      "focusKeyword": "Bolu Dağı'nda sis"
-    },
-    {
       "title": "Maymun Punch'ın Ölümü Sonrasında İhmal İddiaları ve Kampanya",
       "srcTitles": [
         "Maymun Punch'ın ölümünde 'ihmal' iddiaları: Sorulara yanıt talep edildi, imza kampanyası başlatıldı",
@@ -12655,6 +12581,66 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/endonezyada-55-buyuklugunde-deprem.html",
       "metaDescription": "Endonezya'da Sulawesi Adası açıklarında 5,5 büyüklüğünde deprem meydana geldi. Sarsıntı bölge genelinde hissedilirken ilk belirlemelere göre can kaybı",
       "focusKeyword": "Endonezya'da 5,5 büyüklüğünde deprem"
+    },
+    {
+      "title": "İran'dan Küba'ya ABD Tehditlerine Karşı Destek Mesajı",
+      "srcTitles": [
+        "İran'dan ABD'nin tehditlerine karşı Küba'ya destek mesajı",
+        "İran'dan ABD'nin tehditlerine karşı Küba'ya destek mesajı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/irandan-abdnin-tehditlerine-karsi-kubaya-destek-mesaji-1757491",
+        "https://www.aa.com.tr/tr/dunya/irandan-abdnin-tehditlerine-karsi-kubaya-destek-mesaji/4172318"
+      ],
+      "ts": 1798371070139,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran Dışişleri Bakanı Abbas Arakçi, ABD'nin Küba'ya yönelik tehdit ve yasa dışı eylemlerine karşı olduklarını bildirdi.",
+      "focusKeyword": "İran'dan Küba'ya ABD Tehditlerine Karşı Destek Mesajı"
+    },
+    {
+      "title": "İsrail Ordusu Batı Şeria'da 14 Filistinliyi Gözaltına Aldı",
+      "srcTitles": [
+        "İşgalci İsrail ordusu, Batı Şeria'da 14 Filistinliyi gözaltına aldı",
+        "İsrail ordusu, işgal altındaki Batı Şeria'da 14 Filistinliyi gözaltına aldı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-14-filistinliyi-gozaltina-aldi-968038.html",
+        "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-14-filistinliyi-gozaltina-aldi/4172354"
+      ],
+      "ts": 1798371077499,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/israil-ordusu-bat-seriada-14.html",
+      "metaDescription": "İsrail ordusu Batı Şeria'da düzenlediği baskınlarda 14 Filistinliyi gözaltına aldı. Bölgedeki son gelişmeler ve detaylar haberimizde.",
+      "focusKeyword": "Batı Şeria"
+    },
+    {
+      "title": "Van Muradiye'de Deprem Sonrası Konteyner Kurulumu Devam Ediyor",
+      "srcTitles": [
+        "Van'da konteynerlerin kurulumu sürüyor",
+        "Van'ın Muradiye ilçesinde konteynerlerin kurulumu sürüyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/vanda-konteynerlerin-kurulumu-suruyor-968036.html",
+        "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-konteynerlerin-kurulumu-suruyor-/4172393"
+      ],
+      "ts": 1798371080412,
+      "score": 80,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Van Muradiye'de meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından barınma ihtiyacı için konteynerlerin kurulumu sürüyor.",
+      "focusKeyword": "Van'da konteynerlerin kurulumu sürüyor"
     }
   ],
   "skipped": [
