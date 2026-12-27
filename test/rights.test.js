@@ -79,7 +79,7 @@ assert.equal(R.reviewedSourceCount(sources),0);
 assert.equal(R.reviewedSourceCount(sources,reviews),2);
 assert.equal(R.reviewedSourceCount([{...sources[0],verified:false},sources[1]],reviews),1);
 assert.equal(R.reviewedSourceCount(sources,reviews.map(r=>({...r,factsOnly:false}))),0);
-const gate={publish:"live",score:100,sensitive:false,sourceCount:2,reviewedCount:2,orig:0.02,copied:false,image:approved};
+const gate={seoValid:true,publish:"live",score:100,sensitive:false,sourceCount:2,reviewedCount:2,orig:0.02,copied:false,image:approved};
 assert.equal(B.liveAllowed(gate),true);
 for(const bad of [{image:null},{reviewedCount:0},{sourceCount:1},{copied:true},{sensitive:true},{publish:"draft"},{orig:0.2},{score:80}]){
  assert.equal(B.liveAllowed({...gate,...bad}),false);
