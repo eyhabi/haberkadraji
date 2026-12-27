@@ -1,90 +1,6 @@
 {
   "items": [
     {
-      "title": "TCMB Başkanı Karahan Bankalar Birliği ile Görüştü",
-      "srcTitles": [
-        "Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi",
-        "TCMB Başkanı Karahan, Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi-3935461",
-        "https://www.aa.com.tr/tr/ekonomi/tcmb-baskani-karahan-bankalar-birligi-yonetim-kurulu-uyeleriyle-bir-araya-geldi/4161277"
-      ],
-      "ts": 1797430243852,
-      "score": 75,
-      "originality": 24,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "TCMB Başkanı Fatih Karahan, Türkiye Bankalar Birliği Yönetim Kurulu üyeleriyle bir araya geldi ve ekonomi ile bankacılık sektöründeki güncel gelişmeleri değerlendirdi.",
-      "focusKeyword": "TCMB Başkanı Karahan"
-    },
-    {
-      "title": "ABD'de 4 Eyaletten Yapay Zekâ Şirketlerine Güvenlik Davası",
-      "srcTitles": [
-        "ABD’de 4 Eyalet Yapay Zekâ Şirketlerine Dava Açtı (Para Cezasından Çok Daha Fazlasını İstiyorlar)",
-        "ABD'de 4 eyalet önde gelen yapay zeka şirketlerine dava açtı",
-        "ABD'de 4 eyalet güvenlik endişeleri nedeniyle önde gelen yapay zeka şirketlerine dava açtı"
-      ],
-      "links": [
-        "https://www.webtekno.com/abd-dort-eyalet-yapay-zeka-guvenlik-davasi-h230782.html",
-        "https://www.trthaber.com/haber/dunya/abdde-4-eyalet-onde-gelen-yapay-zeka-sirketlerine-dava-acti-966804.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-4-eyalet-guvenlik-endiseleri-nedeniyle-onde-gelen-yapay-zeka-sirketlerine-dava-acti/4161324"
-      ],
-      "ts": 1797431647240,
-      "score": 75,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD'deki 4 eyalet başsavcısı, güvenlik gerekçesiyle OpenAI ve Google dahil önde gelen yapay zekâ şirketlerine dava açarak yeni modellerin durdurulmasını istedi.",
-      "focusKeyword": "yapay zekâ şirketlerine dava"
-    },
-    {
-      "title": "Türkiye arkeolojik keşifleri: Kekova gemisi ve Şanlıurfa merdiveni",
-      "srcTitles": [
-        "Türkiye'den iki arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
-        "Türkiye'den 2 arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
-        "Dünyanın en dikkat çekici 10 arkeolojik keşfinden ikisi Türkiye’den"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/kultur/turkiyeden-iki-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda/4161262",
-        "https://tr.euronews.com/2026/12/16/turkiyeden-2-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda",
-        "https://www.hurriyet.com.tr/gundem/dunyanin-en-dikkat-cekici-10-arkeolojik-kesfinden-ikisi-turkiyeden-43416128"
-      ],
-      "ts": 1797431697105,
-      "score": 95,
-      "originality": 5,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkiye-arkeolojik-kesifleri-kekova.html",
-      "metaDescription": "Türkiye arkeolojik keşifleri, 4 500 yıllık Kekova gemisi batığı ve 9 000 yıl öncesine ait Şanlıurfa taş merdivenle Archaeology Magazine’in 2026 listesine girdi.",
-      "focusKeyword": "Türkiye arkeolojik keşifleri"
-    },
-    {
-      "title": "Fenerbahçe Tarfin, EuroLeague'de Maccabi Tel Aviv ile Karşılaşacak",
-      "srcTitles": [
-        "Fenerbahçe Tarfin'in EuroLeague'de rakibi Maccabi Tel Aviv",
-        "F.Bahçe Tarfin'in rakibi M. Tel Aviv!"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/16/fenerbahce-tarfinin-euroleaguede-rakibi-maccabi-tel-aviv",
-        "https://www.haberturk.com/spor/fenerbahce-tarfin-in-rakibi-maccabi-tel-aviv-3935396"
-      ],
-      "ts": 1797432092507,
-      "score": 75,
-      "originality": 18,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fenerbahçe Tarfin, EuroLeague'de Maccabi Tel Aviv'i konuk edecek. Sarı-lacivertliler, BMW Park'ta oynanacak karşılaşma ile çift maç haftasını 2'de 2'yle kapatmaya çalışacak.",
-      "focusKeyword": "Fenerbahçe Tarfin"
-    },
-    {
       "title": "Bakan Işıkhan'dan Emekli Zammı ve Asgari Ücret Açıklaması",
       "srcTitles": [
         "SON DAKİKA | Bakan Işıkhan'dan asgari ücret ve emekli zammı açıklaması",
@@ -12639,6 +12555,86 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Süper Lig'in ilk bölümünde Beşiktaş'ın en hırçın futbolcusu 6 sarı kart gören Orkun Kökçü oldu. Siyah-beyazlı ekip 16 haftada kırmızı kart görmedi.",
       "focusKeyword": "Beşiktaş'ın en hırçın futbolcusu"
+    },
+    {
+      "title": "Manisa Şehzadeler'de çöp ev temizliği: 8 kamyonet atık çıkarıldı",
+      "srcTitles": [
+        "Çöp evden 8 kamyonet atık çıkarıldı",
+        "Bir 'çöp ev' vakası daha: Şehzadeler'de bir evden 8 kamyonet çöp çıkarıldı!"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/cop-evden-8-kamyonet-atik-cikarildi-968042.html",
+        "https://www.cumhuriyet.com.tr/turkiye/bir-cop-ev-vakasi-daha-sehzadeler-de-bir-evden-8-kamyonet-cop-cikarildi-2568435"
+      ],
+      "ts": 1798374679871,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Manisa'nın Şehzadeler ilçesindeki çöp ev operasyonunda 8 kamyonet atık çıkarıldı. Belediye ekipleri halk sağlığı için temizlik yaptı.",
+      "focusKeyword": "çöp ev"
+    },
+    {
+      "title": "Mithat Pala'dan Süper Lig transferi ve milli takım açıklaması",
+      "srcTitles": [
+        "Süper Lig devlerinin radarındaki Mithat Pala'dan transfer açıklaması: 'Tahmin ediyorum ki görüşme gerçekleşecek'",
+        "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!'"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/super-lig-devlerinin-radarindaki-mithat-pala-dan-transfer-aciklamasi-tahmin-ediyorum-ki-gorusme-gerceklesecek-2568444",
+        "https://www.hurriyet.com.tr/sporarena/mithat-paladan-transfer-aciklamasi-gorusme-gerceklesecek-43428635"
+      ],
+      "ts": 1798374686195,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mithat-paladan-super-lig-transferi-ve.html",
+      "metaDescription": "Çaykur Rizespor forması giyen Mithat Pala, Süper Lig devleri Fenerbahçe, Beşiktaş ve Trabzonspor'un gündemindeki transfer iddialarına yanıt verdi.",
+      "focusKeyword": "Mithat Pala"
+    },
+    {
+      "title": "Antalya'da kuvvetli sağanak hayatı olumsuz etkiledi",
+      "srcTitles": [
+        "Antalya’yı sağanak vurdu: Araçlar mahsur kaldı, seraları su bastı",
+        "Antalya sağanak altında: Araçlar yolda mahsur kaldı, seraları su bastı"
+      ],
+      "links": [
+        "https://www.dunya.com/video-galeri/gundem/antalyayi-saganak-vurdu-araclar-mahsur-kaldi-seralari-su-basti-video-852340",
+        "https://anlatilaninotesi.com.tr/20261227/antalya-saganak-altinda-araclar-yolda-mahsur-kaldi-seralari-su-basti-1111297633.html"
+      ],
+      "ts": 1798374733610,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/antalyada-kuvvetli-saganak-hayat.html",
+      "metaDescription": "Antalya'da kuvvetli sağanak nedeniyle yollar kapandı, seralar su altında kaldı ve araçlar mahsur kaldı. Antalya-Korkuteli kara yolu ise kar yüzünden k",
+      "focusKeyword": "Antalya'da kuvvetli sağanak"
+    },
+    {
+      "title": "Endonezya'dan S-400 yalanlaması: Alım planı yok",
+      "srcTitles": [
+        "Reuters: Endonezya Türkiye'den S-400'leri alacağı yönündeki haberleri yalanladı",
+        "Endonezya'dan Reuters haberine yalanlama: Türkiye'den S-400 almıyoruz"
+      ],
+      "links": [
+        "https://www.bloomberght.com/reuters-endonezya-turkiye-den-s-400-leri-alacagi-yonundeki-haberleri-yalanladi-3798986",
+        "https://www.dw.com/tr/endonezya-dan-reuters-haberine-yalanlama-türkiye-den-s-400-almıyoruz/a-80297318?maca=tur-rss-tur-all-1495-rdf"
+      ],
+      "ts": 1798374752209,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-yalanlamas-alm-plan.html",
+      "metaDescription": "Endonezya Savunma Bakanlığı, Türkiye'den S-400 hava savunma sistemleri alacağı yönündeki iddiaları ve haberleri resmi olarak yalanladı.",
+      "focusKeyword": "S-400"
     }
   ],
   "skipped": [
