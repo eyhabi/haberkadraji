@@ -9,7 +9,7 @@ const xml = `<rss><channel>
 </channel></rss>`;
 const items = B.parseFeed(xml, { name: "Test", cat: "Ekonomi", id: "t" });
 assert.strictEqual(items.length, 2, "geçersiz link elenmeli");
-assert.strictEqual(items[0].rssImage, "", "RSS görseli izin doğrulanmadan alınmamalı");
+assert.strictEqual(items[0].rssImage, "https://img.example/a.jpg");
 
 const clusters = HB.clusterItems(items, 0.45);
 assert.strictEqual(clusters.length, 1, "aynı olay kümelenmeli");
@@ -24,11 +24,10 @@ const p = B.buildPrompt(clusters[0], [{ source: "Test", title: items[0].title, t
 assert.ok(p.includes("KAYNAK 1") && p.includes('"htmlBody"'));
 
 // derleme: nofollow kaynaklar, görsel, bölüm
-const html = B.composePost({ title: "Başlık", htmlBody: '<h1>x</h1><p>Metin <a href="https://z.example" onclick="x()">link</a></p>', imageAlt: "Merkez Bankası binası önünde açıklama" }, [{ source: "Test", title: "T", link: "https://a.example/1" }], null);
+const html = B.composePost({ title: "Başlık", htmlBody: '<h1>x</h1><p>Metin <a href="https://z.example" onclick="x()">link</a></p>', imageAlt: "Merkez Bankası binası önünde açıklama" }, [{ source: "Test", title: "T", link: "https://a.example/1" }], "https://i.ibb.co/x.jpg", "Test");
 assert.ok(html.includes('rel="noopener noreferrer nofollow"'), "nofollow olmalı");
 assert.ok(!html.includes("onclick") && !/<h1/i.test(html), "script ve h1 temizlenmeli");
 assert.ok(html.includes('class="bot-kaynaklar"'));
-assert.ok(!/<img\b/i.test(html));
 
 // log maskeleme
 assert.strictEqual(B.safeLog("key=ABC123&x=1"), "key=***&x=1");
