@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Niğde'de Kamyonet Taziye Çadırına Çarptı: 7 Yaralı",
-      "srcTitles": [
-        "Kamyonet taziye çadırına çarptı",
-        "Niğde’de kamyonet taziye çadırına çarptı: 7 yaralı!"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/nigde-de-kamyonetin-yol-kenarindaki-taziye-cadirina-carpmasi-sonucu-7-kisi-yaralandi-3936151",
-        "https://www.sabah.com.tr/yasam/nigdede-kamyonet-taziye-cadirina-carpti-7-yarali-7724957"
-      ],
-      "ts": 1797625916967,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/nigdede-kamyonet-taziye-cadrna-carpt-7.html",
-      "metaDescription": "Niğde'de kamyonetin taziye çadırına çarpması sonucu meydana gelen kazada 7 kişi yaralanarak hastaneye kaldırıldı. Polis inceleme başlattı.",
-      "focusKeyword": "Niğde"
-    },
-    {
-      "title": "Bakan Fidan'dan Berlin'de Ortak Sınamalar ve İşbirliği Vurgusu",
-      "srcTitles": [
-        "Dışişleri Bakanı Fidan, Türkiye'nin sınamalar karşısında yapıcı ve öncü rolünü sürdüreceğini bildirdi",
-        "Bakan Fidan: Türkiye sınamalar karşısında yapıcı ve öncü rolünü sürdürecek"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-turkiyenin-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdurecegini-bildirdi/4164252",
-        "https://www.sabah.com.tr/gundem/2026/12/18/bakan-fidan-turkiye-sinamalar-karsisinda-yapici-ve-oncu-rolunu-surdurecek"
-      ],
-      "ts": 1797625933802,
-      "score": 80,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Berlin'de düzenlenen R4 ve R4+E4 Dışişleri Bakanları toplantılarında Türkiye'nin yapıcı rolünü sürdüreceğini açıkladı.",
-      "focusKeyword": "Dışişleri Bakanı Hakan Fidan"
-    },
-    {
-      "title": "Ticaret Bakanı Bolat'tan Made in EU Düzenlemesi Uyarısı",
-      "srcTitles": [
-        "\"Avrupa’da 250 bin istihdam kaybolabilir\"",
-        "Bakan Bolat’tan \"Made in EU\" açıklaması. \"Avrupa’da 250 bin istihdam kaybolabilir\""
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/ticaret-bakani-omer-bolat-dan-made-in-eu-aciklamasi-3936149",
-        "https://www.ntv.com.tr/dunya/bakan-bolattan-made-in-eu-aciklamasi-avrupada-250-bin-istihdam-kaybolabilir-1756191"
-      ],
-      "ts": 1797625962494,
-      "score": 100,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ticaret-bakan-bolattan-made-in-eu.html",
-      "metaDescription": "Ticaret Bakanı Ömer Bolat, Made in EU düzenlemesinin Türkiye'yi dışlaması halinde Avrupa'da 250 bin istihdamın kaybolabileceğini belirtti.",
-      "focusKeyword": "Made in EU düzenlemesi"
-    },
-    {
-      "title": "Anadolu Efes, Armani Olimpia Milan'a 77-72 Mağlup Oldu",
-      "srcTitles": [
-        "Anadolu Efes, Armani Olimpia Milan'a kaybetti!",
-        "Anadolu Efes, sahasında Armani Olimpia Milan'a 77-72 mağlup oldu"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/18/anadolu-efes-armani-olimpia-milana-kaybetti",
-        "https://www.aa.com.tr/tr/spor/anadolu-efes-sahasinda-armani-olimpia-milana-77-72-maglup-oldu/4164233"
-      ],
-      "ts": 1797625970400,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/anadolu-efes-armani-olimpia-milana-77.html",
-      "metaDescription": "Anadolu Efes, EuroLeague 18. hafta mücadelesinde evinde Armani Olimpia Milan'a 77-72 mağlup olarak bu sezonki 11. yenilgisini aldı.",
-      "focusKeyword": "Anadolu Efes"
-    },
-    {
-      "title": "Besnik Hasi'den Amed Sportif Faaliyetler transfer sözleri",
-      "srcTitles": [
-        "Besnik Hasi'den transfer sözleri!",
-        "Besnik Hasi'den Orban için transfer açıklaması!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/amedspor-da-besnik-hasi-den-transfer-sozleri-3936150",
-        "https://www.hurriyet.com.tr/sporarena/besnik-hasiden-orban-icin-transfer-aciklamasi-43419314"
-      ],
-      "ts": 1797627687617,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/besnik-hasiden-amed-sportif-faaliyetler.html",
-      "metaDescription": "Besnik Hasi, Amed Sportif Faaliyetler'in Göztepe galibiyeti sonrası transfer açıklaması yaparak 5-6 oyuncuya ihtiyaç duyduklarını belirtti.",
-      "focusKeyword": "Amed Sportif Faaliyetler"
-    },
-    {
       "title": "BMGK'den İsrail'in Lübnan'dan çekilmesi kararı",
       "srcTitles": [
         "BM'den İsrail'in Lübnan'dan çekilmesi kararı",
@@ -12807,6 +12707,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turk-kzlaydan-gazzedeki-ailelere-acil.html",
       "metaDescription": "Türk Kızılay, Gazze'de kış şartları nedeniyle barınma krizi yaşayan ailelere yerelden tedarik ettiği çadırları ulaştırarak destek veriyor.",
       "focusKeyword": "Türk Kızılay"
+    },
+    {
+      "title": "Tanıklığın Dili: Gazze ve Okuryazarlık Programı Tamamlandı",
+      "srcTitles": [
+        "TÜRGEV'in \"Tanıklığın Dili: Gazze ve Okuryazarlık\" programı tamamlandı",
+        "TÜRGEV’in 'Tanıklığın Dili: Gazze ve Okuryazarlık' programı tamamlandı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/turgevin-tanikligin-dili-gazze-ve-okuryazarlik-programi-tamamlandi-1757644",
+        "https://www.hurriyet.com.tr/gundem/turgevin-tanikligin-dili-gazze-ve-okuryazarlik-programi-tamamlandi-43429748"
+      ],
+      "ts": 1798461123350,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tanklgn-dili-gazze-ve-okuryazarlk.html",
+      "metaDescription": "TÜRGEV tarafından düzenlenen Tanıklığın Dili: Gazze ve Okuryazarlık eğitim dizisi İstanbul'da gerçekleştirilen son söyleşi ile sona erdi.",
+      "focusKeyword": "Tanıklığın Dili: Gazze ve Okuryazarlık"
+    },
+    {
+      "title": "Kocaelispor Uğur Kaan Yıldız ile Sözleşme Yeniledi",
+      "srcTitles": [
+        "Kocaelispor, Uğur Kaan Yıldız'ın sözleşmesini uzattı",
+        "Kocaelispor, Uğur Kaan Yıldız ile nikah tazeledi!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/kocaelispor-ugur-kaan-yildiz-in-sozlesmesini-uzatti-2568682",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/28/kocaelispor-ugur-kaan-yildiz-ile-nikah-tazeledi"
+      ],
+      "ts": 1798461151881,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kocaelispor-ugur-kaan-yldz-ile-sozlesme.html",
+      "metaDescription": "Trendyol Süper Lig ekiplerinden Kocaelispor, savunma oyuncusu Uğur Kaan Yıldız'ın sözleşmesini opsiyonunu kullanarak 2028-2029 sezonu sonuna dek uzatt",
+      "focusKeyword": "Uğur Kaan Yıldız"
+    },
+    {
+      "title": "Fenerbahçe Antalya Kamp Kadrosu Şekillendi: 4 Eksik",
+      "srcTitles": [
+        "Fenerbahçe'de Marco Asensio ve Ognjen Mimovic, Antalya kamp kadrosuna dahil edilmedi",
+        "Fenerbahçe resmen açıkladı! Asensio ve Mimovic kamp kadrosuna dahil edilmedi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/fenerbahcede-marco-asensio-ve-ognjen-mimovic-antalya-kamp-kadrosuna-dahil-edilmedi/4173373",
+        "https://www.hurriyet.com.tr/sporarena/fenerbahce-resmen-acikladi-asensio-ve-mimovic-kamp-kadrosuna-dahil-edilmedi-43429588"
+      ],
+      "ts": 1798461222267,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-antalya-kamp-kadrosu.html",
+      "metaDescription": "Fenerbahçe Antalya kamp kadrosu belli oldu. Asensio, Ekici ve Diouf sakatlık, Mimovic ise teknik kararla kamp kadrosuna dahil edilmedi.",
+      "focusKeyword": "Fenerbahçe Antalya kamp kadrosu"
+    },
+    {
+      "title": "SETA'nın 2026 Türk Dış Politikası belgeseli yayımlandı",
+      "srcTitles": [
+        "SETA'nın 2026 Türk Dış Politikası belgeseli yayımlandı",
+        "SETA'nın \"2026 Türk Dış Politikası\" belgeseli yayımlandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi-968135.html",
+        "https://www.aa.com.tr/tr/kultur/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi/4171809"
+      ],
+      "ts": 1798461227823,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/setann-2026-turk-ds-politikas-belgeseli.html",
+      "metaDescription": "SETA'nın hazırladığı 2026 Türk Dış Politikası belgeseli yayımlandı. Belgeselde diplomatik trafik ve krizler bölgesel sahiplenme kavramıyla ele alındı.",
+      "focusKeyword": "2026 Türk Dış Politikası belgeseli"
+    },
+    {
+      "title": "Türkiye'nin yeni insansı robotu GRASS H01 duyuruldu",
+      "srcTitles": [
+        "Türkiye'nin insansı robotu GRASS H01 için geri sayım başladı",
+        "Türkiye’nin yeni insansı robotu GRASS H01 geliyor"
+      ],
+      "links": [
+        "https://shiftdelete.net/grass-h01-insansi-robot-2027",
+        "https://www.donanimhaber.com/turkiye-nin-yeni-insansi-robotu-grass-h01-geliyor--214736"
+      ],
+      "ts": 1798461232741,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyenin-yeni-insans-robotu-grass-h01.html",
+      "metaDescription": "Türkiye'nin yeni insansı robotu GRASS H01 2027 sonunda tanıtılacak. Altınay Teknoloji Grubu yeni yatırımları ve robot projelerini açıkladı.",
+      "focusKeyword": "GRASS H01"
     }
   ],
   "skipped": [
@@ -12875,7 +12875,9 @@
     "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-bassagligi-mesaji-3938328",
     "https://www.trthaber.com/haber/gundem/turkiyeden-paraguaya-bassagligi-mesaji-968015.html",
     "https://www.trthaber.com/haber/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi-968116.html",
-    "https://www.aa.com.tr/tr/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi/4173080"
+    "https://www.aa.com.tr/tr/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi/4173080",
+    "https://www.trthaber.com/haber/kultur-sanat/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi-968138.html",
+    "https://www.aa.com.tr/tr/kultur/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi/4173286"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
