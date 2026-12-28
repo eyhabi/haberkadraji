@@ -1,120 +1,6 @@
 {
   "items": [
     {
-      "title": "TFF Yöneticisi Tahir Ediz Kıray Gözaltına Alındı",
-      "srcTitles": [
-        "Son dakika | A Milli Takım sorumlusu Kıray yasa dışı bahis soruşturmasında gözaltına alındı",
-        "SON DAKİKA... Yasa dışı bahis soruşturmasında yeni gelişme! TFF A Milli Takım'dan Sorumlu Yönetim Kurulu Üyesi Tahir Ediz Kıray gözaltına alındı",
-        "Yasa dışı bahis soruşturması: TFF yöneticisi Kıray gözaltına alındı",
-        "Futbolda 700 milyonluk yasa dışı bahis iddiası: TFF Yöneticisi Tahir Ediz Kıray gözaltına alındı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/son-dakika-a-milli-takim-sorumlusu-kiray-yasa-disi-bahis-sorusturmasinda-gozaltina-alindi-3508761",
-        "https://www.sabah.com.tr/yasam/son-dakika-yasa-disi-bahis-sorusturmasinda-yeni-gelisme-tff-a-milli-takimdan-sorumlu-yonetim-kurulu-uyesi-tahir-ediz-kiray-gozaltina-alindi-7724490",
-        "https://www.trthaber.com/haber/gundem/yasa-disi-bahis-sorusturmasi-tff-yoneticisi-kiray-gozaltina-alindi-967023.html",
-        "https://www.hurriyet.com.tr/gundem/futbolda-700-milyonluk-bahis-iddiasi-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi-43418182"
-      ],
-      "ts": 1797573686386,
-      "score": 100,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul Cumhuriyet Başsavcılığınca yürütülen yasa dışı bahis soruşturmasında TFF A Milli Takım Sorumlusu Tahir Ediz Kıray gözaltına alındı.",
-      "focusKeyword": "Tahir Ediz Kıray"
-    },
-    {
-      "title": "Made in EU henüz yasalaşmadı, Türkiye AB müzakerelerine devam ediyor",
-      "srcTitles": [
-        "SON DAKİKA... Ticaret Bakanlığı'ndan 'Made in EU' açıklaması!",
-        "Ticaret Bakanlığı'ndan 'Made in EU' açıklaması",
-        "Ticaret Bakanlığı’ndan 'Made in EU' açıklaması: 'Düzenleme henüz yasalaşmadı'",
-        "Ticaret Bakanlığı: Made in EU düzenlemesi henüz yasalaşmadı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/son-dakika-ticaret-bakanligindan-made-in-eu-aciklamasi-3508785",
-        "https://www.haberturk.com/ekonomi/son-dakika-ticaret-bakanligi-ndan-made-in-eu-aciklamasi-3935916",
-        "https://anlatilaninotesi.com.tr/20261218/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-1111113610.html",
-        "https://www.bloomberght.com/ticaret-bakanligi-made-in-eu-duzenlemesi-henuz-yasalasmadi-3798202"
-      ],
-      "ts": 1797593504064,
-      "score": 100,
-      "originality": 2,
-      "provider": "groq",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/made-in-eu-henuz-yasalasmad-turkiye-ab.html",
-      "metaDescription": "Ticaret Bakanlığı, Avrupa Parlamentosu'nun Made in EU taslağını onayladığını, ancak düzenlemenin henüz yasalaşmadığını ve en erken 2027'nin ilk yarısı",
-      "focusKeyword": "Made in EU"
-    },
-    {
-      "title": "1974'te bulunan cesedin kimliği DNA teknolojisiyle belirlendi",
-      "srcTitles": [
-        "1974'te cesedi bulundu, 52 yıl sonra kimliği belirlendi",
-        "1974'te cesedi bulundu, 52 yıl sonra kimliği belirlendi"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/1974te-cesedi-bulundu-52-yil-sonra-kimligi-belirlendi-43418170",
-        "https://www.ntv.com.tr/dunya/1974te-cesedi-bulundu-52-yil-sonra-kimligi-belirlendi-1756051"
-      ],
-      "ts": 1797595604099,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/1974te-bulunan-cesedin-kimligi-dna.html",
-      "metaDescription": "ABD'nin Oklahoma eyaletinde 1974 yılında cesedi bulunan Linda Jane Rhodes'un kimliği gelişen DNA teknolojisi sayesinde 52 yıl sonra tespit edildi.",
-      "focusKeyword": "DNA teknolojisi"
-    },
-    {
-      "title": "Avrupa Birliği'nden TikTok'a rekor ceza: 1,91 milyar euro",
-      "srcTitles": [
-        "TikTok'a bağımlılık yaratan tasarımı nedeniyle rekor ceza",
-        "AB'den TikTok'a \"bağımlılık yaratma\" gerekçesiyle rekor ceza"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/tiktok-a-bagimlilik-yaratan-tasarimi-nedeniyle-rekor-ceza--214328",
-        "https://www.dw.com/tr/ab-den-tiktok-a-bağımlılık-yaratma-gerekçesiyle-rekor-ceza/a-80258206?maca=tur-rss-tur-all-1495-rdf"
-      ],
-      "ts": 1797595612628,
-      "score": 100,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/avrupa-birliginden-tiktoka-rekor-ceza.html",
-      "metaDescription": "Avrupa Birliği, bağımlılık yaratan tasarım özellikleri ve çocukları korumadığı gerekçesiyle TikTok'a 1,91 milyar euro rekor para cezası verdi.",
-      "focusKeyword": "TikTok"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan'dan İstanbul'da İzmir Koordinasyon Toplantısı",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan, İzmir Koordinasyon Toplantısı'na katıldı",
-        "Cumhurbaşkanı Erdoğan, İzmir Koordinasyon Toplantısı'na katıldı",
-        "Cumhurbaşkanı Erdoğan, İstanbul'da İzmir Koordinasyon Toplantısı'na katıldı",
-        "Cumhurbaşkanı Erdoğan, İzmir Koordinasyon Toplantısı'na katıldı",
-        "Cumhurbaşkanı Erdoğan İzmir Koordinasyon Toplantısı'na katıldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/turkiye/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-3508998",
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-1756175",
-        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-istanbulda-izmir-koordinasyon-toplantisina-katildi-43419035",
-        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-/4163874",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-koordinasyon-toplantisina-katildi-967098.html"
-      ],
-      "ts": 1797607892602,
-      "score": 85,
-      "originality": 24,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanı Erdoğan'ın başkanlığında İstanbul'da düzenlenen İzmir Koordinasyon Toplantısı'nda kent projeleri ele alındı.",
-      "focusKeyword": "İzmir Koordinasyon Toplantısı"
-    },
-    {
       "title": "Cumhurbaşkanı Erdoğan Burcu Köksal'ı İstanbul'da Kabul Etti",
       "srcTitles": [
         "Cumhurbaşkanı Erdoğan, Burcu Köksal'ı kabul etti",
@@ -12835,6 +12721,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümü ve şantaj iddialarına ilişkin soruşturmada 2 şüpheli tutuklandı, 1 şüpheliye ev hapsi verildi.",
       "focusKeyword": "İsmail Bayram'ın ölümü"
+    },
+    {
+      "title": "Kalkınma Yolu Projesi İçin 2027 Yılı Kritik Eşik Olacak",
+      "srcTitles": [
+        "Irak'la Kalkınma Yolu'nda geri sayım",
+        "ANALİZ - Irak'la Kalkınma Yolu'nda geri sayım"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/analiz/irakla-kalkinma-yolunda-geri-sayim/4173248",
+        "https://www.haberler.com/guncel/analiz-irak-la-kalkinma-yolu-nda-geri-sayim-20568578-haberi/"
+      ],
+      "ts": 1798452092532,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kalknma-yolu-projesi-icin-2027-yl.html",
+      "metaDescription": "Kalkınma Yolu Projesi için 2027 yılı, siyasi mutabakat ve finansman süreçlerinin sınanacağı kritik bir uygulama dönemi olarak öne çıkıyor.",
+      "focusKeyword": "Kalkınma Yolu Projesi"
+    },
+    {
+      "title": "Meşâriku'l-Envâri'n-Nebeviyye eseri tıpkıbasımla yayımlandı",
+      "srcTitles": [
+        "13’üncü yüzyılın hadis kitabı Şeyh Hamdullah’ın hattıyla ilim ve sanat dünyasıyla buluştu!",
+        "13’üncü yüzyılın hadis kitabı Şeyh Hamdullah’ın hattıyla ilim ve sanat dünyasıyla buluştu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/28/13uncu-yuzyilin-hadis-kitabi-seyh-hamdullahin-hattiyla-ilim-ve-sanat-dunyasiyla-bulustu",
+        "https://www.hurriyet.com.tr/gundem/13uncu-yuzyilin-hadis-kitabi-seyh-hamdullahin-hattiyla-ilim-ve-sanat-dunyasiyla-bulustu-43429475"
+      ],
+      "ts": 1798452100547,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mesarikul-envarin-nebeviyye-eseri.html",
+      "metaDescription": "Meşâriku'l-Envâri'n-Nebeviyye adlı tarihi hadis kitabı, Şeyh Hamdullah'ın eşsiz hat sanatıyla tıpkıbasım olarak yeniden kazandırıldı.",
+      "focusKeyword": "Meşâriku'l-Envâri'n-Nebeviyye"
+    },
+    {
+      "title": "Belçika'da Dijital Güvenlik İhlali Üniversiteleri Harekete Geçirdi",
+      "srcTitles": [
+        "Belçika'da dijital güvenlik ihlali nedeniyle üniversiteler geçici sistemler oluşturdu",
+        "Belçika'da dijital güvenlik ihlali nedeniyle üniversiteler geçici sistemler oluşturdu"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/belcikada-dijital-guvenlik-ihlali-nedeniyle-universiteler-gecici-sistemler-olusturdu/4173222",
+        "https://www.trthaber.com/haber/dunya/belcikada-dijital-guvenlik-ihlali-nedeniyle-universiteler-gecici-sistemler-olusturdu-968105.html"
+      ],
+      "ts": 1798452110238,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/belcikada-dijital-guvenlik-ihlali.html",
+      "metaDescription": "Belçika'da Blackboard platformunda yaşanan dijital güvenlik ihlali nedeniyle birçok üniversite, öğrencilerin sınav hazırlığı için geçici çözümler üret",
+      "focusKeyword": "dijital güvenlik ihlali"
+    },
+    {
+      "title": "Küba Dışişleri Bakan Yardımcısı Cossio'dan ABD'ye Tepki",
+      "srcTitles": [
+        "Küba Dışişleri Bakan Yardımcısı: 'Ya vatan ya ölüm, kazanacağız'",
+        "Küba Dışişleri Bakan Yardımcısı Cossio: Ya vatan ya ölüm, kazanacağız"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/dunya/kuba-disisleri-bakan-yardimcisi-ya-vatan-ya-olum-kazanacagiz-2568646",
+        "https://www.trthaber.com/haber/dunya/kuba-disisleri-bakan-yardimcisi-cossio-ya-vatan-ya-olum-kazanacagiz-968121.html"
+      ],
+      "ts": 1798452113513,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Küba Dışişleri Bakan Yardımcısı Carlos Fernandez de Cossio, ABD saldırısının ardından Ya vatan ya ölüm sloganıyla tepki gösterdi.",
+      "focusKeyword": "Küba Dışişleri Bakan Yardımcısı"
+    },
+    {
+      "title": "Türk müteahhitlerinin yurt dışı projelerinde ulaştırma öne çıktı",
+      "srcTitles": [
+        "Yurt dışı projelerinde ulaştırma öne çıktı",
+        "Türk müteahhitlerinin yurt dışı projelerinde bu yıl ulaştırma yatırımları öne çıktı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/turk-muteahhitlerinin-yurt-disi-projelerinde-bu-yil-ulastirma-yatirimlari-one-cikti-3938360",
+        "https://www.aa.com.tr/tr/ekonomi/turk-muteahhitlerinin-yurt-disi-projelerinde-bu-yil-ulastirma-yatirimlari-one-cikti/4173041"
+      ],
+      "ts": 1798452178679,
+      "score": 100,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turk-muteahhitlerinin-yurt-ds.html",
+      "metaDescription": "Türk müteahhitlerinin yurt dışı projeleri 2026'da ulaştırma altyapısıyla yükseldi. TMB verilerine göre 11 ayda 8,5 milyar dolarlık 142 proje üstlenild",
+      "focusKeyword": "Türk müteahhitlerinin yurt dışı projeleri"
     }
   ],
   "skipped": [
