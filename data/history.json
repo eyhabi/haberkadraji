@@ -1,86 +1,6 @@
 {
   "items": [
     {
-      "title": "BMGK'den İsrail'in Lübnan'dan çekilmesi kararı",
-      "srcTitles": [
-        "BM'den İsrail'in Lübnan'dan çekilmesi kararı",
-        "BMGK'den 'İsrail' kararı: Lübnan'da Mavi Hat'ın gerisine çekilmeli"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/bmden-israilin-lubnandan-cekilmesi-karari-967123.html",
-        "https://www.hurriyet.com.tr/dunya/bmgkden-israil-karari-lubnanda-mavi-hatin-gerisine-cekilmeli-43419302"
-      ],
-      "ts": 1797627723134,
-      "score": 100,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bmgkden-israilin-lubnandan-cekilmesi.html",
-      "metaDescription": "Birleşmiş Milletler Güvenlik Konseyi, İsrail'in Lübnan'da Mavi Hat'ın gerisine çekilmesini öngören taslak kararı kabul etti.",
-      "focusKeyword": "İsrail'in Lübnan'dan çekilmesi"
-    },
-    {
-      "title": "Bakan Kacır'dan AB'ye Made in EU mesajı: Yol Türkiye'den geçer",
-      "srcTitles": [
-        "Bakan Kacır'dan AB'ye 'Made in EU' mesajı: Avrupa'nın güçlenmesinin yolu Türkiye'den geçer",
-        "Bakan Kacır’dan Avrupa’ya net “Made in EU” mesajı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bakan-kacirdan-abye-made-in-eu-mesaji-avrupanin-guclenmesinin-yolu-turkiyeden-gecer-3509039",
-        "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-avrupaya-net-made-in-eu-mesaji-43419128"
-      ],
-      "ts": 1797627730429,
-      "score": 95,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kacrdan-abye-made-in-eu-mesaj-yol.html",
-      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, AB'nin Sanayi Hızlandırıcı Yasası'na ilişkin açıklama yaparak Avrupa'nın yolunun Türkiye'den geçtiğini ",
-      "focusKeyword": "Sanayi Hızlandırıcı Yasası"
-    },
-    {
-      "title": "Fenerbahçe, Kasımpaşa Deparında 2 Puan Bıraktı",
-      "srcTitles": [
-        "Fenerbahçe, Kasımpaşa'ya 2 puan bıraktı",
-        "Fenerbahçe, Kasımpaşa deplasmanında puan kaybetti"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/spor/fenerbahce-kasimpasaya-2-puan-birakti/4164203",
-        "https://anlatilaninotesi.com.tr/20261218/fenerbahce-kasimpasa-deplasmaninda-puan-kaybetti-1111130204.html"
-      ],
-      "ts": 1797627747230,
-      "score": 75,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Trendyol Süper Lig'in 16. hafta mücadelesinde Fenerbahçe, deplasmanda Kasımpaşa ile golsüz berabere kalarak 2 puan kaybetti.",
-      "focusKeyword": "Fenerbahçe"
-    },
-    {
-      "title": "Berlin dışişleri bakanları bildirisi: Orta Doğu ve Ukrayna’da barış",
-      "srcTitles": [
-        "Türkiye ve 7 ülkeden ortak çağrı",
-        "Türkiye ve 7 ülkeden Orta Doğu, Ukrayna ve Gazze için ortak çağrı"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/turkiye-ve-7-ulkeden-ortak-cagri-3936135",
-        "https://www.hurriyet.com.tr/gundem/r4-e4-disisleri-bakanlari-toplantisi-sonrasi-ortak-bildirisi-yayimlandi-43419265"
-      ],
-      "ts": 1797627787560,
-      "score": 100,
-      "originality": 1,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/berlin-dsisleri-bakanlar-bildirisi-orta.html",
-      "metaDescription": "Berlin dışişleri bakanları bildirisi, Orta Doğu’da gerilimi azaltma, Babülmendep boğazında güvenli geçiş, Ukrayna’da barış ve Gazze’ye insani yardım ç",
-      "focusKeyword": "Berlin dışişleri bakanları bildirisi"
-    },
-    {
       "title": "Hakan Fidan'dan Berlin'de Ortak Diplomasi Vurgusu",
       "srcTitles": [
         "Dışişleri Bakanı Hakan Fidan'dan Berlin'de ortak diplomasi vurgusu",
@@ -12807,6 +12727,88 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turkiyenin-yeni-insans-robotu-grass-h01.html",
       "metaDescription": "Türkiye'nin yeni insansı robotu GRASS H01 2027 sonunda tanıtılacak. Altınay Teknoloji Grubu yeni yatırımları ve robot projelerini açıkladı.",
       "focusKeyword": "GRASS H01"
+    },
+    {
+      "title": "Esenyurt'ta 16 Katlı Bina Yıkım Sırasında Yola Devrildi",
+      "srcTitles": [
+        "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+        "Esenyurt'ta yıkım yapılan bina çöktü",
+        "Esenyurt'ta 16 katlı bina yıkım sırasında E-5'e doğru devrildi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/esenyurtta-16-katli-bina-yikim-sirasinda-coktu-yol-trafige-kapatildi-1757648",
+        "https://www.haberturk.com/gundem/son-dakika-esenyurt-ta-yikim-yapilan-bina-coktu-3938412",
+        "https://www.haberler.com/3-sayfa/esenyurt-ta-16-katli-bina-yikim-sirasinda-e-5-e-20569316-haberi/"
+      ],
+      "ts": 1798462888349,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/esenyurtta-16-katl-bina-ykm-srasnda.html",
+      "metaDescription": "İstanbul Esenyurt'ta kentsel dönüşüm kapsamındaki yıkımda 16 katlı bina yola çöktü. Olayda ölen ya da yaralanan olmazken yol trafiğe kapandı.",
+      "focusKeyword": "Esenyurt'ta 16 katlı bina"
+    },
+    {
+      "title": "AK Parti MYK toplantısı Başkan Erdoğan yönetiminde başladı",
+      "srcTitles": [
+        "AK Parti MYK toplantısı başladı",
+        "AK Parti MYK toplantısı başladı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/ak-parti-myk-toplantisi-basladi-7731365",
+        "https://www.haberler.com/politika/ak-parti-myk-toplantisi-basladi-20569329-haberi/"
+      ],
+      "ts": 1798462891179,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AK Parti MYK toplantısı, Başkan Recep Tayyip Erdoğan yönetiminde parti genel merkezinde saat 15.41 itibarıyla başladı.",
+      "focusKeyword": "AK Parti MYK toplantısı"
+    },
+    {
+      "title": "KPSS-2026/2 yerleştirme sonuçları ÖSYM tarafından açıklandı",
+      "srcTitles": [
+        "KPSS ile bazı kamu kurum ve kuruluşlarının kadrolarına yerleştirme sonuçları açıklandı",
+        "KPSS-2026/2 kamu kadrolarına yerleştirme sonuçları ÖSYM tarafından açıklandı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/kpss-ile-bazi-kamu-kurum-ve-kuruluslarinin-kadrolarina-yerlestirme-sonuclari-aciklandi/4173559",
+        "https://www.haberler.com/guncel/kpss-2026-2-kamu-kadrolarina-yerlestirme-sonuclari-20569327-haberi/"
+      ],
+      "ts": 1798462900654,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kpss-20262-yerlestirme-sonuclar-osym.html",
+      "metaDescription": "ÖSYM tarafından yürütülen KPSS-2026/2 kamu kurum ve kuruluşları kadro yerleştirme sonuçları açıklandı. Adaylar sonuçları internetten öğrenebilir.",
+      "focusKeyword": "KPSS-2026/2"
+    },
+    {
+      "title": "THY'den KKTC Seferleri İçin 1199 TL'den Başlayan Kampanya",
+      "srcTitles": [
+        "THY'den KKTC seferlerinde avantajlı bilet kampanyası",
+        "THY'den avantajlı bilet kampanyası"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/thyden-kktc-seferlerinde-avantajli-bilet-kampanyasi/4173548",
+        "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html"
+      ],
+      "ts": 1798462905667,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/thyden-kktc-seferleri-icin-1199-tlden.html",
+      "metaDescription": "Türk Hava Yolları, KKTC seferleri için vergi ve harçlar hariç 1199 liradan başlayan avantajlı bilet kampanyasını başlattı. Detaylar haberimizde.",
+      "focusKeyword": "KKTC seferleri"
     }
   ],
   "skipped": [
