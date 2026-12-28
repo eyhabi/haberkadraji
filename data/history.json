@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "İstanbul'da Aylık Öğrenci Abonman Ücreti 200 Liraya Düşürüldü",
-      "srcTitles": [
-        "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
-        "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
-        "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-3508603",
-        "https://www.hurriyet.com.tr/gundem/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-43417960",
-        "https://www.aa.com.tr/tr/gundem/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu-/4163065"
-      ],
-      "ts": 1797528701931,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-aylk-ogrenci-abonman-ucreti.html",
-      "metaDescription": "İstanbul Büyükşehir Belediyesi Meclisinde alınan kararla, toplu ulaşımda uygulanan aylık öğrenci abonman ücreti 200 liraya indirildi.",
-      "focusKeyword": "aylık öğrenci abonman ücreti"
-    },
-    {
-      "title": "Pezeşkiyan: İran'ı ne savaş ne barış durumundan çıkaracağız",
-      "srcTitles": [
-        "İran Cumhurbaşkanı Pezeşkiyan: İran'ı ne savaş ne barış durumundan çıkarmak istiyoruz",
-        "İran Cumhurbaşkanı Pezeşkiyan: İran'ı ne savaş ne barış durumundan çıkarmak istiyoruz"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-irani-ne-savas-ne-baris-durumundan-cikarmak-istiyoruz/4163069",
-        "https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-pezeskiyan-irani-ne-savas-ne-baris-durumundan-cikarmak-istiyoruz-966985.html"
-      ],
-      "ts": 1797528717629,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/pezeskiyan-iran-ne-savas-ne-bars.html",
-      "metaDescription": "İran Cumhurbaşkanı Pezeşkiyan, ülkeyi ne savaş ne barış durumundan çıkarmak istediklerini belirterek diplomatik girişimleri sürdürdüklerini açıkladı.",
-      "focusKeyword": "ne savaş ne barış"
-    },
-    {
-      "title": "Mardin 1969 Spor ve Sarıyer 1-1 berabere kaldı",
-      "srcTitles": [
-        "Mardin'de kazanan yok!",
-        "Derbide kazanan yok"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/mardin-1969-spor-sariyer-mac-sonucu-iste-mardin-1969-spor-sariyer-maci-ozeti-ve-golleri-1-lig-3935812",
-        "https://www.trthaber.com/haber/spor/derbide-kazanan-yok-964938.html"
-      ],
-      "ts": 1797528747141,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/mardin-1969-spor-ve-saryer-1-1-berabere.html",
-      "metaDescription": "Trendyol 1. Lig erteleme maçında Mardin 1969 Spor sahasında Sarıyer ile 1-1 berabere kaldı. Karşılaşmanın ayrıntıları haberimizde.",
-      "focusKeyword": "Mardin 1969 Spor"
-    },
-    {
-      "title": "NBA ile QSI'dan Katar'da Hazırlık Maçı Anlaşması",
-      "srcTitles": [
-        "NBA ile Katar Spor Yatırımları arasında sezon öncesi hazırlık maçı anlaşması",
-        "NBA ile Katar Spor Yatırımları arasında sezon öncesi hazırlık maçı anlaşması"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/17/nba-ile-katar-spor-yatirimlari-arasinda-sezon-oncesi-hazirlik-maci-anlasmasi",
-        "https://www.aa.com.tr/tr/spor/nba-ile-katar-spor-yatirimlari-arasinda-sezon-oncesi-hazirlik-maci-anlasmasi/4162788"
-      ],
-      "ts": 1797530551046,
-      "score": 85,
-      "originality": 28,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Amerikan Basketbol Ligi ile Katar Spor Yatırımları arasında imzalanan anlaşmayla 2027'den itibaren her yıl Doha'da NBA hazırlık maçı oynanacak.",
-      "focusKeyword": "NBA"
-    },
-    {
-      "title": "Kızılyıldız Trabzonspor maçı ne zaman, saat kaçta?",
-      "srcTitles": [
-        "KIZILYILDIZ TRABZONSPOR CANLI İZLE ŞİFRESİZ| Konferans Ligi Kızılyıldız Trabzonspor Maçı Nereden İzlenir? İşte İlk 11'ler",
-        "SON DAKİKA! Kızılyıldız-Trabzonspor Konferans Ligi maçı! Muhtemel 11’ler..."
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-canli-izle-sifresiz-konferans-ligi-kizilyildiz-trabzonspor-maci-nereden-izlenir-iste-ilk-11ler-3508524",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/17/son-dakika-kizilyildiz-trabzonspor-konferans-ligi-maci-muhtemel-11ler"
-      ],
-      "ts": 1797530565702,
-      "score": 100,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kzlyldz-trabzonspor-mac-ne-zaman-saat.html",
-      "metaDescription": "Trabzonspor UEFA Konferans Ligi 6. haftasında Kızılyıldız'a konuk oluyor. Kızılyıldız Trabzonspor maçı saat kaçta ve hangi kanalda yayınlanacak?",
-      "focusKeyword": "Kızılyıldız Trabzonspor"
-    },
-    {
       "title": "Katar'dan Gazze'ye 2,7 milyon litre yakıt desteği",
       "srcTitles": [
         "Katar'dan Gazze'ye yakıt desteği",
@@ -12833,6 +12731,110 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/izmir-konakta-sentetik-ecza-operasyonu.html",
       "metaDescription": "İzmir'in Konak ilçesinde polisin düzenlediği sentetik ecza operasyonunda 110 bin hap ele geçirildi, 3 şüpheli gözaltına alındı.",
       "focusKeyword": "sentetik ecza operasyonu"
+    },
+    {
+      "title": "Ömer Kutluay El Clasico'da forma giyerek tarihe geçti",
+      "srcTitles": [
+        "Ömer Kutluay Kimdir? Kaç Yaşında? Real Madrid Formasıyla El Clasico Tarihine Geçti",
+        "Ömer Kutluay, Real Madrid tarihine geçti"
+      ],
+      "links": [
+        "https://www.habergazetesi.com.tr/omer-kutluay-kimdir",
+        "https://www.cumhuriyet.com.tr/spor/omer-kutluay-real-madrid-tarihine-gecti-2568606"
+      ],
+      "ts": 1798444883630,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/omer-kutluay-el-clasicoda-forma-giyerek.html",
+      "metaDescription": "Ömer Kutluay, Real Madrid formasıyla Barcelona karşısında sahaya çıkarak El Clasico tarihinin en genç üçüncü oyuncusu oldu.",
+      "focusKeyword": "Ömer Kutluay"
+    },
+    {
+      "title": "SPK'dan Tasfiye Sürecindeki Yatırım Fonları İçin Ödeme Açıklaması",
+      "srcTitles": [
+        "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
+        "SPK: Tasfiye edilen yatırım fonlarında 199,5 milyar TL ödeme yapıldı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html",
+        "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033"
+      ],
+      "ts": 1798444889114,
+      "score": 80,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Sermaye Piyasası Kurulu (SPK), tasfiye edilen yatırım fonlarında 25 Aralık 2026 itibarıyla 444 bin 995 yatırımcıya 199,5 milyar TL ödeme yapıldığını a",
+      "focusKeyword": "Sermaye Piyasası Kurulu (SPK)"
+    },
+    {
+      "title": "İstanbul'da düzenlenen Dünya Satranç Şampiyonası sürüyor",
+      "srcTitles": [
+        "Dünya Hızlı ve Yıldırım Satranç Şampiyonası 2026 Ne Zaman Bitecek?",
+        "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün tamamlandı",
+        "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün",
+        "Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ilk gün tamamlandı"
+      ],
+      "links": [
+        "https://www.habergazetesi.com.tr/dunya-hizli-ve-yildirim-satranc-sampiyonasi-2026-ne-zaman-bitecek",
+        "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724",
+        "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-/4172454",
+        "https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ilk-gun-tamamlandi/4172095"
+      ],
+      "ts": 1798444897469,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'nin ev sahipliğinde İstanbul'da gerçekleşen 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda heyecan tüm hızıyla devam ediyor.",
+      "focusKeyword": "Dünya Hızlı ve Yıldırım Satranç Şampiyonası"
+    },
+    {
+      "title": "Eski İsrail Bakanı Katz'dan Gazze'nin Kalan Yüzde 30'u İçin Tehdit",
+      "srcTitles": [
+        "Eski İsrail Savunma Bakanı Katz, Gazze'nin kalan yüzde 30'unu da yok etme tehdidinde bulundu",
+        "Eski İsrail Savunma Bakanı Katz, Gazze'nin kalan yüzde 30'unu da yok etme tehdidinde bulundu"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/eski-israil-savunma-bakani-katz-gazze-nin-kalan-20567932-haberi/",
+        "https://www.aa.com.tr/tr/dunya/eski-israil-savunma-bakani-katz-gazzenin-kalan-yuzde-30unu-da-yok-etme-tehdidinde-bulundu/4172978"
+      ],
+      "ts": 1798444902316,
+      "score": 80,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Eski İsrail Savunma Bakanı Yisrael Katz, Gazze Şeridi'nin yüzde 30'luk kalan bölümünü de yok etme tehdidinde bulundu. Gündemdeki detaylar haberimizde.",
+      "focusKeyword": "Yisrael Katz"
+    },
+    {
+      "title": "Osman Kavala'dan Tayfun Kahraman Açıklaması",
+      "srcTitles": [
+        "Osman Kavala'dan yeni açıklama: 'İnsan hayatıyla oynamak bu kadar kolay olmamalı'",
+        "Osman Kavala'dan Tayfun Kahraman için açıklama: 'İnsan hayatıyla oynamak bu kadar kolay olmamalı'"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/siyaset/osman-kavala-dan-yeni-aciklama-insan-hayatiyla-oynamak-bu-kadar-kolay-olmamali-2568596",
+        "https://www.bbc.com/turkce/articles/c6rrr01jpwvqo?at_medium=RSS&at_campaign=rss"
+      ],
+      "ts": 1798444909684,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/osman-kavaladan-tayfun-kahraman-acklamas.html",
+      "metaDescription": "Osman Kavala, Tayfun Kahraman'ın yeniden yargılama talebinin reddedilmesine tepki göstererek insan hayatıyla oynamanın kolay olmaması gerektiğini beli",
+      "focusKeyword": "Osman Kavala"
     }
   ],
   "skipped": [
