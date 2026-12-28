@@ -1,114 +1,6 @@
 {
   "items": [
     {
-      "title": "İstanbul'da Mezarlık Ücretleri Arttı: En Pahalı Mezar Yeri Belirlendi",
-      "srcTitles": [
-        "İstanbul'da en pahalı mezar yeri 428 bin 97 lira olarak belirlendi",
-        "İstanbul'da mezarlık ücretlerine zam! En pahalı boş mezar yeri 428 bin 97 lira oldu",
-        "İstanbul'da en pahalı mezar yeri 428 bin 97 lira oldu",
-        "İstanbul'da en pahalı mezar yeri 428 bin 97 lira olarak belirlendi"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/galeri-istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi-1756025",
-        "https://www.sabah.com.tr/yasam/istanbulda-mezarlik-ucretlerine-zam-en-pahali-bos-mezar-yeri-428-bin-97-lira-oldu-7724113",
-        "https://anlatilaninotesi.com.tr/20261217/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-oldu-1111101189.html",
-        "https://www.aa.com.tr/tr/gundem/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi/4162899"
-      ],
-      "ts": 1797523324075,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-mezarlk-ucretleri-artt-en.html",
-      "metaDescription": "İstanbul Büyükşehir Belediyesi Meclisi'nde alınan kararla mezarlık ücretleri zamlandı. İstanbul'da en pahalı mezar yeri 428 bin 97 lira oldu.",
-      "focusKeyword": "en pahalı mezar yeri"
-    },
-    {
-      "title": "Trump veto: Epstein Dosyası Tasarısına Karşı Aldığı Karar",
-      "srcTitles": [
-        "Trump'tan Epstein dosyaları çıkışı: \"Yeniden sunulursa tekrar tekrar veto edeceğim\"",
-        "Trump'tan akılalmaz Epstein çıkışı: Cinsel istismarı savundu! \"Tekrar tekrar veto edeceğim\""
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/trumptan-epstein-dosyalari-cikisi-yeniden-sunulursa-tekrar-tekrar-veto-edecegim-3508565",
-        "https://www.sabah.com.tr/dunya/trumptan-akilalmaz-epstein-cikisi-cinsel-istismari-savundu-tekrar-tekrar-veto-edecegim-7724103"
-      ],
-      "ts": 1797523361543,
-      "score": 80,
-      "originality": 6,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Trump veto, Epstein dosyası şeffaflık tasarısının veto edilmesiyle ilgili açıklamaları ve Kongre'nin olası geçersiz kılma sürecini özetliyor.",
-      "focusKeyword": "Trump veto"
-    },
-    {
-      "title": "Kızılyıldız Trabzonspor maçı 17 Aralık'ta Belgrad'da sahada",
-      "srcTitles": [
-        "KIZILYILDIZ TRABZONSPOR MAÇI NE ZAMAN? UEFA Konferans Ligi Kızılyıldız Trabzonspor Maçı Saat Kaçta, Hangi Kanalda? Trabzonspor İlk 8'e Kalacak Mı?",
-        "KIZILYILDIZ-TRABZONSPOR MAÇI HANGİ KANALDA? Kızılyıldız-Trabzonspor Maçı Ne Zaman, Saat Kaçta? UEFA Konferans Ligi Trabzonspor Maçı Canlı Yayın İzleme Bilgileri",
-        "Kızılyıldız - Trabzonspor Maçı Saat Kaçta? Hangi Kanalda? Muhtemel 11'ler ve Eksikler"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-maci-ne-zaman-uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-saat-kacta-hangi-kanalda-trabzonspor-ilk-3507353",
-        "https://www.cnnturk.com/spor/futbol/kizilyildiz-trabzonspor-maci-hangi-kanalda-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-uefa-konferans-ligi-trabzonspor-maci-3508354",
-        "https://www.habergazetesi.com.tr/kizilyildiz-trabzonspor-maci-saat-kacta-hangi-kanalda-muhtemel-11ler-ve-eksikler"
-      ],
-      "ts": 1797523370274,
-      "score": 80,
-      "originality": 10,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "UEFA Konferans Ligi 6. haftada Trabzonspor, 12 puanla üçüncü sırada Kızılyıldız ile 17 Aralık 2026 Perşembe 23:00'de Belgrad'daki Rajko Mitiç Stadyumu",
-      "focusKeyword": "Kızılyıldız Trabzonspor maçı"
-    },
-    {
-      "title": "Abdullah Kiğılı için maçlarda saygı duruşu kararı",
-      "srcTitles": [
-        "Abdullah Kiğılı için saygı duruşunda bulunulacak",
-        "Profesyonel lig maçlarında Abdullah Kiğılı için saygı duruşunda bulunulacak",
-        "Maçlardan önce Abdullah Kiğılı için saygı duruşunda bulunulacak"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/abdullah-kigili-icin-saygi-durusunda-bulunulacak-3508588",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/17/profesyonel-lig-maclarinda-abdullah-kigili-icin-saygi-durusunda-bulunulacak",
-        "https://www.trthaber.com/haber/spor/maclardan-once-abdullah-kigili-icin-saygi-durusunda-bulunulacak-966972.html"
-      ],
-      "ts": 1797525126469,
-      "score": 85,
-      "originality": 29,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye Futbol Federasyonu, vefat eden eski başkanı Abdullah Kiğılı için tüm profesyonel lig maçlarında saygı duruşunda bulunulacağını açıkladı.",
-      "focusKeyword": "Abdullah Kiğılı"
-    },
-    {
-      "title": "Başakşehir, Olivier Kemen ile 2030 Yılına Kadar Uzattı",
-      "srcTitles": [
-        "Başakşehir, Olivier Kemen ile nikâh tazeledi",
-        "Başakşehir, Olivier Kemen ile nikah tazeledi!"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/basaksehir-olivier-kemen-ile-nikah-tazeledi-3508512",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/17/basaksehir-olivier-kemen-ile-nikah-tazeledi"
-      ],
-      "ts": 1797525137178,
-      "score": 85,
-      "originality": 18,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Trendyol Süper Lig ekiplerinden Başakşehir, takım kaptanı Olivier Kemen ile 2030 yazına kadar sürecek yeni bir sözleşme imzaladı.",
-      "focusKeyword": "Olivier Kemen"
-    },
-    {
       "title": "İstanbul'da Aylık Öğrenci Abonman Ücreti 200 Liraya Düşürüldü",
       "srcTitles": [
         "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
@@ -12831,6 +12723,116 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD Başkanı Donald Trump, suç örgütü iddialarıyla ABD'den Somali'ye para transferlerini yasaklamaya hazırlanıyor. Detaylar haberimizde.",
       "focusKeyword": "Somali'ye para transferleri"
+    },
+    {
+      "title": "ABD ordusu Küba'ya saldırı düzenledi: Havana hedef alındı",
+      "srcTitles": [
+        "Trump: ABD ordusu Küba'ya saldırı düzenledi",
+        "Son dakika... Trump duyurdu! ABD Küba'ya saldırı başlattı",
+        "Son dakika... ABD Küba'ya saldırı başlattı",
+        "ABD Başkanı Trump, Küba’ya karşı askeri saldırı başlattıklarını duyurdu",
+        "ABD'den Küba'ya nokta atışı saldırı"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261228/trump-abd-ordusu-kubaya-saldiri-duzenledi-1111308008.html",
+        "https://www.dunya.com/dunya/son-dakika-trump-duyurdu-abd-kubaya-saldiri-baslatti-haberi-852407",
+        "https://www.hurriyet.com.tr/dunya/son-dakika-abd-kubaya-saldiri-baslatti-43429281",
+        "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917",
+        "https://www.bloomberght.com/abd-kuba-ya-saldiri-baslatti-3799025"
+      ],
+      "ts": 1798443120502,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD ordusu Küba'ya saldırı düzenledi. Washington yönetimi Havana Limanı'ndaki askeri tesislerin vurulduğunu ve operasyonun tamamlandığını duyurdu.",
+      "focusKeyword": "ABD ordusu Küba'ya saldırı düzenledi"
+    },
+    {
+      "title": "Ticaret Bakanlığı'ndan AVM'lere Cuma Namazı Genelgesi",
+      "srcTitles": [
+        "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi",
+        "Ticaret Bakanlığı’ndan AVM’lere 'cuma namazı' genelgesi: Para cezası uygulanacak",
+        "AVM'lere 'cuma namazı' genelgesi",
+        "Son Dakika | Ticaret Bakanlığı şikayetler sonrası harekete geçti: AVM'lere 'Cuma Namazı' genelgesi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/ticaret-bakanligindan-avmlere-cuma-namazi-genelgesi-3514492",
+        "https://www.cumhuriyet.com.tr/ekonomi/ticaret-bakanligi-ndan-avm-lere-cuma-namazi-genelgesi-para-cezasi-uygulanacak-2568578",
+        "https://www.haberturk.com/ekonomi/avm-lere-cuma-namazi-genelgesi-3938299",
+        "https://www.sabah.com.tr/gundem/2026/12/28/son-dakika-ticaret-bakanligi-sikayetler-sonrasi-harekete-gecti-avmlere-cuma-namazi-genelgesi"
+      ],
+      "ts": 1798443151427,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ticaret-bakanlgndan-avmlere-cuma-namaz.html",
+      "metaDescription": "Ticaret Bakanlığı, AVM'lere cuma namazı genelgesi göndererek ibadet saatinde dükkan kapatılmasını engelleyen yönetimlere para cezası uygulanacağını bi",
+      "focusKeyword": "AVM'lere cuma namazı genelgesi"
+    },
+    {
+      "title": "ABD'den Küba'ya önleyici saldırı: Trump duyurdu",
+      "srcTitles": [
+        "SON DAKİKA… ABD’den Küba’ya ilk saldırı başladı! Trump: Saldırı başarılı oldu, tüm silahlar imha edildi",
+        "Trump: Küba'ya saldırı başlattık, tüm silahlar imha edildi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/son-dakika-abdden-kubaya-ilk-saldiri-basladi-trump-saldiri-basarili-oldu-tum-silahlar-imha-edildi-3514590",
+        "https://www.haberler.com/guncel/trump-kubaya-saldiri-baslattik-tum-silahlar-imha-20567793-haberi/"
+      ],
+      "ts": 1798443157277,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Donald Trump, Küba'daki füze ve insansız hava aracı programına yönelik önleyici bir saldırı başlatıldığını açıkladı.",
+      "focusKeyword": "ABD'den Küba'ya önleyici saldırı"
+    },
+    {
+      "title": "81 İlde Yılbaşı Öncesi Eş Zamanlı Gıda Denetimi Başlatıldı",
+      "srcTitles": [
+        "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
+        "Tarım ve Orman Bakanlığından yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi-968093.html",
+        "https://www.aa.com.tr/tr/gundem/tarim-ve-orman-bakanligindan-yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi/4172912"
+      ],
+      "ts": 1798443258593,
+      "score": 75,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye genelinde yılbaşı öncesi sofraların güvenliği için 81 ilde eş zamanlı gıda denetimleri sürdürülüyor.",
+      "focusKeyword": "gıda denetimi"
+    },
+    {
+      "title": "İzmir Konak'ta sentetik ecza operasyonu: 3 şüpheli yakalandı",
+      "srcTitles": [
+        "110 bin hap ele geçirildi: 3 gözaltı",
+        "İzmir'de 110 bin 'sentetik ecza' hap ele geçirildi: Gözaltılar var"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/izmir-de-uyusturucu-operasyonu-110-bin-hap-ele-gecirildi-3938306",
+        "https://www.cumhuriyet.com.tr/turkiye/izmir-de-110-bin-sentetik-ecza-hap-ele-gecirildi-gozaltilar-var-2568585"
+      ],
+      "ts": 1798443263281,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/izmir-konakta-sentetik-ecza-operasyonu.html",
+      "metaDescription": "İzmir'in Konak ilçesinde polisin düzenlediği sentetik ecza operasyonunda 110 bin hap ele geçirildi, 3 şüpheli gözaltına alındı.",
+      "focusKeyword": "sentetik ecza operasyonu"
     }
   ],
   "skipped": [
