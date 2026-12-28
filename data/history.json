@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "TUSAF'tan Lisanslı Depolarda Ürün Eksikliği Açıklaması",
-      "srcTitles": [
-        "TUSAF'tan lisanslı depolardaki ürün eksikliğine ilişkin açıklama",
-        "TUSAF'tan lisanslı depoculuk faaliyetlerinde tespit edilen ürün eksikliğine ilişkin açıklama"
-      ],
-      "links": [
-        "https://www.bloomberght.com/tusaf-tan-lisansli-depolardaki-urun-eksikligine-iliskin-aciklama-3798273",
-        "https://www.aa.com.tr/tr/ekonomi/tusaftan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama/4163934"
-      ],
-      "ts": 1797634921409,
-      "score": 80,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye Un Sanayicileri Federasyonu, lisanslı depoculuk sistemindeki ürün eksikliği iddiaları ve denetimlere ilişkin yazılı açıklama yaptı.",
-      "focusKeyword": "lisanslı depolarda ürün eksikliği"
-    },
-    {
-      "title": "Irak Başbakanı Zeydi'den Silahlı Gruplar Açıklaması",
-      "srcTitles": [
-        "Irak: \"Bundan sonra Irak'ta kendi başına hareket eden silahlı gruplara yer olmayacak\"",
-        "Irak Başbakanı: Irak'ta bundan sonra bağımsız veya kendi başına hareket eden silahlı gruplara yer olmayacak"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/irak-basbakani-irak-ta-bundan-sonra-bagimsiz-veya-kendi-basina-hareket-eden-silahli-gruplara-yer-olmayacak-3936086",
-        "https://www.trthaber.com/haber/dunya/irak-basbakani-irakta-bundan-sonra-bagimsiz-veya-kendi-basina-hareket-eden-silahli-gruplara-yer-olmayacak-967105.html"
-      ],
-      "ts": 1797634955045,
-      "score": 75,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Irak Başbakanı Ali ez-Zeydi, ülkede bundan sonra bağımsız ve kendi başına hareket eden silahlı gruplara yer olmayacağını bildirdi.",
-      "focusKeyword": "bağımsız veya kendi başına hareket eden silahlı gruplara yer olmayacak"
-    },
-    {
-      "title": "Turkcell'den 6G Küresel Standartlarına 222 Teknik Katkı",
-      "srcTitles": [
-        "Turkcell’den 6G’nin küresel standartlarına 222 teknik katkı",
-        "Turkcell'den 6G'nin küresel standartlarına 222 teknik katkı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/turkcellden-6gnin-kuresel-standartlarina-222-teknik-katki-7724717",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/turkcellden-6gnin-kuresel-standartlarina-222-teknik-katki/4163633"
-      ],
-      "ts": 1797634964184,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkcellden-6g-kuresel-standartlarna.html",
-      "metaDescription": "Türkiye'nin öncü telekomünikasyon şirketi Turkcell, 2026 yılı boyunca 6G küresel standartlarının belirlenmesinde 222 teknik katkı sundu.",
-      "focusKeyword": "6G küresel standartlarına 222 teknik katkı"
-    },
-    {
-      "title": "Ticaret Bakanlığından marketlere asgari ücret uyarısı",
-      "srcTitles": [
-        "Bakan Bolat'tan zincir marketlere asgari ücret uyarısı",
-        "Marketlere asgari ücret uyarısı"
-      ],
-      "links": [
-        "https://www.bloomberght.com/bakan-bolat-tan-zincir-marketlere-asgari-ucret-uyarisi-3798256",
-        "https://www.haberturk.com/ekonomi/marketlere-asgari-ucret-uyarisi-3936025"
-      ],
-      "ts": 1797634970217,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ticaret-bakanlgndan-marketlere-asgari.html",
-      "metaDescription": "Ticaret Bakanı Ömer Bolat, asgari ücret zammı öncesinde ulusal market zincirleriyle bir araya gelerek haksız fiyat artışlarına karşı uyardı.",
-      "focusKeyword": "asgari ücret"
-    },
-    {
-      "title": "İstanbul'da Huzur İstanbul denetimi: 1160 gözaltı",
-      "srcTitles": [
-        "İstanbul'da helikopter destekli 'Huzur İstanbul' denetimi: 1160 gözaltı",
-        "'Huzur İstanbul' denetimi: 1160 gözaltı",
-        "İstanbul'da helikopter destekli operasyon: 1160 gözaltı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/istanbulda-helikopter-destekli-huzur-istanbul-denetimi-1160-gozalti-7725136",
-        "https://www.haberturk.com/gundem/son-dakika-haberi-huzur-istanbul-denetimi-1160-gozalti-3936178",
-        "https://www.hurriyet.com.tr/gundem/istanbulda-helikopter-destekli-operasyon-1160-gozalti-43419450"
-      ],
-      "ts": 1797661880701,
-      "score": 75,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul'da helikopter destekli gerçekleştirilen geniş çaplı Huzur İstanbul denetiminde aranan binlerce kişi yakalandı ve çok sayıda ceza kesildi.",
-      "focusKeyword": "Huzur İstanbul"
-    },
-    {
       "title": "MHP 15. Olağan Büyük Kongresi 7 Şubat 2027'de Yapılacak",
       "srcTitles": [
         "Bahçeli açıkladı! MHP Kongresi 7 Şubat'ta yapılacak",
@@ -12821,6 +12719,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Kayseri Melikgazi'deki Somçelik metal fabrikasında yangın çıktı. Ekiplerin yangına müdahalesi sürüyor.",
       "focusKeyword": "metal fabrikasında yangın"
+    },
+    {
+      "title": "Bakanlar Çiftçi ve Ersoy'dan Vize Uygulamaları İçin Zirve",
+      "srcTitles": [
+        "Bakan Çiftçi ve Bakan Ersoy'dan vize zirvesi",
+        "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bakan-ciftci-ve-bakan-ersoydan-vize-zirvesi-3514959",
+        "https://www.ntv.com.tr/turkiye/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-1757682"
+      ],
+      "ts": 1798484536180,
+      "score": 80,
+      "originality": 19,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi ve Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Körfez ve Avrupa ülkelerine yönelik vize süreçlerini ele almak üzere bir ",
+      "focusKeyword": "vize uygulamaları"
+    },
+    {
+      "title": "Arda Güler Globe Soccer Awards'ta çifte ödül kazandı",
+      "srcTitles": [
+        "Arda Güler'e 'Maradona' ve 'En iyi gol' ödülü!",
+        "Arda Güler \"Maradona Ödülü\"nün sahibi oldu"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/arda-guler-e-globe-soccer-awards-ta-maradona-ve-en-iyi-gol-odulu-3938490",
+        "https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951"
+      ],
+      "ts": 1798484543619,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/arda-guler-globe-soccer-awardsta-cifte.html",
+      "metaDescription": "Real Madrid'in milli yıldızı Arda Güler, Globe Soccer Awards'ta hem Maradona Ödülü'nün sahibi oldu hem de yılın en iyi golü ödülünü kazandı.",
+      "focusKeyword": "Arda Güler"
+    },
+    {
+      "title": "Mardin 1969 Spor'da Hüseyin Eroğlu Dönemi Başladı",
+      "srcTitles": [
+        "Mardin 1969 Spor, Hüseyin Eroğlu ile sözleşme imzaladı!",
+        "Mardin 1969 Spor'da Hüseyin Eroğlu dönemi 1,5 yıllık sözleşmeyle başladı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/28/mardin-1969-spor-huseyin-eroglu-ile-sozlesme-imzaladi",
+        "https://www.haberler.com/spor/mardin-1969-spor-da-huseyin-eroglu-donemi-1-5-20570237-haberi/"
+      ],
+      "ts": 1798484547477,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mardin-1969-sporda-huseyin-eroglu.html",
+      "metaDescription": "Trendyol 1. Lig ekibi Mardin 1969 Spor, teknik direktörlük görevine Hüseyin Eroğlu'nu getirdi. Deneyimli çalıştırıcı ile 1,5 yıllık sözleşme imzalandı",
+      "focusKeyword": "Hüseyin Eroğlu"
+    },
+    {
+      "title": "Skoda'dan ÖTV uyarısı: Matrahlar güncellenmezse araç azalır",
+      "srcTitles": [
+        "Skoda'dan ÖTV uyarısı: Son noktaya geldik",
+        "Skoda Türkiye'den ÖTV uyarısı: Son noktaya geldik"
+      ],
+      "links": [
+        "https://shiftdelete.net/skoda-turkiye-otv-matrahlari-uyarisi",
+        "https://www.donanimhaber.com/skoda-turkiye-den-otv-uyarisi-son-noktaya-geldik--214765"
+      ],
+      "ts": 1798484584497,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/skodadan-otv-uyars-matrahlar.html",
+      "metaDescription": "Skoda Türkiye Genel Müdürü Zafer Başar, ÖTV matrahları güncellenmezse Türkiye'ye daha az araç getirileceğini ve kredi kolaylığı gerektiğini söyledi.",
+      "focusKeyword": "ÖTV matrahları"
+    },
+    {
+      "title": "Ukrayna'dan Rusya'daki Smolensk Havacılık Fabrikası'na Saldırı",
+      "srcTitles": [
+        "Ukrayna: Rusya'da havacılık fabrikasına saldırı düzenledik",
+        "Ukrayna: Rusya'da havacılık fabrikasına saldırı düzenledik"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-968167.html",
+        "https://www.aa.com.tr/tr/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-/4173862"
+      ],
+      "ts": 1798484693576,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ukrayna Genelkurmay Başkanlığı, Rusya sınırındaki Smolensk Havacılık Fabrikası'nın hedef alındığını ve tesiste patlamalar yaşandığını duyurdu.",
+      "focusKeyword": "Smolensk Havacılık Fabrikası"
     }
   ],
   "skipped": [
@@ -12894,7 +12892,11 @@
     "https://www.aa.com.tr/tr/kultur/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi/4173286",
     "https://www.bbc.com/turkce/articles/ck300dg748qzo?at_medium=RSS&at_campaign=rss",
     "https://www.hurriyet.com.tr/dunya/dunyadan-pes-pese-tepkiler-43430000",
-    "https://www.bloomberght.com/abdnin-kuba-saldirisina-dunyadan-sert-tepkiler-3799064"
+    "https://www.bloomberght.com/abdnin-kuba-saldirisina-dunyadan-sert-tepkiler-3799064",
+    "https://www.aa.com.tr/tr/bilim-teknoloji/gokbeyin-gorev-alani-saglik-hizmetleriyle-genisliyor/4173957",
+    "https://www.haberler.com/guncel/gokbey-in-gorev-alani-saglik-hizmetleriyle-20570222-haberi/",
+    "https://www.dunya.com/spor/arda-gulere-cifte-odul-sezonun-en-iyi-golu-secildi-haberi-852475",
+    "https://www.hurriyet.com.tr/sporarena/arda-gulere-prestijli-odul-laligada-yilin-golu-secildi-43429968"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
