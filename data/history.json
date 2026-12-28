@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Almanya Sol Parti, 2027 Cumhurbaşkanlığı Adayı olarak Seda Başay Yıldız'ı açıkladı",
-      "srcTitles": [
-        "Almanya'da Sol Parti, cumhurbaşkanı adayını duyurdu: Seda Başay Yıldız",
-        "Almanya'da Sol Parti, Türk kökenli avukat Seda Başay Yıldız'ı cumhurbaşkanı adayı gösterdi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/almanyada-sol-parti-cumhurbaskani-adayini-duyurdu-seda-basay-yildiz-3508981",
-        "https://www.aa.com.tr/tr/dunya/almanyada-sol-parti-turk-kokenli-avukat-seda-basay-yildizi-cumhurbaskani-adayi-gosterdi/4163625"
-      ],
-      "ts": 1797609637074,
-      "score": 80,
-      "originality": 3,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Almanya Sol Parti, 2027 cumhurbaşkanlığı seçiminde Türk kökenli avukat Seda Başay Yıldız'ı aday gösterdi. Parti, insan hakları ve göçmen hakları konus",
-      "focusKeyword": "Seda Başay Yıldız"
-    },
-    {
-      "title": "Netflix, 2030 ve 2034 Dünya Kupası yayın haklarını aldı",
-      "srcTitles": [
-        "Netflix, 2030 ve 2034 Dünya Kupası'nın yayın haklarını aldı",
-        "Netflix, 2030 ve 2034 FIFA Dünya Kupası Yayın Haklarını Aldı (Maalesef Bizde Yok)",
-        "4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/netflix-2030-ve-2034-dunya-kupasi-nin-yayin-haklarini-aldi--214382",
-        "https://www.webtekno.com/netflix-2030-ve-2034-fifa-dunya-kupasi-yayin-haklarini-aldi-h230887.html",
-        "https://www.ntv.com.tr/teknoloji/4-milyar-dolarlik-anlasma-netflix-dunya-kupasinin-yayin-haklarini-satin-aldi-1755161"
-      ],
-      "ts": 1797615126200,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/netflix-2030-ve-2034-dunya-kupas-yayn.html",
-      "metaDescription": "Netflix, 2030 ve 2034 FIFA Dünya Kupası'nın yayın haklarını alarak geleneksel televizyon yayıncılarını geride bıraktı. Ayrıntılar haberimizde.",
-      "focusKeyword": "Dünya Kupası yayın hakları"
-    },
-    {
-      "title": "Galatasaray, Alanyaspor Maçına Hazır: Kemerburgaz’da Antrenman",
-      "srcTitles": [
-        "Galatasaray, Alanyaspor maçına hazır!",
-        "G.Saray'da Alanyaspor maçına hazır!",
-        "Galatasaray, Alanyaspor maçına hazır!"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/galatasaray-alanyaspor-macina-hazir-43419221",
-        "https://www.haberturk.com/spor/galatasaray-da-corendon-alanyaspor-maci-hazirliklari-tamamlandi-3936113",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/18/galatasaray-alanyaspor-macina-hazir"
-      ],
-      "ts": 1797615158258,
-      "score": 80,
-      "originality": 2,
-      "provider": "groq",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Galatasaray Alanyaspor maçı hazırlıkları Kemerburgaz Metin Oktay Tesisleri’nde tamamlandı; dinamik ısınma, 8’e 2 pas çalışması ve taktik seansları yap",
-      "focusKeyword": "Galatasaray Alanyaspor maçı hazırlıkları"
-    },
-    {
-      "title": "Çiftçi: Ahmet Özer göreve iade için hukuki engel yok",
-      "srcTitles": [
-        "Bakan Çiftçi'den \"Ahmet Özer göreve iade edilecek mi?\" sorusuna yanıt",
-        "Bakan Çiftçi'den Ahmet Özer açıklaması: Her an için göreve iade edilebilir"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/turkiye/bakan-ciftciden-ahmet-ozer-goreve-iade-edilecek-mi-sorusuna-yanit-3509040",
-        "https://anlatilaninotesi.com.tr/20261218/bakan-ciftciden-ahmet-ozer-aciklamasi-her-an-icin-goreve-iade-edilebilir-1111124965.html"
-      ],
-      "ts": 1797615178482,
-      "score": 80,
-      "originality": 2,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, 18 Aralık 2026 tarihinde Esenyurt Belediye Başkanı Ahmet Özer’in göreve iade sürecinde hukuki bir engel bulunmadığını ",
-      "focusKeyword": "Ahmet Özer göreve iade"
-    },
-    {
-      "title": "S-400 Sistemleri Değişim İçinde: Bakan Güler'in TBMM Açıklaması",
-      "srcTitles": [
-        "SON DAKİKA | Bakan Güler'den S-400 açıklaması: \"Elimizden çıkarmak istiyoruz\"",
-        "Bakan Güler'den S-400 açıklaması: 'Elimizden çıkarmak istiyoruz'",
-        "Bakan Güler: S-400'leri başka ihtiyaçlarla değiştirmek, elimizden çıkarmak istiyoruz",
-        "Milli Savunma Bakanı Yaşar Güler'den 'S-400' açıklaması: Elimizden çıkarmak istiyoruz",
-        "Son dakika... Milli Savunma Bakanı Yaşar Güler'den S-400 açıklaması"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-bakan-gulerden-s-400-aciklamasi-elimizden-cikarmak-istiyoruz-3509026",
-        "https://anlatilaninotesi.com.tr/20261218/bakan-gulerden-s-400-aciklamasi-elimizden-cikarmak-istiyoruz-1111129080.html",
-        "https://www.ntv.com.tr/turkiye/bakan-guler-s-400leri-baska-ihtiyaclarla-degistirmek-elimizden-cikarmak-istiyoruz-1756182",
-        "https://www.sabah.com.tr/gundem/2026/12/18/milli-savunma-bakani-gulerden-s-400-aciklamasi",
-        "https://www.hurriyet.com.tr/gundem/son-dakika-milli-savunma-bakani-yasar-gulerden-s-400-aciklamasi-43419164"
-      ],
-      "ts": 1797624117317,
-      "score": 85,
-      "originality": 0,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/s-400-sistemleri-degisim-icinde-bakan.html",
-      "metaDescription": "Milli Savunma Bakanı Yaşar Güler, 18 Aralık 2026 TBMM Genel Kurulu'nda S-400 savunma sistemlerini ihtiyaçla değiştirip elinden çıkarmak istediğini bel",
-      "focusKeyword": "S-400"
-    },
-    {
       "title": "Fenerbahçe Kasımpaşa maçı sonrası Emre Belözoğlu'ndan transfer açıklaması",
       "srcTitles": [
         "Emre Belözoğlu'dan transfer açıklaması!",
@@ -12819,6 +12709,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/alperen-sengunun-36-says-houston.html",
       "metaDescription": "Alperen Şengün, NBA'de Oklahoma City Thunder karşısında 36 sayı ve 18 ribauntla oynamasına rağmen Houston Rockets sahadan 119-102 mağlup ayrıldı.",
       "focusKeyword": "Alperen Şengün"
+    },
+    {
+      "title": "GÖKBEY Helikopter Ambulans 2027'de Hizmete Girecek",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan: Milli gururumuz GÖKBEY 2027'de milletimizin hizmetinde olacak",
+        "Cumhurbaşkanı Erdoğan: 2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız milletimizin hizmetinde olacak"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html",
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-yilinda-milli-gururumuz-gokbey-helikopter-ambulansimiz-milletimizin-hizmetinde-olacak/4173242"
+      ],
+      "ts": 1798454090614,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gokbey-helikopter-ambulans-2027de.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, Ankara'daki törende milli gururumuz GÖKBEY helikopter ambulansın 2027 yılında hizmete gireceğini açıkladı.",
+      "focusKeyword": "GÖKBEY helikopter ambulans"
+    },
+    {
+      "title": "Yaşar Topluluğu Kuruluş Yıl Dönümü Töreninde Sertifikalar Verildi",
+      "srcTitles": [
+        "Yaşar Topluluğu gıda şirketleri kuruluş yıl dönümlerini kutladı",
+        "Yaşar Topluluğu gıda şirketleri kuruluş yıl dönümlerini kutladı"
+      ],
+      "links": [
+        "https://www.dunya.com/sirketler/yasar-toplulugu-gida-sirketleri-kurulus-yil-donumlerini-kutladi-haberi-852421",
+        "https://www.haberturk.com/ekonomi/yasar-toplulugu-gida-sirketleri-kurulus-yil-donumlerini-kutladi-3938338"
+      ],
+      "ts": 1798454130231,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yasar-toplulugu-kurulus-yl-donumu.html",
+      "metaDescription": "Yaşar Topluluğu kuruluş yıl dönümü kapsamında düzenlenen törenlerde 514 çalışana kıdem sertifikası sunulurken ihracat artışı ve yeni hedefler açıkland",
+      "focusKeyword": "Yaşar Topluluğu kuruluş yıl dönümü"
+    },
+    {
+      "title": "İtalya'da Yarıda Kalan Maçın Son 25 Saniyesi Oynanacak",
+      "srcTitles": [
+        "İtalya'da elektrik kesintisi nedeniyle tatil edilen maçın son 25 saniyesi 2027'de oynanacak",
+        "İtalya'da elektrik kesintisi nedeniyle tatil edilen maçın son 25 saniyesi 2027'de oynanacak"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/italyada-elektrik-kesintisi-nedeniyle-tatil-edilen-macin-son-25-saniyesi-2027de-oynanacak/4173096",
+        "https://www.trthaber.com/haber/dunya/italyada-elektrik-kesintisi-nedeniyle-tatil-edilen-macin-son-25-saniyesi-2027de-oynanacak-968109.html"
+      ],
+      "ts": 1798454161148,
+      "score": 75,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İtalya amatör liginde elektrik kesintisi nedeniyle tatil edilen Ginosa-Atletico Tricase maçının son 25 saniyesi 2027 yılında tamamlanacak.",
+      "focusKeyword": "İtalya'da elektrik kesintisi nedeniyle tatil edilen maçın son 25 saniyesi 2027'de oynanacak"
+    },
+    {
+      "title": "Sinema salonları yeniden canlandı: 2026 gişe rekoru kırdı",
+      "srcTitles": [
+        "Sinema salonları yeniden doluyor: 2026, on yılın en iyi gişe yılı oldu",
+        "Sinema salonları yeniden canlandı: 2026, gişede son on yılın en iyi yılı oldu"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/28/sinema-salonlari-yeniden-doluyor-2026-on-yilin-en-iyi-gise-yili-oldu",
+        "https://www.trthaber.com/haber/kultur-sanat/sinema-salonlari-yeniden-canlandi-2026-gisede-son-on-yilin-en-iyi-yili-oldu-967835.html"
+      ],
+      "ts": 1798454166006,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Kültür-Sanat",
+      "url": "https://haberkadraji.blogspot.com/2026/12/sinema-salonlar-yeniden-canland-2026.html",
+      "metaDescription": "2026 yılında sinema salonları yeniden canlandı ve Kuzey Amerika gişe gelirleri 10 milyar doları aşarak son on yılın en iyi seviyesine ulaştı.",
+      "focusKeyword": "sinema salonları yeniden canlandı"
+    },
+    {
+      "title": "Eyüpspor'un Süper Lig performansı hayal kırıklığı yarattı",
+      "srcTitles": [
+        "Eyüpspor'un Süper Lig performansı",
+        "Eyüpspor'un Süper Lig performansı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/28/eyupsporun-super-lig-performansi",
+        "https://www.aa.com.tr/tr/spor/eyupsporun-super-lig-performansi/4173020"
+      ],
+      "ts": 1798454171550,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/eyupsporun-super-lig-performans-hayal.html",
+      "metaDescription": "Trendyol Süper Lig'de 2026-2027 sezonunun ilk bölümünü son sırada kapatan Eyüpspor'un performansı, istatistikleri ve detayları haberimizde.",
+      "focusKeyword": "Eyüpspor'un Süper Lig performansı"
     }
   ],
   "skipped": [
@@ -12885,7 +12875,9 @@
     "https://www.sabah.com.tr/ekonomi/trumptan-cip-ihracati-karari-yasa-tasarisini-imzalamayacak-7731162",
     "https://www.haberturk.com/ekonomi/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacagini-acikladi-3938259",
     "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-bassagligi-mesaji-3938328",
-    "https://www.trthaber.com/haber/gundem/turkiyeden-paraguaya-bassagligi-mesaji-968015.html"
+    "https://www.trthaber.com/haber/gundem/turkiyeden-paraguaya-bassagligi-mesaji-968015.html",
+    "https://www.trthaber.com/haber/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi-968116.html",
+    "https://www.aa.com.tr/tr/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi/4173080"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
