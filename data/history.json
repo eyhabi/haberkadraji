@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "title": "23 yıldır aranan cinayet zanlısı Şanlıurfa'da yakalandı",
-      "srcTitles": [
-        "23 yıldır aranan cinayet zanlısı Şanlıurfa'da yakalandı",
-        "Cinayet ve yağmadan 23 yıldır aranıyordu! Şanlıurfa'da yakalandı",
-        "23 yıldır aranan cinayet ve yağma zanlısı Şanlıurfa'da yakalandı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/23-yildir-aranan-cinayet-zanlisi-sanliurfada-yakalandi-3509285",
-        "https://www.hurriyet.com.tr/gundem/cinayet-ve-yagmadan-23-yildir-araniyordu-sanliurfada-yakalandi-43419914",
-        "https://www.trthaber.com/haber/turkiye/23-yildir-aranan-cinayet-ve-yagma-zanlisi-sanliurfada-yakalandi-967167.html"
-      ],
-      "ts": 1797683491469,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Erzincan'da 23 yıl önce işlenen cinayet ve yağma suçlarından aranan cinayet zanlısı Şanlıurfa'da jandarma ekiplerince bir çiftlikte yakalandı.",
-      "focusKeyword": "cinayet zanlısı"
-    },
-    {
       "title": "Bakan Kacır duyurdu: Yeşil sanayi için 250 milyon dolar",
       "srcTitles": [
         "Bakan Kacır duyurdu: 250 milyon dolarlık bir finansman anlaşması imzaladık",
@@ -12815,6 +12793,28 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/hakan-fidandan-suudi-arabistanl.html",
       "metaDescription": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan Al Suud ile telefonda bölgedeki son gelişmeleri görüştü.",
       "focusKeyword": "Hakan Fidan"
+    },
+    {
+      "title": "Yunanistan'da Hastanelerde Maske Zorunluluğu Başladı",
+      "srcTitles": [
+        "Yunanistan'da Kovid-19 alarmı! Maske zorunluluğu başladı",
+        "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+        "Yunanistan'da grip ve Kovid-19 salgını nedeniyle hastanelerde maske zorunluluğu başladı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/yunanistanda-kovid-19-alarmi-maske-zorunlulugu-basladi-43430117",
+        "https://www.trthaber.com/haber/dunya/yunanistanda-hastanelerde-maske-zorunlulugu-basladi-968178.html",
+        "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043"
+      ],
+      "ts": 1798498893041,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yunanistanda-hastanelerde-maske.html",
+      "metaDescription": "Yunanistan'da grip ve Kovid-19 vakalarındaki artış nedeniyle hastanelerde maske zorunluluğu getirildi, test kitleri tükendi.",
+      "focusKeyword": "maske zorunluluğu"
     }
   ],
   "skipped": [
