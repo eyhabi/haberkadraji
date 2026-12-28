@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "title": "EFT, FAST ve havale ücretlerine yüzde 21 zam yapıldı",
-      "srcTitles": [
-        "EFT, FAST, havale ücretlerine yüzde 21 artış yapıldı",
-        "EFT, FAST ve Havale Ücretlerine Yüzde 21 Zam! Yeni Para Transferi Ücretleri Ne Kadar?"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/ekonomi/eft-fast-havale-ucretlerine-yuzde-21-artis-yapildi-3509055",
-        "https://www.habergazetesi.com.tr/eft-fast-ve-havale-ucretlerine-yuzde-21-zam-yeni-para-transferi-ucretleri-ne-kadar"
-      ],
-      "ts": 1797625331771,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/eft-fast-ve-havale-ucretlerine-yuzde-21.html",
-      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası kararıyla EFT, FAST ve havale ücretleri ile para transferi limitleri yüzde 21 oranında artırıldı.",
-      "focusKeyword": "EFT ve havale ücretleri"
-    },
-    {
-      "title": "Adalet Bakanı Gürlek'ten 13. Yargı Paketi Açıklaması",
-      "srcTitles": [
-        "Bakan Gürlek'ten 13. Yargı Paketi açıklaması! \"Yeni adımlar gündemde\"",
-        "Bakan Gürlek'ten 13. Yargı Paketi açıklaması"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bakan-gurlekten-13-yargi-paketi-aciklamasi-yeni-adimlar-gundemde-3509054",
-        "https://anlatilaninotesi.com.tr/20261218/bakan-gurlekten-13-yargi-paketi-aciklamasi-1111130834.html"
-      ],
-      "ts": 1797625343406,
-      "score": 100,
-      "originality": 21,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Adalet Bakanı Akın Gürlek, 13. Yargı Paketi ile yargılamaların hızlandırılacağını duyurarak hedef sürenin atamalarda dikkate alınacağını belirtti.",
-      "focusKeyword": "13. Yargı Paketi"
-    },
-    {
-      "title": "Merkez Bankası 2027 Yılı Para Politikası Yol Haritası Açıklandı",
-      "srcTitles": [
-        "Merkez Bankası 2027 yol haritasını açıkladı! TL mevduat, kredi ve döviz politikası belli oldu",
-        "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/merkez-bankasi-2027-yol-haritasini-acikladi-tl-mevduat-kredi-ve-doviz-politikasi-belli-oldu-3509052",
-        "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html"
-      ],
-      "ts": 1797625911250,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/merkez-bankas-2027-yl-para-politikas.html",
-      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası 2027 yılı para politikası yol haritasını duyurdu. Fiyat istikrarı, Türk lirası mevduat ve kredi adımları belirlendi.",
-      "focusKeyword": "Merkez Bankası 2027 yılı para politikası"
-    },
-    {
       "title": "Niğde'de Kamyonet Taziye Çadırına Çarptı: 7 Yaralı",
       "srcTitles": [
         "Kamyonet taziye çadırına çarptı",
@@ -12807,6 +12747,66 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turk-telekom-5g-ve-yerli-teknoloji.html",
       "metaDescription": "Türk Telekom, 5G altyapısını güçlendirirken fiber ağını 592 bin kilometreye çıkardı. Şirketin yerli ve milli teknoloji hedefleri açıklandı.",
       "focusKeyword": "Türk Telekom"
+    },
+    {
+      "title": "Ekonomi Koordinasyon Kurulu'ndan 2027 ve Made in EU Mesajı",
+      "srcTitles": [
+        "EKK'den 2027 mesajı: Made in EU'da gerekli adımlar atılacak",
+        "EKK’den ‘Made in EU’ mesajı: Müzakereler sürecek, gerekli adımlar atılacak"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/ekkden-2027-mesaji-made-in-euda-gerekli-adimlar-atilacak-3514776",
+        "https://www.dunya.com/ekonomi/ekkden-made-in-eu-mesaji-muzakereler-surecek-gerekli-adimlar-atilacak-haberi-852436"
+      ],
+      "ts": 1798459295192,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ekonomi-koordinasyon-kurulundan-2027-ve.html",
+      "metaDescription": "Ekonomi Koordinasyon Kurulu 2026'nın son toplantısını yaptı. Made in EU ve AB politikaları çerçevesinde atılacak adımlar değerlendirildi.",
+      "focusKeyword": "Ekonomi Koordinasyon Kurulu"
+    },
+    {
+      "title": "ABD'den Küba'ya hava saldırısı Miami'de kutlandı",
+      "srcTitles": [
+        "ABD'den Küba'ya hava saldırısı",
+        "ABD'nin Küba saldırısı Miami'de kutlandı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/trump-kubaya-onleyici-saldiri-baslattik-1757585",
+        "https://www.haberturk.com/dunya/abd-nin-kuba-saldirisi-miami-de-kutlandi-3938403"
+      ],
+      "ts": 1798459303501,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Trump'ın Küba'ya yönelik askeri saldırı başlattıklarını duyurmasının ardından Miami'de kutlamalar yapıldı.",
+      "focusKeyword": "Küba'ya hava saldırısı"
+    },
+    {
+      "title": "Türk Kızılay'dan Gazze'deki Ailelere Acil Çadır Desteği",
+      "srcTitles": [
+        "Türk Kızılay'dan Gazze'ye çadır desteği",
+        "Türk Kızılaydan Gazze'de ailelere çadır desteği"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/turk-kizilaydan-gazzeye-cadir-destegi-968140.html",
+        "https://www.aa.com.tr/tr/gundem/turk-kizilaydan-gazzede-ailelere-cadir-destegi/4173379"
+      ],
+      "ts": 1798459377592,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turk-kzlaydan-gazzedeki-ailelere-acil.html",
+      "metaDescription": "Türk Kızılay, Gazze'de kış şartları nedeniyle barınma krizi yaşayan ailelere yerelden tedarik ettiği çadırları ulaştırarak destek veriyor.",
+      "focusKeyword": "Türk Kızılay"
     }
   ],
   "skipped": [
