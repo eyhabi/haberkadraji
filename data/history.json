@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Ticaret Bakanı Bolat'tan Made in EU ve İhracat Açıklaması",
-      "srcTitles": [
-        "Bakan Bolat’tan “Made in EU\" açıklaması: Avrupalı firmalara büyük zarar vereceğini anlattık",
-        "Bakan Bolat: (AB'nin sanayi düzenlemeleri) Avrupalı firmalara büyük zarar vereceğini kendilerine anlattık"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/18/bakan-bolattan-made-in-eu-aciklamasi-avrupali-firmalara-buyuk-zarar-verecegini-anlattik",
-        "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-abnin-sanayi-duzenlemeleri-avrupali-firmalara-buyuk-zarar-verecegini-kendilerine-anlattik/4164276"
-      ],
-      "ts": 1797633093269,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ticaret-bakan-bolattan-made-in-eu-ve.html",
-      "metaDescription": "Ticaret Bakanı Ömer Bolat, İstanbul'daki ihracat ödül töreninde Made in EU düzenlemeleri ile elektrik ve elektronik sektörünün ihracatını değerlendird",
-      "focusKeyword": "Made in EU"
-    },
-    {
       "title": "Tunceli'de Yolcu Otobüsü Şarampole Devrildi: 13 Yaralı",
       "srcTitles": [
         "Yolcu otobüsü şarampole devrildi: 13 yaralı",
@@ -12815,6 +12795,30 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Yeni Parti fon krizinin Türk ekonomisine maliyetinin en az 270 milyar dolar olduğunu açıkladı. Hazırlanan raporda çarpıcı veriler yer aldı.",
       "focusKeyword": "fon krizinin"
+    },
+    {
+      "title": "Trump’tan Küba’ya Sert Uyarı: Operasyonlar Devam Edebilir",
+      "srcTitles": [
+        "Trump'tan Küba'ya yeni saldırı tehdidi: \"Küba özgür olacak\"",
+        "Trump'tan Küba'ya yeni saldırı tehdidi: ''İşimiz bitmedi''",
+        "Trump: Küba özgür olacak",
+        "Trump'tan Küba'ya yeni saldırı tehdidi: Misilleme yaparlarsa daha yıkıcı olur"
+      ],
+      "links": [
+        "https://www.dw.com/tr/trump-tan-küba-ya-yeni-saldırı-tehdidi-küba-özgür-olacak/a-80309271?maca=tur-rss-tur-all-1495-rdf",
+        "https://www.ntv.com.tr/dunya/trump-kuba-yonetimi-bolgeyi-terorize-ediyordu-1757665",
+        "https://www.haberturk.com/dunya/son-dakika-abd-baskani-donald-trump-tan-kuba-aciklamalari-3938440",
+        "https://www.dunya.com/dunya/trumptan-kubaya-yeni-saldiri-tehdidi-misilleme-yaparlarsa-daha-yikici-olur-haberi-852453"
+      ],
+      "ts": 1798479091213,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-kubaya-sert-uyar-operasyonlar.html",
+      "metaDescription": "ABD Başkanı Donald Trump, Havana’ya düzenlenen hava saldırılarının ardından Küba yönetimine yeni askeri müdahale tehdidinde bulundu.",
+      "focusKeyword": "Küba"
     }
   ],
   "skipped": [
