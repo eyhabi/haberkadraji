@@ -1,86 +1,6 @@
 {
   "items": [
     {
-      "title": "Üçlü müzakereler yılbaşı tatillerinden sonra sürebilir",
-      "srcTitles": [
-        "Ukrayna: ABD ve Rusya'yla üçlü müzakereler yılbaşı tatillerinden sonra devam edebilir",
-        "Ukrayna: ABD ve Rusya'yla üçlü müzakereler yılbaşı tatillerinden sonra devam edebilir"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/ukrayna-abd-ve-rusyayla-uclu-muzakereler-yilbasi-tatillerinden-sonra-devam-edebilir-967119.html",
-        "https://www.aa.com.tr/tr/dunya/ukrayna-abd-ve-rusyayla-uclu-muzakereler-yilbasi-tatillerinden-sonra-devam-edebilir-/4164162"
-      ],
-      "ts": 1797629511580,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/uclu-muzakereler-ylbas-tatillerinden.html",
-      "metaDescription": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD ve Rusya ile üçlü müzakerelerin yeni turunun yılbaşı tatillerinden sonra yapılabileceğini duyurdu.",
-      "focusKeyword": "üçlü müzakereler"
-    },
-    {
-      "title": "Fransa'nın kamu borcu 3,631 trilyon euroyu aştı, tarihî rekor kırdı",
-      "srcTitles": [
-        "Fransa'nın kamu borcu rekor kırdı",
-        "Fransa'nın kamu borcu 3 trilyon 631 milyar avroyu aşarak rekor kırdı"
-      ],
-      "links": [
-        "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
-        "https://www.aa.com.tr/tr/dunya/fransanin-kamu-borcu-3-trilyon-631-milyar-avroyu-asarak-rekor-kirdi/4164094"
-      ],
-      "ts": 1797629545140,
-      "score": 80,
-      "originality": 3,
-      "provider": "groq",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fransa'nın kamu borcu 2026 üçüncü çeyrekte 3,631 trilyon euroyu aşarak rekor kırdı; artan borç GSYH oranı ve kredi notu risk altında.",
-      "focusKeyword": "Fransa kamu borcu"
-    },
-    {
-      "title": "Gaziantep'te Silahlı Saldırı: Bir Kadın Hayatını Kaybetti",
-      "srcTitles": [
-        "Tartıştığı kadını av tüfeği ile öldürüp, intihar etti",
-        "Gaziantep'te dehşet anları... Tartıştığı kadını av tüfeği ile öldürüp, intihar etti"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-1756200",
-        "https://www.hurriyet.com.tr/gundem/gaziantepte-dehset-anlari-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-43419229"
-      ],
-      "ts": 1797631287077,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Gaziantep Sanayi Mahallesi'nde meydana gelen olayda Rıdvan Sayan, tartıştıktan sonra Şaziye Yasemin Serengil'i öldürüp intihar etti.",
-      "focusKeyword": "Gaziantep'te Silahlı Saldırı"
-    },
-    {
-      "title": "Beşiktaş Fuzul, EuroLeague'de Kızılyıldız'a Mağlup Oldu",
-      "srcTitles": [
-        "Beşiktaş Fuzul, Kızılyıldız'a farklı mağlup!",
-        "Beşiktaş Fuzul farklı kaybetti!"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/18/besiktas-fuzul-kizilyildiza-farkli-maglup",
-        "https://www.haberturk.com/spor/kizilyildiz-113-besiktas-fuzul-73-mac-sonucu-3936161"
-      ],
-      "ts": 1797631292780,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/besiktas-fuzul-euroleaguede-kzlyldza.html",
-      "metaDescription": "Beşiktaş Fuzul, EuroLeague 18. hafta mücadelesinde deplasmanda Kızılyıldız'a 113-73 mağlup olarak üst üste altıncı yenilgisini aldı.",
-      "focusKeyword": "Beşiktaş Fuzul"
-    },
-    {
       "title": "ABD'den Irak'ın silahsızlandırma hamlesine tam destek",
       "srcTitles": [
         "Irak’taki silahsızlandırma sürecine destek",
@@ -12813,6 +12733,88 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/gecmisini-bilmeyenin-gelecegi-yok-bilal.html",
       "metaDescription": "Geçmişini bilmeyenin geleceği yok diyen Bilal Erdoğan, 28 Aralık 2026'da Okçular Tekkesi'nde gençlere Osmanlı mirasını tanıttı, turizm ve kültür hedef",
       "focusKeyword": "Geçmişini bilmeyenin geleceği"
+    },
+    {
+      "title": "Ömer Çelik'ten Küba açıklaması: Egemenlik ihlali kabul edilemez",
+      "srcTitles": [
+        "SON DAKİKA | AK Parti Sözcüsü Ömer Çelik: Küba'nın egemenliğine saldırılar kabul edilemez",
+        "AK Parti Sözcüsü Ömer Çelik: Küba'nın toprak bütünlüğüne dönük saldırılar kabul edilemez",
+        "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-ak-parti-sozcusu-omer-celikten-onemli-aciklamalar-3514871",
+        "https://anlatilaninotesi.com.tr/20261228/ak-parti-sozcusu-omer-celik-kubanin-egemenligine-saldirilar-kabul-edilemez-1111321108.html",
+        "https://www.cumhuriyet.com.tr/siyaset/akp-sozcusu-omer-celik-kuba-nin-egemenligine-donuk-saldirilar-kabul-edilemez-2568724"
+      ],
+      "ts": 1798466533000,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AK Parti Sözcüsü Ömer Çelik'ten Küba açıklaması geldi. Çelik, ABD'nin hava saldırılarını eleştirerek egemenlik haklarına saygı duyulması gerektiğini v",
+      "focusKeyword": "Ömer Çelik'ten Küba açıklaması"
+    },
+    {
+      "title": "MHP Lideri Bahçeli'den Barış Vizyonu: Barışın Merkezi Ankara",
+      "srcTitles": [
+        "Devlet Bahçeli'den Barış ve Vizyon Belgesi mesajı: \"BARIŞIN MERKEZİ ANKARA\"",
+        "Devlet Bahçeli: Barışın merkezi Ankara"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/turkiye/devlet-bahceliden-baris-ve-vizyon-belgesi-mesaji-barisin-merkezi-ankara-3514835",
+        "https://www.ntv.com.tr/turkiye/devlet-bahceli-barisin-merkezi-ankara-1757580"
+      ],
+      "ts": 1798466537609,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mhp-lideri-bahceliden-bars-vizyonu.html",
+      "metaDescription": "MHP Genel Başkanı Devlet Bahçeli, barışın merkezi Ankara vurgusuyla yeni Barış Vizyon Belgesi'ni açıkladı. Üç aşamalı yaklaşım detayları.",
+      "focusKeyword": "barışın merkezi Ankara"
+    },
+    {
+      "title": "ABD'nin Küba'ya Yönelik Askeri Saldırısına Dünya Genelinden Tepki",
+      "srcTitles": [
+        "ABD'nin Küba'ya saldırısına AK Parti'den ilk tepki",
+        "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?"
+      ],
+      "links": [
+        "https://www.haberler.com/haberler/abdnin-kuba2ya-saldirisina-ak-partiden-ilk-tepki-20569563-haberi/",
+        "https://www.haberturk.com/dunya/abd-nin-kuba-ya-saldirisina-dunyadan-gelen-tepkiler-neler-3938411"
+      ],
+      "ts": 1798466542498,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin Küba'ya düzenlediği askeri saldırılar uluslararası alanda tepki çekerken, Türkiye ve birçok ülke egemenlik ihlaline karşı çıktı.",
+      "focusKeyword": "ABD'nin Küba'ya Yönelik Askeri Saldırısı"
+    },
+    {
+      "title": "Süper Lig 17. Hafta Programında Değişiklik Yapıldı",
+      "srcTitles": [
+        "Süper Lig'in 17. hafta programında değişikliğe gidildi!",
+        "Süper Lig 17. hafta programında değişiklik"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/28/super-ligin-17-hafta-programinda-degisiklige-gidildi",
+        "https://www.hurriyet.com.tr/sporarena/super-ligde-17-haftanin-programi-aciklandi-43429852"
+      ],
+      "ts": 1798466547627,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/super-lig-17-hafta-programnda.html",
+      "metaDescription": "Türkiye Futbol Federasyonu Ziraat Türkiye Kupası maçları nedeniyle Süper Lig 17. hafta programında değişikliğe gitti. Güncel maç takvimi detayları.",
+      "focusKeyword": "Süper Lig 17. hafta programı"
     }
   ],
   "skipped": [
