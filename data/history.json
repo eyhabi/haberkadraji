@@ -1,114 +1,6 @@
 {
   "items": [
     {
-      "title": "Ataşehir'de şantiyede yangın paniğe neden oldu",
-      "srcTitles": [
-        "Ataşehir'de korkutan yangın",
-        "Ataşehir'de şantiyede yangın"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/atasehirde-santiyedeki-isci-konteynerlerinde-yangin-ekipler-mudahale-ediyor-43417864",
-        "https://www.trthaber.com/haber/turkiye/atasehirde-santiyede-yangin-966977.html"
-      ],
-      "ts": 1797534122247,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/atasehirde-santiyede-yangn-panige-neden.html",
-      "metaDescription": "İstanbul Ataşehir'de metro inşaatı şantiyesinde çıkan Ataşehir'de şantiyede yangın itfaiye ekiplerince söndürüldü, ölen ya da yaralanan olmadı.",
-      "focusKeyword": "Ataşehir'de şantiyede yangın"
-    },
-    {
-      "title": "Fransa'daki Gösterilerde Polis Şiddeti Raporu Yayımlandı",
-      "srcTitles": [
-        "Rapor: Fransa'daki gösterilerde polis şiddeti vakalarının neredeyse yarısı lise öğrencileriyle ilgili",
-        "Rapor: Fransa'daki gösterilerde polis şiddeti vakalarının neredeyse yarısı lise öğrencileriyle ilgili"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/rapor-fransadaki-gosterilerde-polis-siddeti-vakalarinin-neredeyse-yarisi-lise-ogrencileriyle-ilgili/4162869",
-        "https://www.trthaber.com/haber/dunya/rapor-fransadaki-gosterilerde-polis-siddeti-vakalarinin-neredeyse-yarisi-lise-ogrencileriyle-ilgili-966970.html"
-      ],
-      "ts": 1797534131477,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fransadaki-gosterilerde-polis-siddeti.html",
-      "metaDescription": "Fransız İnsan Hakları Birliği raporuna göre Fransa'daki gösterilerde polis şiddeti vakalarının neredeyse yarısı lise öğrencilerini hedef aldı.",
-      "focusKeyword": "Fransa'daki gösterilerde polis şiddeti"
-    },
-    {
-      "title": "Hürmüz Boğazı'nda Gemi Geçişleri Kritik Seviyeye Düştü",
-      "srcTitles": [
-        "İranlı komutan: Hürmüz Boğazı'ndan günlük gemi geçişi 130140'tan 23'e geriledi",
-        "İranlı komutan: Hürmüz Boğazı'ndan günlük gemi geçişi 130-140'tan 2-3'e geriledi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/iranli-komutan-hurmuz-bogazindan-gunluk-gemi-gecisi-130-140tan-2-3e-geriledi-966992.html",
-        "https://www.aa.com.tr/tr/dunya/iranli-komutan-hurmuz-bogazindan-gunluk-gemi-gecisi-130-140tan-2-3e-geriledi/4163165"
-      ],
-      "ts": 1797535899863,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hürmüz Boğazı'nda savaş öncesi günlük 130-140 olan gemi geçişi 2-3'e geriledi. Basra Körfezi'nde binlerce denizci mahsur kaldı.",
-      "focusKeyword": "Hürmüz Boğazı"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan'dan Mevlana'nın 753. Vuslat Yıl Dönümü Mesajı",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan'dan Mevlana'nın 753. Vuslat Yıl Dönümü mesajı",
-        "Cumhurbaşkanı Erdoğan'dan \"Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü\" mesajı",
-        "Cumhurbaşkanı Erdoğan'dan Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü mesajı",
-        "Cumhurbaşkanı Erdoğan'dan \"Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü\" mesajı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogandan-mevlananin-753-vuslat-yil-donumu-mesaji-3508605",
-        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-43417977",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-966986.html",
-        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji/4163074"
-      ],
-      "ts": 1797538299124,
-      "score": 85,
-      "originality": 28,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanı Erdoğan, Mevlana'nın 753. Vuslat Yıl Dönümü mesajında birlik, kardeşlik ve barış vurgusu yaparak öğretilerinin hayata yansıtılmasını ist",
-      "focusKeyword": "Mevlana'nın 753. Vuslat Yıl Dönümü"
-    },
-    {
-      "title": "Trump'ın Vetosu Aşıldı: Epstein Yasa Tasarısı Yasalaştı",
-      "srcTitles": [
-        "Trump'ın veto ettiği Epstein yasa tasarısı kabul edilerek yasalaştı",
-        "Trump'ın veto kararı geçersiz kılındı: Epstein tasarısı ABD Senatosu'nda kabul edilerek yasalaştı",
-        "Epstein yasa tasarısı Trump'ın vetosuna rağmen yasalaştı",
-        "Trump'ın veto ettiği Epstein yasa tasarısı, Senatoda da vetoyu aşan çoğunlukla kabul edilerek yasalaştı"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/trump-in-epstein-dosyalarina-iliskin-vetosunu-iptal-karari-3935850",
-        "https://anlatilaninotesi.com.tr/20261217/trumpin-veto-karari-gecersiz-kilindi-epstein-tasarisi-abd-senatosunda-kabul-edilerek-yasalasti-1111106835.html",
-        "https://www.bloomberght.com/epstein-yasa-tasarisi-trump-in-vetosuna-ragmen-yasalasti-3798153",
-        "https://www.aa.com.tr/tr/dunya/trumpin-veto-ettigi-epstein-yasa-tasarisi-senatoda-da-vetoyu-asan-cogunlukla-kabul-edilerek-yasalasti/4163164"
-      ],
-      "ts": 1797538310219,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trumpn-vetosu-asld-epstein-yasa-tasars.html",
-      "metaDescription": "ABD Kongresi, Başkan Donald Trump'ın veto ettiği Epstein Dosyaları Şeffaflık Yasası 2 tasarısını her iki kanatta da kabul ederek yasalaştırdı.",
-      "focusKeyword": "Epstein yasa tasarısı"
-    },
-    {
       "title": "TFF Yöneticisi Tahir Ediz Kıray Gözaltına Alındı",
       "srcTitles": [
         "Son dakika | A Milli Takım sorumlusu Kıray yasa dışı bahis soruşturmasında gözaltına alındı",
@@ -12841,6 +12733,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Mersin merkezli operasyonlarda uyarıcı madde içeren 903 ton arek cevizi ele geçirildi ve 5 şüpheli tutuklandı.",
       "focusKeyword": "arek cevizi"
+    },
+    {
+      "title": "Japonya'da Veri Sızıntısı Alarmı: 640 Milyon Kayıt Sızdı",
+      "srcTitles": [
+        "Japonya'da 640 milyon kişisel veri sızdırıldı",
+        "Japonya'da 640 milyona yakın kişisel veri sızdırıldı",
+        "Japonya'da 2026'da 640 milyona yakın kişisel veri kaydının sızdırılmış olabileceği belirtildi"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/japonya-da-640-milyon-kisisel-veri-sizdirildi-3938351",
+        "https://www.bloomberght.com/japonya-da-640-milyona-yakin-kisisel-veri-sizdirildi-3799030",
+        "https://www.trthaber.com/haber/dunya/japonyada-2026da-640-milyona-yakin-kisisel-veri-kaydinin-sizdirilmis-olabilecegi-belirtildi-968094.html"
+      ],
+      "ts": 1798450335562,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/japonyada-veri-sznts-alarm-640-milyon.html",
+      "metaDescription": "Japonya'da veri sızıntısı 2026 yılında rekor kırdı. 640 milyona yakın kişisel kaydın yetkisiz erişim vakaları sonucu sızdırıldığı açıklandı.",
+      "focusKeyword": "Japonya'da veri sızıntısı"
+    },
+    {
+      "title": "TAYFUN Balistik Füzesi Blok-2 ve Blok-3 Testleri Tamamlandı",
+      "srcTitles": [
+        "TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı",
+        "TAYFUN Blok-2 ve Blok-3 kafile kabul testlerini başarıyla tamamladı!"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/teknoloji/tayfun-balistik-fuzesinin-blok-2-ve-blok-3-versiyonlari-kabul-testlerini-basariyla-tamamladi-1757608",
+        "https://www.sabah.com.tr/gundem/2026/12/28/tayfun-blok-2-ve-blok-3-kafile-kabul-testlerini-basariyla-tamamladi"
+      ],
+      "ts": 1798450338729,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ROKETSAN üretimi TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla geçti. Detaylar haberimizde.",
+      "focusKeyword": "TAYFUN balistik füzesi"
+    },
+    {
+      "title": "Kayıp muhtar İsmail Pişkin arazide ölü bulundu",
+      "srcTitles": [
+        "Şırnak’ta sır olay: Kayıp muhtar arazide ölü bulundu",
+        "Kayıp muhtar ölü bulundu"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/sirnak-ta-sir-olay-kayip-muhtar-arazide-olu-bulundu-2568636",
+        "https://www.haberturk.com/gundem/sirnak-ta-ailesinin-kayip-ihbari-yaptigi-koy-muhtari-olu-bulundu-3938329"
+      ],
+      "ts": 1798450404571,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Şırnak'ın Güçlükonak ilçesinde haber alınamayan kayıp muhtar İsmail Pişkin, jandarma ve AFAD ekiplerince arazide ölü olarak bulundu.",
+      "focusKeyword": "Kayıp muhtar İsmail Pişkin"
+    },
+    {
+      "title": "Türkiye'de Balık Yemi İhracatı Rekor Büyümesini Sürdürüyor",
+      "srcTitles": [
+        "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
+        "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html",
+        "https://www.aa.com.tr/tr/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor/4173168"
+      ],
+      "ts": 1798450462422,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyede-balk-yemi-ihracat-rekor.html",
+      "metaDescription": "Türkiye'nin balık yemi ihracatı ilk 11 ayda 73 milyon dolara ulaşırken, sektör Ege Bölgesi merkezli yatırımlarla büyümesini sürdürüyor.",
+      "focusKeyword": "balık yemi ihracatı"
+    },
+    {
+      "title": "İsmail Bayram'ın Ölümü İle İlgili İki Şüpheli Tutuklandı",
+      "srcTitles": [
+        "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
+        "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümü: Biri öğrenci iki kişi tutuklandı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumunde-iki-tutuklama-1757601",
+        "https://www.cumhuriyet.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayram-in-olumu-biri-ogrenci-iki-kisi-tutuklandi-2568630"
+      ],
+      "ts": 1798450553531,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümü ve şantaj iddialarına ilişkin soruşturmada 2 şüpheli tutuklandı, 1 şüpheliye ev hapsi verildi.",
+      "focusKeyword": "İsmail Bayram'ın ölümü"
     }
   ],
   "skipped": [
