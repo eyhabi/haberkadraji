@@ -1,70 +1,6 @@
 {
   "items": [
     {
-      "title": "Fenerbahçe Kasımpaşa maçı sonrası Emre Belözoğlu'ndan transfer açıklaması",
-      "srcTitles": [
-        "Emre Belözoğlu'dan transfer açıklaması!",
-        "Alfred Schreuder'den Emre Belözoğlu açıklaması!",
-        "Emre Belözoğlu'ndan Kasımpaşa maçı sonrası transfer açıklaması!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/fenerbahce-de-emre-belozoglu-dan-transfer-aciklamasi-3936145",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/18/alfred-schreuderden-emre-belozoglu-aciklamasi",
-        "https://www.hurriyet.com.tr/sporarena/emre-belozoglundan-kasimpasa-maci-sonrasi-transfer-aciklamasi-43419309"
-      ],
-      "ts": 1797625275978,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-kasmpasa-mac-sonras-emre.html",
-      "metaDescription": "Trendyol Süper Lig'in 16. haftasında Kasımpaşa ile berabere kalan Fenerbahçe'de teknik direktör Emre Belözoğlu maç sonu açıklamalarda bulundu.",
-      "focusKeyword": "Emre Belözoğlu"
-    },
-    {
-      "title": "Adalet Bakanı Gürlek'ten İstanbul'daki Adliyelere Ziyaret",
-      "srcTitles": [
-        "Bakan Gürlek, İstanbul BAM ve İstanbul Anadolu Adliyesini ziyaret etti",
-        "Bakan Gürlek, İstanbul BAM ve İstanbul Anadolu Adliyesini ziyaret etti",
-        "Bakan Gürlek, İstanbul BAM ve İstanbul Anadolu Adliyesini ziyaret etti"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/bakan-gurlek-istanbul-bam-ve-istanbul-anadolu-adliyesini-ziyaret-etti-43419282",
-        "https://www.aa.com.tr/tr/gundem/bakan-gurlek-istanbul-bam-ve-istanbul-anadolu-adliyesini-ziyaret-etti/4164166",
-        "https://www.trthaber.com/haber/gundem/bakan-gurlek-istanbul-bam-ve-istanbul-anadolu-adliyesini-ziyaret-etti-967118.html"
-      ],
-      "ts": 1797625309463,
-      "score": 80,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Adalet Bakanı Akın Gürlek, İstanbul BAM ve İstanbul Anadolu Adliyesini ziyaret ederek yargı mensuplarıyla toplantı gerçekleştirdi.",
-      "focusKeyword": "Adalet Bakanı Akın Gürlek"
-    },
-    {
-      "title": "Meclis'e sunulan Turizmi Teşvik Kanunu Teklifi'nin detayları",
-      "srcTitles": [
-        "Turizmi Teşvik Kanun Teklifi, Meclis'te: Turizm bölgeleri ve sinema filmlerine yeni kurallar",
-        "Turizme ve sinema filmlerine ilişkin kanun teklifi TBMM'de"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/ekonomi/turizmi-tesvik-kanun-teklifi-mecliste-turizm-bolgeleri-ve-sinema-filmlerine-yeni-kurallar-3509090",
-        "https://www.bloomberght.com/turizme-ve-sinema-filmlerine-iliskin-kanun-teklifi-tbmm-de-3798250"
-      ],
-      "ts": 1797625319097,
-      "score": 100,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/meclise-sunulan-turizmi-tesvik-kanunu.html",
-      "metaDescription": "Turizmi Teşvik Kanun Teklifi Meclis'e sunuldu. Yeni düzenlemeyle turizm konutlarına 3 yıllık izin ve otellere yatak katılım payı geliyor.",
-      "focusKeyword": "Turizmi Teşvik Kanun Teklifi"
-    },
-    {
       "title": "EFT, FAST ve havale ücretlerine yüzde 21 zam yapıldı",
       "srcTitles": [
         "EFT, FAST, havale ücretlerine yüzde 21 artış yapıldı",
@@ -12809,6 +12745,68 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/eyupsporun-super-lig-performans-hayal.html",
       "metaDescription": "Trendyol Süper Lig'de 2026-2027 sezonunun ilk bölümünü son sırada kapatan Eyüpspor'un performansı, istatistikleri ve detayları haberimizde.",
       "focusKeyword": "Eyüpspor'un Süper Lig performansı"
+    },
+    {
+      "title": "Sıfır Atık Projesi ile Türkiye ekonomisine 365 milyar lira kazanç",
+      "srcTitles": [
+        "Sıfır Atık Projesi ekonomiye 365 milyar lira kazandırdı",
+        "Sıfır Atık Projesi ile ekonomiye 365 milyar lira kazandırıldı",
+        "Sıfır Atık Projesi ile ekonomiye 365 milyar lira kazandırıldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/sifir-atik-projesi-ekonomiye-365-milyar-lira-kazandirdi-3514718",
+        "https://www.aa.com.tr/tr/ekonomi/sifir-atik-projesi-ile-ekonomiye-365-milyar-lira-kazandirildi/4173031",
+        "https://www.trthaber.com/haber/ekonomi/sifir-atik-projesi-ile-ekonomiye-365-milyar-lira-kazandirildi-968102.html"
+      ],
+      "ts": 1798457477932,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/sfr-atk-projesi-ile-turkiye-ekonomisine.html",
+      "metaDescription": "Emine Erdoğan'ın himayelerinde 2017'de başlatılan Sıfır Atık Projesi dokuzuncu yılını geride bırakırken ekonomiye 365 milyar lira katkı sağladı.",
+      "focusKeyword": "Sıfır Atık Projesi"
+    },
+    {
+      "title": "Aslan Park'taki Hayvanlar İçin Nakil Kararı Alındı",
+      "srcTitles": [
+        "Aslan Park nerede, hayvanlar neden başka tesislere nakledilecek?",
+        "Sosyal medyada tepki çeken Aslan Park'taki hayvanlar başka tesislere nakledilecek"
+      ],
+      "links": [
+        "https://www.haberler.com/soguk-haber/aslan-park-nerede-hayvanlar-neden-baska-tesislere-20568999-haberi/",
+        "https://tr.euronews.com/2026/12/28/sosyal-medyada-tepki-ceken-aslan-parktaki-hayvanlar-baska-tesislere-nakledilecek"
+      ],
+      "ts": 1798457483419,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/aslan-parktaki-hayvanlar-icin-nakil.html",
+      "metaDescription": "İstanbul Tuzla'daki Aslan Park'ta yapılan denetimlerde mevzuata aykırılıklar saptanmasının ardından, hayvanlar başka tesislere nakledilecek.",
+      "focusKeyword": "Aslan Park"
+    },
+    {
+      "title": "Türk Telekom 5G ve Yerli Teknoloji Yatırımlarıyla Büyüyor",
+      "srcTitles": [
+        "Türk Telekom yeni nesil teknolojilerde milli çözümlere odaklanıyor",
+        "Türk Telekom yeni nesil teknolojilerde milli çözümlere odaklanıyor"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/turk-telekom-yeni-nesil-teknolojilerde-milli-cozumlere-odaklaniyor-3938398",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/turk-telekom-yeni-nesil-teknolojilerde-milli-cozumlere-odaklaniyor/4173283"
+      ],
+      "ts": 1798457493413,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turk-telekom-5g-ve-yerli-teknoloji.html",
+      "metaDescription": "Türk Telekom, 5G altyapısını güçlendirirken fiber ağını 592 bin kilometreye çıkardı. Şirketin yerli ve milli teknoloji hedefleri açıklandı.",
+      "focusKeyword": "Türk Telekom"
     }
   ],
   "skipped": [
