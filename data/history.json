@@ -1,114 +1,6 @@
 {
   "items": [
     {
-      "title": "Cumhurbaşkanı Erdoğan Burcu Köksal'ı İstanbul'da Kabul Etti",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan, Burcu Köksal'ı kabul etti",
-        "Cumhurbaşkanı Erdoğan, Afyonkarahisar Belediye Başkanı Köksal'ı kabul etti",
-        "Cumhurbaşkanı Erdoğan, Burcu Köksal'ı kabul etti",
-        "Cumhurbaşkanı Erdoğan, Afyonkarahisar Belediye Başkanı Köksal'ı kabul etti"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-burcu-koksali-kabul-etti-3509017",
-        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-afyonkarahisar-belediye-baskani-koksali-kabul-etti/4163990",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-burcu-koksali-kabul-etti-967107.html",
-        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-afyonkarahisar-belediye-baskani-koksali-kabul-etti-43419081"
-      ],
-      "ts": 1797607913388,
-      "score": 75,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı İstanbul'daki Dolmabahçe Ofisi'nde kabul etti.",
-      "focusKeyword": "Burcu Köksal"
-    },
-    {
-      "title": "AB'de Made in EU Görüşmeleri Anlaşmazlık Nedeniyle Askıya Alındı",
-      "srcTitles": [
-        "SON DAKİKA | AB’de ‘Made in EU’ görüşmeleri askıya alındı",
-        "SON DAKİKA: Avrupa Birliği'nde \"Made in EU\" görüşmeleri askıya alındı",
-        "Made in EU görüşmeleri askıya alındı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/ekonomi/son-dakika-abde-made-in-eu-gorusmeleri-askiya-alindi-3508966",
-        "https://www.ntv.com.tr/dunya/abde-made-in-eu-gorusmeleri-askiya-alindi-1756164",
-        "https://shiftdelete.net/made-in-eu-gorusmeleri-askiya-alindi"
-      ],
-      "ts": 1797607944017,
-      "score": 100,
-      "originality": 20,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Avrupa Birliği'nin Sanayi Hızlandırma Yasası kapsamında yürüttüğü Made in EU görüşmeleri uzlaşı sağlanamaması nedeniyle askıya alındı.",
-      "focusKeyword": "Made in EU"
-    },
-    {
-      "title": "Okan Buruk Süper Lig'de 200. galibiyetini hedefliyor",
-      "srcTitles": [
-        "Okan Buruk, Süper Lig'deki 200. galibiyetinin peşinde",
-        "Okan Buruk, Süper Lig'de 200. galibiyetinin peşinde",
-        "Teknik direktör Okan Buruk, Süper Lig'de 200. galibiyetinin peşinde"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/okan-buruk-super-ligdeki-200-galibiyetinin-pesinde-3508962",
-        "https://www.hurriyet.com.tr/sporarena/okan-buruk-super-ligde-200-galibiyetinin-pesinde-43418492",
-        "https://www.aa.com.tr/tr/spor/teknik-direktor-okan-buruk-super-ligde-200-galibiyetinin-pesinde/4163442"
-      ],
-      "ts": 1797607973132,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/okan-buruk-super-ligde-200-galibiyetini.html",
-      "metaDescription": "Galatasaray Teknik Direktörü Okan Buruk, Alanyaspor maçıyla Süper Lig'deki 200. galibiyetine ulaşmayı hedefliyor. Detaylar haberimizde.",
-      "focusKeyword": "Okan Buruk"
-    },
-    {
-      "title": "Bayraktar TB2 1.5 Milyon Saat Uçuş Rekoru Türk Havacılığında",
-      "srcTitles": [
-        "Türk havacılık tarihinde yeni rekor: İlklerin SİHA’sı Bayraktar TB2, 1.5 milyon uçuş saatini aştı",
-        "Türk havacılık tarihinde yeni rekor! İlklerin SİHA’sı Bayraktar TB2 1.5 milyon uçuş saatini aştı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb2-1-5-milyon-ucus-saatini-asti-3509012",
-        "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
-      ],
-      "ts": 1797608051752,
-      "score": 80,
-      "originality": 7,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türk havacılık tarihinin ilk milli SİHA’sı Bayraktar TB2, 12 yılda 1.5 milyon saatten fazla uçuşla yeni rekor kırdı; bu başarı savunma sanayine ışık t",
-      "focusKeyword": "Bayraktar TB2 1.5 milyon saat uçuş"
-    },
-    {
-      "title": "Galatasaray Muşspor maçı 23 Aralık'ta Esenler'de oynanacak",
-      "srcTitles": [
-        "Galatasaray – Muşspor maçının adresi değişti",
-        "Galatasaray - Muşspor maçının oynanacağı stadyum değişti"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/galatasaray-musspor-macinin-adresi-degisti-3509014",
-        "https://www.hurriyet.com.tr/sporarena/galatasaray-musspor-macinin-oynanacagi-stadyum-degisti-43419077"
-      ],
-      "ts": 1797609618007,
-      "score": 85,
-      "originality": 14,
-      "provider": "groq",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-musspor-mac-23-aralkta.html",
-      "metaDescription": "Galatasaray ile Muşspor, Ziraat Türkiye Kupası 5. eleme maçını 23 Aralık Çarşamba 20.30'da Esenler Erokspor Stadyumu'nda oynayacak ve ATV'den izleyebi",
-      "focusKeyword": "Galatasaray Muşspor maçı"
-    },
-    {
       "title": "Almanya Sol Parti, 2027 Cumhurbaşkanlığı Adayı olarak Seda Başay Yıldız'ı açıkladı",
       "srcTitles": [
         "Almanya'da Sol Parti, cumhurbaşkanı adayını duyurdu: Seda Başay Yıldız",
@@ -12821,6 +12713,112 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turk-muteahhitlerinin-yurt-ds.html",
       "metaDescription": "Türk müteahhitlerinin yurt dışı projeleri 2026'da ulaştırma altyapısıyla yükseldi. TMB verilerine göre 11 ayda 8,5 milyar dolarlık 142 proje üstlenild",
       "focusKeyword": "Türk müteahhitlerinin yurt dışı projeleri"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan: Sağlıkta 24 yılda devrim yaptık",
+      "srcTitles": [
+        "SON DAKİKA! Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+        "Cumhurbaşkanı Erdoğan'dan açıklamalar",
+        "Son dakika | Başkan Erdoğan'dan önemli açıklamalar",
+        "Cumhurbaşkanı Erdoğan konuşuyor",
+        "Sağlık araçları filosu güçleniyor | Cumhurbaşkanı Erdoğan’dan önemli açıklamalar"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-cumhurbaskani-erdogandan-onemli-aciklamalar-3514711",
+        "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-aciklamalar-3938372",
+        "https://www.sabah.com.tr/gundem/2026/12/28/son-dakika-baskan-erdogandan-onemli-aciklamalar",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-968132.html",
+        "https://www.hurriyet.com.tr/gundem/saglik-araclari-filosu-gucleniyor-cumhurbaskani-erdogandan-onemli-aciklamalar-43429561"
+      ],
+      "ts": 1798453881064,
+      "score": 80,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, Ankara Havalimanı'ndaki törende sağlık hizmetlerinde 24 senede tam bir devrim gerçekleştirildiğini vurguladı.",
+      "focusKeyword": "sağlık hizmetleri"
+    },
+    {
+      "title": "16 ilde eş zamanlı siber suçlar operasyonu: 114 kişi yakalandı",
+      "srcTitles": [
+        "16 ilde siber suçlara yönelik operasyon: 114 şüpheli yakalandı",
+        "16 ilde siber suçlarla mücadele operasyonu: 114 şüpheli yakalandı!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/16-ilde-siber-suclara-yonelik-operasyon-114-supheli-yakalandi-43429597",
+        "https://www.sabah.com.tr/gundem/2026/12/28/16-ilde-siber-suclarla-mucadele-operasyonu-114-supheli-yakalandi"
+      ],
+      "ts": 1798453889874,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/16-ilde-es-zamanl-siber-suclar.html",
+      "metaDescription": "İçişleri Bakanlığı tarafından 16 ilde yürütülen siber suçlar operasyonunda 114 şüpheli yakalandı, 80 kişi tutuklanarak cezaevine gönderildi.",
+      "focusKeyword": "siber suçlar operasyonu"
+    },
+    {
+      "title": "RTÜK'ün ödüllü yapay zeka platformu VİA+ 800 kanalı denetliyor",
+      "srcTitles": [
+        "RTÜK'ün ödüllü yapay zeka platformu aynı anda 800'den fazla kanalı izleyebiliyor",
+        "RTÜK'ün ödüllü yapay zeka platformu aynı anda 800'den fazla kanalı izleyebiliyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/rtukun-odullu-yapay-zeka-platformu-ayni-anda-800den-fazla-kanali-izleyebiliyor-968131.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/rtukun-odullu-yapay-zeka-platformu-ayni-anda-800den-fazla-kanali-izleyebiliyor/4173236"
+      ],
+      "ts": 1798453899400,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rtukun-odullu-yapay-zeka-platformu-via.html",
+      "metaDescription": "RTÜK'ün ödüllü yapay zeka platformu VİA+; 6 uydudan 800'den fazla kanalı eş zamanlı izleyerek yayın ihlallerini anlık olarak tespit edebiliyor.",
+      "focusKeyword": "VİA+ yapay zeka platformu"
+    },
+    {
+      "title": "Türkiye 2026'da dünya sahnelerinin önemli isimlerini ağırladı",
+      "srcTitles": [
+        "Türkiye 2026'da dünya sahnelerinin önemli isimlerini ağırladı",
+        "Türkiye bu yıl dünya sahnelerinin önemli isimlerini ağırladı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/kultur-sanat/turkiye-2026da-dunya-sahnelerinin-onemli-isimlerini-agirladi-968118.html",
+        "https://www.aa.com.tr/tr/kultur/turkiye-bu-yil-dunya-sahnelerinin-onemli-isimlerini-agirladi/4173015"
+      ],
+      "ts": 1798453914519,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye 2026 yılında dünya sahnelerinin önemli isimlerini ağırlayarak klasik müzikten rock müziğe birçok uluslararası sanatçıyı buluşturdu.",
+      "focusKeyword": "Türkiye 2026'da dünya sahnelerinin önemli isimlerini ağırladı"
+    },
+    {
+      "title": "Alperen Şengün'ün 36 Sayısı Houston Rockets'a Yetmedi",
+      "srcTitles": [
+        "Alperen Şengün'ün muhteşem performansı galibiyete yetmedi",
+        "Alperen Şengün'ün attığı 36 sayı galibiyete yetmedi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/alperen-sengunun-muhtesem-performansi-galibiyete-yetmedi-43429442",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/28/alperen-sengunun-attigi-36-sayi-galibiyete-yetmedi"
+      ],
+      "ts": 1798453942393,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/alperen-sengunun-36-says-houston.html",
+      "metaDescription": "Alperen Şengün, NBA'de Oklahoma City Thunder karşısında 36 sayı ve 18 ribauntla oynamasına rağmen Houston Rockets sahadan 119-102 mağlup ayrıldı.",
+      "focusKeyword": "Alperen Şengün"
     }
   ],
   "skipped": [
@@ -12885,7 +12883,9 @@
     "https://www.cumhuriyet.com.tr/turkiye/ege-denizi-nde-gece-saatlerinde-deprem-hareketliligi-pes-pese-3-sarsinti-2568558",
     "https://anlatilaninotesi.com.tr/20261228/ege-denizinde-gece-yarisi-pes-pese-uc-deprem-en-buyugu-52-oldu-1111304898.html",
     "https://www.sabah.com.tr/ekonomi/trumptan-cip-ihracati-karari-yasa-tasarisini-imzalamayacak-7731162",
-    "https://www.haberturk.com/ekonomi/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacagini-acikladi-3938259"
+    "https://www.haberturk.com/ekonomi/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacagini-acikladi-3938259",
+    "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-bassagligi-mesaji-3938328",
+    "https://www.trthaber.com/haber/gundem/turkiyeden-paraguaya-bassagligi-mesaji-968015.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
