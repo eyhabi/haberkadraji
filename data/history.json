@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "title": "Hakan Fidan'dan Berlin'de Ortak Diplomasi Vurgusu",
-      "srcTitles": [
-        "Dışişleri Bakanı Hakan Fidan'dan Berlin'de ortak diplomasi vurgusu",
-        "Dışişleri Bakanı Hakan Fidan, Berlin'de bölgesel ve küresel krizlere karşı ortak diplomasi vurgusu yaptı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidandan-berlinde-ortak-diplomasi-vurgusu-43419359",
-        "https://www.aa.com.tr/tr/gundem/disisleri-bakani-hakan-fidan-berlinde-bolgesel-ve-kuresel-krizlere-karsi-ortak-diplomasi-vurgusu-yapti/4164271"
-      ],
-      "ts": 1797629487943,
-      "score": 95,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/hakan-fidandan-berlinde-ortak-diplomasi.html",
-      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Berlin'de düzenlenen R4 ve E4 toplantılarında bölgesel ve küresel krizlere karşı ortak diplomasi mesajı verdi.",
-      "focusKeyword": "Dışişleri Bakanı Hakan Fidan"
-    },
-    {
-      "title": "İstanbul Boğazı Çengelköy Açıklarında Kasklı Ceset Bulundu",
-      "srcTitles": [
-        "İstanbul Boğazı'nda motosiklet kasklı erkek cesedi bulundu",
-        "İstanbul Boğazı’nda kasklı erkek cesedi bulundu!"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/istanbul-bogazinda-motosiklet-kaskli-erkek-cesedi-bulundu-43419356",
-        "https://www.sabah.com.tr/yasam/istanbul-bogazinda-kaskli-erkek-cesedi-bulundu-7724994"
-      ],
-      "ts": 1797629494285,
-      "score": 80,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul Boğazı Çengelköy açıklarında kasklı erkek cesedi bulundu. Cihad Sevük'e ait olduğu belirlenen cesetle ilgili soruşturma başlatıldı.",
-      "focusKeyword": "kasklı erkek cesedi"
-    },
-    {
-      "title": "Moody's, Volkswagen'in kredi notu görünümünü düşürdü",
-      "srcTitles": [
-        "Moody's, Volkswagen'in kredi notu görünümünü negatife çevirdi",
-        "Moody's, Volkswagen'in kredi notu görünümünü \"negatif\"e düşürdü"
-      ],
-      "links": [
-        "https://www.bloomberght.com/moody-s-volkswagen-in-kredi-notu-gorunumunu-negatife-cevirdi-3798299",
-        "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168"
-      ],
-      "ts": 1797629502598,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/moodys-volkswagenin-kredi-notu.html",
-      "metaDescription": "Uluslararası kredi derecelendirme kuruluşu Moody's, zayıf kârlılık ve nakit akışı beklentileri nedeniyle Volkswagen'in görünümünü negatife çevirdi.",
-      "focusKeyword": "Volkswagen"
-    },
-    {
       "title": "Üçlü müzakereler yılbaşı tatillerinden sonra sürebilir",
       "srcTitles": [
         "Ukrayna: ABD ve Rusya'yla üçlü müzakereler yılbaşı tatillerinden sonra devam edebilir",
@@ -12809,6 +12749,70 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/thyden-kktc-seferleri-icin-1199-tlden.html",
       "metaDescription": "Türk Hava Yolları, KKTC seferleri için vergi ve harçlar hariç 1199 liradan başlayan avantajlı bilet kampanyasını başlattı. Detaylar haberimizde.",
       "focusKeyword": "KKTC seferleri"
+    },
+    {
+      "title": "31 Aralık yarım gün mü, 1 Ocak resmi tatil mi? Yılbaşı tatili kaç gün?",
+      "srcTitles": [
+        "31 ARALIK YARIM GÜN MÜ? 31 Aralık'ta Mesai Var Mı? ! 1 Ocak Tatil Mi? 1 Ocak 2027 Kimlere Tatil?",
+        "31 Aralık Yarım Gün mü? 1 Ocak 2027 Resmî Tatil mi? Yılbaşı Tatili Kaç Gün?",
+        "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/31-aralik-yarim-gun-mu-31-aralikta-mesai-var-mi-1-ocak-tatil-mi-1-ocak-2027-kimlere-tatil-3513291",
+        "https://www.habergazetesi.com.tr/31-aralik-yarim-gun-mu-1-ocak-2027-resmi-tatil-mi-yilbasi-tatili-kac-gun",
+        "https://www.ntv.com.tr/turkiye/galeri-31-aralik-persembe-yarim-gun-mu-okullar-tatil-mi-1-ocak-resmi-tatil-mi-1757595"
+      ],
+      "ts": 1798464768002,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/31-aralk-yarm-gun-mu-1-ocak-resmi-tatil.html",
+      "metaDescription": "31 Aralık Perşembe ve 1 Ocak 2027 resmi tatil takvimi netleşti. Yılbaşı tatili kaç gün sürecek, okullar ve bankalar açık mı? Detaylar haberimizde.",
+      "focusKeyword": "1 Ocak resmi tatil mi"
+    },
+    {
+      "title": "Claude Desktop uygulamasındaki gizli modül veri topladı",
+      "srcTitles": [
+        "Claude Desktop'ta gizli modül ortaya çıktı",
+        "Anthropic'in Claude Desktop’a eklediği gizli modül ortaya çıktı: Kullanıcı verilerini topladı",
+        "Claude Desktop'ta gizli modül ortaya çıktı: Hangi Bilgileri Topluyordu?"
+      ],
+      "links": [
+        "https://shiftdelete.net/claude-desktop-gizli-modul-umber-finch",
+        "https://www.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti--214743",
+        "https://www.webtekno.com/anthropic-gizli-modulu-ortaya-cikti-h231263.html"
+      ],
+      "ts": 1798464772594,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/claude-desktop-uygulamasndaki-gizli.html",
+      "metaDescription": "Claude Desktop uygulamasında ortaya çıkan gizli modülün sistem bilgileri topladığı belirlendi. Şirket, gelen tepkiler üzerine testi durdurdu.",
+      "focusKeyword": "Claude Desktop"
+    },
+    {
+      "title": "Geçmişini bilmeyenin geleceği yok: Bilal Erdoğan'dan gençlere mesaj",
+      "srcTitles": [
+        "Bilal Erdoğan'dan gençlere mesaj: \"Geçmişini bilmeyenin kendine ait bir geleceği olamaz\"",
+        "Dünya Etnospor Birliği Başkanı Erdoğan: Geçmişini bilmeyenin kendine ait bir geleceği olamaz"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bilal-erdogandan-genclere-mesaj-gecmisini-bilmeyenin-kendine-ait-bir-gelecegi-olamaz-3514830",
+        "https://www.aa.com.tr/tr/kultur/dunya-etnospor-birligi-baskani-erdogan-gecmisini-bilmeyenin-kendine-ait-bir-gelecegi-olamaz/4173364"
+      ],
+      "ts": 1798464785538,
+      "score": 85,
+      "originality": 2,
+      "provider": "groq",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gecmisini-bilmeyenin-gelecegi-yok-bilal.html",
+      "metaDescription": "Geçmişini bilmeyenin geleceği yok diyen Bilal Erdoğan, 28 Aralık 2026'da Okçular Tekkesi'nde gençlere Osmanlı mirasını tanıttı, turizm ve kültür hedef",
+      "focusKeyword": "Geçmişini bilmeyenin geleceği"
     }
   ],
   "skipped": [
