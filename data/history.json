@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "title": "Borsa İstanbul güne yükselişle ve artışla başladı",
-      "srcTitles": [
-        "Borsa güne yükselişle başladı",
-        "Borsa güne 10.775,67 puandan başladı",
-        "Borsa güne yükselişle başladı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/borsa-gune-yukselisle-basladi-3935638",
-        "https://www.trthaber.com/haber/ekonomi/borsa-gune-1077567-puandan-basladi-966888.html",
-        "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4162185"
-      ],
-      "ts": 1797508914558,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/borsa-istanbul-gune-yukselisle-ve.html",
-      "metaDescription": "Borsa İstanbul'da BIST 100 endeksi 17 Aralık 2026 sabahında yüzde 0,63 oranında yükseliş kaydederek güne 10.775,67 puandan başlangıç yaptı.",
-      "focusKeyword": "Borsa İstanbul"
-    },
-    {
-      "title": "Fenerbahçe Tarfin - Maccabi Tel Aviv maçı ne zaman?",
-      "srcTitles": [
-        "Fenerbahçe - Maccabi Tel Aviv Maçı Saat Kaçta? Hangi Kanalda? Fenerbahçe'de İki Eksik",
-        "FENERBAHÇE TARFİN - MACCABİ TEL AVİV MAÇI CANLI İZLE | Fenerbahçe Tarfin - Maccabi Tel Aviv maçı hangi kanalda, ne zaman, saat kaçta?"
-      ],
-      "links": [
-        "https://www.habergazetesi.com.tr/fenerbahce-maccabi-tel-aviv-maci-saat-kacta-hangi-kanalda-fenerbahcede-iki-eksik",
-        "https://www.cnnturk.com/spor/basketbol/fenerbahce-tarfin-maccabi-tel-aviv-maci-canli-izle-fenerbahce-tarfin-maccabi-tel-aviv-maci-hangi-kanalda-ne-zaman-saat-kacta-3508272"
-      ],
-      "ts": 1797508967158,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-tarfin-maccabi-tel-aviv-mac.html",
-      "metaDescription": "Fenerbahçe Tarfin, EuroLeague 18. hafta maçında Maccabi Tel Aviv ile Almanya'da karşılaşıyor. Maç saati, kanalı ve detaylar.",
-      "focusKeyword": "Fenerbahçe Tarfin - Maccabi Tel Aviv maçı"
-    },
-    {
       "title": "Rapçi Ati242 Antalya Havalimanı'nda tutuklandı",
       "srcTitles": [
         "Rapçi Ati242 tutuklandı",
@@ -12829,6 +12787,52 @@
       "newsReference": "90a4e33dcde0e35bb8542c80",
       "visualTier": "B-original",
       "candidateCount": 0
+    },
+    {
+      "title": "Sırbistan cumhurbaşkanlığı seçiminde Radomir Saicic zafer ilan etti",
+      "srcTitles": [
+        "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, cumhurbaşkanı seçiminde zaferini ilan etti",
+        "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+        "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+        "Sırbistan'da öğrenci hareketinin desteklediği Radomir Saicic cumhurbaşkanı seçiminde zaferini ilan etti"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti-43429082",
+        "https://www.haberturk.com/dunya/sirbistan-da-ogrenci-listesi-nin-adayi-saicic-zaferini-ilan-etti-3938240",
+        "https://www.cumhuriyet.com.tr/dunya/sirbistan-da-cumhurbaskanligi-secimi-ogrenci-listesi-nin-adayi-saicic-zaferini-ilan-etti-2568552",
+        "https://anlatilaninotesi.com.tr/20261227/sirbistandaki-erken-cumhurbaskani-seciminde-sandiklar-kapandi-oylarin-sayimina-baslandi-1111302436.html"
+      ],
+      "ts": 1798416094717,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/srbistan-cumhurbaskanlg-seciminde.html",
+      "metaDescription": "Sırbistan'daki erken cumhurbaşkanı seçiminde Öğrenci Listesi'nin adayı Radomir Saicic resmi olmayan ilk sonuçlara göre zaferini ilan etti.",
+      "focusKeyword": "Radomir Saicic"
+    },
+    {
+      "title": "Ömer Kutluay El Clasico tarihinin en genç 3. oyuncusu oldu",
+      "srcTitles": [
+        "Milli basketbolcu Ömer Kutluay, El Clasico tarihinin en genç 3. oyuncusu oldu",
+        "Ömer Kutluay El Clasico tarihinin en genç 3. oyuncusu oldu",
+        "Milli basketbolcu Ömer Kutluay, El Clasico tarihine geçti!"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu/4172798",
+        "https://anlatilaninotesi.com.tr/20261228/omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu-1111303167.html",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/27/milli-basketbolcu-omer-kutluay-el-clasico-tarihine-gecti"
+      ],
+      "ts": 1798416100629,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/omer-kutluay-el-clasico-tarihinin-en.html",
+      "metaDescription": "Real Madrid forması giyen milli basketbolcu Ömer Kutluay, 17 yaş 279 gün ile El Clasico tarihinde forma giyen en genç üçüncü oyuncu oldu.",
+      "focusKeyword": "Ömer Kutluay"
     }
   ],
   "skipped": [
