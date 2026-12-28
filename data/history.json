@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Nevşehir'de Ambulans ve Otomobil Çarpıştı: 5 Yaralı",
-      "srcTitles": [
-        "Nevşehir'de hasta taşıyan ambulans ile otomobil çarpıştı: 5 yaralı",
-        "Ambulans ile otomobil çarpıştı: 5 yaralı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/nevsehirde-hasta-tasiyan-ambulans-ile-otomobil-carpisti-5-yarali-3508435",
-        "https://www.trthaber.com/haber/turkiye/ambulans-ile-otomobil-carpisti-5-yarali-966967.html"
-      ],
-      "ts": 1797512566560,
-      "score": 75,
-      "originality": 9,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Nevşehir ambulans kazası, Uçhisar Cezaevi Kavşağı'nda 13.30'da gerçekleşti; ambulans ve otomobil çarpıştı, 5 kişi yaralandı, yaralılar hastaneye kaldırıldı.",
-      "focusKeyword": "Nevşehir ambulans kazası"
-    },
-    {
-      "title": "Çevre Bakanlığı 498 sözleşmeli personel alımı başlıyor",
-      "srcTitles": [
-        "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 498 sözleşmeli personel alacak",
-        "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 498 personel alacak"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/cevre-sehircilik-ve-iklim-degisikligi-bakanligi-498-sozlesmeli-personel-alacak/4162778",
-        "https://www.trthaber.com/haber/ekonomi/cevre-sehircilik-ve-iklim-degisikligi-bakanligi-498-personel-alacak-966966.html"
-      ],
-      "ts": 1797512581746,
-      "score": 75,
-      "originality": 16,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 17-24 Aralık tarihleri arasında 498 sözleşmeli personel alımı için başvuruları ÖSYM üzerinden kabul ediyor. Detaylar haberimizde.",
-      "focusKeyword": "498 sözleşmeli personel alımı"
-    },
-    {
-      "title": "İspanya'da Vox partisinin genel merkezine operasyon",
-      "srcTitles": [
-        "İspanya'da aşırı sağcı Vox'un genel merkezinde arama",
-        "Avrupa Kamu Savcılığı, İspanya'da aşırı sağcı Vox partisinin genel merkezinde arama yaptı"
-      ],
-      "links": [
-        "https://www.dw.com/tr/i̇spanya-da-aşırı-sağcı-vox-un-genel-merkezinde-arama/a-80253613?maca=tur-rss-tur-all-1495-rdf",
-        "https://www.trthaber.com/haber/dunya/avrupa-kamu-savciligi-ispanyada-asiri-sagci-vox-partisinin-genel-merkezinde-arama-yapti-966934.html"
-      ],
-      "ts": 1797514303251,
-      "score": 100,
-      "originality": 23,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İspanya'da aşırı sağcı Vox partisinin genel merkezinde AB bütçesine yönelik dolandırıcılık soruşturması kapsamında arama yapıldı.",
-      "focusKeyword": "Vox"
-    },
-    {
-      "title": "TCMB rezervlerinde artış 144,3 milyar dolara ulaştı",
-      "srcTitles": [
-        "TCMB rezervlerinde artış",
-        "TCMB rezervlerinde toparlanma"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/tcmb-rezervlerinde-artis-3935763",
-        "https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3798043"
-      ],
-      "ts": 1797514347910,
-      "score": 85,
-      "originality": 2,
-      "provider": "groq",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tcmb-rezervlerinde-arts-1443-milyar.html",
-      "metaDescription": "TCMB rezervlerinde artış, 11 Aralık haftasında toplam rezervleri 144,3 milyar dolara yükselterek döviz ve altın stoklarını güçlendirdi, piyasaların gü",
-      "focusKeyword": "TCMB rezervlerinde artış"
-    },
-    {
-      "title": "Trendylol Süper Lig 16. Hafta Hakemleri Resmi Olarak Açıklandı",
-      "srcTitles": [
-        "Süper Lig'de 16. hafta hakemleri açıklandı",
-        "Süper Lig'de 16. haftanın hakemleri açıklandı!",
-        "Süper Lig'de 16. haftanın hakemleri açıklandı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/super-ligde-16-hafta-hakemleri-aciklandi-3508501",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/17/super-ligde-16-haftanin-hakemleri-aciklandi",
-        "https://www.hurriyet.com.tr/sporarena/super-ligde-16-haftanin-hakemleri-aciklandi-43417279"
-      ],
-      "ts": 1797523035928,
-      "score": 85,
-      "originality": 0,
-      "provider": "groq",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trendylol-super-lig-16-hafta-hakemleri.html",
-      "metaDescription": "Türkiye Futbol Federasyonu, Süper Lig 16. hafta maçları için hakem listesini duyurdu. Ozan Ergün, Atilla Karaoğlan ve hakemler, karşılaşmalarda düdük ",
-      "focusKeyword": "Süper Lig 16. hafta hakemleri"
-    },
-    {
       "title": "Hakan Fidan, Bosna Hersek İslam Birliği Başkanı Grabus'u kabul etti",
       "srcTitles": [
         "Dışişleri Bakanı Fidan, Bosna Hersek İslam Birliği Başkanı Grabus ile görüştü",
@@ -12837,6 +12735,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Uluslararası Af Örgütü, İsrail'in 2 yıldır alıkoyduğu Kemal Advan Hastanesi Müdürü Dr. Hüsam Ebu Safiyye'nin serbest bırakılmasını istedi.",
       "focusKeyword": "Hüsam Ebu Safiyye"
+    },
+    {
+      "title": "Denizli'de çökme riski bulunan 3 katlı bina mühürlendi",
+      "srcTitles": [
+        "Denizli’de çökme riski bulunan 3 katlı bina tahliye edilerek mühürlendi!",
+        "Denizli’de 3 katlı binanın duvarlarında yarıklar oluştu! Bina tahliye edilerek mühürlendi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/denizlide-cokme-riski-bulunan-3-katli-bina-tahliye-edilerek-muhurlendi-7731166",
+        "https://www.hurriyet.com.tr/gundem/denizlide-3-katli-binanin-duvarlarinda-yariklar-olustu-bina-tahliye-edilerek-muhurlendi-43429153"
+      ],
+      "ts": 1798437691811,
+      "score": 80,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Denizli Merkezefendi'de duvarlarında yarıklar oluşan 3 katlı bina çökme riskine karşı tahliye edilerek mühürlendi. Ayrıntılar haberimizde.",
+      "focusKeyword": "Denizli'de çökme riski bulunan 3 katlı bina"
+    },
+    {
+      "title": "Kıyı Emniyeti 96 işçi alacak: Başvuru şartları neler?",
+      "srcTitles": [
+        "Kıyı Emniyeti 96 işçi alacak",
+        "Kıyı Emniyeti 96 işçi alacak"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/kiyi-emniyeti-96-isci-alacak-7731158",
+        "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html"
+      ],
+      "ts": 1798437708654,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ky-emniyeti-96-isci-alacak-basvuru.html",
+      "metaDescription": "Kıyı Emniyeti Genel Müdürlüğü Resmi Gazete ilanıyla 96 işçi alacak. İkinci kaptan, ikinci mühendis, gemici ve yağcı kadroları için başvuru süreci başl",
+      "focusKeyword": "Kıyı Emniyeti 96 işçi alacak"
+    },
+    {
+      "title": "ABD'den Tahran'a Müzakere Mesajı: İran Ilgi Göstermedi",
+      "srcTitles": [
+        "\"ABD Tahran'a mesaj gönderdi, İran ilgilenmedi\"",
+        "İran basını: ABD, müzakerelere ilişkin Tahran'a mesaj gönderdi ancak İran ilgi göstermedi"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/iran-basini-abd-muzakerelere-iliskin-tahran-a-mesaj-gonderdi-ancak-iran-ilgi-gostermedi-3938266",
+        "https://www.aa.com.tr/tr/dunya/iran-basini-abd-muzakerelere-iliskin-tahrana-mesaj-gonderdi-ancak-iran-ilgi-gostermedi/4172800"
+      ],
+      "ts": 1798437714957,
+      "score": 75,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin üç aracı ile Tahran'a gönderdiği müzakere mesajına ve WhatsApp numarası teklifine İran tarafının ilgi göstermediği bildirildi.",
+      "focusKeyword": "müzakere mesajı"
+    },
+    {
+      "title": "Muğla'da kar yağışı: Mahsur kalan 10 kişi kurtarıldı",
+      "srcTitles": [
+        "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+        "Muğla'da yaylada mahsur kalan 10 kişi kurtarıldı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/muglada-kar-yagisi-mahsur-kalan-10-kisi-kurtarildi-43429138",
+        "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html"
+      ],
+      "ts": 1798437718372,
+      "score": 80,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Muğla'nın Seydikemer ilçesindeki Girdev Yaylası'nda kar ve tipi nedeniyle mahsur kalan 10 kişi ile 6 araç ekiplerin müdahalesiyle kurtarıldı.",
+      "focusKeyword": "Muğla'da kar yağışı"
+    },
+    {
+      "title": "Samsun Çarşamba Havalimanı Seyrüsefer Altyapısı Yenilendi",
+      "srcTitles": [
+        "Samsun Çarşamba Havalimanı'nın hassas yaklaşma ve iniş sistemi yenilendi",
+        "Samsun Çarşamba Havalimanı'nda yeni iniş sistemi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/samsun-carsamba-havalimaninin-hassas-yaklasma-ve-inis-sistemi-yenilendi/4172811",
+        "https://www.haberturk.com/ekonomi/samsun-carsamba-havalimani-nda-yeni-inis-sistemi-3938157"
+      ],
+      "ts": 1798437731145,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/samsun-carsamba-havaliman-seyrusefer.html",
+      "metaDescription": "Samsun Çarşamba Havalimanı'nda hassas yaklaşma ve iniş sistemi (ILS/DME) yenilenerek hizmete alındı. Ulaşım operasyonları güvenle sürdürülüyor.",
+      "focusKeyword": "Samsun Çarşamba Havalimanı"
     }
   ],
   "skipped": [
@@ -12897,7 +12895,11 @@
     "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761",
     "https://www.ntv.com.tr/ekonomi/bitcoin-yeniden-86-bin-dolarin-uzerine-cikti-1744517",
     "https://www.cnnturk.com/turkiye/son-dakika-haberi-mugla-aciklarinda-korkutan-deprem-3514409",
-    "https://www.dunya.com/gundem/son-dakika-mugla-aciklarinda-korkutan-deprem-haberi-852377"
+    "https://www.dunya.com/gundem/son-dakika-mugla-aciklarinda-korkutan-deprem-haberi-852377",
+    "https://www.cumhuriyet.com.tr/turkiye/ege-denizi-nde-gece-saatlerinde-deprem-hareketliligi-pes-pese-3-sarsinti-2568558",
+    "https://anlatilaninotesi.com.tr/20261228/ege-denizinde-gece-yarisi-pes-pese-uc-deprem-en-buyugu-52-oldu-1111304898.html",
+    "https://www.sabah.com.tr/ekonomi/trumptan-cip-ihracati-karari-yasa-tasarisini-imzalamayacak-7731162",
+    "https://www.haberturk.com/ekonomi/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacagini-acikladi-3938259"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
