@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Rapçi Ati242 Antalya Havalimanı'nda tutuklandı",
-      "srcTitles": [
-        "Rapçi Ati242 tutuklandı",
-        "SON DAKİKA | Ati242 adıyla tanınan rapçi tutuklandı!"
-      ],
-      "links": [
-        "https://www.haberturk.com/magazin/rapci-ati242-tutuklandi-3935735",
-        "https://www.sabah.com.tr/yasam/son-dakika-ati242-adiyla-taninan-rapci-tutuklandi-7723983"
-      ],
-      "ts": 1797508985585,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Magazin",
-      "url": "https://haberkadraji.blogspot.com/2026/12/rapci-ati242-antalya-havalimannda.html",
-      "metaDescription": "Rapçi Ati242 adıyla bilinen Atilla Serin, basit yaralama suçundan aldığı hapis cezası nedeniyle Antalya Havalimanı'nda tutuklandı.",
-      "focusKeyword": "Ati242"
-    },
-    {
       "title": "İngiltere ve Norveç Merkez Bankaları politika faizlerini sabit tuttu",
       "srcTitles": [
         "İngiltere Merkez Bankası politika faizini yüzde 4'te sabit tuttu",
@@ -12833,6 +12813,30 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/omer-kutluay-el-clasico-tarihinin-en.html",
       "metaDescription": "Real Madrid forması giyen milli basketbolcu Ömer Kutluay, 17 yaş 279 gün ile El Clasico tarihinde forma giyen en genç üçüncü oyuncu oldu.",
       "focusKeyword": "Ömer Kutluay"
+    },
+    {
+      "title": "Beyrut'un Dahiye Bölgesinde Art Arda Patlama Sesleri",
+      "srcTitles": [
+        "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
+        "Beyrut'ta patlama sesleri duyuldu",
+        "Beyrut'un Dahiye bölgesinde art arda patlama sesleri duyuldu",
+        "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html",
+        "https://www.haberturk.com/dunya/lubnan-in-baskenti-beyrut-ta-dahiye-bolgesinde-patlama-sesleri-duyuldu-3938258",
+        "https://www.haberler.com/guncel/beyrut-ta-hizbullah-in-kalesi-sayilan-dahiye-de-20567373-haberi/",
+        "https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817"
+      ],
+      "ts": 1798434085203,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Lübnan'ın başkenti Beyrut'un Dahiye bölgesinde art arda patlama sesleri duyuldu ve bölgeden dumanlar yükselmeye başladı.",
+      "focusKeyword": "Dahiye bölgesinde patlama sesleri"
     }
   ],
   "skipped": [
