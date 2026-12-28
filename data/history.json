@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "Haftalık Yatırım Araçları Performansı: BIST, Döviz ve Altın",
-      "srcTitles": [
-        "Bu hafta yatırım araçlarının performansı",
-        "Yatırım araçlarının haftalık performansı nasıl oldu?"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4164065",
-        "https://www.ntv.com.tr/ekonomi/yatirim-araclarinin-haftalik-performansi-nasil-oldu-1734435"
-      ],
-      "ts": 1797633143919,
-      "score": 75,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "19 Aralık 2026 haftasında Borsa İstanbul, döviz ve altın fiyatlarındaki değişimler iki kaynaktan farklı raporlandı; yatırımcılar bu dalgalanmalara oda",
-      "focusKeyword": "haftalık yatırım araçları performansı"
-    },
-    {
-      "title": "Muğla Merkezli 11 İlde Uyuşturucu Operasyonu: 98 Gözaltı",
-      "srcTitles": [
-        "11 ilde uyuşturucu operasyonu: 98 gözaltı",
-        "Muğla merkezli 11 ilde uyuşturucu operasyonu: 98 gözaltı"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/mugla-merkezli-uyusturucu-operasyonu-98-gozalti-3936168",
-        "https://www.trthaber.com/haber/turkiye/mugla-merkezli-11-ilde-uyusturucu-operasyonu-98-gozalti-967116.html"
-      ],
-      "ts": 1797634912040,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/mugla-merkezli-11-ilde-uyusturucu.html",
-      "metaDescription": "Muğla merkezli 11 ilde düzenlenen uyuşturucu operasyonunda 98 şüpheli yakalanırken, 900 milyon lira değerindeki mal varlığına el konuldu.",
-      "focusKeyword": "uyuşturucu operasyonu"
-    },
-    {
       "title": "TUSAF'tan Lisanslı Depolarda Ürün Eksikliği Açıklaması",
       "srcTitles": [
         "TUSAF'tan lisanslı depolardaki ürün eksikliğine ilişkin açıklama",
@@ -12819,6 +12779,48 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İçişleri Bakanı Çiftçi ve Kültür ve Turizm Bakanı Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını ve turizm hedeflerini görüştü.",
       "focusKeyword": "Körfez ve Avrupa ülkelerine yönelik vize uygulamaları"
+    },
+    {
+      "title": "Galata Köprüsü'nde Filistin'e Destek Yürüyüşü Düzenlenecek",
+      "srcTitles": [
+        "İletişim Başkanı Duran'dan 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
+        "İletişim Başkanı Duran'dan 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
+        "İletişim Başkanı Duran'dan 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-3514956",
+        "https://www.hurriyet.com.tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-43430020",
+        "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim/4173914"
+      ],
+      "ts": 1798482682337,
+      "score": 85,
+      "originality": 22,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Galata Köprüsü'nde 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşü ile binlerce kişi Gazze için vicdanın sesi olacak.",
+      "focusKeyword": "Filistin'e destek yürüyüşü"
+    },
+    {
+      "title": "Kayseri'de Somçelik metal fabrikasında yangın çıktı",
+      "srcTitles": [
+        "Kayseri'de metal fabrikasında yangın… Ekipler müdahale ediyor",
+        "Kayseri’de metal fabrikasında yangın!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/kayseride-metal-fabrikasinda-yangin-ekipler-mudahale-ediyor-43430038",
+        "https://www.sabah.com.tr/yasam/kayseride-metal-fabrikasinda-yangin-7731550"
+      ],
+      "ts": 1798482690616,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kayseri Melikgazi'deki Somçelik metal fabrikasında yangın çıktı. Ekiplerin yangına müdahalesi sürüyor.",
+      "focusKeyword": "metal fabrikasında yangın"
     }
   ],
   "skipped": [
