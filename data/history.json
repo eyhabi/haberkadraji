@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "title": "Anthropic'in Piyasa Değeri 2 Trilyon Doları Aştı",
-      "srcTitles": [
-        "Anthropic'in piyasa değeri 2 trilyon doları aştı",
-        "Anthropic'in piyasa değeri 2 trilyon doları aştı",
-        "Anthropic'in piyasa değeri 2 trilyon doları aştı",
-        "Anthropic'in piyasa değeri 2 trilyon doları aştı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/anthropic-in-piyasa-degeri-2-trilyon-dolari-asti-3936199",
-        "https://www.bloomberght.com/anthropic-in-piyasa-degeri-2-trilyon-dolari-asti-3798306",
-        "https://www.trthaber.com/haber/dunya/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-967134.html",
-        "https://www.aa.com.tr/tr/ekonomi/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-/4164316"
-      ],
-      "ts": 1797683483603,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/anthropicin-piyasa-degeri-2-trilyon.html",
-      "metaDescription": "Claude modellerinin geliştiricisi Anthropic'in piyasa değeri hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıkarak 7. sıraya yerleşti.",
-      "focusKeyword": "Anthropic'in piyasa değeri"
-    },
-    {
       "title": "23 yıldır aranan cinayet zanlısı Şanlıurfa'da yakalandı",
       "srcTitles": [
         "23 yıldır aranan cinayet zanlısı Şanlıurfa'da yakalandı",
@@ -12813,6 +12789,32 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/metehan-mimaroglu-trabzonspordan.html",
       "metaDescription": "Trabzonspor forması giyen Metehan Mimaroğlu, sosyal medya üzerinden yaptığı paylaşım ile bordo-mavili kulüpten ayrıldığını duyurdu.",
       "focusKeyword": "Metehan Mimaroğlu"
+    },
+    {
+      "title": "Hakan Fidan'dan Suudi Arabistanlı mevkidaşıyla telefon görüşmesi",
+      "srcTitles": [
+        "Fidan'dan Suudi mevkidaşıyla görüşme",
+        "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+        "Bakan Fidan, Suudi Arabistanlı mevkidaşı ile görüştü!",
+        "Dışişleri Bakanı Hakan Fidan, Suudi Arabistanlı mevkidaşı Bin Ferhan ile görüştü",
+        "Bakan Fidan Suudi Arabistanlı mevkidaşı ile görüştü"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/son-dakika-bakan-fidan-suud-mevkidasi-ile-gorustu-3938496",
+        "https://www.ntv.com.tr/turkiye/bakan-fidan-suudi-arabistanli-mevkidasiyla-gorustu-1757684",
+        "https://www.sabah.com.tr/gundem/2026/12/28/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu",
+        "https://www.hurriyet.com.tr/gundem/disisleri-bakani-hakan-fidan-suudi-arabistanli-mevkidasi-al-suud-ile-gorustu-43430058",
+        "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html"
+      ],
+      "ts": 1798488087647,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hakan-fidandan-suudi-arabistanl.html",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan Al Suud ile telefonda bölgedeki son gelişmeleri görüştü.",
+      "focusKeyword": "Hakan Fidan"
     }
   ],
   "skipped": [
