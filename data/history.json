@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Şeb-i Arûs törenlerinde Gazze mesajı: Vicdanı yaralıyor",
-      "srcTitles": [
-        "Bakan Ersoy’dan Şeb-i Arûs’ta Gazze mesajı: Gazze’de çocukların ölümüne sessiz kalan kalpler insanlık tarihinin vicdanını yaralamaktadır",
-        "Bakan Ersoy’dan Şeb-i Arûs’ta Gazze mesajı: Çocukların ölümüne sessiz kalan kalpler insanlık tarihinin vicdanını yaralamaktadır"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-seb-i-arusta-gazze-mesaji-gazzede-cocuklarin-olumune-sessiz-kalan-kalpler-insanlik-tarihinin-vicdanini-yaralamaktadir-43417983",
-        "https://www.sabah.com.tr/gundem/2026/12/17/bakan-ersoydan-seb-i-arusta-gazze-mesaji-cocuklarin-olumune-sessiz-kalan-kalpler-insanlik-tarihinin-vicdanini-yaralamaktadir"
-      ],
-      "ts": 1797532354595,
-      "score": 75,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Konya'da düzenlenen Şeb-i Arûs törenlerinde konuşan Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Gazze'deki vicdan yaralayan olaylara dikkat çekti.",
-      "focusKeyword": "Şeb-i Arûs"
-    },
-    {
-      "title": "İstanbul ve İzmir'de konteyner yangını işçileri etkiledi",
-      "srcTitles": [
-        "Ataşehir'de işçilerin kaldığı konteynerde yangın",
-        "İzmir'de işçilerin kaldığı konteynerde yangın çıktı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/atasehirde-iscilerin-kaldigi-konteynerde-yangin-1756024",
-        "https://www.trthaber.com/haber/turkiye/izmirde-iscilerin-kaldigi-konteynerde-yangin-cikti-966964.html"
-      ],
-      "ts": 1797532388549,
-      "score": 85,
-      "originality": 1,
-      "provider": "groq",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/istanbul-ve-izmirde-konteyner-yangn.html",
-      "metaDescription": "Konteyner yangını, İstanbul Ataşehir ve İzmir Konak'ta inşaat işçilerini etkiledi; itfaiye ekipleri müdahale ederek yangınları söndürdü ve soğutma çal",
-      "focusKeyword": "konteyner yangını"
-    },
-    {
-      "title": "İsrail'in Lübnan'da okul saldırısı: Rab es‑Selasin'de okulu yıkıldı",
-      "srcTitles": [
-        "İşgalci İsrail ordusu Lübnan'ın güneyinde bir okulu patlayıcılarla yıktı",
-        "İsrail ordusu ateşkese rağmen Lübnan'ın güneyinde bir okulu patlayıcılarla yıktı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-lubnanin-guneyinde-bir-okulu-patlayicilarla-yikti-966978.html",
-        "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyinde-bir-okulu-patlayicilarla-yikti/4162933"
-      ],
-      "ts": 1797532400610,
-      "score": 80,
-      "originality": 8,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail'in Lübnan'da okul saldırısı 17 Aralık 2026'da Rab es‑Selasin'deki devlet okulunu patlayıcılarla yıktı, eğitim bakanı Rima Karami uluslararası m",
-      "focusKeyword": "İsrail'in Lübnan'da okul saldırısı"
-    },
-    {
-      "title": "YouTube Premium'a 6 Yeni Özellik Geldi (Aralık 2026)",
-      "srcTitles": [
-        "YouTube Premium'a 6 yeni özellik geldi",
-        "YouTube Premium’a 6 Yeni Özellik Geldi: İşte Yapabilecekleriniz",
-        "YouTube Premium'a yepyeni özellikler geldi"
-      ],
-      "links": [
-        "https://shiftdelete.net/youtube-premium-yeni-ozellikler-uygulama-simgesi-ask-music",
-        "https://www.webtekno.com/youtube-premium-a-6-yeni-ozellik-geldi-iste-yapabilecekleriniz-h230848.html",
-        "https://www.donanimhaber.com/youtube-premium-a-yepyeni-ozellikler-geldi--214315"
-      ],
-      "ts": 1797534100203,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/youtube-premiuma-6-yeni-ozellik-geldi.html",
-      "metaDescription": "YouTube Premium aboneleri için uygulama simgesi, TV'de video sırası ve yapay zeka destekli Ask Music dahil 6 yeni özellik kullanıma sunuldu.",
-      "focusKeyword": "YouTube Premium"
-    },
-    {
-      "title": "Putin'den açıklama: NATO tehditine karşı asker konuşlandırılacak",
-      "srcTitles": [
-        "Putin, NATO'nun tehdit oluşturduğu bölgelere asker konuşlandıracaklarını söyledi",
-        "Putin, NATO'nun tehdit oluşturduğu bölgelere asker konuşlandıracaklarını söyledi"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/putin-natonun-tehdit-olusturdugu-bolgelere-asker-konuslandiracaklarini-soyledi/4163147",
-        "https://www.trthaber.com/haber/dunya/putin-natonun-tehdit-olusturdugu-bolgelere-asker-konuslandiracaklarini-soyledi-966991.html"
-      ],
-      "ts": 1797534109250,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Rusya Devlet Başkanı Vladimir Putin, NATO'nun genişlemesine karşı tehdit altındaki bölgelere asker konuşlandıracaklarını duyurdu.",
-      "focusKeyword": "asker konuşlandıracaklarını"
-    },
-    {
       "title": "Ataşehir'de şantiyede yangın paniğe neden oldu",
       "srcTitles": [
         "Ataşehir'de korkutan yangın",
@@ -12837,6 +12735,112 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/rekabet-kurumundan-yapay-zeka-pazarna.html",
       "metaDescription": "Rekabet Kurumu yapay zeka pazarındaki rekabeti korumak için denetimlerini artırıyor. Başkan Birol Küle pazarın olgunlaşmasını beklemeyeceklerini belir",
       "focusKeyword": "yapay zeka pazarı"
+    },
+    {
+      "title": "Türksat 6A İki Yılda Dünya'nın Çevresinde 732 Tur Attı",
+      "srcTitles": [
+        "Türksat 6A iki yılda Dünya'nın çevresinde 732 tur attı",
+        "Türksat 6A iki yılda Dünya'nın çevresinde 732 tur attı",
+        "Dünyanın çevresinde 732 tur attı",
+        "Türksat 6A Dünya'nın çevresinde 732 tur attı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti-7731259",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti/4173089",
+        "https://www.haberturk.com/ekonomi/dunyanin-cevresinde-732-tur-atti-3938322",
+        "https://www.trthaber.com/haber/gundem/turksat-6a-dunyanin-cevresinde-732-tur-atti-968099.html"
+      ],
+      "ts": 1798448497599,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turksat-6a-iki-ylda-dunyann-cevresinde.html",
+      "metaDescription": "Türkiye'nin ilk yerli haberleşme uydusu Türksat 6A görev yörüngesinde iki yılı geride bırakırken Dünya çevresinde 732 tur attı.",
+      "focusKeyword": "Türksat 6A"
+    },
+    {
+      "title": "Hakkari'de helikopter destekli uyuşturucu operasyonu",
+      "srcTitles": [
+        "İçişleri duyurdu... Hakkari'de helikopter destekli 'uyuşturucu' operasyonu: Tam 320 kilogram ele geçirildi",
+        "Helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
+        "Hakkari'de helikopter destekli dev operasyon: 320 kilo uyuşturucu ele geçirildi!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/icisleri-duyurdu-hakkari-de-helikopter-destekli-uyusturucu-operasyonu-tam-320-kilogram-ele-gecirildi-2568626",
+        "https://www.trthaber.com/haber/turkiye/helikopter-destekli-operasyonda-320-kilogram-uyusturucu-ele-gecirildi-968113.html",
+        "https://www.sabah.com.tr/gundem/2026/12/28/hakkaride-helikopter-destekli-dev-operasyon-320-kilo-uyusturucu-ele-gecirildi"
+      ],
+      "ts": 1798448501555,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Hakkari'de jandarma ekiplerince düzenlenen helikopter destekli uyuşturucu operasyonunda 320 kilogram uyuşturucu madde ele geçirildi.",
+      "focusKeyword": "uyuşturucu operasyonu"
+    },
+    {
+      "title": "İran'dan ABD'nin Küba'ya Yönelik Hava Saldırılarına Kınama",
+      "srcTitles": [
+        "İran, ABD'nin Küba'ya yönelik hava saldırılarını kınadı",
+        "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/iran-abdnin-kubaya-yonelik-hava-saldirilarini-kinadi-1757602",
+        "https://www.trthaber.com/haber/dunya/abdnin-kubaya-yonelik-hava-saldirilarina-irandan-ilk-tepki-968101.html"
+      ],
+      "ts": 1798448506223,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran, ABD'nin Küba'ya yönelik hava saldırılarını kınayarak Washington yönetimini uluslararası hukuku ve BM Şartı'nı ihlal etmekle suçladı.",
+      "focusKeyword": "ABD'nin Küba'ya yönelik hava saldırıları"
+    },
+    {
+      "title": "EuroLeague'de 20. Hafta Heyecanı Başlıyor: Maç Programı",
+      "srcTitles": [
+        "EuroLeague'de 20. hafta heyecanı!",
+        "EuroLeague'de 20. hafta heyecanı yaşanacak"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/euroleague-de-20-hafta-heyecani-3938349",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/28/euroleaguede-20-hafta-heyecani-yasanacak"
+      ],
+      "ts": 1798448510487,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/euroleaguede-20-hafta-heyecan-baslyor.html",
+      "metaDescription": "EuroLeague'de 20. hafta heyecanı yarın oynanacak karşılaşmalarla başlıyor. Türk temsilcilerinin maç programı ve detaylar.",
+      "focusKeyword": "EuroLeague'de 20. hafta heyecanı"
+    },
+    {
+      "title": "Mersin'de 903 ton arek cevizi ele geçirildi: 5 tutuklama",
+      "srcTitles": [
+        "903 ton arek cevizi ele geçirildi",
+        "Bakan Gürlek duyurdu: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/bakan-gurlek-duyurdu-903-ton-arek-cevizi-ele-gecirildi-5-tutuklama-3938347",
+        "https://www.hurriyet.com.tr/gundem/bakan-gurlek-duyurdu-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-43429436"
+      ],
+      "ts": 1798448514526,
+      "score": 75,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Mersin merkezli operasyonlarda uyarıcı madde içeren 903 ton arek cevizi ele geçirildi ve 5 şüpheli tutuklandı.",
+      "focusKeyword": "arek cevizi"
     }
   ],
   "skipped": [
