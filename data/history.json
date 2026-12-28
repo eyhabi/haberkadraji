@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "Tunceli'de Yolcu Otobüsü Şarampole Devrildi: 13 Yaralı",
-      "srcTitles": [
-        "Yolcu otobüsü şarampole devrildi: 13 yaralı",
-        "Tunceli'de yolcu otobüsü şarampole devrildi"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/yolcu-otobusu-sarampole-devrildi-13-yarali-43419190",
-        "https://www.trthaber.com/haber/turkiye/tuncelide-yolcu-otobusu-sarampole-devrildi-967112.html"
-      ],
-      "ts": 1797633099737,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tuncelide-yolcu-otobusu-sarampole.html",
-      "metaDescription": "Tunceli-Elazığ karayolunda yolcu otobüsünün şarampole devrilmesi sonucu 13 kişi yaralandı. Olayla ilgili resmi inceleme başlatıldı.",
-      "focusKeyword": "yolcu otobüsü şarampole devrildi"
-    },
-    {
-      "title": "Ankara'da Yılbaşı Öncesi Denetimlerde 16 Düzensiz Göçmen Yakalandi",
-      "srcTitles": [
-        "Ankara'da 16 düzensiz göçmen yakalandı",
-        "Ankara'da 16 düzensiz göçmen yakalandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turkiye/ankarada-16-duzensiz-gocmen-yakalandi-967114.html",
-        "https://www.hurriyet.com.tr/gundem/ankarada-16-duzensiz-gocmen-yakalandi-43419159"
-      ],
-      "ts": 1797633109466,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ankarada-ylbas-oncesi-denetimlerde-16.html",
-      "metaDescription": "Ankara'da yılbaşı öncesi düzenlenen eş zamanlı asayiş denetimlerinde 16 düzensiz göçmen yakalandı ve haklarında yasal işlem başlatıldı.",
-      "focusKeyword": "düzensiz göçmen"
-    },
-    {
       "title": "Haftalık Yatırım Araçları Performansı: BIST, Döviz ve Altın",
       "srcTitles": [
         "Bu hafta yatırım araçlarının performansı",
@@ -12819,6 +12779,46 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-kubaya-sert-uyar-operasyonlar.html",
       "metaDescription": "ABD Başkanı Donald Trump, Havana’ya düzenlenen hava saldırılarının ardından Küba yönetimine yeni askeri müdahale tehdidinde bulundu.",
       "focusKeyword": "Küba"
+    },
+    {
+      "title": "Aydın'da 6 meclis üyesi AK Parti'ye geçti: Rozetler Takıldı",
+      "srcTitles": [
+        "Aydın'da 6 bağımsız belediye meclis üyesi AK Parti'ye geçti",
+        "AK Parti Aydın'da 6 bağımsız belediye meclis üyesine rozet taktı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/aydinda-6-bagimsiz-belediye-meclis-uyesi-ak-partiye-gecti-3514954",
+        "https://www.haberler.com/guncel/ak-parti-aydin-da-6-bagimsiz-belediye-meclis-20570123-haberi/"
+      ],
+      "ts": 1798480920351,
+      "score": 85,
+      "originality": 25,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Aydın'da 6 meclis üyesi AK Parti'ye geçti. İl Danışma Meclisi Toplantısı'nda Efeler, Koçarlı, Yenipazar ve Sultanhisar üyelerine rozetleri takıldı.",
+      "focusKeyword": "Aydın'da 6 meclis üyesi AK Parti'ye geçti"
+    },
+    {
+      "title": "Bakanlar Çiftçi ve Ersoy'dan Körfez ve Avrupa Vizeleri Zirvesi",
+      "srcTitles": [
+        "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi",
+        "Bakan Ersoy ve Bakan Çiftçi’den vize zirvesi… Körfez ve Avrupa ülkelerine yönelik vize uygulamaları masaya yatırıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi/4173929",
+        "https://www.hurriyet.com.tr/gundem/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalari-masaya-yatirildi-43430014"
+      ],
+      "ts": 1798480928962,
+      "score": 80,
+      "originality": 22,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İçişleri Bakanı Çiftçi ve Kültür ve Turizm Bakanı Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını ve turizm hedeflerini görüştü.",
+      "focusKeyword": "Körfez ve Avrupa ülkelerine yönelik vize uygulamaları"
     }
   ],
   "skipped": [
@@ -12889,7 +12889,10 @@
     "https://www.trthaber.com/haber/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi-968116.html",
     "https://www.aa.com.tr/tr/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi/4173080",
     "https://www.trthaber.com/haber/kultur-sanat/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi-968138.html",
-    "https://www.aa.com.tr/tr/kultur/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi/4173286"
+    "https://www.aa.com.tr/tr/kultur/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi/4173286",
+    "https://www.bbc.com/turkce/articles/ck300dg748qzo?at_medium=RSS&at_campaign=rss",
+    "https://www.hurriyet.com.tr/dunya/dunyadan-pes-pese-tepkiler-43430000",
+    "https://www.bloomberght.com/abdnin-kuba-saldirisina-dunyadan-sert-tepkiler-3799064"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
