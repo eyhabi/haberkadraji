@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Katar'dan Gazze'ye 2,7 milyon litre yakıt desteği",
-      "srcTitles": [
-        "Katar'dan Gazze'ye yakıt desteği",
-        "Katar'dan Gazze Şeridi'ne 2,7 milyon litre yakıt desteği"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/dunya/katardan-gazzeye-yakit-destegi-7724153",
-        "https://www.aa.com.tr/tr/dunya/katardan-gazze-seridine-2-7-milyon-litre-yakit-destegi/4162946"
-      ],
-      "ts": 1797530617031,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/katardan-gazzeye-27-milyon-litre-yakt.html",
-      "metaDescription": "Katar, insani ihtiyaçları karşılamak ve sağlık hizmetlerini sürdürmek amacıyla Gazze'ye 2,7 milyon litre yakıt desteği sağladı.",
-      "focusKeyword": "yakıt desteği"
-    },
-    {
-      "title": "İstanbul'da Trafik Güvenliğini Tehlikeye Atan Sürücülere Ceza",
-      "srcTitles": [
-        "İstanbul'da drift atan 2 sürücüye 245 bin 719 lira ceza!",
-        "İstanbul'da trafik güvenliğini tehlikeye atan 2 sürücüye 245 bin lira ceza"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/istanbulda-drift-atan-ve-ters-yonde-ilerleyen-2-surucuye-245-bin-719-lira-ceza-kesildi-7724132",
-        "https://www.trthaber.com/haber/turkiye/istanbulda-trafik-guvenligini-tehlikeye-atan-2-surucuye-245-bin-lira-ceza-966973.html"
-      ],
-      "ts": 1797530628282,
-      "score": 80,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul'da trafik güvenliğini tehlikeye atan ve toplam 245 bin lira ceza alan 2 sürücünün ehliyetlerine el konuldu, araçlardan biri men edildi.",
-      "focusKeyword": "trafik güvenliğini tehlikeye atan 2 sürücüye 245 bin lira ceza"
-    },
-    {
-      "title": "75 Ülke İsrail'e Güneyinde 1974 Anlaşması'na Uymasını İstedi",
-      "srcTitles": [
-        "BM'ye üye 75 ülkeden İsrail'e Suriye'nin güneyinde 1974 anlaşmasına tam olarak uyma çağrısı",
-        "BM'ye üye 75 ülkeden İsrail'e \"Suriye'nin güneyinde 1974 anlaşmasına tam olarak uyma\" çağrısı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/bmye-uye-75-ulkeden-israile-suriyenin-guneyinde-1974-anlasmasina-tam-olarak-uyma-cagrisi-966979.html",
-        "https://www.aa.com.tr/tr/dunya/bmye-uye-75-ulkeden-israile-suriyenin-guneyinde-1974-anlasmasina-tam-olarak-uyma-cagrisi/4162952"
-      ],
-      "ts": 1797530677339,
-      "score": 80,
-      "originality": 1,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "75 ülke ve kuruluş, İsrail'e Suriye'nin güneyinde 1974 Anlaşması'na uyma talebinde bulundu; BM Güvenlik Konseyi'nde açıklama barış gücünün güvenliğini",
-      "focusKeyword": "1974 Anlaşması"
-    },
-    {
-      "title": "BM yerleşkesine saldırı soruşturması: 4 asker hayatını kaybetti",
-      "srcTitles": [
-        "BM, Suriye'nin güneyindeki yerleşkesine yönelik saldırı için soruşturma başlattı",
-        "BM, Suriye'nin güneyindeki yerleşkesine yönelik saldırı için soruşturma başlattı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-966987.html",
-        "https://www.hurriyet.com.tr/gundem/bm-suriyenin-guneyindeki-yerleskesine-yonelik-saldiri-icin-sorusturma-baslatti-43417997"
-      ],
-      "ts": 1797532329157,
-      "score": 100,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Birleşmiş Milletler, Suriye'nin güneyindeki yerleşkesine düzenlenen ve 4 askerin öldüğü İsrail saldırısı için soruşturma başlattı.",
-      "focusKeyword": "BM yerleşkesine saldırı"
-    },
-    {
-      "title": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi Açıldı",
-      "srcTitles": [
-        "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi Açıldı!",
-        "Halkbank Hubrica Girişimcilik ve İnovasyon Merkezi açıldı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi-7724229",
-        "https://www.haberturk.com/ekonomi/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi-3935778"
-      ],
-      "ts": 1797532340325,
-      "score": 85,
-      "originality": 20,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi İstanbul Finans Merkezi'nde törenle açıldı. Merkez girişimcilere destek olacak.",
-      "focusKeyword": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi"
-    },
-    {
       "title": "Şeb-i Arûs törenlerinde Gazze mesajı: Vicdanı yaralıyor",
       "srcTitles": [
         "Bakan Ersoy’dan Şeb-i Arûs’ta Gazze mesajı: Gazze’de çocukların ölümüne sessiz kalan kalpler insanlık tarihinin vicdanını yaralamaktadır",
@@ -12835,6 +12735,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/osman-kavaladan-tayfun-kahraman-acklamas.html",
       "metaDescription": "Osman Kavala, Tayfun Kahraman'ın yeniden yargılama talebinin reddedilmesine tepki göstererek insan hayatıyla oynamanın kolay olmaması gerektiğini beli",
       "focusKeyword": "Osman Kavala"
+    },
+    {
+      "title": "Prof. Dr. Medaim Yanık Vefat Etti",
+      "srcTitles": [
+        "Prof. Medaim Yanık vefat etti",
+        "Prof. Dr. Medaim Yanık vefat etti",
+        "Prof. Dr. Medaim Yanık vefat etti"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/prof-medaim-yanik-vefat-etti-3938335",
+        "https://www.aa.com.tr/tr/gundem/prof-dr-medaim-yanik-vefat-etti/4173040",
+        "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-vefat-etti-968096.html"
+      ],
+      "ts": 1798446674480,
+      "score": 85,
+      "originality": 21,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İbn Haldun Üniversitesi öğretim üyesi Prof. Dr. Medaim Yanık vefat etti. 56 yaşındaki psikiyatri uzmanı için cenaze töreni düzenlenecek.",
+      "focusKeyword": "Prof. Dr. Medaim Yanık"
+    },
+    {
+      "title": "Trabzonspor'un En Golcüsü Muhammed Salah Oldu",
+      "srcTitles": [
+        "Trabzonspor'da ilk bölümün en golcüsü Muhammed Salah oldu",
+        "Trabzonspor'da ilk bölümün en golcüsü Muhammed Salah oldu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/28/trabzonsporda-ilk-bolumun-en-golcusu-muhammed-salah-oldu",
+        "https://www.aa.com.tr/tr/spor/trabzonsporda-ilk-bolumun-en-golcusu-muhammed-salah-oldu/4173059"
+      ],
+      "ts": 1798446681364,
+      "score": 75,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Trendyol Süper Lig'in ilk bölümünü 34 puanla 3. sırada tamamlayan Trabzonspor'da 11 gol atan Muhammed Salah en golcü oyuncu oldu.",
+      "focusKeyword": "Muhammed Salah"
+    },
+    {
+      "title": "Süper Lig'in ilk bölümünde kaç futbolcu forma giydi?",
+      "srcTitles": [
+        "Süper Lig'in ilk bölümünde 18 takımda 450 futbolcu forma giydi",
+        "Süper Lig'in ilk bölümünde 18 takımda 450 futbolcu forma giydi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/28/super-ligin-ilk-bolumunde-18-takimda-450-futbolcu-forma-giydi",
+        "https://www.aa.com.tr/tr/spor/super-ligin-ilk-bolumunde-18-takimda-450-futbolcu-forma-giydi/4173051"
+      ],
+      "ts": 1798446684375,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Trendyol Süper Lig'in ilk 16 haftalık bölümünde 18 takımda toplam 450 futbolcu süre buldu. Yabancı oyuncu sayısı yerlileri geride bıraktı.",
+      "focusKeyword": "Süper Lig"
+    },
+    {
+      "title": "Faizsiz evlilik kredisinden yararlanan genç sayısı arttı",
+      "srcTitles": [
+        "Faizsiz evlilik kredisinden 260 bine yakın genç yararlandı",
+        "Faizsiz evlilik kredisinden 260 bine yakın genç yararlandı"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-20568125-haberi/",
+        "https://www.aa.com.tr/tr/ekonomi/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-yararlandi/4173049"
+      ],
+      "ts": 1798446690924,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/faizsiz-evlilik-kredisinden-yararlanan.html",
+      "metaDescription": "Faizsiz evlilik kredisinden yararlanan gençlerin sayısı yıl sonu itibarıyla 258 bin 818'e ulaştı ve proje 2027'de genişletilecek.",
+      "focusKeyword": "faizsiz evlilik kredisi"
+    },
+    {
+      "title": "Rekabet Kurumu'ndan yapay zeka pazarına sıkı takip",
+      "srcTitles": [
+        "Rekabet Kurumu'ndan yapay zeka pazarına sıkı takip",
+        "Rekabet Kurumundan yapay zeka pazarına sıkı takip"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html",
+        "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip/4173027"
+      ],
+      "ts": 1798446696091,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rekabet-kurumundan-yapay-zeka-pazarna.html",
+      "metaDescription": "Rekabet Kurumu yapay zeka pazarındaki rekabeti korumak için denetimlerini artırıyor. Başkan Birol Küle pazarın olgunlaşmasını beklemeyeceklerini belir",
+      "focusKeyword": "yapay zeka pazarı"
     }
   ],
   "skipped": [
