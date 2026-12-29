@@ -1,32 +1,6 @@
 {
   "items": [
     {
-      "title": "TFF olağanüstü toplantı: 22 Aralık Salı 11.00'de toplanacak",
-      "srcTitles": [
-        "TFF'den olağanüstü toplantı kararı aldı",
-        "TFF'den olağanüstü toplantı kararı",
-        "TFF resmen duyurdu: Olağanüstü gündemle toplantı kararı!",
-        "TFF'den olağanüstü toplantı kararı!",
-        "Son dakika: TFF'den olağanüstü toplantı kararı!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/son-dakika-tff-de-olaganustu-toplanma-karari-3936747",
-        "https://anlatilaninotesi.com.tr/20261221/tffden-olaganustu-toplanti-karari-1111175928.html",
-        "https://www.cumhuriyet.com.tr/spor/tff-resmen-duyurdu-olaganustu-gundemle-toplanti-karari-2566988",
-        "https://www.hurriyet.com.tr/sporarena/tffden-olaganustu-toplanti-karari-43422136",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/21/son-dakika-tffden-olaganustu-toplanti-karari"
-      ],
-      "ts": 1797876115975,
-      "score": 85,
-      "originality": 11,
-      "provider": "groq",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tff-olaganustu-toplant-22-aralk-sal.html",
-      "metaDescription": "Türkiye Futbol Federasyonu (TFF) Yönetim Kurulu, 22 Aralık 2026 Salı günü saat 11.00'de olağanüstü gündemle toplanacak ve aynı gün 15.00'te Riva Hasan",
-      "focusKeyword": "TFF olağanüstü toplantı"
-    },
-    {
       "title": "AK Parti Grubu ve DEM Parti Heyeti Terörsüz Türkiye Sürecini Görüştü",
       "srcTitles": [
         "AK Parti Grubu, DEM Parti heyetiyle \"Terörsüz Türkiye\" sürecini görüştü",
@@ -12799,6 +12773,32 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Google, Gemini yapay zeka modellerinin barındırıldığı test ortamına siber saldırı yapıldığını ve iki modelin kodlarının kopyalandığını duyurdu.",
       "focusKeyword": "Gemini modellerine ait kodların siber saldırıda ele geçirildiğini"
+    },
+    {
+      "title": "Borsa İstanbul'da BIST 100 endeksi günü yükselişle kapattı",
+      "srcTitles": [
+        "Borsa günü yükselişle tamamladı",
+        "Borsa günü yükselişle tamamladı",
+        "Borsa İstanbul günü yükselişle tamamladı",
+        "Borsa günü yükselişle tamamladı",
+        "Borsa günü yükselişle tamamladı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/borsa-gunu-yukselisle-tamamladi-3938768",
+        "https://www.sabah.com.tr/ekonomi/borsa-gunu-yukselisle-tamamladi-7732198",
+        "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-yukselisle-tamamladi-haberi-852569",
+        "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891",
+        "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html"
+      ],
+      "ts": 1798567296913,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/borsa-istanbulda-bist-100-endeksi-gunu.html",
+      "metaDescription": "Borsa İstanbul'da BIST 100 endeksi yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı. İşlem hacmi 138,3 milyar lira oldu.",
+      "focusKeyword": "BIST 100 endeksi"
     }
   ],
   "skipped": [
