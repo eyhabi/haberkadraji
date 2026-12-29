@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "title": "Bakan Kacır duyurdu: Yeşil sanayi için 250 milyon dolar",
-      "srcTitles": [
-        "Bakan Kacır duyurdu: 250 milyon dolarlık bir finansman anlaşması imzaladık",
-        "Bakan Kacır duyurdu! Türkiye'ye 250 milyon dolarlık yeşil sanayi finansmanı",
-        "Bakan Kacır: İslam Kalkınma Bankası ile yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzaladık"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/bakan-kacir-duyurdu-250-milyon-dolarlik-bir-finansman-anlasmasi-imzaladik-3509233",
-        "https://www.sabah.com.tr/ekonomi/bakan-kacir-duyurdu-turkiyeye-250-milyon-dolarlik-yesil-sanayi-finansmani-7725226",
-        "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-islam-kalkinma-bankasi-ile-yesil-sanayilesme-alaninda-250-milyon-dolarlik-finansman-anlasmasi-imzaladik/4164445"
-      ],
-      "ts": 1797696089374,
-      "score": 100,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, İslam Kalkınma Bankası ile yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzalandı",
-      "focusKeyword": "yeşil sanayi"
-    },
-    {
       "title": "El Nino ve İklim Değişikliği Karbondioksit Artışını Tetikledi",
       "srcTitles": [
         "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı son 10 yılın ortalamasının iki katına çıktı",
@@ -12815,6 +12793,28 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/yunanistanda-hastanelerde-maske.html",
       "metaDescription": "Yunanistan'da grip ve Kovid-19 vakalarındaki artış nedeniyle hastanelerde maske zorunluluğu getirildi, test kitleri tükendi.",
       "focusKeyword": "maske zorunluluğu"
+    },
+    {
+      "title": "Galatasaray Başkanı Dursun Özbek'ten iddialı açıklamalar",
+      "srcTitles": [
+        "\"Bu sene kadın basketbolda çok iddialıyız\"",
+        "Galatasaray Kulübü Başkanı Özbek: Kadın basketbolda bu sene çok iddialıyız",
+        "Galatasaray Başkanı Dursun Özbek: \"Bu sene kadın basketbolda çok iddialıyız\""
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/galatasaray-baskani-dursun-ozbek-bu-sene-kadin-basketbolda-cok-iddialiyiz-3938508",
+        "https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/28/galatasaray-baskani-dursun-ozbek-bu-sene-kadin-basketbolda-cok-iddialiyiz"
+      ],
+      "ts": 1798502494190,
+      "score": 95,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-baskan-dursun-ozbekten.html",
+      "metaDescription": "Galatasaray Başkanı Dursun Özbek, kadın basketbolda çok iddialı olduklarını belirterek Halkbank Kadınlar Türkiye Kupası'nı müzelerine götürdüklerini s",
+      "focusKeyword": "kadın basketbol"
     }
   ],
   "skipped": [
@@ -12892,7 +12892,11 @@
     "https://www.aa.com.tr/tr/bilim-teknoloji/gokbeyin-gorev-alani-saglik-hizmetleriyle-genisliyor/4173957",
     "https://www.haberler.com/guncel/gokbey-in-gorev-alani-saglik-hizmetleriyle-20570222-haberi/",
     "https://www.dunya.com/spor/arda-gulere-cifte-odul-sezonun-en-iyi-golu-secildi-haberi-852475",
-    "https://www.hurriyet.com.tr/sporarena/arda-gulere-prestijli-odul-laligada-yilin-golu-secildi-43429968"
+    "https://www.hurriyet.com.tr/sporarena/arda-gulere-prestijli-odul-laligada-yilin-golu-secildi-43429968",
+    "https://www.ntv.com.tr/dunya/kuba-devlet-baskani-diaz-canelden-abdnin-iddialarina-yanit-tamamen-asilsiz-1757694",
+    "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094",
+    "https://www.trthaber.com/haber/bilim-teknoloji/claudeun-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi-968173.html",
+    "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-modeli-claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi/4174006"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
