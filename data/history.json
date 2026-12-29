@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Nevşehir ve Ankara'da Kaçak İçki Operasyonu Düzenlendi",
-      "srcTitles": [
-        "Nevşehir’de 1 ton 220 litre kaçak içki ele geçirildi!",
-        "Ankara'da 5 bin 110 litre kaçak içki ele geçirildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/nevsehirde-1-ton-220-litre-kacak-icki-ele-gecirildi-7725517",
-        "https://www.haberturk.com/gundem/ankara-da-ilcede-operasyon-5-bin-110-litre-kacak-icki-ele-gecirildi-3936233"
-      ],
-      "ts": 1797715898876,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/nevsehir-ve-ankarada-kacak-icki.html",
-      "metaDescription": "Nevşehir ve Ankara'da güvenlik güçlerince gerçekleştirilen kaçak içki operasyonlarında tonlarca sahte alkol ele geçirildi ve şüpheliler yakalandı.",
-      "focusKeyword": "kaçak içki operasyonu"
-    },
-    {
-      "title": "Manchester City 2-1 Hull City Maçında Etihad Stadyumu'nda Galibiyet",
-      "srcTitles": [
-        "Hull City, Manchester City'e direnemedi!",
-        "Manchester City 2-1 Hull City (Premier Lig)"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/manchester-city-2-hull-city-1-mac-sonucu-3936319",
-        "https://www.hurriyet.com.tr/sporarena/manchester-city-2-1-hull-city-premier-lig-43420218"
-      ],
-      "ts": 1797715909757,
-      "score": 85,
-      "originality": 0,
-      "provider": "groq",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/manchester-city-2-1-hull-city-macnda.html",
-      "metaDescription": "Manchester City 2-1 Hull City skoruyla Etihad Stadyumu'nda galip geldi; City puanı 31'e yükselirken Hull 24 puanda kaldı ve yenilmezlik serisi sona er",
-      "focusKeyword": "Manchester City 2-1 Hull City"
-    },
-    {
-      "title": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli men cezası verdi",
-      "srcTitles": [
-        "UEFA'dan Olimpik Marsilya'ya 'bir turnuvadan men' cezası",
-        "UEFA'dan Olimpik Marsilya'ya \"bir turnuvadan men\" cezası"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi-43420044",
-        "https://www.aa.com.tr/tr/spor/uefadan-olimpik-marsilyaya-bir-turnuvadan-men-cezasi/4164614"
-      ],
-      "ts": 1797715933243,
-      "score": 80,
-      "originality": 4,
-      "provider": "groq",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "UEFA, Olimpik Marsilya'ya iki yıl ertelemeli men cezası vererek kulübün sezon içindeki iç saha maçlarını seyircisiz oynatmasını ve 200 bin avroluk par",
-      "focusKeyword": "Olimpik Marsilya men cezası"
-    },
-    {
-      "title": "ASELSAN TOLUN F Mühimmatı Tek Sortide Dört Hedefi Vurdu",
-      "srcTitles": [
-        "ASELSAN TOLUN F ile tek sortide dört hedefi vurdu",
-        "ASELSAN'ın TOLUN F mühimmatı tek sortide dört hedefi vurdu"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/aselsan-tolun-f-ile-tek-sortide-dort-hedefi-vurdu-3509242",
-        "https://www.ntv.com.tr/turkiye/aselsanin-tolun-f-muhimmati-tek-sortide-dort-hedefi-vurdu-1756240"
-      ],
-      "ts": 1797715994443,
-      "score": 85,
-      "originality": 26,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ASELSAN tarafından geliştirilen TOLUN F mühimmatı, F-16 savaş uçağından gerçekleştirilen dörtlü salvo atışında hedefleri başarıyla vurdu.",
-      "focusKeyword": "ASELSAN TOLUN F"
-    },
-    {
-      "title": "Devlet Bahçeli'den Ebru Yaşar'ın Annèsi İçin Başsağlığı Mesajı",
-      "srcTitles": [
-        "Bahçeli'den Ebru Yaşar'ın annesi için başsağlığı mesajı",
-        "MHP Genel Başkanı Bahçeli'den şarkıcı Ebru Yaşar'ın annesi için başsağlığı mesajı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bahceliden-ebru-yasarin-annesi-icin-bassagligi-mesaji-3509367",
-        "https://www.hurriyet.com.tr/gundem/mhp-genel-baskani-bahceliden-sarkici-ebru-yasarin-annesi-icin-bassagligi-mesaji-43420256"
-      ],
-      "ts": 1797717085163,
-      "score": 85,
-      "originality": 29,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "MHP Genel Başkanı Devlet Bahçeli, hayatını kaybeden sanatçı Ebru Yaşar'ın annesi Nesrin Yaşar için başsağlığı mesajı yayımladı.",
-      "focusKeyword": "Devlet Bahçeli"
-    },
-    {
       "title": "ABD İstihbaratından Sırbistan'daki Patlama İçin Rusya İddiası",
       "srcTitles": [
         "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
@@ -12805,6 +12705,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD Senatosu Dış İlişkiler Komitesi başkan adayı Chris Coons, Dışişleri Bakanı Marco Rubio'yu İran ve Küba operasyonları hakkında ifade vermeye çağırd",
       "focusKeyword": "Dışişleri Bakanı Rubio"
+    },
+    {
+      "title": "Haksız fiyat artışına yönelik 11 bin 289 işletme denetlendi",
+      "srcTitles": [
+        "Yılbaşı öncesinde denetimler sıklaştı: Haksız fiyat artışına yönelik 11 bin 289 işletme denetlendi",
+        "Haksız fiyat artışına yönelik 11 bin 289 işletme denetlendi",
+        "Yılbaşı öncesinde haksız fiyat artışına yönelik 11 bin 289 işletme denetlendi"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/yilbasi-oncesinde-denetimler-siklasti-haksiz-fiyat-artisina-yonelik-11-bin-289-isletme-denetlendi-1111334325.html",
+        "https://www.trthaber.com/haber/ekonomi/haksiz-fiyat-artisina-yonelik-11-bin-289-isletme-denetlendi-968224.html",
+        "https://www.aa.com.tr/tr/gundem/yilbasi-oncesinde-haksiz-fiyat-artisina-yonelik-11-bin-289-isletme-denetlendi/4174173"
+      ],
+      "ts": 1798531284517,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/haksz-fiyat-artsna-yonelik-11-bin-289.html",
+      "metaDescription": "Ticaret Bakanlığı tarafından asgari ücret artışı ve yılbaşı öncesi haksız fiyat artışına karşı 81 ilde 11 bin 289 işletme denetlendi.",
+      "focusKeyword": "haksız fiyat artışı"
+    },
+    {
+      "title": "395 internet sitesine erişim engeli getirildi",
+      "srcTitles": [
+        "395 internet sitesine erişim engeli getirildi",
+        "395 internet sitesine erişim engeli getirildi",
+        "395 internet sitesine erişim engellendi"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/395-internet-sitesine-erisim-engeli-getirildi-2568868",
+        "https://www.aa.com.tr/tr/gundem/395-internet-sitesine-erisim-engeli-getirildi/4174183",
+        "https://www.trthaber.com/haber/turkiye/395-internet-sitesine-erisim-engellendi-968222.html"
+      ],
+      "ts": 1798531288316,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ankara İl Jandarma Komutanlığı sanal devriye faaliyetleri sonucunda yasa dışı bahis ve dolandırıcılık içeren 395 internet sitesine erişim engeli getir",
+      "focusKeyword": "erişim engeli"
+    },
+    {
+      "title": "Hatay'da yoğun bakımda şoke eden iddia: Emziği bantladılar",
+      "srcTitles": [
+        "Yoğun bakımda \"bu kadar da olmaz\" dedirten olay! Emziği bebeğin ağzına bantladı",
+        "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/yogun-bakimda-bu-kadar-da-olmaz-dedirten-olay-emzigi-bebegin-agzina-bantladi-3515897",
+        "https://www.haberturk.com/gundem/yogun-bakimda-akilalmaz-olay-hemsire-emzigi-agzina-bantladi-3938530"
+      ],
+      "ts": 1798531294111,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hatayda-yogun-bakmda-soke-eden-iddia.html",
+      "metaDescription": "Hatay'da yoğun bakımda tedavi gören 4 aylık bebeğin ağzına emzik bantlandığı iddia edildi. Aile, hemşire hakkında savcılığa suç duyurusunda bulunacak.",
+      "focusKeyword": "yoğun bakımda"
+    },
+    {
+      "title": "Yerli ultrason cihazları ocak ayında teslim ediliyor",
+      "srcTitles": [
+        "Türkiye'nin yerli ultrasonları 2027'de hastanelerde olacak",
+        "Türkiye'nin yerli ultrasonları yeni yılda hastanelerde"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/saglik/turkiyenin-yerli-ultrasonlari-2027de-hastanelerde-olacak-968236.html",
+        "https://www.aa.com.tr/tr/gundem/turkiyenin-yerli-ultrasonlari-yeni-yilda-hastanelerde/4174185"
+      ],
+      "ts": 1798531299953,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Sağlık",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yerli-ultrason-cihazlar-ocak-aynda.html",
+      "metaDescription": "Türkiye'nin yerli imkanlarla geliştirdiği yerli ultrason cihazları ocak ayında teslim edilmeye başlanıyor. TÜSEB Başkanı Kervan hedefleri açıkladı.",
+      "focusKeyword": "yerli ultrason"
+    },
+    {
+      "title": "Fatih'te kahve makinesi patladı: Camlar sokağa savruldu",
+      "srcTitles": [
+        "Yer Fatih! Kahve makinesi birden patladı: Camlar sokağa savruldu!",
+        "Fatih'te kafede kahve makinesi patladı! Kafenin camları kırılarak sokağa savruldu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/yer-fatih-kahve-makinesi-birden-patladi-camlar-sokaga-savruldu-7731894",
+        "https://www.hurriyet.com.tr/gundem/fatihte-kafede-kahve-makinesi-patladi-kafenin-camlari-kirilarak-sokaga-savruldu-43430351"
+      ],
+      "ts": 1798531303117,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Fatih'te bir kafede kahve makinesi patladı. Fatih kahve makinesi patlaması olayında camlar sokağa savrulurken ölen ya da yaralanan olmadı.",
+      "focusKeyword": "Fatih kahve makinesi patlaması"
     }
   ],
   "skipped": [
