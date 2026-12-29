@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "title": "Cumhurbaşkanı Erdoğan'dan Yeni Anayasa ve Sivil Siyaset Vurgusu",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan: Son iki anayasa darbe ürünüdür",
-        "Cumhurbaşkanı Erdoğan'dan yeni anayasa mesajı",
-        "Cumhurbaşkanı Erdoğan: Son iki anayasamız doğrudan darbe ürünüdür",
-        "Cumhurbaşkanı Erdoğan: Anayasamız darbe tortusundan arınmalı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-son-iki-anayasa-darbe-urunudur-1756583",
-        "https://www.dunya.com/gundem/cumhurbaskani-erdogandan-yeni-anayasa-mesaji-haberi-851741",
-        "https://anlatilaninotesi.com.tr/20261221/cumhurbaskani-erdogan-son-iki-anayasamiz-dogrudan-darbe-urunudur-1111167920.html",
-        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-anayasamiz-darbe-tortusundan-arinmali-43421716"
-      ],
-      "ts": 1797857093097,
-      "score": 100,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogandan-yeni-anayasa-ve.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan, Beştepe'deki programda son iki anayasanın darbe ürünü olduğunu belirterek yeni ve sivil anayasa çağrısı yaptı.",
-      "focusKeyword": "yeni ve sivil bir anayasa"
-    },
-    {
-      "title": "Kılıçdaroğlu'ndan Ahmet Türk'e Mardin Ziyareti",
-      "srcTitles": [
-        "Kılıçdaroğlu'ndan Ahmet Türk'e ziyaret: \"Türkiye yeni bir süreci yaşıyor, hayata geçiriyor\"",
-        "Kılıçdaroğlu'ndan Ahmet Türk'e ziyaret",
-        "Kılıçdaroğlu'ndan Ahmet Türk'e ziyaret"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/turkiye/kilicdaroglundan-ahmet-turke-ziyaret-turkiye-yeni-bir-sureci-yasiyor-hayata-geciriyor-3510086",
-        "https://www.ntv.com.tr/turkiye/kilicdaroglundan-ahmet-turke-ziyaret-1756573",
-        "https://www.haberturk.com/gundem/kilicdaroglu-ndan-ahmet-turk-e-ziyaret-3936610"
-      ],
-      "ts": 1797857120751,
-      "score": 95,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/klcdaroglundan-ahmet-turke-mardin.html",
-      "metaDescription": "CHP Genel Başkanı Kemal Kılıçdaroğlu, göreve iade edilen Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü makamında ziyaret etti.",
-      "focusKeyword": "Kemal Kılıçdaroğlu"
-    },
-    {
-      "title": "AB Ülkeleri Made in EU Düzenlemesinde Uzlaşamadı",
-      "srcTitles": [
-        "SON DAKİKA... AB ülkeleri 'Made in EU'da anlaşamadı",
-        "AB ülkeleri 'Made in EU'da anlaşamadı",
-        "SON DAKİKA | AB ülkeleri \"Made in EU\" için yine anlaşamadı!"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/son-dakika-ab-ulkeleri-made-in-euda-anlasamadi-3510050",
-        "https://www.haberturk.com/ekonomi/ab-ulkeleri-made-in-eu-da-anlasamadi-3936629",
-        "https://www.sabah.com.tr/dunya/son-dakika-ab-made-in-eu-duzenlemesinde-anlasamadi-7726449"
-      ],
-      "ts": 1797857128921,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ab-ulkeleri-made-in-eu-duzenlemesinde.html",
-      "metaDescription": "Avrupa Birliği ülkeleri Made in EU düzenlemesi ve otomotiv emisyon kurallarında anlaşamayarak görüşmeleri yeni yıla erteledi.",
-      "focusKeyword": "Made in EU"
-    },
-    {
-      "title": "Trump yönetimi Gazze Barış Kurulu için Clinton'la temas arayışında",
-      "srcTitles": [
-        "ABD basını: Trump yönetimi, Gazze Barış Kurulu için Hillary Clinton'la temas kurmayı düşünüyor",
-        "ABD'de Trump yönetimi \"Gazze Barış Kurulu\" için Hillary Clinton ile teması değerlendiriyor!",
-        "CNN: ABD'de Trump yönetimi \"Gazze Barış Kurulu\" için Hillary Clinton ile teması değerlendiriyor"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261221/abd-basini-trump-yonetimi-gazze-baris-kurulu-icin-hillary-clintonla-temas-kurmayi-dusunuyor-1111169173.html",
-        "https://www.sabah.com.tr/dunya/abdde-trump-yonetimi-gazze-baris-kurulu-icin-hillary-clinton-ile-temasi-degerlendiriyor-7726453",
-        "https://www.aa.com.tr/tr/dunya/cnn-abdde-trump-yonetimi-gazze-baris-kurulu-icin-hillary-clinton-ile-temasi-degerlendiriyor/4165739"
-      ],
-      "ts": 1797857141211,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trump-yonetimi-gazze-bars-kurulu-icin.html",
-      "metaDescription": "ABD'de Trump yönetiminin Gazze Barış Kurulu süreci için eski Dışişleri Bakanı Hillary Clinton ile temasa geçmeyi değerlendirdiği bildirildi.",
-      "focusKeyword": "Gazze Barış Kurulu"
-    },
-    {
-      "title": "Made in EU düzenlemesi anlaşmazlıkta: AB 2027'ye ertelendi",
-      "srcTitles": [
-        "'Made in EU' konusunda yine uzlaşma sağlanamadı: Görüşmeler 2027'ye kaldı",
-        "Uzlaşma sağlanamadı, \"Made in Europe\" 2027'ye kaldı",
-        "AB ülkeleri 'Made in EU'da yine uzlaşamadı, görüşmeler 2027'ye kaldı"
-      ],
-      "links": [
-        "https://www.bbc.com/turkce/articles/c8933pe0g1d6o?at_medium=RSS&at_campaign=rss",
-        "https://www.bloomberght.com/made-in-europe-duzenlemesi-2027-ye-kaldi-3798375",
-        "https://anlatilaninotesi.com.tr/20261221/ab-ulkeleri-made-in-euda-yine-uzlasamadi-gorusmeler-yeni-yila-kaldi-1111163312.html"
-      ],
-      "ts": 1797858148263,
-      "score": 80,
-      "originality": 5,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Avrupa Birliği ülkeleri Made in EU düzenlemesinde uzlaşamadı; Brüksel'de 21 Aralık 2026'da yapılan son görüşme sonuç vermeyerek müzakereler 2027'ye er",
-      "focusKeyword": "Made in EU"
-    },
-    {
       "title": "Gazze'de bebek ölüm: 12 günlük kız bebek soğuktan hayatını kaybetti",
       "srcTitles": [
         "Soykırımcı İsrail'in yardım girişini kısıtladığı Gazze'de bir bebek daha soğuktan hayatını kaybetti!",
@@ -12805,6 +12693,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turkiyede-elektrikli-arac-says-520-bini.html",
       "metaDescription": "EPDK açıklamasına göre Türkiye'de elektrikli araç sayısı Kasım 2026 itibarıyla 520 bin 918'e, şarj noktası sayısı ise 50 bin 694'e ulaştı.",
       "focusKeyword": "Türkiye'de elektrikli araç sayısı"
+    },
+    {
+      "title": "Yeni yılda akaryakıtta ÖTV artışı uygulanmayacak",
+      "srcTitles": [
+        "Akaryakıtta ÖTV artışı uygulanmayacak",
+        "Son dakika... Akaryakıtta yılbaşı öncesi kritik gelişme: ÖTV artışı uygulanmayacak",
+        "Akaryakıtta ÖTV artışı uygulanmayacak"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/akaryakitta-otv-artisi-uygulanmayacak-1111340034.html",
+        "https://www.dunya.com/ekonomi/son-dakika-akaryakitta-yilbasi-oncesi-kritik-gelisme-otv-artisi-uygulanmayacak-haberi-852531",
+        "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html"
+      ],
+      "ts": 1798542099235,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yeni-ylda-akaryaktta-otv-arts.html",
+      "metaDescription": "Hazine ve Maliye Bakanlığı yeni yılda akaryakıt ÖTV artışı yapmayacak. Akaryakıtta ÖTV artışı uygulanmayacak adımıyla enflasyonla mücadele amaçlanıyor",
+      "focusKeyword": "akaryakıtta ÖTV artışı uygulanmayacak"
+    },
+    {
+      "title": "İletişim Başkanı Duran'dan Suriye Mesajı: Terörsüz Bölge Hedefi",
+      "srcTitles": [
+        "İletişim Başkanı Burhanettin Duran'dan Suriye mesajı: Terör örgütlerine yer yok",
+        "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\""
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/iletisim-baskani-burhanettin-durandan-suriye-mesaji-teror-orgutlerine-yer-yok-43430720",
+        "https://www.ntv.com.tr/turkiye/iletisim-baskani-durandan-suriye-mesaji-suriyenin-geleceginde-teror-orgutlerine-yer-yok-1757811"
+      ],
+      "ts": 1798542105097,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İletişim Başkanı Burhanettin Duran, Ankara'daki Suriye'nin Geleceği programında Suriye'nin geleceğinde terör örgütlerine yer olmadığını belirtti.",
+      "focusKeyword": "İletişim Başkanı Duran"
+    },
+    {
+      "title": "Japon hükümetinin dosya paylaşım sistemine siber saldırı",
+      "srcTitles": [
+        "Japon hükümetinin dosya paylaşım sistemine siber saldırıda yaklaşık 61 bin veri sızdırılmış olabilir",
+        "Japon hükümetinin dosya paylaşım sistemine siber saldırıda yaklaşık 61 bin veri sızdırılmış olabilir"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/bilim-teknoloji/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir/4174474",
+        "https://www.trthaber.com/haber/dunya/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir-968276.html"
+      ],
+      "ts": 1798542110303,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Japonya'da hükümetin dosya paylaşım sistemine düzenlenen siber saldırıda kamu çalışanları ve diğer kişilere ait yaklaşık 61 bin veri sızdırıldı.",
+      "focusKeyword": "Japon hükümetinin dosya paylaşım sistemine siber saldırı"
+    },
+    {
+      "title": "Mahkemeden Araştırma Görevlileri İçin Yeşil Pasaport Kararı",
+      "srcTitles": [
+        "Başvurusu reddedilmişti: Mahkemeden yeşil pasaport kararı",
+        "Başvurusu reddedilmişti: Mahkemeden yeşil pasaport kararı"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/basvurusu-reddedilmisti-mahkemeden-yesil-pasaport-karari-1111339010.html",
+        "https://www.ntv.com.tr/turkiye/basvurusu-reddedilmisti-mahkemeden-yesil-pasaport-karari-1757723"
+      ],
+      "ts": 1798542121321,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mahkemeden-arastrma-gorevlileri-icin.html",
+      "metaDescription": "Yeşil pasaport başvurusunda kadro kısıtlamasına takılan araştırma görevlisi için mahkemeden emsal niteliğinde iptal kararı geldi.",
+      "focusKeyword": "yeşil pasaport"
+    },
+    {
+      "title": "Japon bilim insanlarından sarımsak ve kas gücü araştırması",
+      "srcTitles": [
+        "Sarımsak kasları genç tutabilir mi? Araştırmadan dikkat çeken sonuç",
+        "Sarımsak kasları genç tutabilir mi?"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/yasam/sarimsak-kaslari-genc-tutabilir-mi-arastirmadan-dikkat-ceken-sonuc-2568945",
+        "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html"
+      ],
+      "ts": 1798542126037,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/japon-bilim-insanlarndan-sarmsak-ve-kas.html",
+      "metaDescription": "Japon bilim insanları sarımsakta bulunan S1PC bileşiğinin yaşlanmaya bağlı kas güçsüzlüğü üzerindeki etkilerini fareler üzerinde inceledi.",
+      "focusKeyword": "sarımsak"
     }
   ],
   "skipped": [
