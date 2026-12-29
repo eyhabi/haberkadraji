@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "title": "El Nino ve İklim Değişikliği Karbondioksit Artışını Tetikledi",
-      "srcTitles": [
-        "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı son 10 yılın ortalamasının iki katına çıktı",
-        "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı rekor seviyeye ulaştı",
-        "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı rekor seviyeye ulaştı"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261219/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-son-10-yilin-ortalamasinin-iki-katina-1111139073.html",
-        "https://www.trthaber.com/haber/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti-967177.html",
-        "https://www.aa.com.tr/tr/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti/4164644"
-      ],
-      "ts": 1797696101478,
-      "score": 80,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Süper El Nino ve iklim değişikliği nedeniyle atmosferdeki karbondioksit artış hızı son 10 yılın ortalamasının iki katına çıktı.",
-      "focusKeyword": "karbondioksit artış hızı"
-    },
-    {
-      "title": "Enerji verimliliği desteklerinde 2027 üst limitleri açıklandı",
-      "srcTitles": [
-        "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-        "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-        "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html",
-        "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
-        "https://www.bloomberght.com/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-3798318"
-      ],
-      "ts": 1797696110865,
-      "score": 100,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/enerji-verimliligi-desteklerinde-2027.html",
-      "metaDescription": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu. VAP, EPS ve EKA destek programlarındaki yeni rakamlar açıklandı.",
-      "focusKeyword": "enerji verimliliği destekleri"
-    },
-    {
       "title": "TÜSİAD Başkanı Diren'den AB'ye Made in EU Çağrısı",
       "srcTitles": [
         "TÜSİAD Başkanı Diren'den AB'ye Made in EU çağrısı",
@@ -12815,6 +12771,50 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-baskan-dursun-ozbekten.html",
       "metaDescription": "Galatasaray Başkanı Dursun Özbek, kadın basketbolda çok iddialı olduklarını belirterek Halkbank Kadınlar Türkiye Kupası'nı müzelerine götürdüklerini s",
       "focusKeyword": "kadın basketbol"
+    },
+    {
+      "title": "Sağlık Turizmi Yönetmeliği Resmî Gazete'de Yayımlandı",
+      "srcTitles": [
+        "Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı",
+        "Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı",
+        "Sağlık turizminde yönetmelik değişikliği Resmi Gazete’de yayımlandı"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/saglik-turizminde-yonetmelik-degisikligi-resmi-gazete-de-yayimlandi-3938519",
+        "https://www.hurriyet.com.tr/gundem/saglik-turizminde-yonetmelik-degisikligi-resmi-gazetede-yayimlandi-43430119",
+        "https://www.cumhuriyet.com.tr/turkiye/saglik-turizminde-yonetmelik-degisikligi-resmi-gazete-de-yayimlandi-2568799"
+      ],
+      "ts": 1798504288138,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/saglk-turizmi-yonetmeligi-resmi.html",
+      "metaDescription": "Sağlık turizmi yönetmeliği değişikliği ile akreditasyon süreleri uzatıldı ve aracı kuruluşların çalışma esasları yeniden düzenlendi.",
+      "focusKeyword": "sağlık turizmi"
+    },
+    {
+      "title": "İçişleri Bakanı Mustafa Çiftçi'den kimlik kartı uyarısı",
+      "srcTitles": [
+        "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+        "Bakan Çiftçi’den vatandaşlara kimlik kartı uyarısı!",
+        "İçişleri Bakanı Çiftçi’den kimlik kartı uyarısı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/galeri-bakan-ciftciden-kimlik-karti-uyarisi-8-milyondan-fazla-kisiyi-ilgilendiriyor-1757685",
+        "https://www.sabah.com.tr/gundem/2026/12/28/bakan-ciftciden-vatandaslara-kimlik-karti-uyarisi",
+        "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049"
+      ],
+      "ts": 1798504297752,
+      "score": 95,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/icisleri-bakan-mustafa-ciftciden-kimlik.html",
+      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, 2026 yılı sonuna yaklaşırken milyonlarca vatandaşın kimlik kartı yenileme işlemi yapması gerektiği konusunda uyardı.",
+      "focusKeyword": "kimlik kartı yenileme"
     }
   ],
   "skipped": [
@@ -12896,7 +12896,9 @@
     "https://www.ntv.com.tr/dunya/kuba-devlet-baskani-diaz-canelden-abdnin-iddialarina-yanit-tamamen-asilsiz-1757694",
     "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094",
     "https://www.trthaber.com/haber/bilim-teknoloji/claudeun-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi-968173.html",
-    "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-modeli-claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi/4174006"
+    "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-modeli-claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi/4174006",
+    "https://www.trthaber.com/haber/gundem/bakan-ciftciden-gecerlilik-suresi-dolacak-kimlik-kartlari-icin-uyari-968179.html",
+    "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
