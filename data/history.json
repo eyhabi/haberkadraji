@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Iğdır'da Uyuşturucu Operasyonu: 3 Kilodan Fazla Esrar Yakalandı",
-      "srcTitles": [
-        "Iğdır'da aracına zulalanan 3 kilo 315 gram esrar ele geçirilen H.A tutuklandı",
-        "3 kilo 315 gram esrar ele geçirildi: 1 kişi tutuklandı"
-      ],
-      "links": [
-        "https://www.haberler.com/guncel/igdir-da-aracina-zulalanan-3-kilo-315-gram-esrar-20548032-haberi/",
-        "https://www.cumhuriyet.com.tr/turkiye/3-kilo-315-gram-esrar-ele-gecirildi-1-kisi-tutuklandi-2566989"
-      ],
-      "ts": 1797879739638,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/igdrda-uyusturucu-operasyonu-3-kilodan.html",
-      "metaDescription": "Iğdır'da düzenlenen uyuşturucu operasyonunda bir araçta ele geçirilen 3 kilo 315 gram esrarla ilgili gözaltına alınan H.A. tutuklandı.",
-      "focusKeyword": "uyuşturucu operasyonu"
-    },
-    {
       "title": "Bakan Fidan, 17. Büyükelçiler Konferansı'nda Oturumlara Katıldı",
       "srcTitles": [
         "Bakan Fidan, 17. Büyükelçiler Konferansı çerçevesinde bölgesel ve tematik oturumlara katıldı",
@@ -12811,6 +12791,28 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/galaxy-s27-ultra-kamera-performans.html",
       "metaDescription": "Galaxy S27 Ultra kamera performansı hakkında ortaya çıkan ilk sızıntılar, 3x yakınlaştırma sisteminde yaşanan değişiklikleri gösteriyor.",
       "focusKeyword": "Galaxy S27 Ultra kamera performansı"
+    },
+    {
+      "title": "Altay'ın yeni başkanı 26 yaşındaki Meriç Yorulmaz oldu",
+      "srcTitles": [
+        "Altay’a genç başkan: Meriç Yorulmaz",
+        "Altay'ın yeni başkanı 26 yaşındaki Meriç Yorulmaz oldu!",
+        "Altay'ın yeni başkanı 26 yaşındaki Meriç Yorulmaz oldu!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/altaya-genc-baskan-meric-yorulmaz-3516358",
+        "https://www.cumhuriyet.com.tr/spor/altay-in-yeni-baskani-26-yasindaki-meric-yorulmaz-oldu-2569126",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/29/altayin-yeni-baskani-26-yasindaki-meric-yorulmaz-oldu"
+      ],
+      "ts": 1798576282177,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/altayn-yeni-baskan-26-yasndaki-meric.html",
+      "metaDescription": "TFF 3. Lig ekibi Altay'ın olağanüstü genel kurulunda 26 yaşındaki Meriç Yorulmaz yeni başkan seçildi. Kulübün borcu duyuruldu.",
+      "focusKeyword": "Meriç Yorulmaz"
     }
   ],
   "skipped": [
