@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "The Witcher 4'te İpuçları Görev Sonuçlarını Değiştirecek",
-      "srcTitles": [
-        "The Witcher 4'te ipuçları görevleri değiştirecek",
-        "The Witcher 4’te Ciri’nin Kararları Görevleri Değiştirecek"
-      ],
-      "links": [
-        "https://shiftdelete.net/the-witcher-4-ipuclari-gorev-sonu-sorusturma",
-        "https://www.webtekno.com/the-witcher-yeni-oynanis-bilgileri-h230968.html"
-      ],
-      "ts": 1797872531819,
-      "score": 80,
-      "originality": 8,
-      "provider": "groq",
-      "draft": true,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "CD Projekt Red, The Witcher 4'te ipuçları görevleri değiştirecek sistemle oyuncuların bulduğu kanıtları yorumlayarak görev sonlarını etkileyebileceğin",
-      "focusKeyword": "The Witcher 4'te ipuçları görevleri değiştirecek"
-    },
-    {
-      "title": "Sudan'da İHA saldırıları 2026'da 2.230'dan fazla sivili öldürdü",
-      "srcTitles": [
-        "BM: Sudan'da ocak-ekim döneminde 2 bin 230'dan fazla sivil öldürüldü",
-        "BM, Sudan'da ocak-ekim 2026'da 2 bin 230'dan fazla sivilin öldürüldüğünü açıkladı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/bm-sudanda-ocak-ekim-doneminde-2-bin-230dan-fazla-sivil-olduruldu/4166407",
-        "https://www.haberler.com/guncel/bm-sudan-da-ocak-ekim-2026-da-2-bin-230-dan-fazla-20547897-haberi/"
-      ],
-      "ts": 1797874358988,
-      "score": 100,
-      "originality": 6,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Birleşmiş Milletler, Sudan'da Ocak-Ekim 2026 döneminde gerçekleştirilen İHA saldırılarının 2.230'dan fazla sivili öldürdüğünü ve kritik altyapıyı tehd",
-      "focusKeyword": "Sudan'da İHA saldırıları"
-    },
-    {
       "title": "Silopi'de işçileri taşıyan araç refüje çıktı, 3 yaralı",
       "srcTitles": [
         "Silopi’de işçileri taşıyan araç refüje çıktı: 3 yaralı",
@@ -12789,6 +12749,54 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, Katar İçişleri Bakanı Şeyh Halife bin Hamed Al Sani ile Ankara'da bir araya gelerek güvenlik ve iş birliği adımlarını ",
       "focusKeyword": "İçişleri Bakanı Çiftçi"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan, DSP Lideri Önder Aksakal'ı Kabul Etti",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+        "Erdoğan, DSP Genel Başkanı Aksakal'la görüştü",
+        "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+        "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+        "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+        "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-3516276",
+        "https://www.cumhuriyet.com.tr/siyaset/erdogan-dsp-genel-baskani-aksakal-la-gorustu-2569048",
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti/4174844",
+        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-43431045",
+        "https://www.sabah.com.tr/gundem/2026/12/29/baskan-erdogan-dsp-genel-baskani-aksakali-kabul-etti",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-968314.html"
+      ],
+      "ts": 1798556494087,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-dsp-lideri-onder.html",
+      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, DSP Genel Başkanı Önder Aksakal'ı Cumhurbaşkanlığı Külliyesi'nde basına kapalı olarak kabul etti.",
+      "focusKeyword": "Önder Aksakal"
+    },
+    {
+      "title": "Metehan Mimaroğlu Corendon Alanyaspor'a transfer oldu",
+      "srcTitles": [
+        "TRANSFER | Metehan Mimaroğlu, Alanyaspor’da",
+        "Metehan Mimaroğlu resmen Alanyaspor'da!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/transfer-metehan-mimaroglu-alanyasporda-3516268",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/29/metehan-mimaroglu-resmen-alanyasporda"
+      ],
+      "ts": 1798556516117,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/metehan-mimaroglu-corendon-alanyaspora.html",
+      "metaDescription": "Corendon Alanyaspor, Trabzonspor'dan ayrılan 32 yaşındaki kanat oyuncusu Metehan Mimaroğlu ile 1,5 yıllık sözleşme imzaladı.",
+      "focusKeyword": "Metehan Mimaroğlu"
     }
   ],
   "skipped": [
