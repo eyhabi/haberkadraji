@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "title": "2027 Milli Piyango yılbaşı bilet fiyatları açıklandı",
-      "srcTitles": [
-        "2027 yarım bilet ne kadar, yarım bilet kaç TL?",
-        "2027 tam bilet ne kadar, tam bilet kaç TL?",
-        "2027 çeyrek bilet ne kadar, çeyrek bilet kaç TL?",
-        "MP YILBAŞI BİLETLERİ FİYAT LİSTESİ 2027 | Çeyrek, Yarım ve Tam Bilet Ücretleri Ne Kadar?"
-      ],
-      "links": [
-        "https://www.haberler.com/haber/2027-yarim-bilet-ne-kadar-yarim-bilet-kac-tl-20548046-haberi/",
-        "https://www.haberler.com/haber/2027-tam-bilet-ne-kadar-tam-bilet-kac-tl-20548043-haberi/",
-        "https://www.haberler.com/haber/2027-ceyrek-bilet-ne-kadar-ceyrek-bilet-kac-tl-20548036-haberi/",
-        "https://www.cnnturk.com/ekonomi/milli-piyango-yilbasi-biletleri-fiyat-listesi-2027-ceyrek-yarim-ve-tam-bilet-ucretleri-ne-kadar-3494384"
-      ],
-      "ts": 1797879713259,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2027-milli-piyango-ylbas-bilet-fiyatlar.html",
-      "metaDescription": "2027 Milli Piyango yılbaşı bilet fiyatları netleşti. 1 milyar TL büyük ikramiye ve 31 Aralık çekilişi detayları haberimizde.",
-      "focusKeyword": "2027 Milli Piyango yılbaşı bilet fiyatları"
-    },
-    {
-      "title": "Grönland Başbakanı Nielsen'den Kaçırılma İhtimali Açıklaması",
-      "srcTitles": [
-        "Grönland Başbakanı Nielsen kaçırılma ihtimaline karşı önlemler alındığını söyledi",
-        "Grönland Başbakanı Nielsen, ABD ile olası gerginlikte \"kaçırılma\" ihtimaline karşı önlemler alındığını söyledi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/gronland-basbakani-nielsen-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi-967373.html",
-        "https://www.aa.com.tr/tr/dunya/gronland-basbakani-nielsen-abd-ile-olasi-gerginlikte-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi/4166248"
-      ],
-      "ts": 1797879728690,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/gronland-basbakan-nielsenden-kacrlma.html",
-      "metaDescription": "Grönland Başbakanı Jens Frederik Nielsen, ABD ile yaşanan gerilim sırasında kaçırılma ihtimaline karşı güvenlik önlemleri aldıklarını açıkladı.",
-      "focusKeyword": "Grönland Başbakanı Nielsen"
-    },
-    {
       "title": "Iğdır'da Uyuşturucu Operasyonu: 3 Kilodan Fazla Esrar Yakalandı",
       "srcTitles": [
         "Iğdır'da aracına zulalanan 3 kilo 315 gram esrar ele geçirilen H.A tutuklandı",
@@ -12813,6 +12769,48 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kacr-milli-teknoloji-hamlesi-ile.html",
       "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Millî Teknoloji Hamlesi vizyonuyla Türkiye'nin bilimsel ve akademik alanda yükseldiğini açıkladı.",
       "focusKeyword": "Millî Teknoloji Hamlesi"
+    },
+    {
+      "title": "Muhammed Salah'ın Adı Trabzon'da Yaşadığı Sokağa Verildi",
+      "srcTitles": [
+        "Trabzon'da Muhammed Salah'ın adı yaşadığı sokağa verildi",
+        "Salah'ın ismi Trabzon'da sokağa verildi!",
+        "Trabzonspor'un yıldızı Muhammed Salah'ın ismi yaşadığı sokağa verildi"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/trabzonda-muhammed-salahin-adi-yasadigi-sokaga-verildi-1111348258.html",
+        "https://www.haberturk.com/spor/trabzonspor-un-yildizi-muhammed-salah-in-ismi-yasadigi-sokaga-verildi-3938715",
+        "https://www.aa.com.tr/tr/spor/trabzonsporun-yildizi-muhammed-salahin-ismi-yasadigi-sokaga-verildi/4174641"
+      ],
+      "ts": 1798572695018,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/muhammed-salahn-ad-trabzonda-yasadg.html",
+      "metaDescription": "Trabzonspor'un yıldızı Muhammed Salah'ın ismi, Yomra ilçesinde ikamet ettiği sokağa verilerek cadde statüsüne yükseltildi.",
+      "focusKeyword": "Muhammed Salah"
+    },
+    {
+      "title": "Galaxy S27 Ultra kamera performansı sızıntılarla gündemde",
+      "srcTitles": [
+        "Galaxy S27 Ultra’nın 3x yakınlaştırma performansı hayal kırıklığı yaratabilir",
+        "Galaxy S27 Ultra’nın Kamerası Şimdiden Hayal Kırıklığı Yarattı!"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/galaxy-s27-ultra-nin-3x-zum-performansi-bekleneni-veremeyebilir--214813",
+        "https://www.webtekno.com/galaxy-s27-ultra-kamera-hayal-kirikligi-h231346.html"
+      ],
+      "ts": 1798572727196,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galaxy-s27-ultra-kamera-performans.html",
+      "metaDescription": "Galaxy S27 Ultra kamera performansı hakkında ortaya çıkan ilk sızıntılar, 3x yakınlaştırma sisteminde yaşanan değişiklikleri gösteriyor.",
+      "focusKeyword": "Galaxy S27 Ultra kamera performansı"
     }
   ],
   "skipped": [
@@ -12912,7 +12910,11 @@
     "https://www.hurriyet.com.tr/dunya/googlea-siber-saldiri-iki-yapay-zeka-modelinin-kodlari-calindi-43431139",
     "https://www.cumhuriyet.com.tr/bilim-teknoloji/google-a-siber-saldiri-yapay-zeka-modellerinin-kod-kopyalari-calindi-2569072",
     "https://www.cnnturk.com/turkiye/hem-ihracatta-hem-yerli-motorda-tarihi-esik-ataktan-gokbeye-turkiyenin-helikopter-vizyonu-3516339",
-    "https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970"
+    "https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970",
+    "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu/4174940",
+    "https://www.trthaber.com/haber/turkiye/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu-968328.html",
+    "https://www.hurriyet.com.tr/dunya/trumptan-iran-aciklamasi-efsanevi-olacak-bir-anlasma-yapmak-icin-can-atiyor-43431094",
+    "https://www.sabah.com.tr/dunya/donald-trump-duyurdu-rusya-ukrayna-arasinda-1400-esir-takasi-gerceklestirilecek-7732176"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
