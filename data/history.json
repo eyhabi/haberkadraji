@@ -1,96 +1,6 @@
 {
   "items": [
     {
-      "title": "Yüksek teknolojili yeni girişim sayısı 10 yılda arttı",
-      "srcTitles": [
-        "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
-        "Türkiye'de yüksek teknolojili girişim sayısı 10 yılda yüzde 91,7 arttı",
-        "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yaklaşık iki katına çıktı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti-967173.html",
-        "https://www.cnnturk.com/ekonomi/turkiyede-yuksek-teknolojili-girisim-sayisi-10-yilda-yuzde-91-7-artti-3509248",
-        "https://www.aa.com.tr/tr/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yaklasik-iki-katina-cikti/4164446"
-      ],
-      "ts": 1797696129914,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/yuksek-teknolojili-yeni-girisim-says-10.html",
-      "metaDescription": "Türkiye imalat sanayisinde yüksek teknolojili yeni girişim sayısı 2016-2025 döneminde yüzde 91,7 artarak 531'e yükseldi.",
-      "focusKeyword": "yüksek teknolojili yeni girişim sayısı"
-    },
-    {
-      "title": "555 yıllık hat sanatı mirası dijital erişime açıldı",
-      "srcTitles": [
-        "Hat sanatının 555 yıllık mirası dijital erişime açıldı",
-        "555 yıllık hat sanatı mirası, dijital erişime açıldı",
-        "Bakan Ersoy duyurdu! 555 yıllık hat sanatı mirası dijital dünyada buluştu"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/kultur-sanat/hat-sanatinin-555-yillik-mirasi-dijital-erisime-acildi-967164.html",
-        "https://www.aa.com.tr/tr/kultur/555-yillik-hat-sanati-mirasi-dijital-erisime-acildi/4164485",
-        "https://www.hurriyet.com.tr/gundem/bakan-ersoy-duyurdu-555-yillik-hat-sanati-mirasi-dijital-dunyada-bulustu-43419678"
-      ],
-      "ts": 1797697885060,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/555-yllk-hat-sanat-miras-dijital.html",
-      "metaDescription": "Kültür ve Turizm Bakanlığı, 555 yıllık hat sanatı mirasını taşıyan 253 murakkadan oluşan koleksiyonu ilk kez dijital erişime açtı.",
-      "focusKeyword": "555 yıllık hat sanatı mirası"
-    },
-    {
-      "title": "Suudi Arabistan'da erken uyarı sistemi devreye girdi",
-      "srcTitles": [
-        "Suudi Arabistan'da alarm! Erken uyarı sistemi devreye girdi",
-        "Suudi Arabistan'ın Cazan ve Necran kentlerinde saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
-        "Suudi Arabistan, erken uyarı sistemini devreye aldı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/suudi-arabistanda-alarm-erken-uyari-sistemi-devreye-girdi-43419513",
-        "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-ve-necran-kentlerinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4164376",
-        "https://www.haberturk.com/dunya/suudi-arabistan-erken-uyari-sistemini-devreye-aldi-3936126"
-      ],
-      "ts": 1797697898186,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/suudi-arabistanda-erken-uyar-sistemi.html",
-      "metaDescription": "Suudi Arabistan'ın Cazan ve Necran kentlerinde saldırı tehdidine karşı erken uyarı sistemi devreye alındı, tehlike kısa sürede geçti.",
-      "focusKeyword": "erken uyarı sistemi"
-    },
-    {
-      "title": "Boşanma davasında sahte evrak düzenleyen iki polis açığa alındı",
-      "srcTitles": [
-        "Boşanma davasında sahte evrak skandalı! 2 polis görevden uzaklaştırıldı",
-        "Polislerin boşanma davasında sahte evrak skandalı. Görevden uzaklaştırıldılar",
-        "İstanbul'da sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı",
-        "Sahte evrak düzenlediği belirlenen 2 polis görevden uzaklaştırıldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bosanma-davasinda-sahte-evrak-skandali-2-polis-gorevden-uzaklastirildi-3509349",
-        "https://www.ntv.com.tr/turkiye/polislerin-bosanma-davasinda-sahte-evrak-skandali-gorevden-uzaklastirildilar-1756329",
-        "https://www.hurriyet.com.tr/gundem/istanbulda-sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-43420232",
-        "https://www.trthaber.com/haber/turkiye/sahte-evrak-duzenledigi-belirlenen-2-polis-gorevden-uzaklastirildi-967187.html"
-      ],
-      "ts": 1797703292863,
-      "score": 80,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul'da çekişmeli boşanma davası için mahkemeye sahte evrak ve imzasız görüntü sunduğu belirlenen iki polis memuru görevden uzaklaştırıldı.",
-      "focusKeyword": "boşanma davasında sahte evrak"
-    },
-    {
       "title": "Konyaspor Teknik Direktörü İlhan Palut'tan Öz Eleştiri",
       "srcTitles": [
         "İlhan Palut: Elimizden gelen iyi değil, yeterli değil",
@@ -12813,6 +12723,88 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/hakkari-ve-vanda-kar-yags-nedeniyle.html",
       "metaDescription": "Hakkari ve Van'da etkili olan yoğun kar yağışı, buzlanma ve don tehlikesi nedeniyle 29 Aralık 2026 tarihinde bazı yerlerde okullar tatil edildi.",
       "focusKeyword": "kar yağışı"
+    },
+    {
+      "title": "Cristiano Ronaldo'dan Arda Güler'e övgü: Futbolun geleceği",
+      "srcTitles": [
+        "Cristiano Ronaldo'dan Arda Güler'e övgü: 'O futbolun geleceği'",
+        "Cristiano Ronaldo'dan Arda Güler'e övgü",
+        "Ronaldo'dan Arda'ya büyük övgü!"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/cristiano-ronaldodan-arda-gulere-ovgu-o-futbolun-gelecegi-1111332564.html",
+        "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000",
+        "https://www.haberturk.com/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-3938493"
+      ],
+      "ts": 1798522276545,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cristiano-ronaldodan-arda-gulere-ovgu.html",
+      "metaDescription": "Cristiano Ronaldo, Arda Güler'i futbolun geleceği olarak gösterdi. Globe Soccer Awards törenindeki açıklamalar ve detaylar haberimizde.",
+      "focusKeyword": "Arda Güler"
+    },
+    {
+      "title": "Trump'tan Macron'a Küba Tepkisi ve Fransız Devrimi Göndermesi",
+      "srcTitles": [
+        "Trump'tan Macron'a Küba tepkisi",
+        "Trump'tan Macron'a Küba tepkisi: Fransız Devrimi'yle ilgilen"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/trumptan-macrona-kuba-tepkisi-3515776",
+        "https://www.dunya.com/dunya/trumptan-macrona-kuba-tepkisi-fransiz-devrimiyle-ilgilen-haberi-852482"
+      ],
+      "ts": 1798522280936,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-macrona-kuba-tepkisi-ve-fransz.html",
+      "metaDescription": "ABD Başkanı Donald Trump, Küba'ya yönelik askeri saldırısını hukuka aykırı bulan Fransa Cumhurbaşkanı Macron'a tepki göstererek Fransız Devrimi çıkışı",
+      "focusKeyword": "Küba tepkisi"
+    },
+    {
+      "title": "Kamu konutlarında 2027 yılı kira bedelleri açıklandı",
+      "srcTitles": [
+        "Kamu konutlarında 2027 yılı kira bedelleri belli oldu",
+        "Kamu konutlarında 2027 kira bedelleri açıklandı"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/kamu-konutlarinda-2027-yili-kira-bedelleri-belli-oldu-haberi-852494",
+        "https://www.bloomberght.com/kamu-konutlarinda-2027-kira-bedelleri-aciklandi-3799101"
+      ],
+      "ts": 1798522286526,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kamu-konutlarnda-2027-yl-kira-bedelleri.html",
+      "metaDescription": "Kamu konutlarında 2027 yılı kira bedelleri metrekare başına belirlendi. Yeni tarifeye göre ek hizmet ücretleri de Resmi Gazete'de yayımlandı.",
+      "focusKeyword": "Kamu konutlarında 2027 yılı kira bedelleri"
+    },
+    {
+      "title": "AB'den ABD'nin Küba saldırısı sonrasında uluslararası hukuk çağrısı",
+      "srcTitles": [
+        "Von der Leyen, ABD'nin Küba saldırısı sonrası uluslararası hukuka saygı çağrısı yaptı",
+        "AB, ABD'nin Küba saldırısı sonrası uluslararası hukuka uyulması çağrısı yaptı"
+      ],
+      "links": [
+        "https://www.haberler.com/dunya/von-der-leyen-abd-nin-kuba-saldirisi-sonrasi-20570607-haberi/",
+        "https://www.trthaber.com/haber/dunya/ab-abdnin-kuba-saldirisi-sonrasi-uluslararasi-hukuka-uyulmasi-cagrisi-yapti-968166.html"
+      ],
+      "ts": 1798522292728,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AB Komisyonu Başkanı von der Leyen, ABD'nin Küba saldırısının ardından itidal ve uluslararası hukuka saygı çağrısında bulundu.",
+      "focusKeyword": "ABD'nin Küba saldırısı"
     }
   ],
   "skipped": [
