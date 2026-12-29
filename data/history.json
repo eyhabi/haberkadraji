@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
-      "srcTitles": [
-        "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
-        "Türkiye'de çevre koruma harcamaları 5 yılda 9 katına çıktı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/turkiyenin-cevre-koruma-harcamalari-5-yilda-9-katina-cikti-967174.html",
-        "https://www.aa.com.tr/tr/ekonomi/turkiyede-cevre-koruma-harcamalari-5-yilda-9-katina-cikti/4164454"
-      ],
-      "ts": 1797719480990,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyenin-cevre-koruma-harcamalar-5.html",
-      "metaDescription": "Türkiye'de çevre koruma harcamaları 2021-2025 döneminde 9 katına çıkarak 603,9 milyar liraya ulaştı. En büyük pay atık yönetimine ayrıldı.",
-      "focusKeyword": "çevre koruma harcamaları"
-    },
-    {
-      "title": "ABD'den İsrail'e milyar dolarlık tartışmalı silah satışı",
-      "srcTitles": [
-        "ABD'den İsrail'e 7 milyar dolarlık silah satışı",
-        "Trump'tan İsrail'e 6 milyar dolarlık silah satışı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/abdden-israile-7-milyar-dolarlik-silah-satisi-1756308",
-        "https://www.haberturk.com/dunya/trump-yonetimi-israil-e-6-milyar-dolarlik-silah-gondermek-icin-harekete-geciyor-3936191"
-      ],
-      "ts": 1797719488344,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abdden-israile-milyar-dolarlk-tartsmal.html",
-      "metaDescription": "ABD yönetimi, Demokratların itirazlarına rağmen İsrail'e milyarlarca dolarlık silah satışı teklifini Kongre'ye bildirdi.",
-      "focusKeyword": "silah satışı"
-    },
-    {
-      "title": "TEM Otoyolu'nun Edirne yönü gece trafiğe kapatılacak",
-      "srcTitles": [
-        "TEM Otoyolu'nun Edirne yönü gece trafiğe kapatılacak",
-        "İstanbul'da TEM Otoyolu'nun Edirne yönü gece trafiğe kapatılacak"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/tem-otoyolu-cakmak-koprusu-mevkisinde-calisma-edirne-yonu-gece-trafige-kapatilacak-3936257",
-        "https://anlatilaninotesi.com.tr/20261219/istanbulda-tem-otoyolunun-edirne-yonu-gece-trafige-kapatilacak-1111137182.html"
-      ],
-      "ts": 1797719497138,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tem-otoyolunun-edirne-yonu-gece-trafige.html",
-      "metaDescription": "İstanbul Ümraniye'deki Çakmak Köprüsü çalışmaları nedeniyle TEM Otoyolu Edirne yönü gece saatlerinde trafiğe kapatılacak. Detaylar haberimizde.",
-      "focusKeyword": "TEM Otoyolu Edirne yönü gece trafiğe kapatılacak"
-    },
-    {
-      "title": "İran'dan ABD halkına uyarı: Yeni çatışmada risk büyük",
-      "srcTitles": [
-        "İran Genelkurmay Başkanından ABD halkına: Yeni çatışmada çocuklarınızın hayatı tehlikeye girecek",
-        "İran Genelkurmay Başkanından ABD halkına: Yeni çatışmada çocuklarınızın hayatı tehlikeye girecek"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/iran-genelkurmay-baskanindan-abd-halkina-yeni-catismada-cocuklarinizin-hayati-tehlikeye-girecek-967170.html",
-        "https://www.aa.com.tr/tr/dunya/iran-genelkurmay-baskanindan-abd-halkina-yeni-catismada-cocuklarinizin-hayati-tehlikeye-girecek-/4164587"
-      ],
-      "ts": 1797719512175,
-      "score": 75,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran Genelkurmay Başkanı Ali Abdullahi, olası bir ABD-İran çatışmasında Amerikan askerlerinin geçmiş savaşa göre daha büyük risk altında olacağını bel",
-      "focusKeyword": "İran-ABD çatışması"
-    },
-    {
-      "title": "Beşiktaş, Süper Lig'in 16. haftasında Rizespor'u ağırlayacak",
-      "srcTitles": [
-        "Beşiktaş, Süper Lig'de Rizespor'u ağırlayacak",
-        "Beşiktaş, Süper Lig'de yarın Çaykur Rizespor'u ağırlayacak"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/besiktas-super-ligde-rizesporu-agirlayacak-43419924",
-        "https://www.aa.com.tr/tr/spor/besiktas-super-ligde-yarin-caykur-rizesporu-agirlayacak/4164411"
-      ],
-      "ts": 1797719520839,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/besiktas-super-ligin-16-haftasnda.html",
-      "metaDescription": "Beşiktaş, Süper Lig 16. hafta maçında yarın Çaykur Rizespor ile karşılaşacak. Tüpraş Stadı'ndaki mücadelenin detayları haberimizde.",
-      "focusKeyword": "Beşiktaş"
-    },
-    {
       "title": "Arda Turan'a Ukrayna'da 5 maç men cezası verildi",
       "srcTitles": [
         "Arda Turan'a 5 maç ceza!",
@@ -12809,6 +12709,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İran Meclis Başkanı Kalibaf, ABD'nin Küba'ya yönelik saldırısının İran karşısındaki stratejik yenilgileri örtbas etme amacı taşıdığını belirtti.",
       "focusKeyword": "Küba'ya saldırarak"
+    },
+    {
+      "title": "SRC-Kurye Belgesi İçin Süre 1 Temmuz 2027'ye Kadar Uzatıldı",
+      "srcTitles": [
+        "SRC-Kurye Belgesi için süre 1 Temmuz 2027'ye uzatıldı",
+        "Bakan Uraloğlu açıkladı: SRC-KURYE belgesi için süre uzatıldı",
+        "SRCKURYE belgesi için süre 1 Temmuz 2027'ye kadar uzatıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-uzatildi/4174368",
+        "https://www.sabah.com.tr/ekonomi/bakan-uraloglu-acikladi-src-kurye-belgesi-icin-sure-uzatildi-7731910",
+        "https://www.trthaber.com/haber/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-kadar-uzatildi-968235.html"
+      ],
+      "ts": 1798534920106,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/src-kurye-belgesi-icin-sure-1-temmuz.html",
+      "metaDescription": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, kuryelerin SRC-Kurye Mesleki Yeterlilik Belgesi alması için gereken sürenin uzatıldığını duyurdu.",
+      "focusKeyword": "SRC-Kurye Belgesi"
+    },
+    {
+      "title": "Beşiktaş Fuzul, EuroLeague'de Bayern Münih'e konuk oluyor",
+      "srcTitles": [
+        "Beşiktaş Fuzul, Euroleague'de yarın Bayern Münih'e konuk olacak",
+        "Beşiktaş Fuzul, EuroLeague'de Bayern Münih'e konuk olacak",
+        "Beşiktaş Fuzul, Basketbol Avrupa Ligi'nde yarın Bayern Münih'e konuk olacak"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/besiktas-fuzul-euroleaguede-yarin-bayern-munihe-konuk-olacak-43430512",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/29/besiktas-fuzul-euroleaguede-bayern-munihe-konuk-olacak",
+        "https://www.aa.com.tr/tr/spor/besiktas-fuzul-basketbol-avrupa-liginde-yarin-bayern-munihe-konuk-olacak/4174274"
+      ],
+      "ts": 1798534929741,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Beşiktaş Fuzul Erkek Basketbol Takımı, EuroLeague 20. haftasında deplasmanda Bayern Münih ile karşılaşacak. Maç detayları haberimizde.",
+      "focusKeyword": "Beşiktaş Fuzul"
+    },
+    {
+      "title": "Küresel kömür talebinde rekor: 2026'da 8,9 milyar ton",
+      "srcTitles": [
+        "Küresel kömür talebinde rekor beklentisi! 2026'da 8,9 milyar tona ulaşacak",
+        "Küresel kömür talebinde rekor beklentisi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/kuresel-komur-talebinde-rekor-beklentisi-2026da-8-9-milyar-tona-ulasacak-3515956",
+        "https://www.trthaber.com/haber/ekonomi/kuresel-komur-talebinde-rekor-beklentisi-968244.html"
+      ],
+      "ts": 1798534936702,
+      "score": 100,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-komur-talebinde-rekor-2026da-89.html",
+      "metaDescription": "Uluslararası Enerji Ajansı raporuna göre Orta Doğu çatışmaları ve LNG fiyatları nedeniyle küresel kömür talebi 2026'da 8,9 milyar tona ulaşacak.",
+      "focusKeyword": "küresel kömür talebi"
+    },
+    {
+      "title": "Yapay zeka siber saldırıları artırırken bütçeler büyüyor",
+      "srcTitles": [
+        "Yapay zekayla siber saldırıların hızlanmasının kurumların güvenlik harcamalarını artırması bekleniyor",
+        "Yapay zekayla siber saldırıların hızlanmasının kurumların güvenlik harcamalarını artırması bekleniyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/yapay-zekayla-siber-saldirilarin-hizlanmasinin-kurumlarin-guvenlik-harcamalarini-artirmasi-bekleniyor-968252.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-siber-saldirilarin-hizlanmasinin-kurumlarin-guvenlik-harcamalarini-artirmasi-bekleniyor/4174269"
+      ],
+      "ts": 1798534945865,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Yapay zeka ile artan siber saldırılar şirketleri ve kamu kurumlarını güvenlik harcamalarını ve otomatik savunma bütçelerini artırmaya zorluyor.",
+      "focusKeyword": "siber saldırılar"
+    },
+    {
+      "title": "Haydarpaşa Garı'nda yangın: Ekipler hızla müdahale etti",
+      "srcTitles": [
+        "Haydarpaşa Garı'nda yangın: Alevler büyümeden söndürüldü",
+        "Haydarpaşa Garı'ndaki yangın büyümeden söndürüldü"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/haydarpasa-garinda-yangin-alevler-buyumeden-sonduruldu-1111336602.html",
+        "https://www.hurriyet.com.tr/gundem/haydarpasa-garindaki-yangin-buyumeden-sonduruldu-43430421"
+      ],
+      "ts": 1798534984626,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Kadıköy'deki tarihi Haydarpaşa Garı'nda restorasyon sırasında çıkan yangın, itfaiye ekiplerinin zamanında müdahalesiyle söndürüldü.",
+      "focusKeyword": "Haydarpaşa Garı'nda yangın"
     }
   ],
   "skipped": [
@@ -12898,7 +12902,9 @@
     "https://www.trthaber.com/haber/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi-968185.html",
     "https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098",
     "https://www.cnnturk.com/turkiye/kafedeki-kahve-makinesi-patladi-buyuk-panik-yasandi-3515953",
-    "https://www.cumhuriyet.com.tr/turkiye/fatih-te-buyuk-panik-kafedeki-kahve-makinesi-patladi-2568878"
+    "https://www.cumhuriyet.com.tr/turkiye/fatih-te-buyuk-panik-kafedeki-kahve-makinesi-patladi-2568878",
+    "https://www.bloomberght.com/kuryelere-ek-sure-tanindi-3799135",
+    "https://www.haberturk.com/ekonomi/kuryelere-ek-sure-tanindi-3938595"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
