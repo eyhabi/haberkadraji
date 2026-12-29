@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "title": "TÜSİAD Başkanı Diren'den AB'ye Made in EU Çağrısı",
-      "srcTitles": [
-        "TÜSİAD Başkanı Diren'den AB'ye Made in EU çağrısı",
-        "TÜSİAD Başkanı Diren'den 'Made in Europe' çağrısı",
-        "TÜSİAD Başkanı Diren'den AB'ye Türkiye'yi Made in EU yaklaşımına dahil etme çağrısı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/tusiad-baskani-diren-den-ab-ye-turkiye-yi-made-in-eu-yaklasimina-dahil-etme-cagrisi-3936273",
-        "https://www.bloomberght.com/tusiad-baskani-diren-den-made-in-europe-cagrisi-3798317",
-        "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-abye-turkiyeyi-made-in-eu-yaklasimina-dahil-etme-cagrisi/4164591"
-      ],
-      "ts": 1797696121088,
-      "score": 100,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tusiad-baskan-direnden-abye-made-in-eu.html",
-      "metaDescription": "TÜSİAD Yönetim Kurulu Başkanı Ozan Diren, İstanbul'da düzenlenen seminerde AB'ye Türkiye'yi Made in EU yaklaşımına dahil etme çağrısında bulundu.",
-      "focusKeyword": "Made in EU"
-    },
-    {
       "title": "Yüksek teknolojili yeni girişim sayısı 10 yılda arttı",
       "srcTitles": [
         "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
@@ -12815,6 +12793,26 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/icisleri-bakan-mustafa-ciftciden-kimlik.html",
       "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, 2026 yılı sonuna yaklaşırken milyonlarca vatandaşın kimlik kartı yenileme işlemi yapması gerektiği konusunda uyardı.",
       "focusKeyword": "kimlik kartı yenileme"
+    },
+    {
+      "title": "Hakkari ve Van'da kar yağışı nedeniyle eğitime ara verildi",
+      "srcTitles": [
+        "Doğu'da kar yağışı eğitimi durdurdu: Hakkari'de okullar tatil edildi",
+        "Hakkari ve Van'da eğitime kar engeli…. Bazı okullar tatil edildi"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/doguda-kar-yagisi-egitimi-durdurdu-hakkaride-okullar-tatil-edildi-1111328647.html",
+        "https://www.hurriyet.com.tr/gundem/hakkari-ve-yuksekovada-egitime-kar-engeli-okullar-tatil-edildi-43430061"
+      ],
+      "ts": 1798507881514,
+      "score": 100,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hakkari-ve-vanda-kar-yags-nedeniyle.html",
+      "metaDescription": "Hakkari ve Van'da etkili olan yoğun kar yağışı, buzlanma ve don tehlikesi nedeniyle 29 Aralık 2026 tarihinde bazı yerlerde okullar tatil edildi.",
+      "focusKeyword": "kar yağışı"
     }
   ],
   "skipped": [
