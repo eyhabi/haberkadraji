@@ -1,68 +1,6 @@
 {
   "items": [
     {
-      "title": "Trump ve Eisenkot Orta Doğu Stratejisi İçin Görüşecek",
-      "srcTitles": [
-        "İsrail basını açıkladı... Trump'ın Eisenkot planı: Açık cepheleri kapatma hazırlığı",
-        "İsrail basını: Trump, Eisenkot ile açık cepheleri kapatmak için bir plan hazırlamak istiyor"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/israil-basini-acikladi-trumpin-eisenkot-plani-acik-cepheleri-kapatma-hazirligi-43420212",
-        "https://www.aa.com.tr/tr/dunya/israil-basini-trump-eisenkot-ile-acik-cepheleri-kapatmak-icin-bir-plan-hazirlamak-istiyor/4164702"
-      ],
-      "ts": 1797714128945,
-      "score": 95,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trump-ve-eisenkot-orta-dogu-stratejisi.html",
-      "metaDescription": "ABD Başkanı Donald Trump ve İsrail Başbakanı Gadi Eisenkot, açık cepheleri kapatmak ve Orta Doğu stratejisi oluşturmak üzere salı günü bir araya gelec",
-      "focusKeyword": "Gadi Eisenkot"
-    },
-    {
-      "title": "Bağcılar'da 3 katlı binanın çatısında yangın çıktı",
-      "srcTitles": [
-        "Bağcılar’da 5 katlı binanın çatısında yangın çıktı",
-        "Bağcılar'da 3 katlı binanın çatısında yangın çıktı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bagcilarda-5-katli-binanin-catisinda-yangin-cikti-3509310",
-        "https://www.trthaber.com/haber/turkiye/bagcilarda-3-katli-binanin-catisinda-yangin-cikti-967176.html"
-      ],
-      "ts": 1797714134699,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bagclarda-3-katl-binann-catsnda-yangn.html",
-      "metaDescription": "İstanbul Bağcılar'da 3 katlı bir binanın çatısında henüz bilinmeyen nedenle yangın çıktı. İtfaiye ekiplerinin müdahalesiyle söndürüldü.",
-      "focusKeyword": "Bağcılar'da yangın"
-    },
-    {
-      "title": "Litvanya'da kaçak sigara balonları yolcu uçağına çarptı",
-      "srcTitles": [
-        "Kaçak sigara balonları yolcu uçağına çarptı",
-        "Litvanya'da kaçak sigara balonları uçağa çarptı",
-        "Litvanya'da kaçak sigara yüklü balonlar Ryanair uçağına çarptı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/kacak-sigara-balonlari-yolcu-ucagina-carpti-967199.html",
-        "https://www.dw.com/tr/litvanya-da-kaçak-sigara-balonları-uçağa-çarptı/a-80266583?maca=tur-rss-tur-all-1495-rdf",
-        "https://www.ntv.com.tr/dunya/litvanyada-kacak-sigara-yuklu-balonlar-ryanair-ucagina-carpti-1756315"
-      ],
-      "ts": 1797715886633,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/litvanyada-kacak-sigara-balonlar-yolcu.html",
-      "metaDescription": "Litvanya'da Belarus'tan gelen kaçak sigara yüklü meteoroloji balonları park halindeki Ryanair yolcu uçağına çarptı, olayda hasar oluşmadı.",
-      "focusKeyword": "kaçak sigara balonları"
-    },
-    {
       "title": "Nevşehir ve Ankara'da Kaçak İçki Operasyonu Düzenlendi",
       "srcTitles": [
         "Nevşehir’de 1 ton 220 litre kaçak içki ele geçirildi!",
@@ -12803,6 +12741,70 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Hakkari'nin Şemdinli ilçesine bağlı Güzelkonak köyünde yıldırım paniği yaşandı. Üç evde yangın çıkmasına neden olan olayda can kaybı yaşanmadı.",
       "focusKeyword": "Hakkari'de yıldırım paniği"
+    },
+    {
+      "title": "Nilüfer Apartmanı davasının firarisi Irak'tan getirildi",
+      "srcTitles": [
+        "Kırmızı bültenle aranıyordu! 56 kişiye mezar olan Nilüfer Apartmanı davasının firarisi Irak'tan getirildi",
+        "SON DAKİKA | Kırmızı bültenle aranıyordu: Nilüfer Apartmanı davasının firari şüphelisi ülkemize getirildi!",
+        "Kırmızı bültenle aranıyordu! Nilüfer Apartmanı davasının firarisi Irak’tan Türkiye'ye getirildi",
+        "Nilüfer Apartmanı davasının firari şüphelisi Irak'tan Türkiye'ye getirildi"
+      ],
+      "links": [
+        "https://www.haberler.com/haberler/kirmizi-bultenle-araniyordu-56-kisiye-mezar-olan-20570923-haberi/",
+        "https://www.sabah.com.tr/yasam/son-dakika-kirmizi-bultenle-araniyordu-nilufer-apartmani-davasinin-firari-suphelisi-ulkemize-getirildi-7731840",
+        "https://www.hurriyet.com.tr/gundem/kirmizi-bultenle-araniyordu-nilufer-apartmani-davasinin-firarisi-iraktan-turkiyeye-getirildi-43430257",
+        "https://www.trthaber.com/haber/gundem/nilufer-apartmani-davasinin-firari-suphelisi-iraktan-turkiyeye-getirildi-968215.html"
+      ],
+      "ts": 1798527688929,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/nilufer-apartman-davasnn-firarisi.html",
+      "metaDescription": "Hatay'da 56 kişinin hayatını kaybettiği Nilüfer Apartmanı davasında kırmızı bültenle aranan S.S. Irak'tan Türkiye'ye getirildi.",
+      "focusKeyword": "Nilüfer Apartmanı davası"
+    },
+    {
+      "title": "ABD'li Demokratlardan Küba'ya Yönelik Saldırı Açıklaması",
+      "srcTitles": [
+        "ABD'de Demokratlardan Küba'ya saldırıları haklı çıkaracak yakın bir tehdit bulunmuyor açıklaması",
+        "ABD'de Demokratlardan \"Küba'ya saldırıları haklı çıkaracak yakın bir tehdit bulunmuyor\" açıklaması"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/abdde-demokratlardan-kubaya-saldirilari-hakli-cikaracak-yakin-bir-tehdit-bulunmuyor-aciklamasi-968219.html",
+        "https://www.aa.com.tr/tr/dunya/abdde-demokratlardan-kubaya-saldirilari-hakli-cikaracak-yakin-bir-tehdit-bulunmuyor-aciklamasi/4174177"
+      ],
+      "ts": 1798527709511,
+      "score": 100,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'li Demokrat Kongre üyeleri, Küba'ya yönelik saldırıları haklı çıkaracak yakın bir tehdit bulunmadığını açıkladı.",
+      "focusKeyword": "Küba"
+    },
+    {
+      "title": "Senatör Coons, Dışişleri Bakanı Rubio'yu ifadeye çağırdı",
+      "srcTitles": [
+        "ABD'li Demokrat senatör, Rubio'yu Küba ve İran konusunda Kongre'de ifade vermeye çağırdı",
+        "Demokrat Senatör Coons, Rubio'yu İran ve Küba saldırıları konusunda ifadeye çağırdı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/abdli-demokrat-senator-rubioyu-kuba-ve-iran-konusunda-kongrede-ifade-vermeye-cagirdi/4174175",
+        "https://www.haberler.com/guncel/demokrat-senator-coons-rubio-yu-iran-ve-kuba-20570898-haberi/"
+      ],
+      "ts": 1798527730344,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Senatosu Dış İlişkiler Komitesi başkan adayı Chris Coons, Dışişleri Bakanı Marco Rubio'yu İran ve Küba operasyonları hakkında ifade vermeye çağırd",
+      "focusKeyword": "Dışişleri Bakanı Rubio"
     }
   ],
   "skipped": [
