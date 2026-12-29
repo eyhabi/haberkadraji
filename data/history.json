@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "Sakarya'daki S.A. Soruşturmasında Canlı Yayında Gözaltı",
-      "srcTitles": [
-        "15 yıllık sır perdesinde yeni gelişme... Canlı yayında gözaltına alınmışlardı",
-        "15 yıllık sır perdesi... Canlı yayında gözaltına alınanlar hakkında yeni gelişme"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinmislardi-43422162",
-        "https://www.cumhuriyet.com.tr/turkiye/15-yillik-sir-perdesinde-yeni-gelisme-canli-yayinda-gozaltina-alinanlar-hakkinda-yeni-gelisme-2566992"
-      ],
-      "ts": 1797877941365,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/sakaryadaki-sa-sorusturmasnda-canl.html",
-      "metaDescription": "Sakarya'da 2011'den beri kayıp olan S.A. soruşturmasında canlı yayında gözaltına alınan şüphelilerden ikisi jandarmaya sevk edildi.",
-      "focusKeyword": "S.A. Soruşturmasında"
-    },
-    {
-      "title": "Çukurova Belediyesi rüşvet operasyonunda iki tutuklama",
-      "srcTitles": [
-        "Çukurova Belediyesi'ne ikinci dalga rüşvet operasyonu! 2 tutuklama",
-        "Çukurova Belediyesi’ne ikinci dalga operasyonda 2 tutuklama"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/cukurova-belediyesine-ikinci-dalga-rusvet-operasyonu-2-tutuklama-7726651",
-        "https://www.hurriyet.com.tr/gundem/cukurova-belediyesine-ikinci-dalga-operasyonda-2-tutuklama-43422155"
-      ],
-      "ts": 1797877948739,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cukurova-belediyesi-rusvet.html",
-      "metaDescription": "Adana'da Çukurova Belediyesi'ne yönelik rüşvet ve usulsüzlük soruşturmasının ikinci dalgasında iki kişi tutuklandı.",
-      "focusKeyword": "Çukurova Belediyesi"
-    },
-    {
       "title": "Fenerbahçe, Erzincan maçı hazırlıklarını tamamladı",
       "srcTitles": [
         "Fenerbahçe, Erzincan maçına hazır!",
@@ -12805,6 +12765,50 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/yars-bizden-kampanyas-ile.html",
       "metaDescription": "İstanbul Bahçelievler'de Yarısı Bizden Kampanyası kapsamında yenilenen 72 bağımsız bölüm hak sahiplerine 18 ayda teslim edildi.",
       "focusKeyword": "Yarısı Bizden Kampanyası"
+    },
+    {
+      "title": "Sabri Sarıoğlu'nun Babası Cemil Sarıoğlu Hayatını Kaybetti",
+      "srcTitles": [
+        "Sabri Sarıoğlu'nun babası hayatını kaybetti",
+        "Sabri Sarıoğlu'nun acı günü: Babası Cemil Sarıoğlu, hayatını kaybetti",
+        "Sabri Sarıoğlu’nun acı günü!"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/29/sabri-sarioglunun-babasi-hayatini-kaybetti",
+        "https://www.dunya.com/gundem/sabri-sarioglunun-aci-gunu-babasi-cemil-sarioglu-hayatini-kaybetti-haberi-852585",
+        "https://www.haberturk.com/spor/sabri-sarioglunun-aci-gunu-3938773"
+      ],
+      "ts": 1798570893137,
+      "score": 85,
+      "originality": 21,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Eski milli futbolcu Sabri Sarıoğlu'nun babası Cemil Sarıoğlu vefat etti. Cenaze bilgileri ve başsağlığı mesajları haberimizde.",
+      "focusKeyword": "Sabri Sarıoğlu"
+    },
+    {
+      "title": "GÖKTÜRK-1 Uydusu Türkiye'nin Simge Noktalarını Uzaydan Görüntüledi",
+      "srcTitles": [
+        "GÖKTÜRK-1'den Türkiye'nin simge noktalarına uzaydan bakış",
+        "GÖKTÜRK-1, Türkiye'nin simge noktalarını uzaydan fotoğrafladı",
+        "GÖKTÜRK-1, Türkiye'nin simge noktalarını uzaydan fotoğrafladı"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/gokturk-1den-turkiyenin-simge-noktalarina-uzaydan-bakis-1111350836.html",
+        "https://www.haberturk.com/ekonomi/foto/gokturk-1-turkiye-nin-simge-noktalarini-uzaydan-fotografladi-3938742",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-turkiyenin-simge-noktalarini-uzaydan-fotografladi/4174294"
+      ],
+      "ts": 1798570901462,
+      "score": 75,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "GÖKTÜRK-1 uydusu, Anıtkabir, Efes Antik Kenti ve Pamukkale gibi Türkiye'nin simge yapılarını uzaydan yüksek çözünürlükle fotoğrafladı.",
+      "focusKeyword": "GÖKTÜRK-1 uydusu"
     }
   ],
   "skipped": [
@@ -12899,7 +12903,10 @@
     "https://www.haberturk.com/ekonomi/kuryelere-ek-sure-tanindi-3938595",
     "https://www.haberler.com/haber/saglik-bakanligi-29-bin-personel-alimi-ne-zaman-20573223-haberi/",
     "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-isci-alimi-sonuclari-2026-8-bin-939-isci-alimi-sonuclari-ne-zaman-aciklanacak-1757785",
-    "https://www.trthaber.com/haber/saglik/saglik-bakanligina-38-bin-personel-alinacak-966774.html"
+    "https://www.trthaber.com/haber/saglik/saglik-bakanligina-38-bin-personel-alinacak-966774.html",
+    "https://www.cnnturk.com/dunya/teknoloji-devine-siber-sok-googlein-iki-yapay-zeka-modelinin-kodlari-calind-3516303",
+    "https://www.hurriyet.com.tr/dunya/googlea-siber-saldiri-iki-yapay-zeka-modelinin-kodlari-calindi-43431139",
+    "https://www.cumhuriyet.com.tr/bilim-teknoloji/google-a-siber-saldiri-yapay-zeka-modellerinin-kod-kopyalari-calindi-2569072"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
