@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "title": "Ardahan Göle'de Hava Sıcaklığı Eksi 30 Dereceye Düştü",
-      "srcTitles": [
-        "Sıcaklığın gece eksi 30 dereceye düştüğü Göle"
-      ],
-      "links": [
-        "https://www.trthaber.com/foto-galeri/sicakligin-gece-eksi-30-dereceye-dustugu-golede-kutuplari-aratmayan-goruntuler-olusuyor/79551.html"
-      ],
-      "ts": 1797858550393,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "",
-      "focusKeyword": ""
-    },
-    {
-      "title": "Zonguldak Limanı evsel atıklar ve pet şişelerle kaplandı",
-      "srcTitles": [
-        "Zonguldak Limanı denize taşınan atıklarla kaplandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/foto-galeri/zonguldak-limani-denize-tasinan-atiklarla-kaplandi/79555.html"
-      ],
-      "ts": 1797860807023,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Zonguldak Limanı'nda Üzülmez Deresi'nin taşıdığı evsel atıklar ve pet şişeler kirliliğe yol açarken, balıkçılar ağ atmakta zorlanıyor.",
-      "focusKeyword": "Zonguldak Limanı"
-    },
-    {
-      "title": "Erdoğan, eski AYM Başkanı Özkaya’yı Külliyesi’nde kabul etti",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan, eski AYM Başkanı Özkaya'yı kabul etti",
-        "Cumhurbaşkanı Erdoğan, eski AYM Başkanı Özkaya'yı kabul etti",
-        "Başkan Erdoğan eski AYM Başkanı Özkaya’yı kabul etti",
-        "Eski AYM Başkanı Özkaya'dan Cumhurbaşkanı Erdoğan'a veda ziyareti"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti-967353.html",
-        "https://www.haberler.com/guncel/cumhurbaskani-erdogan-eski-aym-baskani-ozkaya-yi-20547401-haberi/",
-        "https://www.sabah.com.tr/gundem/2026/12/21/baskan-erdogan-eski-aym-baskani-ozkayayi-kabul-etti",
-        "https://www.hurriyet.com.tr/gundem/eski-aym-baskani-ozkayadan-cumhurbaskani-erdogana-veda-ziyareti-43421969"
-      ],
-      "ts": 1797861725065,
-      "score": 80,
-      "originality": 1,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "21 Aralık 2026 tarihinde Cumhurbaşkanı Erdoğan, eski AYM Başkanı Kadir Özkaya’yı veda ziyareti kapsamında Külliyesi’nde basına kapalı bir şekilde kabu",
-      "focusKeyword": "Erdoğan, eski AYM Başkanı Özkaya’yı kabul etti"
-    },
-    {
       "title": "Urumçi'de 11 Yılda İlk MERS Vakaları: 1 Kişi Hayatını Kaybetti",
       "srcTitles": [
         "Çin'de 11 yıl sonra MERS vakaları görüldü: Bir kişi hayatını kaybetti! Develerden bulaşıyor...",
@@ -12791,6 +12731,68 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/aselsandan-kritik-savunma.html",
       "metaDescription": "ASELSAN, geliştirdiği yerli çip teknolojileriyle savunma sanayisinde dışa bağımlılığı azaltarak Türkiye'nin teknolojik egemenliğini güçlendiriyor.",
       "focusKeyword": "ASELSAN"
+    },
+    {
+      "title": "Kılıçdaroğlu'ndan İl Başkanları Toplantısında 'Arınma' Vurgusu",
+      "srcTitles": [
+        "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil",
+        "Kılıçdaroğlu'ndan Özgür Özel'e 3. arınma mesajı! \"Kul hakkı yiyenler yanımızda değil başka yerde\"",
+        "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/kilicdaroglu-kul-hakki-yiyenler-yanimizda-degil-3516137",
+        "https://www.sabah.com.tr/gundem/2026/12/29/kilicdaroglundan-ozgur-ozele-3-arinma-mesaji-kul-hakki-yiyenler-yanimizda-degil-baska-yerde",
+        "https://www.hurriyet.com.tr/gundem/kilicdaroglu-kul-hakki-yiyenler-yanimizda-degil-43430773"
+      ],
+      "ts": 1798544972719,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/klcdaroglundan-il-baskanlar-toplantsnda.html",
+      "metaDescription": "CHP lideri Kemal Kılıçdaroğlu il başkanları toplantısında kul hakkı ve arınma mesajı vererek, kirlilikle işlerinin olmadığını belirtti.",
+      "focusKeyword": "Kılıçdaroğlu"
+    },
+    {
+      "title": "Windows 11, WinPOPBit ile Eski İşlemcilerde Çalıştırıldı",
+      "srcTitles": [
+        "Windows 11, 23 yıllık işlemcilerde çalıştırıldı",
+        "Windows 11, Windows XP döneminden kalma işlemcilerde çalıştırıldı"
+      ],
+      "links": [
+        "https://shiftdelete.net/windows-11-eski-islemci-pentium-4-core-2-duo-winpopbit",
+        "https://www.donanimhaber.com/23-yillik-islemcide-windows-11-calistirildi-peki-nasil--214786"
+      ],
+      "ts": 1798544979487,
+      "score": 100,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/windows-11-winpopbit-ile-eski.html",
+      "metaDescription": "Windows 11, WinPOPBit projesi sayesinde 23 yıllık Pentium 4 ve Athlon 64 gibi eski nesil işlemcilerde başarıyla çalıştırıldı.",
+      "focusKeyword": "Windows 11"
+    },
+    {
+      "title": "Sağlık Bakanlığı sözleşmeli personel alımı tercihleri başlıyor",
+      "srcTitles": [
+        "Sağlık Bakanlığı sözleşmeli personel alacak: Tercihler ne zaman başlıyor? Ne zaman sona erecek?",
+        "Sağlık Bakanlığı sözleşmeli personel alımı için tercihler yarın başlıyor"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/saglik-bakanligi-sozlesmeli-personel-alacak-tercihler-ne-zaman-basliyor-ne-zaman-sona-erecek-1111341070.html",
+        "https://www.trthaber.com/haber/egitim/saglik-bakanligi-sozlesmeli-personel-alimi-icin-tercihler-yarin-basliyor-968289.html"
+      ],
+      "ts": 1798544998043,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/saglk-bakanlg-sozlesmeli-personel-alm.html",
+      "metaDescription": "Sağlık Bakanlığı sözleşmeli personel alımı tercih süreci KPSS-2026/3 ile başlıyor. Başvurular 7 Ocak 2027 tarihine kadar ÖSYM AİS üzerinden kabul edil",
+      "focusKeyword": "Sağlık Bakanlığı sözleşmeli personel alımı"
     }
   ],
   "skipped": [
