@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "ABD İstihbaratından Sırbistan'daki Patlama İçin Rusya İddiası",
-      "srcTitles": [
-        "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
-        "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-43420348",
-        "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html"
-      ],
-      "ts": 1797717092464,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD istihbarat kurumları, Sırbistan'ın Baric beldesindeki mühimmat fabrikasında 16 kişinin ölümüne yol açan patlamadan Rusya'nın sorumlu olduğunu değe",
-      "focusKeyword": "Sırbistan'daki patlama"
-    },
-    {
-      "title": "Zonguldak Sütliyen Sokak'ta Sağanak Sonrası Bina Eğildi",
-      "srcTitles": [
-        "Zonguldak’ta 3 binanın çöktüğü sokakta bir bina daha eğildi",
-        "Zonguldak'ta bir bina daha eğildi"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/zonguldakta-3-binanin-coktugu-sokakta-bir-bina-daha-egildi-43420199",
-        "https://www.haberturk.com/gundem/zonguldak-ta-daha-once-uc-binanin-coktugu-sokakta-guvenlik-onlemleri-artirildi-3936295"
-      ],
-      "ts": 1797717101185,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/zonguldak-sutliyen-sokakta-saganak.html",
-      "metaDescription": "Zonguldak Meşrutiyet Mahallesi Sütliyen Sokak'ta sağanak yağışlar sonrası zeminde yaşanan kaymalar nedeniyle bir bina geriye doğru eğildi.",
-      "focusKeyword": "Zonguldak Sütliyen Sokak'ta bina eğildi"
-    },
-    {
-      "title": "Google DeepMind'da Yapay Zeka İstifası ve Çernobil Uyarısı",
-      "srcTitles": [
-        "Google'da \"Yapay Zeka Çernobili\" istifası",
-        "Google'da yapay zeka istifası! 'Acilen yapılmalı'"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/google-dan-istifa-eden-arastirmacidan-yapay-zeka-cernobili-uyarisi-3936246",
-        "https://www.hurriyet.com.tr/dunya/googleda-yapay-zeka-istifasi-acilen-yapilmali-43419757"
-      ],
-      "ts": 1797717108440,
-      "score": 90,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/google-deepmindda-yapay-zeka-istifas-ve.html",
-      "metaDescription": "Google DeepMind yöneticisi Neel Nanda, yapay zeka güvenliği endişeleriyle istifa etti. Sektörde Çernobil yaşanabileceği uyarısında bulundu.",
-      "focusKeyword": "Yapay Zeka Çernobili"
-    },
-    {
-      "title": "TCMB 2027 Para Politikası Takvimi Açıkladı: PPK 8 Kez Toplanacak",
-      "srcTitles": [
-        "TCMB 2027 toplantı takvimini açıkladı: Para Politikası Kurulu 8 kez toplanacak",
-        "TCMB: Para Politikası Kurulu, 2027 yılında 8 toplantı yapacak"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/tcmb-2027-toplanti-takvimini-acikladi-para-politikasi-kurulu-8-kez-toplanacak-3509263",
-        "https://www.aa.com.tr/tr/ekonomi/tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak/4164133"
-      ],
-      "ts": 1797717117980,
-      "score": 95,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tcmb-2027-para-politikas-takvimi-acklad.html",
-      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası 2027 para politikası takvimini duyurdu. Para Politikası Kurulu gelecek yıl 8 kez toplanacak.",
-      "focusKeyword": "Para Politikası Kurulu"
-    },
-    {
-      "title": "Tayfun Kahraman'dan çağrı: Beni öldürmelerine izin vermeyin",
-      "srcTitles": [
-        "Gezi tutuklusu Tayfun Kahraman: 'Beni öldürmelerine izin vermeyin'",
-        "Tayfun Kahraman: Beni öldürmelerine izin vermeyin"
-      ],
-      "links": [
-        "https://www.bbc.com/turkce/articles/cq7424v97gwyo?at_medium=RSS&at_campaign=rss",
-        "https://www.dw.com/tr/tayfun-kahraman-beni-öldürmelerine-izin-vermeyin/a-80265904?maca=tur-rss-tur-all-1495-rdf"
-      ],
-      "ts": 1797717684188,
-      "score": 100,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tayfun-kahramandan-cagr-beni.html",
-      "metaDescription": "Gezi tutuklusu Tayfun Kahraman hakkında Anayasa Mahkemesi'nin hak ihlali kararına yerel mahkeme uymadı. Tayfun Kahraman'dan çağrı geldi.",
-      "focusKeyword": "Tayfun Kahraman"
-    },
-    {
       "title": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
       "srcTitles": [
         "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
@@ -12809,6 +12709,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İstanbul Fatih'te bir kafede kahve makinesi patladı. Fatih kahve makinesi patlaması olayında camlar sokağa savrulurken ölen ya da yaralanan olmadı.",
       "focusKeyword": "Fatih kahve makinesi patlaması"
+    },
+    {
+      "title": "Diyarbakır'da Elif Kılıç Yatağında Ölü Bulundu",
+      "srcTitles": [
+        "6. sınıf öğrencisi yatağında ölü bulundu",
+        "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/6-sinif-ogrencisi-yataginda-olu-bulundu-2568900",
+        "https://www.hurriyet.com.tr/gundem/agri-sikayetiyle-ilac-icip-yatmisti-6-sinif-ogrencisi-elif-yataginda-olu-bulundu-43430358"
+      ],
+      "ts": 1798533091187,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Diyarbakır'da karın ve diş ağrısı şikayetiyle şurup içen Elif Kılıç yatağında ölü bulundu. Ölüm nedeninin tespiti için inceleme sürüyor.",
+      "focusKeyword": "Elif Kılıç"
+    },
+    {
+      "title": "Gıda etiketlerinde yeni dönem: 1 Ocak 2027'de başlıyor",
+      "srcTitles": [
+        "Market ve restoranlarda yeni dönem: Hamburger, döner, süt ve peynirde yeni kurallar",
+        "Market ve restoranlarda yeni uygulama başlıyor: Hamburger, döner, süt ve penirde yeni yasaklar"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/market-ve-restoranlarda-yeni-donem-hamburger-doner-sut-ve-peynirde-yeni-kurallar-1111335901.html",
+        "https://www.ntv.com.tr/turkiye/galeri-market-ve-restoranlarda-yeni-uygulama-basliyor-hamburger-doner-sut-ve-penirde-yeni-yasaklar-1757769"
+      ],
+      "ts": 1798533098860,
+      "score": 100,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gda-etiketlerinde-yeni-donem-1-ocak.html",
+      "metaDescription": "Gıda etiketlerinde tüketiciyi yanıltıcı ifade ve görsellere son veriliyor. 1 Ocak 2027'de başlayacak yeni kuralların detayları haberimizde.",
+      "focusKeyword": "gıda etiketlerinde"
+    },
+    {
+      "title": "Aksa Kompozit 2027 Yılında Yatırımlarını Büyütecek",
+      "srcTitles": [
+        "Savunma ve havacılığın gövdesinde Türk imzası: 2027'de yatırımlar büyüyecek",
+        "Savunma ve havacılığın gövdesindeki Türk imzası 2027'de çok yönlü büyüyecek"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/savunma/savunma-ve-havaciligin-govdesinde-turk-imzasi-2027de-yatirimlar-buyuyecek-968240.html",
+        "https://www.aa.com.tr/tr/ekonomi/savunma-ve-havaciligin-govdesindeki-turk-imzasi-2027de-cok-yonlu-buyuyecek/4174284"
+      ],
+      "ts": 1798533110163,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/aksa-kompozit-2027-ylnda-yatrmlarn.html",
+      "metaDescription": "Aksa Kompozit 2027 yılında artan talebe yanıt vermek için yurt içi ve dışında yatırımlarını büyütecek. Savunma ve havacılık haberleri.",
+      "focusKeyword": "Aksa Kompozit"
+    },
+    {
+      "title": "ABD'nin kuzeydoğusunda şiddetli yağış ve fırtına: 4 ölü",
+      "srcTitles": [
+        "ABD'nin kuzeydoğusundaki şiddetli yağışlar: 700 binden fazla abone elektriksiz kaldı",
+        "ABD'nin kuzeydoğusundaki şiddetli yağışlar nedeniyle 700 binden fazla abone elektriksiz kaldı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/abdnin-kuzeydogusundaki-siddetli-yagislar-700-binden-fazla-abone-elektriksiz-kaldi-7731922",
+        "https://www.aa.com.tr/tr/dunya/abdnin-kuzeydogusundaki-siddetli-yagislar-nedeniyle-700-binden-fazla-abone-elektriksiz-kaldi/4174212"
+      ],
+      "ts": 1798533117453,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin kuzeydoğusunda etkili olan şiddetli yağış ve fırtına nedeniyle ABD'nin kuzeydoğusundaki şiddetli yağışlar yaşandı, 4 kişi hayatını kaybetti.",
+      "focusKeyword": "ABD'nin kuzeydoğusundaki şiddetli yağışlar"
+    },
+    {
+      "title": "Kalibaf: ABD, Küba'ya saldırarak yenilgilerini örtbas ediyor",
+      "srcTitles": [
+        "Kalibaf: ABD, Küba'ya saldırarak İran karşısındaki yenilgilerini örtbas etmeye çalışıyor",
+        "İran: ABD, Küba'ya saldırarak İran karşısında uğradığı stratejik yenilgileri örtbas etmeye çalışıyor"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/kalibaf-abd-kubaya-saldirarak-iran-karsisindaki-yenilgilerini-ortbas-etmeye-calisiyor-1111335250.html",
+        "https://www.aa.com.tr/tr/dunya/iran-abd-kubaya-saldirarak-iran-karsisinda-ugradigi-stratejik-yenilgileri-ortbas-etmeye-calisiyor/4174233"
+      ],
+      "ts": 1798533123982,
+      "score": 80,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran Meclis Başkanı Kalibaf, ABD'nin Küba'ya yönelik saldırısının İran karşısındaki stratejik yenilgileri örtbas etme amacı taşıdığını belirtti.",
+      "focusKeyword": "Küba'ya saldırarak"
     }
   ],
   "skipped": [
@@ -12896,7 +12896,9 @@
     "https://www.hurriyet.com.tr/gundem/istanbulda-denizde-cansiz-beden-bulundu-43430150",
     "https://www.haberturk.com/gundem/fatih-te-cansiz-bir-beden-bulundu-3938525",
     "https://www.trthaber.com/haber/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi-968185.html",
-    "https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098"
+    "https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098",
+    "https://www.cnnturk.com/turkiye/kafedeki-kahve-makinesi-patladi-buyuk-panik-yasandi-3515953",
+    "https://www.cumhuriyet.com.tr/turkiye/fatih-te-buyuk-panik-kafedeki-kahve-makinesi-patladi-2568878"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
