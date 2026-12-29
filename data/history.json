@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Luigi Mangione, CEO Cinayetinden 35 Yıl Hapis Cezası Aldı",
-      "srcTitles": [
-        "ABD: Sigorta şirketi CEO'sunu öldüren Mangione'ye 35 yıl hapis",
-        "ABD'de sigorta şirketi CEO'su cinayetinin zanlısı Luigi Mangione'ye 35 yıl hapis cezası"
-      ],
-      "links": [
-        "https://www.dw.com/tr/abd-sigorta-şirketi-ceo-sunu-öldüren-mangione-ye-35-yıl-hapis/a-80265903?maca=tur-rss-tur-all-1495-rdf",
-        "https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&at_campaign=rss"
-      ],
-      "ts": 1797723074008,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD'de UnitedHealthcare CEO'sunu öldüren Luigi Mangione 35 yıl hapis cezasına çarptırıldı. Mahkemede şiddetin çözüm olmadığını söyledi.",
-      "focusKeyword": "Luigi Mangione"
-    },
-    {
-      "title": "EPDK'dan doğal gaz kararı: Konut sınırı sabit kaldı",
-      "srcTitles": [
-        "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
-        "EPDK'dan doğal gaz kararı! Konutlarda serbest tüketici sınırı değişmedi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
-        "https://www.sabah.com.tr/ekonomi/epdkdan-dogal-gaz-karari-konutlarda-serbest-tuketici-siniri-degismedi-7725193"
-      ],
-      "ts": 1797723080369,
-      "score": 80,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Enerji Piyasası Düzenleme Kurumu konutlarda doğal gaz serbest tüketici limitini yıllık 75 bin standart metreküp olarak korudu.",
-      "focusKeyword": "doğal gaz serbest tüketici limiti"
-    },
-    {
-      "title": "Turistik Doğu Ekspresi 21 Aralık'ta yeni sezona başlıyor",
-      "srcTitles": [
-        "Doğu Ekspresi 21 Aralık'ta yola çıkıyor",
-        "Turistik Doğu Ekspresi yola çıkıyor"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/turistik-dogu-ekspresi-21-aralik-ta-yola-cikiyor-70-sefer-yapilacak-3936196",
-        "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yola-cikiyor-967149.html"
-      ],
-      "ts": 1797723088044,
-      "score": 85,
-      "originality": 29,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Turistik Doğu Ekspresi 2026-2027 kış sezonu seferlerine 21 Aralık'ta başlıyor. Ankara-Kars güzergahında toplam 70 sefer düzenlenecek.",
-      "focusKeyword": "Turistik Doğu Ekspresi"
-    },
-    {
-      "title": "Hepsiburada Nasdaq borsasından çıkma kararı aldı",
-      "srcTitles": [
-        "Hepsiburada, Nasdaq borsasından çıkma kararı aldı",
-        "Hepsiburada, Nasdaq'tan çıkma kararı aldı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/hepsiburada-nasdaq-borsasindan-gonullu-olarak-cikma-karari-aldi-3936203",
-        "https://www.bloomberght.com/hepsiburada-nasdaq-tan-cikma-karari-aldi-3798307"
-      ],
-      "ts": 1797723094164,
-      "score": 75,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hepsiburada, Nasdaq borsasından kendi talebiyle çıkma kararı aldı. Şirket, maliyetleri azaltmayı hedefliyor.",
-      "focusKeyword": "Nasdaq borsasından"
-    },
-    {
-      "title": "Rihanna'nın Evine Düzenlenen Saldırıda ChatGPT Detayı",
-      "srcTitles": [
-        "Rihanna'nın evine saldırıda yeni ayrıntılar. Saldırgan ChatGPT'ye sormuş",
-        "Rihanna'nın evine saldırıda ChatGPT detayı! Saldırgan planı böyle yapmış"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/rihannanin-evine-saldirida-yeni-ayrintilar-saldirgan-chatgptye-sormus-1756241",
-        "https://www.sabah.com.tr/dunya/rihannanin-evine-saldirida-chatgpt-detayi-saldirgan-plani-boyle-yapmis-7724799"
-      ],
-      "ts": 1797723101668,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Rihanna'nın Los Angeles'taki evine mart ayında düzenlenen silahlı saldırı davasında, saldırganın ChatGPT ile yaptığı yazışmalar ortaya çıktı.",
-      "focusKeyword": "Rihanna'nın evine düzenlenen saldırı"
-    },
-    {
       "title": "Kanada'da Siber Saldırı: 350 Bin Kişinin Bilgileri Sızdı",
       "srcTitles": [
         "Kanada'nın Alberta eyaletindeki siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor",
@@ -12817,6 +12717,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/afrikal-gencler-duygularn-turkce.html",
       "metaDescription": "Türkiye'de yaşayan Afrikalı gençler, Türk edebiyatından ilham alarak duygularını, özlemlerini ve kültürel birikimlerini Türkçe şiirlerle kaleme alıyor",
       "focusKeyword": "Afrikalı gençler duygularını Türkçe şiirlerle ifade ediyor"
+    },
+    {
+      "title": "SETA'dan Ankara'da Suriye'nin Geleceği konferansı düzenlendi",
+      "srcTitles": [
+        "SETA'dan Suriye'nin Geleceği başlıklı konferans",
+        "SETA'da \"Suriye'nin Geleceği\" başlıklı konferansı yapıldı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html",
+        "https://www.aa.com.tr/tr/gundem/setada-suriyenin-gelecegi-baslikli-konferansi-yapildi/4174405"
+      ],
+      "ts": 1798538616166,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/setadan-ankarada-suriyenin-gelecegi.html",
+      "metaDescription": "Ankara'da SETA tarafından düzenlenen Suriye'nin Geleceği konferansı kapsamında 10 rapordan oluşan yeni çalışma ve etkileşimli veri sayfası kamuoyuna s",
+      "focusKeyword": "Suriye'nin Geleceği konferansı"
+    },
+    {
+      "title": "ASO Başkanı Ardıç: 2027 Yılı Sanayiciler İçin Kritik Olacak",
+      "srcTitles": [
+        "ASO Başkanı Ardıç: 2027 sanayicilerimiz için çok kritik bir yıl olacak",
+        "ASO Başkanı Ardıç: 2027 sanayiciler için kritik"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/aso-baskani-ardic-2027-sanayicilerimiz-icin-cok-kritik-bir-yil-olacak-haberi-852521",
+        "https://www.bloomberght.com/aso-baskani-ardic-2027-sanayiciler-icin-kritik-3799137"
+      ],
+      "ts": 1798538624019,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/aso-baskan-ardc-2027-yl-sanayiciler.html",
+      "metaDescription": "ASO Başkanı Seyit Ardıç, 2027 yılının sanayiciler için çok kritik bir yıl olacağını belirterek acil destek ve politika adımları çağrısında bulundu.",
+      "focusKeyword": "2027 yılı sanayiciler"
+    },
+    {
+      "title": "Boston Celtics Cleveland Cavaliers maçı ile 12. galibiyetini aldı",
+      "srcTitles": [
+        "Boston Celtics'ten üst üste 12. galibiyet",
+        "Celtics'ten üst üste 12. galibiyet!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/boston-celticsten-ust-uste-12-galibiyet-43430531",
+        "https://www.haberturk.com/spor/nba-de-boston-celtics-ten-ust-uste-12-galibiyet-3938574"
+      ],
+      "ts": 1798538631859,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Boston Celtics Cleveland Cavaliers karşılaşmasını kazanarak üst üste 12. galibiyetine ulaştı. NBA maç sonuçları ve detayları haberimizde.",
+      "focusKeyword": "Boston Celtics Cleveland Cavaliers"
+    },
+    {
+      "title": "EuroLeague: Anadolu Efes Barcelona maçı yarın oynanacak",
+      "srcTitles": [
+        "Anadolu Efes, EuroLeague'de Barcelona'yı ağırlayacak",
+        "Anadolu Efes'in rakibi Barcelona!"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/29/anadolu-efes-euroleaguede-barcelonayi-agirlayacak",
+        "https://www.haberturk.com/spor/euroleague-de-anadolu-efes-evinde-barcelona-yi-konuk-edecek-3938592"
+      ],
+      "ts": 1798538645078,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/euroleague-anadolu-efes-barcelona-mac.html",
+      "metaDescription": "THY Avrupa Ligi 20. hafta mücadelesinde Anadolu Efes Barcelona maçı yarın saat 20.30'da Turkcell Basketbol Geliştirme Merkezi'nde oynanacak.",
+      "focusKeyword": "Anadolu Efes Barcelona maçı"
+    },
+    {
+      "title": "2027 Buz Tırmanışı Türkiye Şampiyonası Erzurum'da Yapılacak",
+      "srcTitles": [
+        "2027 Buz Tırmanışı Türkiye Şampiyonası, Erzurum'da yapılacak",
+        "2027 Buz Tırmanışı Türkiye Şampiyonası, 16-17 Ocak'ta Erzurum'da yapılacak"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/2027-buz-tirmanisi-turkiye-sampiyonasi-erzurumda-yapilacak-968250.html",
+        "https://www.aa.com.tr/tr/spor/2027-buz-tirmanisi-turkiye-sampiyonasi-16-17-ocakta-erzurumda-yapilacak/4174278"
+      ],
+      "ts": 1798538649069,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-buz-trmans-turkiye-sampiyonas.html",
+      "metaDescription": "2027 Buz Tırmanışı Türkiye Şampiyonası 16-17 Ocak tarihlerinde Erzurum'da düzenlenecek. Başvurular 7 Ocak'ta sona eriyor.",
+      "focusKeyword": "Buz Tırmanışı Türkiye Şampiyonası"
     }
   ],
   "skipped": [
