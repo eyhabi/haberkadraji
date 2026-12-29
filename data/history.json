@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "title": "Kademeli Emeklilik Teklifi Mecliste: 1999-2008 Sigortalıların Durumu",
-      "srcTitles": [
-        "EYT Erken Emeklilik Şartları 2026: Kademeli Emeklilik Çıkacak mı? 1999-2008 Arası Sigortalılar Emekli Olabilecek mi?",
-        "KADEMELİ EMEKLİLİK 2026 SON GELİŞME: Meclis'ten Geçti Mi, Ne Zaman Çıkacak? 1999-2008 Sigorta Girişliler Erken Emekli Olabilecek Mi?"
-      ],
-      "links": [
-        "https://www.habergazetesi.com.tr/eyt-erken-emeklilik-sartlari-2026-kademeli-emeklilik-cikacak-mi-1999-2008-arasi-sigortalilar-emekli-olabilecek-mi",
-        "https://www.cnnturk.com/ekonomi/kademeli-emeklilik-2026-son-gelisme-meclisten-gecti-mi-ne-zaman-cikacak-1999-2008-sigorta-girisliler-erken-emekli-olabilecek-mi-3506043"
-      ],
-      "ts": 1797867137091,
-      "score": 100,
-      "originality": 5,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kademeli-emeklilik-teklifi-mecliste.html",
-      "metaDescription": "1999-2008 arası sigorta başlangıcı olan çalışanlar için kademeli emeklilik teklifi inceleniyor; teklif komisyonda ve yasalaşmadı, emeklilik koşulları ",
-      "focusKeyword": "kademeli emeklilik"
-    },
-    {
-      "title": "Roberto Martinez, ABD Milli Takımı’nın Yeni Teknik Direktörü Oldu",
-      "srcTitles": [
-        "ABD'de Roberto Martinez dönemi!",
-        "ABD Milli Takımı'nda Roberto Martinez dönemi!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/abd-milli-takimi-nin-yeni-teknik-direktoru-roberto-martinez-oldu-3936728",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/21/abd-milli-takiminda-roberto-martinez-donemi"
-      ],
-      "ts": 1797867146266,
-      "score": 85,
-      "originality": 4,
-      "provider": "groq",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/roberto-martinez-abd-milli-takmnn-yeni.html",
-      "metaDescription": "ABD Futbol Federasyonu, 53 yaşındaki İspanyol teknik direktör Roberto Martinez ile 2030 FIFA Dünya Kupası’na kadar sürecek sözleşmeyi duyurdu ve Ameri",
-      "focusKeyword": "Roberto Martinez"
-    },
-    {
-      "title": "AYM Başkanı Kadir Özkaya görev devri: Muhterem İnce'ye devredildi",
-      "srcTitles": [
-        "AYM Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti",
-        "AYM Başkanı Kadir Özkaya, görevini devretti"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/21/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti",
-        "https://www.hurriyet.com.tr/gundem/aym-baskani-kadir-ozkaya-gorevini-devretti-43422105"
-      ],
-      "ts": 1797868921757,
-      "score": 80,
-      "originality": 2,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "AYM Başkanı Kadir Özkaya, 2024’ten bu yana yürüttüğü başkanlık görevini 21 Aralık 2026’da Ankara’da Muhterem İnce’ye devretti. Törende Yüksek Mahkeme ",
-      "focusKeyword": "AYM Başkanı Kadir Özkaya görev devri"
-    },
-    {
       "title": "Filistin kamu borcu 17 milyar dolara çıktı, maaşlar kesintiye bağlı",
       "srcTitles": [
         "Filistin: İsrail'in vergi gelirlerini alıkoyduğu Filistin yönetiminin kamu borcu 17 milyar dolara ulaştı",
@@ -12789,6 +12729,68 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Nijerya'nın Niger eyaletinde meydana gelen trafik kazasında 41 kişi yaşamını yitirdi, 71 kişi yaralandı. Kazaya aşırı hızın yol açtığı bildirildi.",
       "focusKeyword": "Nijerya trafik kazası"
+    },
+    {
+      "title": "Türkiye'den Bangladeş'e 6 Adet T129 ATAK Helikopteri İhracatı",
+      "srcTitles": [
+        "Türkiye’den Bangladeş’e 6 adetlik ATAK helikopteri satışı",
+        "Türkiye, Bangladeş'e altı ATAK helikopteri satacak",
+        "TUSAŞ Bangladeş'e ATAK helikopteri satacak"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/turkiye-den-banglades-e-6-adetlik-atak-helikopteri-satisi--214807",
+        "https://tr.euronews.com/2026/12/29/turkiye-bangladese-alti-atak-helikopteri-satacak",
+        "https://www.ntv.com.tr/turkiye/tusas-bangladese-atak-helikopteri-satacak-1757789"
+      ],
+      "ts": 1798552895770,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyeden-bangladese-6-adet-t129-atak.html",
+      "metaDescription": "Türkiye, TUSAŞ tarafından geliştirilen T129 ATAK taarruz helikopterinin ihracatına devam ediyor. Bangladeş'e yapılacak 6 adetlik teslimat kesinleşti.",
+      "focusKeyword": "T129 ATAK helikopteri"
+    },
+    {
+      "title": "Netanyahu geçici başbakanlık konutunu boşaltmıyor",
+      "srcTitles": [
+        "Netanyahu, Eisenkot için ayrılan başbakanlık konutunu boşaltmıyor",
+        "Netanyahu, Eisenkot için ayrılan başbakanlık konutunu boşaltmıyor"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/galeri-netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor-1757834",
+        "https://www.aa.com.tr/tr/dunya/netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor/4174563"
+      ],
+      "ts": 1798552906861,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/netanyahu-gecici-basbakanlk-konutunu.html",
+      "metaDescription": "Eski İsrail Başbakanı Binyamin Netanyahu, halefi Gadi Eisenkot için ayrılan geçici başbakanlık konutunu boşaltmayı reddediyor.",
+      "focusKeyword": "geçici başbakanlık konutunu"
+    },
+    {
+      "title": "Yıl sonu enflasyon beklentisi ankette açıklandı",
+      "srcTitles": [
+        "AA Finans anketinde yıl sonu enflasyon beklentisi yüzde 29,89'a yükseldi",
+        "Piyasanın yıl sonu enflasyon beklentisi yüzde 29,81"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/ekonomi/aa-finans-anketinde-yil-sonu-enflasyon-beklentisi-yuzde-29-89-a-yukseldi-2569020",
+        "https://www.bloomberght.com/piyasanin-yil-sonu-enflasyon-beklentisi-yuzde-29-81-3799124"
+      ],
+      "ts": 1798552913687,
+      "score": 75,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ekonomistlerin katıldığı Aralık ayı anketlerine göre yıl sonu enflasyon beklentisi ve 2027 tahminleri netleşti.",
+      "focusKeyword": "enflasyon beklentisi"
     }
   ],
   "skipped": [
