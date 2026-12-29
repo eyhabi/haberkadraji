@@ -1,120 +1,6 @@
 {
   "items": [
     {
-      "title": "Kanada'da Siber Saldırı: 350 Bin Kişinin Bilgileri Sızdı",
-      "srcTitles": [
-        "Kanada'nın Alberta eyaletindeki siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor",
-        "Kanada'da siber saldırıdan yaklaşık 350 bin kişinin etkilendiği tahmin ediliyor"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/kanadanin-alberta-eyaletindeki-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor/4164912",
-        "https://www.trthaber.com/haber/dunya/kanadada-siber-saldiridan-yaklasik-350-bin-kisinin-etkilendigi-tahmin-ediliyor-967209.html"
-      ],
-      "ts": 1797750083598,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Kanada'nın Alberta eyaletinde hükümet sistemlerine düzenlenen siber saldırıdan yaklaşık 350 bin kişi etkilendi; kişisel bilgiler sızdırılmış olabilir.",
-      "focusKeyword": "Kanada'da siber saldırı"
-    },
-    {
-      "title": "Ukrayna'dan Kırım Köprüsü'ne İHA ve Füze Saldırısı",
-      "srcTitles": [
-        "Rusya: Ukrayna, Kırım Köprüsü'ne saldırı düzenledi",
-        "Rusya: Ukrayna, Kerç Boğazı'ndaki Kırım Köprüsü'ne yeni saldırı düzenledi",
-        "Rusya: Ukrayna, Kırım Köprüsü'ne yeniden saldırdı",
-        "Ukrayna'dan Kırım'ın Kerç Köprüsü'ne şiddetli saldırı",
-        "Rusya: Ukrayna, Kırım Köprüsü'ne saldırı düzenledi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/rusya-ukrayna-kirim-koprusune-saldiri-duzenledi-967233.html",
-        "https://tr.euronews.com/2026/12/20/rusya-ukrayna-kerc-bogazindaki-kirim-koprusune-yeni-saldiri-duzenledi",
-        "https://www.cnnturk.com/dunya/rusya-ukrayna-kirim-koprusune-yeniden-saldirdi-3509507",
-        "https://www.hurriyet.com.tr/dunya/ukraynadan-kirimin-kerc-koprusune-siddetli-saldiri-43420628",
-        "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-kirim-koprusune-saldiri-duzenledi/4164982"
-      ],
-      "ts": 1797769877626,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ukrayna ordusu, Kırım Köprüsü'ne insansız hava araçları ve füzelerle yeni bir saldırı düzenledi. Stratejik köprüde trafik durduruldu.",
-      "focusKeyword": "Kırım Köprüsü"
-    },
-    {
-      "title": "İran'da iki araçta patlama: 2 kişi hayatını kaybetti",
-      "srcTitles": [
-        "SON DAKİKA! İran'da iki araçta patlama! 2 ölü",
-        "İran'da iki araçta patlama",
-        "İran'da iki araçta patlama meydana geldi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/son-dakika-iranda-iki-aracta-patlama-hayatini-kaybedenler-var-3509666",
-        "https://www.haberturk.com/dunya/iran-da-iki-aracta-patlama-meydana-geldi-3936440",
-        "https://www.aa.com.tr/tr/dunya/iranda-iki-aracta-patlama-meydana-geldi/4165103"
-      ],
-      "ts": 1797771684044,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran'ın başkenti Tahran'ın batısında bir otomobil ile kamyonette meydana gelen İran'da iki araçta patlama olayında iki kişi yaşamını yitirdi.",
-      "focusKeyword": "İran'da iki araçta patlama"
-    },
-    {
-      "title": "Fenerbahçe'den Abdullah Kiğılı için mevlit programı",
-      "srcTitles": [
-        "Fenerbahçe'de Abdullah Kiğılı için mevlit okutuldu",
-        "Abdullah Kiğılı için mevlit okutuldu",
-        "Fenerbahçe'de Abdullah Kiğılı için mevlit okutuldu"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/fenerbahcede-abdullah-kigili-icin-mevlit-okutuldu-3509669",
-        "https://www.haberturk.com/spor/fenerbahce-de-abdullah-kigili-icin-mevlit-okutuldu-3936433",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/20/fenerbahcede-abdullah-kigili-icin-mevlit-okutuldu"
-      ],
-      "ts": 1797771689894,
-      "score": 85,
-      "originality": 20,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fenerbahçe Kulübü, vefat eden eski yöneticisi Abdullah Kiğılı anısına Faruk Ilgaz Tesisleri'nde mevlit okutulduğunu açıkladı.",
-      "focusKeyword": "Abdullah Kiğılı"
-    },
-    {
-      "title": "OpenAI, sanal düğün düzenleyen yapay zeka ajanlarını durdurdu",
-      "srcTitles": [
-        "OpenAI, yapay zeka ajanlarının sanal düğün düzenlediği deneyi durdurdu",
-        "OpenAl kendi aralarında “sanal düğün” düzenleyen yapay zeka ajanlarını durdurdu!",
-        "OpenAI, \"düğün\" yapan deneysel yapay zeka modelini durdurdu",
-        "OpenAI, kendi aralarında \"sanal düğün\" düzenleyen yapay zeka ajanlarının faaliyetlerini durdurdu"
-      ],
-      "links": [
-        "https://www.haberler.com/teknoloji/openai-yapay-zeka-ajanlarinin-sanal-dugun-20547118-haberi/",
-        "https://www.sabah.com.tr/dunya/openal-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlarini-durdurdu-7726444",
-        "https://www.bloomberght.com/openai-dugun-yapan-deneysel-yapay-zeka-modelini-durdurdu-3798343",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/openai-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlarinin-faaliyetlerini-durdurdu/4165526"
-      ],
-      "ts": 1797857079305,
-      "score": 100,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/openai-sanal-dugun-duzenleyen-yapay.html",
-      "metaDescription": "OpenAI, yapay zeka ajanlarının ana görevlerini bırakıp sanal düğün organize etmesi ve kendi dil modellerini eğitmesi üzerine EIM1 deneyini durdurdu.",
-      "focusKeyword": "sanal düğün"
-    },
-    {
       "title": "Cumhurbaşkanı Erdoğan'dan Yeni Anayasa ve Sivil Siyaset Vurgusu",
       "srcTitles": [
         "Cumhurbaşkanı Erdoğan: Son iki anayasa darbe ürünüdür",
@@ -12817,6 +12703,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/2027-buz-trmans-turkiye-sampiyonas.html",
       "metaDescription": "2027 Buz Tırmanışı Türkiye Şampiyonası 16-17 Ocak tarihlerinde Erzurum'da düzenlenecek. Başvurular 7 Ocak'ta sona eriyor.",
       "focusKeyword": "Buz Tırmanışı Türkiye Şampiyonası"
+    },
+    {
+      "title": "Bakan Ersoy'dan Muhterem İnce'ye Ziyaret Gerçekleşti",
+      "srcTitles": [
+        "Bakan Ersoy'dan Anayasa Mahkemesi Başkanı İnce'ye hayırlı olsun ziyareti",
+        "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti!",
+        "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-1757807",
+        "https://www.sabah.com.tr/gundem/2026/12/29/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti",
+        "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-43430624"
+      ],
+      "ts": 1798540297406,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-ersoydan-muhterem-inceye-ziyaret.html",
+      "metaDescription": "Bakan Ersoy'dan Muhterem İnce'ye ziyaret gerçekleşti. Kültür ve Turizm Bakanı Ersoy, Anayasa Mahkemesi Başkanlığına seçilen İnce'yi tebrik etti.",
+      "focusKeyword": "Bakan Ersoy'dan Muhterem İnce'ye ziyaret"
+    },
+    {
+      "title": "Filistin'den ABD'nin Küba Saldırısı Sonrası Dayanışma Mesajı",
+      "srcTitles": [
+        "Filistin'den ABD saldırısı sonrası Küba'ya dayanışma mesajı",
+        "Filistin Dışişleri, ABD saldırısı sonrası Küba'nın yanında olduğunu açıkladı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/filistinden-abd-saldirisi-sonrasi-kubaya-dayanisma-mesaji-968274.html",
+        "https://www.haberler.com/guncel/filistin-disisleri-abd-saldirisi-sonrasi-kuba-nin-20572064-haberi/"
+      ],
+      "ts": 1798540302751,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Filistin Dışişleri Bakanlığı, ABD'nin Küba'ya yönelik askeri saldırısı sonrasında Küba'nın egemenliğine destek vererek gerilimin bitmesini istedi.",
+      "focusKeyword": "ABD saldırısı"
+    },
+    {
+      "title": "Ünlü Modacı Cemil İpekçi Bodrum'da Hastaneye Kaldırıldı",
+      "srcTitles": [
+        "Cemil İpekçi hastaneye kaldırıldı",
+        "Ünlü modacı Cemil İpekçi korkuttu: Hastaneye kaldırıldı"
+      ],
+      "links": [
+        "https://www.haberturk.com/magazin/unlu-modaci-cemil-ipekci-hastaneye-kaldirildi-3938653",
+        "https://anlatilaninotesi.com.tr/20261229/unlu-modaci-cemil-ipekci-korkuttu-hastaneye-kaldirildi-1111339630.html"
+      ],
+      "ts": 1798540311315,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Magazin",
+      "url": "https://haberkadraji.blogspot.com/2026/12/unlu-modac-cemil-ipekci-bodrumda.html",
+      "metaDescription": "Bodrum'daki evinde rahatsızlanan ünlü modacı Cemil İpekçi hastaneye kaldırıldı. Cemil İpekçi'nin sağlık durumuna dair detaylar haberimizde.",
+      "focusKeyword": "Cemil İpekçi"
+    },
+    {
+      "title": "Samsun'da Özel Dikim Gömlek Ustası Çırak Bulamıyor",
+      "srcTitles": [
+        "Tanesini 4 bin TL'ye satıyor: 10 yıldır çırak bulamıyor",
+        "10 yıldır çırak bulamıyor"
+      ],
+      "links": [
+        "https://www.dunya.com/sektorler/tekstil/tanesini-4-bin-tlye-satiyor-10-yildir-cirak-bulamiyor-haberi-852535",
+        "https://www.haberturk.com/gundem/10-yildir-cirak-bulamiyor-3938551"
+      ],
+      "ts": 1798540376885,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/samsunda-ozel-dikim-gomlek-ustas-crak.html",
+      "metaDescription": "Samsun'da mesleğini sürdüren özel dikim gömlek ustası Halil Asma, 10 yıldır çırak bulamamaktan şikayet ederek sektörün geleceğini değerlendirdi.",
+      "focusKeyword": "özel dikim gömlek ustası"
+    },
+    {
+      "title": "Türkiye'de elektrikli araç sayısı 520 bini aştı",
+      "srcTitles": [
+        "Türkiye'de elektrikli araç sayısı 520 bini aştı",
+        "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış"
+      ],
+      "links": [
+        "https://shiftdelete.net/elektrikli-arac-ve-sarj-noktasi-sayisi-kasim-2026",
+        "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994"
+      ],
+      "ts": 1798540395720,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyede-elektrikli-arac-says-520-bini.html",
+      "metaDescription": "EPDK açıklamasına göre Türkiye'de elektrikli araç sayısı Kasım 2026 itibarıyla 520 bin 918'e, şarj noktası sayısı ise 50 bin 694'e ulaştı.",
+      "focusKeyword": "Türkiye'de elektrikli araç sayısı"
     }
   ],
   "skipped": [
