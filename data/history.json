@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "Gazze'de bebek ölüm: 12 günlük kız bebek soğuktan hayatını kaybetti",
-      "srcTitles": [
-        "Soykırımcı İsrail'in yardım girişini kısıtladığı Gazze'de bir bebek daha soğuktan hayatını kaybetti!",
-        "İsrail'in yardım girişini kısıtladığı Gazze'de 12 günlük bir kız bebek soğuktan hayatını kaybetti",
-        "Gazze'de 12 günlük bir kız bebek soğuktan hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/dunya/soykirimci-israilin-yardim-girisini-kisitladigi-gazzede-bir-bebek-daha-soguktan-hayatini-kaybetti-7726504",
-        "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti/4165973",
-        "https://www.trthaber.com/haber/dunya/gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-967343.html"
-      ],
-      "ts": 1797858162096,
-      "score": 80,
-      "originality": 1,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Gazze Şeridi'nde 12 günlük bir kız bebek, şiddetli soğuk ve İsrail'in yardım girişini kısıtlaması nedeniyle hayatını kaybetti. Sağlık Bakanlığı ve hük",
-      "focusKeyword": "Gazze'de bebek ölüm"
-    },
-    {
-      "title": "Ziraat Türkiye Kupası 5. Tur Hakemleri Belli Oldu",
-      "srcTitles": [
-        "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu",
-        "Türkiye Kupası maçlarının hakemleri açıklandı!",
-        "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu"
-      ],
-      "links": [
-        "https://www.dunya.com/spor/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-haberi-851724",
-        "https://www.haberturk.com/spor/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-3936625",
-        "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-43421589"
-      ],
-      "ts": 1797858292619,
-      "score": 85,
-      "originality": 3,
-      "provider": "cloudflare",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ziraat-turkiye-kupas-5-tur-hakemleri.html",
-      "metaDescription": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri açıklandı. Fenerbahçe, Galatasaray, Trabzonspor ve Beşiktaş'ın maçlarında görev yapacak hakemler duy",
-      "focusKeyword": "Ziraat Türkiye Kupası"
-    },
-    {
-      "title": "EuroLeague'de Türk Derbisi Yarın Saat 20.00'de Başlayacak",
-      "srcTitles": [
-        "EuroLeague'de Türk derbisi oynanacak!",
-        "EuroLeague'de Türk derbisi oynanacak",
-        "Euroleague'de Türk derbisi!"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-oynanacak-43421447",
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/21/euroleaguede-turk-derbisi-oynanacak",
-        "https://www.haberturk.com/spor/euroleague-de-turk-derbisi-besiktas-fuzul-fenerbahce-tarfin-3936558"
-      ],
-      "ts": 1797858313302,
-      "score": 85,
-      "originality": 3,
-      "provider": "cloudflare",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/euroleaguede-turk-derbisi-yarn-saat.html",
-      "metaDescription": "Beşiktaş Fuzul ile Fenerbahçe Tarfin, EuroLeague'in 19. haftasında yarın karşı karşıya gelecek. Maç Turkcell Basketbol Geliştirme Merkezi'nde saat 20.",
-      "focusKeyword": "EuroLeague"
-    },
-    {
-      "title": "Trabzonspor Başkanı Ertuğrul Doğan'dan Gazze yürüyüşü mesajı",
-      "srcTitles": [
-        "Ertuğrul Doğan: Bu insanlık suçunun karşısında durmaya devam edeceğiz",
-        "\"Bu insanlık suçunun karşısında durmaya devam edeceğiz\""
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/ertugrul-dogan-bu-insanlik-sucunun-karsisinda-durmaya-devam-edecegiz-3510098",
-        "https://www.haberturk.com/spor/ertugrul-dogan-bulundugumuz-her-yerde-bu-insanlik-sucunun-karsisinda-durmaya-devam-edecegiz-3936632"
-      ],
-      "ts": 1797858347510,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-baskan-ertugrul-dogandan.html",
-      "metaDescription": "Trabzonspor Başkanı ve Kulüpler Birliği Başkanı Ertuğrul Doğan, Gazze'deki zulme karşı 1 Ocak'ta Galata Köprüsü'nde düzenlenecek yürüyüşe çağrı yaptı.",
-      "focusKeyword": "Ertuğrul Doğan"
-    },
-    {
-      "title": "YENİ Parti Aksaray İl Başkanı Özdemir'den Kadın Cinayeti Tepkisi",
-      "srcTitles": [
-        "YENİ Parti Aksaray İl Başkanı Özdemir, kadın cinayetlerine dikkat çekti"
-      ],
-      "links": [
-        "https://www.haberler.com/yerel/yeni-parti-aksaray-il-baskani-ozdemir-kadin-20547166-haberi/"
-      ],
-      "ts": 1797858519531,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "YENİ Parti Aksaray İl Başkanı Özdemir, kentteki art arda yaşanan kadın cinayetlerine tepki göstererek yetkililerden somut önlem istedi.",
-      "focusKeyword": "YENİ Parti Aksaray İl Başkanı Özdemir"
-    },
-    {
       "title": "Ardahan Göle'de Hava Sıcaklığı Eksi 30 Dereceye Düştü",
       "srcTitles": [
         "Sıcaklığın gece eksi 30 dereceye düştüğü Göle"
@@ -12795,6 +12691,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/japon-bilim-insanlarndan-sarmsak-ve-kas.html",
       "metaDescription": "Japon bilim insanları sarımsakta bulunan S1PC bileşiğinin yaşlanmaya bağlı kas güçsüzlüğü üzerindeki etkilerini fareler üzerinde inceledi.",
       "focusKeyword": "sarımsak"
+    },
+    {
+      "title": "Körfez Ülkelerinden AB'ye Enerji Tedarik Güvenliği Uyarısı",
+      "srcTitles": [
+        "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı",
+        "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html",
+        "https://www.bloomberght.com/korfez-ulkelerinden-ab-ye-enerji-tedarik-guvenligi-uyarisi-3799141"
+      ],
+      "ts": 1798543874101,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/korfez-ulkelerinden-abye-enerji-tedarik.html",
+      "metaDescription": "KİK üyesi ülkeler, AB'nin iklim ve sürdürülebilirlik düzenlemelerinin enerji tedarik güvenliğini riske atabileceği konusunda resmi uyarıda bulundu.",
+      "focusKeyword": "enerji tedarik güvenliği"
+    },
+    {
+      "title": "Trabzon'da Mısırlı Yıldız İçin Mohamed Salah Caddesi Oluşturuldu",
+      "srcTitles": [
+        "Trabzon'da Mısırlı yıldız Mohamed Salah'ın ismi caddeye verildi",
+        "Mohamed Salah'ın ismi caddeye verildi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/trabzonda-misirli-yildiz-mohamed-salahin-ismi-caddeye-verildi-43430745",
+        "https://www.haberturk.com/gundem/misirli-yildiz-mohamed-salah-in-ismi-caddeye-verildi-3938594"
+      ],
+      "ts": 1798544026852,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonda-msrl-yldz-icin-mohamed-salah.html",
+      "metaDescription": "Trabzonspor'un yıldız futbolcusu Mısırlı oyuncunun yaşadığı sokak, belediye kararıyla Mohamed Salah Caddesi adını alarak bordo-mavi görsellerle süslen",
+      "focusKeyword": "Mohamed Salah Caddesi"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella'dan Yapay Zeka Uyarısı",
+      "srcTitles": [
+        "Microsoft Üst Yöneticisi Nadella, yapay zekanın gelişiminde insan refahı ve güvenliğin öncelenmesini istedi",
+        "Microsoft Üst Yöneticisi Nadella, yapay zekanın gelişiminde insan refahı ve güvenliğin öncelenmesini istedi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi/4174512",
+        "https://www.trthaber.com/haber/dunya/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi-968283.html"
+      ],
+      "ts": 1798544130759,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/microsoft-ceo-satya-nadelladan-yapay.html",
+      "metaDescription": "Microsoft CEO'su Satya Nadella, yapay zekanın gelişiminde insan refahı ve güvenliğin öncelenmesi gerektiğini vurguladı.",
+      "focusKeyword": "yapay zeka"
+    },
+    {
+      "title": "İçişleri Bakanlığından motokuryelere güvenli sürüş uyarısı",
+      "srcTitles": [
+        "İçişleri Bakanlığından motokuryeler için güvenli sürüş uyarısı",
+        "İçişleri Bakanlığından yaklaşık 107 bin motokuryeye \"güvenli sürüş\" uyarısı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html",
+        "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471"
+      ],
+      "ts": 1798544136301,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İçişleri Bakanlığı, kış şartlarında güvenli sürüş için yaklaşık 107 bin motokuryeye bilgilendirme mesajı gönderdi.",
+      "focusKeyword": "güvenli sürüş"
+    },
+    {
+      "title": "ASELSAN'dan kritik savunma teknolojilerinde yerli çip hamlesi",
+      "srcTitles": [
+        "Savunmanın temelindeki çipler ASELSAN tarafından geliştiriliyor",
+        "Savunmanın temelindeki çipler ASELSAN'dan"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/savunma/savunmanin-temelindeki-cipler-aselsan-tarafindan-gelistiriliyor-968275.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/savunmanin-temelindeki-cipler-aselsandan/4174469"
+      ],
+      "ts": 1798544160938,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/aselsandan-kritik-savunma.html",
+      "metaDescription": "ASELSAN, geliştirdiği yerli çip teknolojileriyle savunma sanayisinde dışa bağımlılığı azaltarak Türkiye'nin teknolojik egemenliğini güçlendiriyor.",
+      "focusKeyword": "ASELSAN"
     }
   ],
   "skipped": [
