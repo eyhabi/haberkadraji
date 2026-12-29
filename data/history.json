@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "AK Parti Grubu ve DEM Parti Heyeti Terörsüz Türkiye Sürecini Görüştü",
-      "srcTitles": [
-        "AK Parti Grubu, DEM Parti heyetiyle \"Terörsüz Türkiye\" sürecini görüştü",
-        "AK Parti Grubu, DEM Parti heyetiyle \"Terörsüz Türkiye\" sürecini görüştü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/ak-parti-grubu-dem-parti-heyetiyle-terorsuz-turkiye-surecini-gorustu-3510268",
-        "https://www.hurriyet.com.tr/gundem/ak-parti-grubu-dem-parti-heyetiyle-terorsuz-turkiye-surecini-gorustu-43422149"
-      ],
-      "ts": 1797876126166,
-      "score": 85,
-      "originality": 9,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "AK Parti Grubu ve DEM Parti heyeti, Meclis'te Terörsüz Türkiye sürecini görüşerek Milli Dayanışma ve Toplumsal Bütünleşme Kanunu sonrası adımları değe",
-      "focusKeyword": "Terörsüz Türkiye"
-    },
-    {
-      "title": "Van Erciş'te deprem nedeniyle eğitime bir gün ara verildi",
-      "srcTitles": [
-        "Van Erciş'te deprem nedeniyle eğitime bir gün ara",
-        "Erciş'te deprem nedeniyle eğitime bir gün ara"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/van-erciste-deprem-nedeniyle-egitime-bir-gun-ara-3510265",
-        "https://www.trthaber.com/haber/turkiye/erciste-deprem-nedeniyle-egitime-bir-gun-ara-967367.html"
-      ],
-      "ts": 1797877931315,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/van-erciste-deprem-nedeniyle-egitime.html",
-      "metaDescription": "Van Erciş'te Muradiye merkezli depremin ardından resmi ve özel tüm eğitim kurumlarında eğitime 22 Aralık'ta bir gün ara verildiği açıklandı.",
-      "focusKeyword": "Van Erciş'te deprem"
-    },
-    {
       "title": "Sakarya'daki S.A. Soruşturmasında Canlı Yayında Gözaltı",
       "srcTitles": [
         "15 yıllık sır perdesinde yeni gelişme... Canlı yayında gözaltına alınmışlardı",
@@ -12799,6 +12759,52 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/borsa-istanbulda-bist-100-endeksi-gunu.html",
       "metaDescription": "Borsa İstanbul'da BIST 100 endeksi yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı. İşlem hacmi 138,3 milyar lira oldu.",
       "focusKeyword": "BIST 100 endeksi"
+    },
+    {
+      "title": "Trump'tan esir takası açıklaması: 1400 kişi serbest kalacak",
+      "srcTitles": [
+        "Trump anlaşmayı duyurdu: Rusya ve Ukrayna 400 bin esir takas edecek",
+        "Trump duyurdu: Rusya ile Ukrayna arasında 1400 esir takas edilecek",
+        "Trump, Rusya ile Ukrayna arasında 1400 esirin takas edileceğini duyurdu",
+        "Trump duyurdu: Rusya ile Ukrayna arasında 1400 esir takas edilecek"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/trump-anlasmayi-duyurdu-rusya-ve-ukrayna-400-bin-esir-takas-edecek-3516331",
+        "https://www.hurriyet.com.tr/dunya/trump-duyurdu-rusya-ile-ukrayna-arasinda-1400-esir-takas-edilecek-43431100",
+        "https://www.aa.com.tr/tr/dunya/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu/4174893",
+        "https://www.ntv.com.tr/dunya/trump-duyurdu-rusya-ile-ukrayna-arasinda-1400-esir-takas-edilecek-1757837"
+      ],
+      "ts": 1798569087205,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-esir-takas-acklamas-1400-kisi.html",
+      "metaDescription": "ABD Başkanı Donald Trump, Rusya ve Ukrayna arasında varılan anlaşma gereği 1400 savaş esirinin 30-31 Aralık'ta Belarus'ta takas edileceğini duyurdu.",
+      "focusKeyword": "esir takası"
+    },
+    {
+      "title": "Yarısı Bizden Kampanyası ile Bahçelievler'de Yeni Yuvalar Teslim Edildi",
+      "srcTitles": [
+        "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+        "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
+        "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bakan-kurumdan-yarisi-bizden-paylasimi-3516323",
+        "https://www.sabah.com.tr/gundem/2026/12/29/bakan-kurumdan-yarisi-bizden-paylasimi-guvenli-yuvalarimizi-birlikte-cogaltalim",
+        "https://www.trthaber.com/haber/turkiye/bakan-kurum-donusume-katilin-guvenli-yuvalarimizi-birlikte-cogaltalim-968329.html"
+      ],
+      "ts": 1798569100104,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yars-bizden-kampanyas-ile.html",
+      "metaDescription": "İstanbul Bahçelievler'de Yarısı Bizden Kampanyası kapsamında yenilenen 72 bağımsız bölüm hak sahiplerine 18 ayda teslim edildi.",
+      "focusKeyword": "Yarısı Bizden Kampanyası"
     }
   ],
   "skipped": [
