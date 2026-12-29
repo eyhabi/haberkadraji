@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "Konyaspor Teknik Direktörü İlhan Palut'tan Öz Eleştiri",
-      "srcTitles": [
-        "İlhan Palut: Elimizden gelen iyi değil, yeterli değil",
-        "\"Elimizden gelen yeterli değil!\""
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/ilhan-palut-elimizden-gelen-iyi-degil-yeterli-degil-3509317",
-        "https://www.haberturk.com/spor/konyaspor-teknik-direktoru-ilhan-palut-elimizden-gelen-yeterli-degil-3936272"
-      ],
-      "ts": 1797703304576,
-      "score": 85,
-      "originality": 24,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Trendyol Süper Lig'in 16. haftasında Eyüpspor'u yenen TÜMOSAN Konyaspor'da teknik direktör İlhan Palut'tan maç sonu öz eleştiri.",
-      "focusKeyword": "İlhan Palut"
-    },
-    {
-      "title": "Dışişleri Bakanı Hakan Fidan, Antalya'da Büyükelçilerle Görüştü",
-      "srcTitles": [
-        "Bakan Fidan, Balkan büyükelçileriyle görüştü",
-        "Bakan Fidan Balkan ülkelerinde görevli büyükelçilerle görüştü",
-        "Bakan Fidan'dan iki kritik görüşme"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/bakan-fidan-balkan-ulkelerinde-gorev-yapan-turk-buyukelcileriyle-gorusme-yapti-3936317",
-        "https://www.trthaber.com/haber/gundem/bakan-fidan-balkan-ulkelerinde-gorevli-buyukelcilerle-gorustu-967181.html",
-        "https://www.haberturk.com/dunya/son-dakika-bakan-fidan-iki-kritik-gorusme-3936154"
-      ],
-      "ts": 1797703311565,
-      "score": 80,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Antalya'daki 17. Büyükelçiler Konferansı kapsamında Balkan ülkelerinde görevli büyükelçilerle bir araya geldi.",
-      "focusKeyword": "Büyükelçiler Konferansı"
-    },
-    {
-      "title": "Şanlıurfa'da Tarım İşçilerini Taşıyan Minibüs Devrildi",
-      "srcTitles": [
-        "Tarım işçilerini taşıyan minibüs devrildi: 1 kişi öldü, 7 kişi yaralandı",
-        "Tarım işçilerini taşıyan minibüs devrildi: 1 ölü",
-        "Şanlıurfa’da tarım işçilerini taşıyan minibüs devrildi: 1 ölü 7 yaralı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/tarim-iscilerini-tasiyan-minibus-devrildi-1-kisi-oldu-7-kisi-yaralandi-43420299",
-        "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
-        "https://www.sabah.com.tr/yasam/sanliurfada-tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-7-yarali-7725506"
-      ],
-      "ts": 1797712280155,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Şanlıurfa'nın Karaköprü ilçesinde tarım işçilerini taşıyan minibüsün devrilmesi sonucu 1 kişi hayatını kaybetti, 7 kişi yaralandı.",
-      "focusKeyword": "tarım işçilerini taşıyan minibüs devrildi"
-    },
-    {
-      "title": "19 Aralık 2026 Çılgın Sayısal Loto Sonuçları Açıklandı",
-      "srcTitles": [
-        "SON DAKİKA | 19 ARALIK 2026 ÇILGIN SAYISAL LOTO SONUÇLARI AÇIKLANDI! Çılgın Sayısal Loto sonuçları nasıl öğrenilir? 346.833.942 TL büyük ikramiye",
-        "Sayısal Loto sonuçları açıklandı! MP ile 19 Aralık 2026 Çılgın Sayısal Loto çekiliş sonuçları"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/cilgin-sayisal-loto-sonuclari-19-aralik-2026-cilgin-sayisal-loto-sonuclari-aciklandi-mi-saat-kacta-aciklanir-340-7-milyon-tl-buyuk-3509325",
-        "https://www.sabah.com.tr/yasam/sayisal-loto-sonuclari-aciklandi-mp-ile-19-aralik-2026-cilgin-sayisal-loto-cekilis-sonuclari-7725511"
-      ],
-      "ts": 1797712292094,
-      "score": 85,
-      "originality": 21,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "19 Aralık 2026 Çılgın Sayısal Loto sonuçları duyuruldu. Büyük ikramiye tutarı ve kazandıran şanslı numaralar Milli Piyango Online ekranında.",
-      "focusKeyword": "Çılgın Sayısal Loto sonuçları"
-    },
-    {
-      "title": "Fransa'da hayat pahalılığı protestolarında polis müdahalesi",
-      "srcTitles": [
-        "Fransa'da polis göstericilere biber gazıyla müdahale etti",
-        "Fransa'da polis göstericilere biber gazıyla müdahale etti"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti-43420294",
-        "https://www.aa.com.tr/tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti/4164750"
-      ],
-      "ts": 1797712323241,
-      "score": 80,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fransa genelinde hayat pahalılığına karşı düzenlenen gösterilerde polis, başkent Paris başta olmak üzere biber gazı ve tazyikli suyla müdahale etti.",
-      "focusKeyword": "Fransa'da hayat pahalılığı protestoları"
-    },
-    {
       "title": "Uğurcan Çakır'dan Alanyaspor Maçı Değerlendirmesi",
       "srcTitles": [
         "\"Şampiyon olmak istiyoruz\"",
@@ -12805,6 +12701,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "AB Komisyonu Başkanı von der Leyen, ABD'nin Küba saldırısının ardından itidal ve uluslararası hukuka saygı çağrısında bulundu.",
       "focusKeyword": "ABD'nin Küba saldırısı"
+    },
+    {
+      "title": "İstanbul'da Yılbaşı Güvenlik Tedbirleri ve Araç Kısıtlamaları",
+      "srcTitles": [
+        "İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 8 ilçeye araç kısıtlaması",
+        "İstanbul Valiliği yılbaşı tedbirlerini açıkladı! Bu araçlar 8 ilçeye giremeyecek",
+        "İstanbul Valiliği yılbaşı tedbirlerini açıkladı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi-2568822",
+        "https://www.haberler.com/haberler/istanbulda-yilbasi-onlemleri-aciklandi-8-ilceye-20570621-haberi/",
+        "https://www.haberturk.com/gundem/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-3938540"
+      ],
+      "ts": 1798524094300,
+      "score": 100,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-ylbas-guvenlik-tedbirleri-ve.html",
+      "metaDescription": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı. 52 binin üzerinde personel görev alacak, 8 ilçeye ağır tonajlı araç girişi yasaklandı.",
+      "focusKeyword": "yılbaşı tedbirleri"
+    },
+    {
+      "title": "Mackolik Mynet'i Satın Alıyor: 450 Milyon TL'lik Anlaşma",
+      "srcTitles": [
+        "Mackolik, Mynet'i satın alıyor: 450 milyon TL'lik anlaşma",
+        "Mackolik, Mynet'i 450 milyon liraya satın alıyor"
+      ],
+      "links": [
+        "https://www.dunya.com/sirketler/mackolik-myneti-satin-aliyor-450-milyon-tllik-anlasma-haberi-852499",
+        "https://www.bloomberght.com/mackolik-mynet-i-450-milyon-liraya-satin-aliyor-3799099"
+      ],
+      "ts": 1798524106784,
+      "score": 80,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Mackolik, Mynet'in sahibi MynetSPV'nin tamamını devralmak için 450 milyon 180 bin TL bedelle pay devir sözleşmesi imzaladı.",
+      "focusKeyword": "Mackolik Mynet'i Satın Alıyor"
+    },
+    {
+      "title": "İstanbul'da yılbaşı tedbirleri: 8 ilçeye ağır araç yasağı",
+      "srcTitles": [
+        "İstanbul'da yılbaşı tedbirleri: 8 ilçeye ağır araç yasağı geldi",
+        "İstanbul'da yılbaşı önlemleri belli oldu: 8 ilçeye araç yasağı getirildi"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/istanbulda-yilbasi-tedbirleri-8-ilceye-agir-arac-yasagi-geldi-1111332787.html",
+        "https://www.dunya.com/gundem/istanbulda-yilbasi-onlemleri-belli-oldu-8-ilceye-arac-yasagi-getirildi-haberi-852496"
+      ],
+      "ts": 1798524118482,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-ylbas-tedbirleri-8-ilceye.html",
+      "metaDescription": "İstanbul'da yılbaşı tedbirleri kapsamında 52 binin üzerinde güvenlik personeli görev alacak ve 8 ilçeye ağır araç girişi yasaklanacak.",
+      "focusKeyword": "yılbaşı tedbirleri"
+    },
+    {
+      "title": "Fatih'te Haliç Kıyısında Erkek Cesedi Bulundu",
+      "srcTitles": [
+        "Fatih’te şüpheli ölüm! Denizde erkek cesedi bulundu",
+        "Fatih'te denizde erkek cesedi bulundu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/fatihte-supheli-olum-denizde-erkek-cesedi-bulundu-7731801",
+        "https://www.cumhuriyet.com.tr/turkiye/fatih-te-denizde-erkek-cesedi-bulundu-2568820"
+      ],
+      "ts": 1798524123960,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Fatih'te Haliç kıyısında Fatih'te denizde erkek cesedi bulundu olayı yaşandı. 79 yaşındaki Niyazi Satılmış'ın cenazesi morga kaldırıldı.",
+      "focusKeyword": "Fatih'te denizde erkek cesedi bulundu"
+    },
+    {
+      "title": "Japonya'da 19 kişiyi öldüren Satoshi Uematsu idam edildi",
+      "srcTitles": [
+        "Japonya'da bakım merkezine saldıran ve 19 kişiyi öldüren Satoshi idam edildi",
+        "Japonya'da 19 kişiyi öldüren saldırgan idam edildi"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261229/japonyada-bakim-merkezi-seri-katili-idam-edildi-1111332085.html",
+        "https://www.trthaber.com/haber/dunya/japonyada-19-kisiyi-olduren-saldirgan-idam-edildi-968194.html"
+      ],
+      "ts": 1798524129587,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Japonya'da 2016 yılında bir bakım merkezine saldırarak 19 kişiyi katleden Satoshi Uematsu ve bir mahkumun ölüm cezası infaz edildi.",
+      "focusKeyword": "Satoshi Uematsu"
     }
   ],
   "skipped": [
