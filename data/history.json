@@ -1,68 +1,6 @@
 {
   "items": [
     {
-      "title": "Urumçi'de 11 Yılda İlk MERS Vakaları: 1 Kişi Hayatını Kaybetti",
-      "srcTitles": [
-        "Çin'de 11 yıl sonra MERS vakaları görüldü: Bir kişi hayatını kaybetti! Develerden bulaşıyor...",
-        "Çin'de 11 yıl sonra ilk MERS vakaları: Bir kişi hayatını kaybetti",
-        "Çin'de MERS vakaları çıktı: Urumçi'de bir kişi hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/cinde-11-yil-sonra-mers-vakalari-goruldu-bir-kisi-hayatini-kaybetti-develerden-bulasiyor-3510014",
-        "https://anlatilaninotesi.com.tr/20261221/cinde-11-yil-sonra-ilk-mers-vakalari-bir-kisi-hayatini-kaybetti-1111168605.html",
-        "https://tr.euronews.com/2026/12/21/cinde-mers-urumqide-2015ten-bu-yana-ilk-uc-vaka-biri-oldu"
-      ],
-      "ts": 1797861738398,
-      "score": 100,
-      "originality": 2,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çin'in Sincan bölgesi Urumçi'de 11 yıl sonra ilk MERS vakaları tespit edildi; üç hastadan biri, 79 yaşındaki kadın, hayatını kaybetti. Virüsün kaynağı",
-      "focusKeyword": "MERS vakaları"
-    },
-    {
-      "title": "Silivri'de Vinç Kazası: Vinç Bina Üzerine Devrildi",
-      "srcTitles": [
-        "Silivri’de vinç binanın üzerine devrildi! Ekipler olay yerine sevk edildi",
-        "Silivri’de vinç binanın üzerine devrildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/silivride-vinc-binanin-uzerine-devrildi-ekipler-olay-yerine-sevk-edildi-7726547",
-        "https://www.hurriyet.com.tr/gundem/silivride-vinc-binanin-uzerine-devrildi-43421925"
-      ],
-      "ts": 1797861874145,
-      "score": 80,
-      "originality": 0,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul'un Silivri ilçesinde vinç binanın üzerine devrildi. Olay sırasında yaralanan olup olmadığı henüz bilinmiyor.",
-      "focusKeyword": "Silivri'de Vinç Kazası"
-    },
-    {
-      "title": "TBF Başkanı Türkoğlu'ndan Dünya Basketbol Günü mesajı",
-      "srcTitles": [
-        "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı",
-        "TBF Başkanı Türkoğlu, Dünya Basketbol Günü'nü kutladı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/21/tbf-baskani-turkoglu-dunya-basketbol-gununu-kutladi",
-        "https://www.aa.com.tr/tr/spor/tbf-baskani-turkoglu-dunya-basketbol-gununu-kutladi/4166004"
-      ],
-      "ts": 1797861904528,
-      "score": 75,
-      "originality": 26,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye Basketbol Federasyonu Başkanı Hidayet Türkoğlu, 21 Aralık Dünya Basketbol Günü dolayısıyla bir kutlama mesajı yayımladı.",
-      "focusKeyword": "Dünya Basketbol Günü"
-    },
-    {
       "title": "Trump'ın Evanjelik Hristiyanlar Arasındaki Onay Oranı Düştü",
       "srcTitles": [
         "\"Trump, Evanjeliklerden aldığı büyük desteği kaybediyor\"",
@@ -12793,6 +12731,70 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/saglk-bakanlg-sozlesmeli-personel-alm.html",
       "metaDescription": "Sağlık Bakanlığı sözleşmeli personel alımı tercih süreci KPSS-2026/3 ile başlıyor. Başvurular 7 Ocak 2027 tarihine kadar ÖSYM AİS üzerinden kabul edil",
       "focusKeyword": "Sağlık Bakanlığı sözleşmeli personel alımı"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan: Yapay zeka kontrolsüz büyüyor",
+      "srcTitles": [
+        "SON DAKİKA! Cumhurbaşkanı Erdoğan: Yapay zeka kontrolsüz büyüyor",
+        "Cumhurbaşkanı Erdoğan: Yapay zeka kontrolsüz büyüyor",
+        "‘Yapay zeka kontrolsüz büyüyor’ Cumhurbaşkanı Erdoğan: Dünya bugün bir hakikat krizi ile karşı karşıya"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-cumhurbaskani-erdogandan-aciklamalar-3516139",
+        "https://www.haberler.com/haberler/cumhurbaskani-erdogan-yapay-zeka-kontrolsuz-20572591-haberi/",
+        "https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716"
+      ],
+      "ts": 1798547475819,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-yapay-zeka.html",
+      "metaDescription": "Cumhurbaşkanı Erdoğan, yapay zeka kontrolsüz büyüyor diyerek dünyanın hakikat kriziyle karşı karşıya olduğunu belirtti.",
+      "focusKeyword": "Yapay zeka kontrolsüz büyüyor"
+    },
+    {
+      "title": "Prof. Dr. Medaim Yanık Yalova'da son yolculuğuna uğurlandı",
+      "srcTitles": [
+        "Prof. Dr. Medaim Yanık, Yalova'da son yolculuğuna uğurlandı",
+        "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
+        "Prof. Dr. Medaim Yanık Yalova'da son yolculuğuna uğurlandı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/prof-dr-medaim-yanik-yalovada-son-yolculuguna-ugurlandi-43430879",
+        "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-son-yolculuguna-ugurlandi-968291.html",
+        "https://www.sabah.com.tr/gundem/2026/12/29/prof-dr-medaim-yanik-yalovada-son-yolculuguna-ugurlandi"
+      ],
+      "ts": 1798547480659,
+      "score": 85,
+      "originality": 28,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Psikiyatri ve psikoterapi alanının önde gelen isimlerinden Prof. Dr. Medaim Yanık, Yalova'da düzenlenen cenaze töreniyle son yolculuğuna uğurlandı.",
+      "focusKeyword": "Prof. Dr. Medaim Yanık"
+    },
+    {
+      "title": "Sağlık Bakanlığı KPSS 2026/3 Tercih Kılavuzu Yayımlandı",
+      "srcTitles": [
+        "ÖSYM SAĞLIK BAKANLIĞI KILAVUZ 2026| SAĞLIK BAKANLIĞI PERSONEL ALIMI TERCİH EKRANI: ÖSYM Sağlık Bakanlığı Sözleşmeli Personel Alımı Tercihi Nasıl Yapılır, Nereden? KPSS-2026/3 Tercih Kılavuzu",
+        "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/osym-saglik-bakanligi-kilavuz-2026-saglik-bakanligi-personel-alimi-tercih-ekrani-osym-saglik-bakanligi-sozlesmeli-personel-alimi-3516118",
+        "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-tercihleri-nasil-yapilir-1757816"
+      ],
+      "ts": 1798547484548,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/saglk-bakanlg-kpss-20263-tercih-klavuzu.html",
+      "metaDescription": "Sağlık Bakanlığı personel alımı için KPSS 2026/3 tercih kılavuzu yayımlandı. 29 bin 61 sözleşmeli sağlık personeli alımı tarihleri açıklandı.",
+      "focusKeyword": "KPSS 2026/3 tercih kılavuzu"
     }
   ],
   "skipped": [
