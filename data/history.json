@@ -1,92 +1,6 @@
 {
   "items": [
     {
-      "title": "TÜBİTAK bursları artırıldı: 2027 yeni burs miktarları",
-      "srcTitles": [
-        "Bakan Kacır: TÜBİTAK bursları artırıldı",
-        "TÜBİTAK bursları artırıldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bakan-kacir-tubitak-burslari-artirildi-3510012",
-        "https://www.haberturk.com/ekonomi/tubitak-in-arastirmaci-ve-ogrencilere-sundugu-burs-miktarlari-artirildi-3936600"
-      ],
-      "ts": 1797863919896,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tubitak-burslar-artrld-2027-yeni-burs.html",
-      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK bursları miktarının 2027 yılı için artırıldığını duyurdu. İşte güncel rakamlar.",
-      "focusKeyword": "TÜBİTAK bursları"
-    },
-    {
-      "title": "Muradiye’de Okullar 22-25 Aralık Tarihlerinde Tatil Edildi",
-      "srcTitles": [
-        "Van'ın Muradiye ilçesinde okullar hafta sonuna kadar tatil edildi",
-        "Van'ın Muradiye ilçesinde okullar bu hafta tatil edildi",
-        "Van peş peşe sallandı: Okullar 1 hafta tatil edildi",
-        "Van Muradiye'de depremler nedeniyle ilçe genelinde okullar hafta boyunca tatil edildi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-hafta-sonuna-kadar-tatil-edildi-967359.html",
-        "https://www.dunya.com/gundem/vanin-muradiye-ilcesinde-okullar-bu-hafta-tatil-edildi-haberi-851756",
-        "https://www.sabah.com.tr/yasam/van-pes-pese-sallandi-okullar-1-hafta-tatil-edildi-7726570",
-        "https://www.haberler.com/3-sayfa/van-muradiye-de-depremler-nedeniyle-ilce-genelinde-20547590-haberi/"
-      ],
-      "ts": 1797865315665,
-      "score": 75,
-      "originality": 9,
-      "provider": "groq",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Van’ın Muradiye ilçesinde art arda gerçekleşen 5,4 ve 5,7 büyüklüğündeki depremler sonrasında, ilçe genelindeki okullar 22‑25 Aralık tarihleri arasınd",
-      "focusKeyword": "Muradiye okullar tatil"
-    },
-    {
-      "title": "Kabine Toplantısı: Asgari Ücret ve Emekli Maaş Artışı Masada",
-      "srcTitles": [
-        "SON DAKİKA... Kabine toplantısı başladı!",
-        "Başkan Erdoğan liderliğinde kabine toplantısı başladı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-kabine-toplantisi-basladi-3510204",
-        "https://www.sabah.com.tr/gundem/2026/12/21/baskan-erdogan-liderliginde-kabine-toplantisi-basladi"
-      ],
-      "ts": 1797865324937,
-      "score": 85,
-      "originality": 7,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kabine-toplants-asgari-ucret-ve-emekli.html",
-      "metaDescription": "21 Aralık 2026'da gerçekleşen Kabine toplantısında asgari ücret ve emekli maaş zamları, G20 sonuçları ve dış politika gündemi masada. Detaylar haberim",
-      "focusKeyword": "Kabine toplantısı"
-    },
-    {
-      "title": "Anthropic'ten Yapay Zekanın Düşünme Becerisine Etkisi Uyarısı",
-      "srcTitles": [
-        "Anthropic'ten yapay zekanın düşünmeyi zayıflatma riskine karşı 'yöntem'",
-        "Anthropic, yapay zekanın düşünmeyi zayıflatma riskine karşı okullarda değerlendirme yönteminin değiştirilmesini önerdi",
-        "Anthropic, yapay zekanın düşünmeyi zayıflatma riskine karşı okullarda değerlendirme yönteminin değiştirilmesini önerdi"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/bilim-teknoloji/anthropic-ten-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-yontem-2566956",
-        "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi-967328.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi/4165787"
-      ],
-      "ts": 1797867099950,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/anthropicten-yapay-zekann-dusunme.html",
-      "metaDescription": "Anthropic, yapay zekanın öğrencilerin ve yeni çalışanların düşünme becerilerini zayıflatabileceği uyarısında bulunarak ölçme yöntemlerinin değişmesini",
-      "focusKeyword": "Anthropic"
-    },
-    {
       "title": "Kademeli Emeklilik Teklifi Mecliste: 1999-2008 Sigortalıların Durumu",
       "srcTitles": [
         "EYT Erken Emeklilik Şartları 2026: Kademeli Emeklilik Çıkacak mı? 1999-2008 Arası Sigortalılar Emekli Olabilecek mi?",
@@ -12791,6 +12705,90 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-dunya-bir-hakikat.html",
       "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, yapay zekanın etkisiyle dünya genelinde bir hakikat krizi yaşandığını ve yalanın daha çok alıcı bulduğunu belirtti",
       "focusKeyword": "hakikat krizi"
+    },
+    {
+      "title": "Şahap Kavcıoğlu ve Dört Yöneticinin Soruşturma İzni Kesinleşti",
+      "srcTitles": [
+        "SON DAKİKA | Danıştay'dan Şahap Kavcıoğlu ve 4 yönetici hakkında soruşturma kararı",
+        "Son dakika... Danıştay'dan Şahap Kavcıoğlu kararı: Soruşturma izni kesinleşti",
+        "Danıştay kararını verdi: Şahap Kavcıoğlu ve 4 yöneticinin soruşturma izinleri kesinleşti",
+        "Danıştay'dan Şahap Kavcıoğlu kararı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-ve-4-yonetici-hakkinda-sorusturma-karari-3516206",
+        "https://www.dunya.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-haberi-852554",
+        "https://www.hurriyet.com.tr/gundem/danistaydan-kararini-verdi-sahap-kavcioglu-ve-4-yoneticinin-sorusturma-izinleri-kesinlesti-43430920",
+        "https://www.ntv.com.tr/turkiye/danistaydan-sahap-kavcioglu-karari-1757830"
+      ],
+      "ts": 1798551077986,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/sahap-kavcoglu-ve-dort-yoneticinin.html",
+      "metaDescription": "Danıştay, eski BDDK Başkanı Şahap Kavcıoğlu ve dört yönetici hakkındaki soruşturma iznine yapılan itirazları oy birliğiyle reddetti.",
+      "focusKeyword": "Şahap Kavcıoğlu"
+    },
+    {
+      "title": "Kimlik ve Ehliyet Yenileme İşlemlerinde Son Günlere Girildi",
+      "srcTitles": [
+        "98 bin 89 kişi kimlik kartını, 567 bin 613 kişi ehliyetini henüz yenilemedi",
+        "98 binden fazla kişi kimlik kartını, 567 binden fazla kişi ehliyetini yenilemedi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/98-bin-89-kisi-kimlik-kartini-567-bin-613-kisi-ehliyetini-henuz-yenilemedi/4174731",
+        "https://www.trthaber.com/haber/turkiye/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi-968299.html"
+      ],
+      "ts": 1798551122171,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kimlik-ve-ehliyet-yenileme-islemlerinde.html",
+      "metaDescription": "Türkiye genelinde kimlik ve ehliyet yenileme sürecinde sona yaklaşılırken binlerce vatandaşın henüz belgelerini yenilemediği açıklandı.",
+      "focusKeyword": "kimlik ve ehliyet yenileme"
+    },
+    {
+      "title": "Goldman Sachs 2027 Altın Tahminini Açıkladı",
+      "srcTitles": [
+        "Altın eski zirvesine ne zaman dönecek? Goldman Sachs'tan 2027 tahmini",
+        "Altın eski zirvesine ne zaman dönecek? Goldman Sachs açıkladı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/altin-eski-zirvesine-ne-zaman-donecek-goldman-sachstan-2027-tahmini-7732118",
+        "https://www.dunya.com/finans/altin/altin-eski-zirvesine-ne-zaman-donecek-goldman-sachs-acikladi-haberi-852549"
+      ],
+      "ts": 1798551127294,
+      "score": 75,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Goldman Sachs 2027 altın fiyat tahminini revize etti. Ons altın beklentileri, Fed politikaları ve merkez bankası alımları haberimizde.",
+      "focusKeyword": "altın fiyatları"
+    },
+    {
+      "title": "Nijerya'da Trafik Kazasında 41 Kişi Hayatını Kaybetti",
+      "srcTitles": [
+        "Nijerya'da trafik kazasında 41 kişi öldü, 71 kişi yaralandı",
+        "Nijerya'da trafik kazasında 41 kişi hayatını kaybetti, 71 kişi yaralandı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html",
+        "https://www.aa.com.tr/tr/dunya/nijeryada-trafik-kazasinda-41-kisi-hayatini-kaybetti-71-kisi-yaralandi/4174648"
+      ],
+      "ts": 1798551132644,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Nijerya'nın Niger eyaletinde meydana gelen trafik kazasında 41 kişi yaşamını yitirdi, 71 kişi yaralandı. Kazaya aşırı hızın yol açtığı bildirildi.",
+      "focusKeyword": "Nijerya trafik kazası"
     }
   ],
   "skipped": [
