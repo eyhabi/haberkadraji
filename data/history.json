@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Arda Turan'a Ukrayna'da 5 maç men cezası verildi",
-      "srcTitles": [
-        "Arda Turan'a 5 maç ceza!",
-        "Arda Turan'a \"2'si ertelemeli 5 maç\" ceza"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/ukrayna-da-arda-turan-a-5-mac-ceza-3936255",
-        "https://www.aa.com.tr/tr/spor/arda-turana-2si-ertelemeli-5-mac-ceza/4164561"
-      ],
-      "ts": 1797721292730,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Shakhtar Donetsk Teknik Direktörü Arda Turan'a, hakeme yönelik sözleri nedeniyle 2'si ertelemeli 5 maç men ve para cezası verildi.",
-      "focusKeyword": "Arda Turan"
-    },
-    {
-      "title": "İran şiddetli fırtına nedeniyle Hürmüz Boğazı'nı kapattı",
-      "srcTitles": [
-        "İran hava durumu nedeniyle Hürmüz Boğazını gemi trafiğine kapattı",
-        "İran hava durumu nedeniyle Hürmüz Boğazı’nı gemi trafiğine kapattı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazini-gemi-trafigine-kapatti-967168.html",
-        "https://www.aa.com.tr/tr/dunya/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti/4164452"
-      ],
-      "ts": 1797721300659,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/iran-siddetli-frtna-nedeniyle-hurmuz.html",
-      "metaDescription": "İran, olumsuz hava koşulları ve şiddetli fırtına beklentisi nedeniyle Hürmüz Boğazı'nı geçici olarak gemi trafiğine kapattı.",
-      "focusKeyword": "Hürmüz Boğazı"
-    },
-    {
-      "title": "Küresel piyasalar Noel haftasına girerken karışık seyrediyor",
-      "srcTitles": [
-        "Küresel piyasalar Noel haftasına giriyor",
-        "Küresel piyasalar Noel haftasına giriyor"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/kuresel-piyasalar-noel-haftasina-giriyor-3936249",
-        "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasina-giriyor/4164433"
-      ],
-      "ts": 1797721309047,
-      "score": 100,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-piyasalar-noel-haftasna.html",
-      "metaDescription": "Küresel piyasalar Noel haftasına girerken merkez bankalarının kararları ve G20 temaslarıyla karışık seyrediyor, gözler ABD verilerinde.",
-      "focusKeyword": "Küresel piyasalar"
-    },
-    {
-      "title": "Turistik Doğu Ekspresi 2026-2027 Seferi Başlıyor",
-      "srcTitles": [
-        "Turistik Doğu Ekspresi'nin yeni sezon seferleri 21 Aralık'ta başlıyor",
-        "Turistik Doğu Ekspresi seferleri 21 Aralık'ta başlayacak"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/turistik-dogu-ekspresinin-yeni-sezon-seferleri-21-aralikta-basliyor-1756258",
-        "https://www.aa.com.tr/tr/kultur/turistik-dogu-ekspresi-seferleri-21-aralikta-baslayacak/4164404"
-      ],
-      "ts": 1797721337193,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turistik-dogu-ekspresi-2026-2027-seferi.html",
-      "metaDescription": "Turistik Doğu Ekspresi 2026-2027 kış sezonu seferlerine 21 Aralık'ta başlıyor. Yeni sezonda toplam 70 sefer ve 10 bin yolcu hedefleniyor.",
-      "focusKeyword": "Turistik Doğu Ekspresi"
-    },
-    {
-      "title": "IPARD III Programı 13. Başvuru Çağrı İlanı Yayımlandı",
-      "srcTitles": [
-        "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek",
-        "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek-3936220",
-        "https://www.trthaber.com/haber/ekonomi/ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek-967147.html"
-      ],
-      "ts": 1797721343468,
-      "score": 85,
-      "originality": 18,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "IPARD III Programı 13. Başvuru Çağrı İlanı kapsamında çiftlik faaliyetleri için 52 milyon euro hibe desteği sağlanacağı açıklandı.",
-      "focusKeyword": "IPARD III Programı"
-    },
-    {
       "title": "Luigi Mangione, CEO Cinayetinden 35 Yıl Hapis Cezası Aldı",
       "srcTitles": [
         "ABD: Sigorta şirketi CEO'sunu öldüren Mangione'ye 35 yıl hapis",
@@ -12813,6 +12713,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İstanbul Kadıköy'deki tarihi Haydarpaşa Garı'nda restorasyon sırasında çıkan yangın, itfaiye ekiplerinin zamanında müdahalesiyle söndürüldü.",
       "focusKeyword": "Haydarpaşa Garı'nda yangın"
+    },
+    {
+      "title": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi Belirlendi",
+      "srcTitles": [
+        "Arabuluculukta 2027 ücret tarifesi belli oldu",
+        "Arabuluculuğun yeni ücret tarifesi belli oldu",
+        "Arabuluculukta 2027 ücret tarifesi belirlendi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/arabuluculukta-2027-ucret-tarifesi-belli-oldu-7731986",
+        "https://www.trthaber.com/haber/ekonomi/arabuluculugun-yeni-ucret-tarifesi-belli-oldu-968262.html",
+        "https://www.aa.com.tr/tr/gundem/arabuluculukta-2027-ucret-tarifesi-belirlendi/4174384"
+      ],
+      "ts": 1798536676503,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-yl-arabuluculuk-asgari-ucret.html",
+      "metaDescription": "Özel hukuk uyuşmazlıklarında uygulanacak 2027 yılı arabuluculuk asgari ücret tarifesi Resmi Gazete'de yayımlanarak duyuruldu.",
+      "focusKeyword": "arabuluculuk asgari ücret tarifesi"
+    },
+    {
+      "title": "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla tamamlıyor",
+      "srcTitles": [
+        "2026'yı 86 milyon yolcuyla kapatacak",
+        "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak",
+        "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/istanbul-havalimani-2026-yi-86-milyon-yolcuyla-kapatacak-3938626",
+        "https://www.sabah.com.tr/ekonomi/istanbul-havalimani-2026-yilini-86-milyon-yolcuyla-kapatacak-7731951",
+        "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-2026-yilini-86-milyon-yolcuyla-kapatacak/4174305"
+      ],
+      "ts": 1798536690331,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbul-havaliman-2026-yln-86-milyon.html",
+      "metaDescription": "İstanbul Havalimanı, 2026 yılını 86 milyon yolcu ve Avrupa'nın en yoğun havalimanı unvanıyla kapatıyor. İGA CEO'su Selahattin Bilgen değerlendirdi.",
+      "focusKeyword": "İstanbul Havalimanı"
+    },
+    {
+      "title": "ABD'nin Küba'ya Askeri Saldırısı Sonrası İlişkiler Koptu",
+      "srcTitles": [
+        "ABD Küba'ya saldırdı şimdi ne olacak?",
+        "ABD Küba'ya neden saldırdı?"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/galeri-bundan-sonra-ne-olacak-abd-maduro-gibi-kuba-liderini-de-kacirabilir-mi-1757792",
+        "https://www.haberturk.com/dunya/abd-kuba-ya-neden-saldirdi-3938334"
+      ],
+      "ts": 1798536696293,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin Küba'ya düzenlediği askeri saldırı sonrası ilişkiler koptu. Operasyonun ayrıntıları, Trump'ın açıklamaları ve arka planı haberimizde.",
+      "focusKeyword": "ABD'nin Küba'ya Askeri Saldırısı"
+    },
+    {
+      "title": "Gençlerbirliği'nden Arda Güler'e tebrik mesajı",
+      "srcTitles": [
+        "Gençlerbirliği’nden Arda Güler’e tebrik",
+        "Gençlerbirliği'nden Arda Güler'e tebrik"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/29/genclerbirliginden-arda-gulere-tebrik",
+        "https://www.haberturk.com/spor/genclerbirligi-nden-globe-soccer-da-2-odul-kazanan-arda-guler-e-tebrik-3938633"
+      ],
+      "ts": 1798536699376,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/genclerbirliginden-arda-gulere-tebrik.html",
+      "metaDescription": "Gençlerbirliği, Globe Soccer Awards'ta iki ödül kazanan altyapı yetişmesi Arda Güler'i kutladı. Arda Güler hakkında tüm detaylar haberimizde.",
+      "focusKeyword": "Arda Güler"
+    },
+    {
+      "title": "Afrikalı gençler duygularını Türkçe şiirlerle ifade ediyor",
+      "srcTitles": [
+        "Afrikalı gençler duygularını Türkçe şiirlerle ifade ediyor",
+        "Türkiye'deki Afrikalı gençler duygularını Türkçe şiirlerle ifade ediyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/egitim/afrikali-gencler-duygularini-turkce-siirlerle-ifade-ediyor-968263.html",
+        "https://www.aa.com.tr/tr/kultur/turkiyedeki-afrikali-gencler-duygularini-turkce-siirlerle-ifade-ediyor/4174283"
+      ],
+      "ts": 1798536705039,
+      "score": 95,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/afrikal-gencler-duygularn-turkce.html",
+      "metaDescription": "Türkiye'de yaşayan Afrikalı gençler, Türk edebiyatından ilham alarak duygularını, özlemlerini ve kültürel birikimlerini Türkçe şiirlerle kaleme alıyor",
+      "focusKeyword": "Afrikalı gençler duygularını Türkçe şiirlerle ifade ediyor"
     }
   ],
   "skipped": [
