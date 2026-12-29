@@ -1,88 +1,6 @@
 {
   "items": [
     {
-      "title": "Filistin kamu borcu 17 milyar dolara çıktı, maaşlar kesintiye bağlı",
-      "srcTitles": [
-        "Filistin: İsrail'in vergi gelirlerini alıkoyduğu Filistin yönetiminin kamu borcu 17 milyar dolara ulaştı",
-        "Filistin'in kamu borcu İsrail'in vergi kesintisiyle yaklaşık 17 milyar dolara ulaştı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251",
-        "https://www.haberler.com/guncel/filistin-in-kamu-borcu-israil-in-vergi-20547740-haberi/"
-      ],
-      "ts": 1797868934243,
-      "score": 80,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Filistin kamu borcu 17 milyar dolara ulaştı. İsrail'in 20 ay süren vergi kesintileri memur maaşlarını engelliyor; fonlar serbest bırakıldığında ödemel",
-      "focusKeyword": "Filistin kamu borcu"
-    },
-    {
-      "title": "Sudan altın madeni göçük: 35 madenci hayatını kaybetti",
-      "srcTitles": [
-        "Sudan'da altın madeninde göçük: 35 kişi öldü",
-        "Sudan'da altın madeninde göçük: 35 madenci hayatını kaybetti",
-        "Sudan'da altın madeni göçtü: 35 kişi hayatını kaybetti!"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/sudanda-altin-madeninde-gocuk-35-kisi-oldu-3510253",
-        "https://anlatilaninotesi.com.tr/20261221/sudanda-altin-madeninde-gocuk-35-madenci-hayatini-kaybetti-1111174140.html",
-        "https://www.sabah.com.tr/dunya/sudanda-altin-madeni-goctu-35-kisi-hayatini-kaybetti-7726586"
-      ],
-      "ts": 1797870704389,
-      "score": 85,
-      "originality": 3,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Sudan'ın doğusundaki Kassala eyaletinde 21 Aralık 2026'da gerçekleşen altın madeni göçük, 35 madencinin ölümüne, 9 kişinin yaralanmasına neden oldu ve",
-      "focusKeyword": "Sudan altın madeni göçük"
-    },
-    {
-      "title": "DEM Parti heyeti TBMM Başkanı Kurtulmuş ile Şanlıurfa'da görüştü",
-      "srcTitles": [
-        "DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret",
-        "DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/dem-partiden-tbmm-baskani-kurtulmusa-ziyaret-3510258",
-        "https://www.hurriyet.com.tr/gundem/dem-partiden-tbmm-baskani-kurtulmusa-ziyaret-43422090"
-      ],
-      "ts": 1797870712575,
-      "score": 80,
-      "originality": 3,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "DEM Parti heyeti üyeleri Pervin Buldan ve Mithat Sancar, TBMM Başkanı Numan Kurtulmuş ile Şanlıurfa'da bir araya gelerek Terörsüz Türkiye sürecinin me",
-      "focusKeyword": "DEM Parti"
-    },
-    {
-      "title": "Gazze Barış Kurulu toplantısı: Yetkililerle Barış Planı Görüşü",
-      "srcTitles": [
-        "İsrail Dışişleri Bakanı, Gazze Barış Kurulu üyeleriyle görüştü",
-        "Soykırımcı İsrail'in Başbakanı Eisenkot, Gazze Barış Kurulu'nun üyeleriyle görüştü"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/israil-disisleri-bakani-gazze-baris-kurulu-uyeleriyle-gorustu-7726627",
-        "https://www.trthaber.com/haber/dunya/soykirimci-israilin-basbakani-eisenkot-gazze-baris-kurulunun-uyeleriyle-gorustu-967351.html"
-      ],
-      "ts": 1797872523224,
-      "score": 85,
-      "originality": 6,
-      "provider": "groq",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/gazze-bars-kurulu-toplants-yetkililerle.html",
-      "metaDescription": "Gazze Barış Kurulu toplantısı, İsrail yetkilileriyle Batı Kudüs'te gerçekleşti; Trump'ın 20 maddelik barış planı ve Hamas silahsızlandırma hedefi görü",
-      "focusKeyword": "Gazze Barış Kurulu toplantısı"
-    },
-    {
       "title": "The Witcher 4'te İpuçları Görev Sonuçlarını Değiştirecek",
       "srcTitles": [
         "The Witcher 4'te ipuçları görevleri değiştirecek",
@@ -12791,6 +12709,86 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Ekonomistlerin katıldığı Aralık ayı anketlerine göre yıl sonu enflasyon beklentisi ve 2027 tahminleri netleşti.",
       "focusKeyword": "enflasyon beklentisi"
+    },
+    {
+      "title": "Rusya'nın petrol ve doğal gaz gelirleri hedefi tutmadı",
+      "srcTitles": [
+        "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
+        "Rusya, petrol ve doğal gazdan bütçeye hedefin 1 trilyon ruble altında gelir bekliyor"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828",
+        "https://www.haberler.com/ekonomi/rusya-petrol-ve-dogal-gazdan-butceye-hedefin-1-20573047-haberi/"
+      ],
+      "ts": 1798554681579,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rusyann-petrol-ve-dogal-gaz-gelirleri.html",
+      "metaDescription": "Rusya Başbakan Yardımcısı Anton Siluanov, petrol ve doğal gaz bütçe gelirlerinin hedefin 1 trilyon ruble altında kalacağını duyurdu.",
+      "focusKeyword": "petrol ve doğal gaz gelirleri"
+    },
+    {
+      "title": "Bakan Bolat Made in EU Politikası İçin İş Dünyasıyla Buluştu",
+      "srcTitles": [
+        "Ankara'da Made in EU zirvesi: Bakan Bolat iş dünyasıyla bir araya geldi",
+        "Bakan Bolat, AB'nin 'Made in EU' politikası için iş dünyasıyla bir araya geldi"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/ankarada-made-in-eu-zirvesi-bakan-bolat-is-dunyasiyla-bir-araya-geldi-haberi-852560",
+        "https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html"
+      ],
+      "ts": 1798554688205,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-bolat-made-in-eu-politikas-icin.html",
+      "metaDescription": "Ticaret Bakanı Ömer Bolat, Ankara'da Made in EU politikası ve Sanayi Hızlandırma Yasası üzerine iş dünyası temsilcileriyle bir araya geldi.",
+      "focusKeyword": "Made in EU politikası"
+    },
+    {
+      "title": "İran'ın Düşen Petrol İhracatı İçin Halkı Yatırıma Çağrısı",
+      "srcTitles": [
+        "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
+        "İran, ABD'nin ablukası nedeniyle düşen petrol ihracatını halka açıyor"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790",
+        "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html"
+      ],
+      "ts": 1798554698377,
+      "score": 80,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD ablukası nedeniyle petrol ihracatı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor. Detaylar haberimizde.",
+      "focusKeyword": "ham petrolü fon olarak halka satmaya hazırlanıyor"
+    },
+    {
+      "title": "İçişleri Bakanı Çiftçi, Katarlı mevkidaşı ile görüştü",
+      "srcTitles": [
+        "İçişleri Bakanı Mustafa Çiftçi, Katarlı mevkidaşı ile görüştü",
+        "İçişleri Bakanı Çiftçi, Katarlı mevkidaşıyla görüştü"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/icisleri-bakani-mustafa-ciftci-katarli-mevkidasi-ile-gorustu-43430996",
+        "https://www.trthaber.com/haber/gundem/icisleri-bakani-ciftci-katarli-mevkidasiyla-gorustu-968304.html"
+      ],
+      "ts": 1798554704733,
+      "score": 85,
+      "originality": 20,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, Katar İçişleri Bakanı Şeyh Halife bin Hamed Al Sani ile Ankara'da bir araya gelerek güvenlik ve iş birliği adımlarını ",
+      "focusKeyword": "İçişleri Bakanı Çiftçi"
     }
   ],
   "skipped": [
