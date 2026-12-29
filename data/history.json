@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "Fenerbahçe, Erzincan maçı hazırlıklarını tamamladı",
-      "srcTitles": [
-        "Fenerbahçe, Erzincan maçına hazır!",
-        "Fenerbahçe, Erzincanspor maçına hazır!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/fenerbahce-erzincan-futbol-yatirimlari-macinin-hazirliklarini-tamamladi-3936754",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/21/fenerbahce-erzincanspor-macina-hazir"
-      ],
-      "ts": 1797877977725,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-erzincan-mac-hazrlklarn.html",
-      "metaDescription": "Fenerbahçe, Ziraat Türkiye Kupası 5. eleme turunda Erzincan Futbol Yatırımları ile oynayacağı maçın hazırlıklarını tamamladı.",
-      "focusKeyword": "Fenerbahçe"
-    },
-    {
-      "title": "The Economist 2026 Ekonomi Sıralaması: Türkiye 26. Sırada",
-      "srcTitles": [
-        "The Economist, 2026'nın en iyi ekonomilerini sıraladı: Türkiye 26'ncı sırada kaldı",
-        "The Economist, 2026'nın ekonomilerini sıraladı: Türkiye 26'ncı sırada"
-      ],
-      "links": [
-        "https://www.dunya.com/ekonomi/the-economist-2026nin-en-iyi-ekonomilerini-siraladi-turkiye-26nci-sirada-kaldi-haberi-851766",
-        "https://tr.euronews.com/2026/12/21/the-economist-2026nin-ekonomilerini-siraladi-turkiye-26nci-sirada"
-      ],
-      "ts": 1797877988336,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/the-economist-2026-ekonomi-sralamas.html",
-      "metaDescription": "The Economist'in 2026 ekonomi sıralamasında Türkiye 26'ncı oldu. Slovenya zirveye yerleşirken, Türkiye borsa ve çekirdek enflasyonda son sırada yer al",
-      "focusKeyword": "The Economist 2026 ekonomi sıralaması"
-    },
-    {
       "title": "2027 Milli Piyango yılbaşı bilet fiyatları açıklandı",
       "srcTitles": [
         "2027 yarım bilet ne kadar, yarım bilet kaç TL?",
@@ -12809,6 +12769,50 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "GÖKTÜRK-1 uydusu, Anıtkabir, Efes Antik Kenti ve Pamukkale gibi Türkiye'nin simge yapılarını uzaydan yüksek çözünürlükle fotoğrafladı.",
       "focusKeyword": "GÖKTÜRK-1 uydusu"
+    },
+    {
+      "title": "NBA All-Star oylaması ilk sonuçları açıklandı",
+      "srcTitles": [
+        "İşte NBA All-Star oylamasında ilk sonuçlar!",
+        "NBA All-Star oylamasında ilk sonuçlar açıklandı",
+        "NBA All-Star oylamasında ilk sonuçlar belli oldu!",
+        "NBA All-Star oylamasında ilk sonuçlar açıklandı"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi-3938788",
+        "https://www.dunya.com/spor/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi-haberi-852592",
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/29/nba-all-star-oylamasinda-ilk-sonuclar-belli-oldu",
+        "https://www.aa.com.tr/tr/spor/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi/4175040"
+      ],
+      "ts": 1798572101894,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/nba-all-star-oylamas-ilk-sonuclar.html",
+      "metaDescription": "NBA All-Star 2026-27 sezonu taraftar oylamasının ilk sonuçları açıklandı. Milli basketbolcular Alperen Şengün ve Adem Bona'nın oy sayıları duyuruldu.",
+      "focusKeyword": "NBA All-Star oylaması"
+    },
+    {
+      "title": "Bakan Kacır: Millî Teknoloji Hamlesi ile Yükseliyoruz",
+      "srcTitles": [
+        "Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor",
+        "Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/bakan-kacir-turkiye-milli-teknoloji-hamlesi-ile-yukselisini-surduruyor-43431215",
+        "https://www.haberler.com/politika/bakan-kacir-turkiye-milli-teknoloji-hamlesi-ile-20573616-haberi/"
+      ],
+      "ts": 1798572122184,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kacr-milli-teknoloji-hamlesi-ile.html",
+      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Millî Teknoloji Hamlesi vizyonuyla Türkiye'nin bilimsel ve akademik alanda yükseldiğini açıkladı.",
+      "focusKeyword": "Millî Teknoloji Hamlesi"
     }
   ],
   "skipped": [
@@ -12906,7 +12910,9 @@
     "https://www.trthaber.com/haber/saglik/saglik-bakanligina-38-bin-personel-alinacak-966774.html",
     "https://www.cnnturk.com/dunya/teknoloji-devine-siber-sok-googlein-iki-yapay-zeka-modelinin-kodlari-calind-3516303",
     "https://www.hurriyet.com.tr/dunya/googlea-siber-saldiri-iki-yapay-zeka-modelinin-kodlari-calindi-43431139",
-    "https://www.cumhuriyet.com.tr/bilim-teknoloji/google-a-siber-saldiri-yapay-zeka-modellerinin-kod-kopyalari-calindi-2569072"
+    "https://www.cumhuriyet.com.tr/bilim-teknoloji/google-a-siber-saldiri-yapay-zeka-modellerinin-kod-kopyalari-calindi-2569072",
+    "https://www.cnnturk.com/turkiye/hem-ihracatta-hem-yerli-motorda-tarihi-esik-ataktan-gokbeye-turkiyenin-helikopter-vizyonu-3516339",
+    "https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
