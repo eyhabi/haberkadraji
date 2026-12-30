@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Fenerbahçe Tarfin, Türk derbisinde Beşiktaş Fuzul'ü yendi",
-      "srcTitles": [
-        "Fenerbahçe Tarfin, deplasmanda Beşiktaş Fuzul'ü 90-71 yendi",
-        "Fenerbahçe Tarfin, deplasmanda Beşiktaş Fuzul'ü 90-71 yenerek 14. galibiyetini aldı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784",
-        "https://www.haberler.com/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzul-u-90-20551976-haberi/"
-      ],
-      "ts": 1797967972341,
-      "score": 100,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-tarfin-turk-derbisinde.html",
-      "metaDescription": "Fenerbahçe Tarfin, Basketbol Avrupa Ligi 19. hafta Türk derbisinde deplasmanda Beşiktaş Fuzul'ü 90-71 mağlup ederek üst üste 6. galibiyetini aldı.",
-      "focusKeyword": "Fenerbahçe Tarfin"
-    },
-    {
-      "title": "EuroLeague Türk derbisinde Fenerbahçe Tarfin, Beşiktaş'ı yendi",
-      "srcTitles": [
-        "Dev fark! EuroLeague'deki Türk derbisinde kazanan Fenerbahçe",
-        "EuroLeague'deki Türk derbisinde kazanan Fenerbahçe Tarfin! Üst üste 6. galibiyet..."
-      ],
-      "links": [
-        "https://www.haberler.com/spor/dev-fark-euroleaguedeki-turk-derbisinde-kazanan-20551984-haberi/",
-        "https://www.cumhuriyet.com.tr/spor/euroleague-deki-turk-derbisinde-kazanan-fenerbahce-tarfin-ust-uste-6-galibiyet-2567294"
-      ],
-      "ts": 1797967981560,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/euroleague-turk-derbisinde-fenerbahce.html",
-      "metaDescription": "EuroLeague 19. hafta mücadelesinde Fenerbahçe Tarfin, deplasmanda Beşiktaş Fuzul'ü 90-71 mağlup ederek üst üste 6. galibiyetine ulaştı.",
-      "focusKeyword": "Fenerbahçe Tarfin"
-    },
-    {
-      "title": "İki Bayraktar KIZILELMA Daha Güvenlik Güçlerine Teslim Edildi",
-      "srcTitles": [
-        "İki KIZILELMA daha envantere girdi",
-        "İki Kızılelma daha envantere girdi... Gökyüzünde “beşi bir yerde”"
-      ],
-      "links": [
-        "https://www.dunya.com/gundem/iki-kizilelma-daha-envantere-girdi-haberi-851897",
-        "https://www.hurriyet.com.tr/gundem/iki-kizilelma-daha-envantere-girdi-gokyuzunde-besi-bir-yerde-43423498"
-      ],
-      "ts": 1797967996421,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/iki-bayraktar-kizilelma-daha-guvenlik.html",
-      "metaDescription": "Baykar üretimi iki Bayraktar KIZILELMA insansız savaş uçağı daha güvenlik güçlerinin envanterine katıldı ve aktif uçak sayısı 5'e yükseldi.",
-      "focusKeyword": "Bayraktar KIZILELMA"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan Ankara'da kafede vatandaşlarla buluştu",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan, kafede vatandaşlarla sohbet etti",
-        "Cumhurbaşkanı Erdoğan, kafede vatandaşlarla sohbet etti",
-        "Cumhurbaşkanı Erdoğan vatandaşlarla sohbet etti"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-etti-967535.html",
-        "https://www.haberler.com/guncel/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-20552049-haberi/",
-        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-vatandaslarla-sohbet-etti-43423512"
-      ],
-      "ts": 1797969682956,
-      "score": 75,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara'da ödül töreninin ardından bir kafeyi ziyaret ederek vatandaşlarla sohbet etti ve hatıra fotoğrafı çektirdi",
-      "focusKeyword": "Cumhurbaşkanı Erdoğan"
-    },
-    {
-      "title": "Fenerbahçe Başkan Vekili Barış Göktürk İstifa Etti",
-      "srcTitles": [
-        "SON DAKİKA | Barış Göktürk istifa etti",
-        "Fenerbahçe Başkan Vekili Barış Göktürk istifa etti",
-        "Fenerbahçe Başkan Vekili Barış Göktürk istifa etti!",
-        "Fenerbahçe Başkan Vekili Göktürk, görevinden istifa etti",
-        "Fenerbahçe Başkan Vekili Barış Göktürk görevinden istifa etti",
-        "Fenerbahçe Başkan Vekili Barış Göktürk istifa etti: 'Onurlu ve şerefli insanlar aldıkları sorumlulukların hesabını verirler!'"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/son-dakika-baris-gokturk-istifa-etti-3511289",
-        "https://anlatilaninotesi.com.tr/20261223/fenerbahce-baskan-vekili-baris-gokturk-istifa-etti-1111222093.html",
-        "https://www.haberturk.com/spor/son-dakika-fenerbahce-baskan-vekili-baris-gokturk-istifa-etti-3937268",
-        "https://www.aa.com.tr/tr/spor/fenerbahce-baskan-vekili-gokturk-gorevinden-istifa-etti/4168655",
-        "https://www.dunya.com/spor/fenerbahce-baskan-vekili-baris-gokturk-gorevinden-istifa-etti-haberi-851986",
-        "https://www.hurriyet.com.tr/sporarena/fenerbahce-yonetiminde-kriz-baskan-vekili-baris-gokturk-istifa-etti-43424325"
-      ],
-      "ts": 1798032716518,
-      "score": 100,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahce-baskan-vekili-bars-gokturk.html",
-      "metaDescription": "Fenerbahçe Başkan Vekili Barış Göktürk, kulüpteki tüm görevlerinden istifa ettiğini duyurdu. İstifa detayları ve açıklamalar haberimizde.",
-      "focusKeyword": "Barış Göktürk"
-    },
-    {
       "title": "Oscar Ödüllü Efsane Oyuncu ve Yönetmen Clint Eastwood 96 Yaşında Hayatını Kaybetti",
       "srcTitles": [
         "Hollywood efsanesi Clint Eastwood 96 yaşında hayatını kaybetti",
@@ -12807,6 +12697,110 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/guney-korenin-scaklk-arts-kuresel.html",
       "metaDescription": "Güney Kore sıcaklık artışı küresel ortalamanın 1,4 katına ulaştı. Meteoroloji raporuyla sıcak hava dalgaları ve mevsimsel değişimler incelendi.",
       "focusKeyword": "Güney Kore'nin sıcaklık artışı"
+    },
+    {
+      "title": "10 ilde eş zamanlı silah kaçakçılığı operasyonu düzenlendi",
+      "srcTitles": [
+        "10 ilde silah kaçakçılığı operasyonu: 165 ruhsatsız silah ele geçirildi",
+        "10 ilde silah kaçakçılığı operasyonu: 165 silah ele geçirildi",
+        "10 ilde kaçakçılık operasyonu: Çok sayıda silah ve mühimmat ele geçirildi",
+        "10 ilde silah kaçakçılığı operasyonu: 165 adet ruhsatsız silah ele geçirildi"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/10-ilde-silah-kacakciligi-operasyonu-165-ruhsatsiz-silah-ele-gecirildi-2569250",
+        "https://www.trthaber.com/haber/gundem/10-ilde-silah-kacakciligi-operasyonu-165-silah-ele-gecirildi-968436.html",
+        "https://www.trthaber.com/haber/turkiye/10-ilde-kacakcilik-operasyonu-cok-sayida-silah-ve-muhimmat-ele-gecirildi-968428.html",
+        "https://www.hurriyet.com.tr/gundem/10-ilde-silah-kacakciligi-operasyonu-165-adet-ruhsatsiz-silah-ele-gecirildi-43431714"
+      ],
+      "ts": 1798628509748,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/10-ilde-es-zamanl-silah-kacakclg.html",
+      "metaDescription": "Türkiye'de 10 ilde silah kaçakçılığı operasyonu kapsamında 165 ruhsatsız silah ele geçirilirken 23 şüpheli hakkında adli işlem başlatıldı.",
+      "focusKeyword": "silah kaçakçılığı operasyonu"
+    },
+    {
+      "title": "Yunanistan'da 15 Yaş Altı Çocuklara Sosyal Medya Yasağı Geliyor",
+      "srcTitles": [
+        "Yunanistan'da 15 yaşından küçük çocukların sosyal medya kullanımına yasak 1 Ocak'ta başlayacak",
+        "Yunanistan'da 15 yaşından küçük çocukların sosyal medya kullanımına yasak 1 Ocak'ta başlayacak"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak/4175689",
+        "https://www.trthaber.com/haber/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak-968452.html"
+      ],
+      "ts": 1798628515926,
+      "score": 95,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yunanistanda-15-yas-alt-cocuklara.html",
+      "metaDescription": "Yunanistan'da 15 yaşından küçük çocukların sosyal medya kullanımına yasak getiren düzenleme 1 Ocak 2027'de yürürlüğe giriyor. Detaylar haberimizde.",
+      "focusKeyword": "15 yaşından küçük çocukların sosyal medya kullanımına yasak"
+    },
+    {
+      "title": "Eskişehir'de Influenza Nedeniyle 5 Yaşındaki Çocuk Vefat Etti",
+      "srcTitles": [
+        "5 yaşındaki çocuk influenza enfeksiyonu sonrası hayatını kaybetti",
+        "Influenza can aldı, 5 yaşındaki çocuk hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/5-yasindaki-cocuk-influenza-enfeksiyonu-sonrasi-hayatini-kaybetti-43431930",
+        "https://www.ntv.com.tr/turkiye/influenza-can-aldi-5-yasindaki-cocuk-hayatini-kaybetti-1757947"
+      ],
+      "ts": 1798628519655,
+      "score": 100,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Eskişehir'de influenza enfeksiyonu geçiren 5 yaşındaki Ecrin Nur Alaca, karaciğer ve çoklu organ yetmezliği nedeniyle hayatını kaybetti.",
+      "focusKeyword": "influenza"
+    },
+    {
+      "title": "Milli Piyango 2027 Yılbaşı Çekilişi: 1 Milyar TL Ödül Heyecanı",
+      "srcTitles": [
+        "Milli Piyango 2027 yılbaşı çekilişi ne zaman, saat kaçta? Milli Piyango 2027 büyük ikramiyesi ne kadar?",
+        "Milli Piyango 2027 yılbaşı çekilişi. Milli Piyango büyük ikramiye çekilişi ne zaman, saat kaçta?"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/yasam/milli-piyango-2027-yilbasi-cekilisi-ne-zaman-saat-kacta-milli-piyango-2027-buyuk-ikramiyesi-ne-kadar-2569265",
+        "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-2027-yilbasi-cekilisi-milli-piyango-buyuk-ikramiye-cekilisi-ne-zaman-saat-kacta-1757954"
+      ],
+      "ts": 1798628526968,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/milli-piyango-2027-ylbas-cekilisi-1.html",
+      "metaDescription": "Milli Piyango 2027 yılbaşı çekilişi 31 Aralık'ta düzenleniyor. 1 milyar TL büyük ikramiye ve çekiliş saatlerine dair tüm bilgiler haberimizde.",
+      "focusKeyword": "Milli Piyango 2027 yılbaşı çekilişi"
+    },
+    {
+      "title": "Esenyurt'ta Zam Anlaşmazlığı ve Emlakçı Darp İddiası",
+      "srcTitles": [
+        "Esenyurt'ta emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
+        "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/esenyurt-ta-emlakci-kiraya-zam-talebini-kabul-etmeyen-kadini-darp-etti-2569249",
+        "https://www.ntv.com.tr/turkiye/video-emlakci-kiraya-zam-talebini-kabul-etmeyen-kadini-darp-etti-1757965"
+      ],
+      "ts": 1798628540048,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/esenyurtta-zam-anlasmazlg-ve-emlakc.html",
+      "metaDescription": "Esenyurt'ta emlakçı ile kiracı Figen Ünlü arasında yaşanan zam anlaşmazlığı ve darp iddiası yargıya taşındı; olayla ilgili suç duyurusu yapıldı.",
+      "focusKeyword": "Emlakçı darp iddiası"
     }
   ],
   "skipped": [
@@ -12929,7 +12923,9 @@
     "https://www.ntv.com.tr/teknoloji/googlea-siber-saldiri-gemini-modellerinin-kodlari-ele-gecirildi-1757843",
     "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ile-ssb-arasinda-274-4-milyon-dolarlik-sozlesme-imzalandi/4175286",
     "https://www.trthaber.com/haber/savunma/aselsan-ile-savunma-sanayii-baskanligi-arasinda-2743-milyon-dolarlik-sozlesme-968386.html",
-    "https://www.bloomberght.com/aselsan-dan-274-milyon-dolarlik-sozlesme-3799210"
+    "https://www.bloomberght.com/aselsan-dan-274-milyon-dolarlik-sozlesme-3799210",
+    "https://www.aa.com.tr/tr/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi/4175596",
+    "https://www.trthaber.com/haber/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi-968432.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
