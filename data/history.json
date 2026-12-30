@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "title": "İsrail Dinleme Skandalı: Miçotakis'in Yeğeni Gözaltı Kararı",
-      "srcTitles": [
-        "İsrail bağlantılı dinleme skandalında Yunanistan Başbakanı Miçotakis'in yeğenine gözaltı kararı",
-        "Yunanistan'da İsrail bağlantılı dinleme skandalı. Miçotakis'in yeğenine gözaltı kararı",
-        "İsrail bağlantılı dinleme skandalında yeni perde! Miçotakis'in yeğenine gözaltı: Yunanistan bunu konuşuyor"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html",
-        "https://www.ntv.com.tr/dunya/yunanistanda-israil-baglantili-dinleme-skandali-micotakisin-yegenine-gozalti-karari-1756925",
-        "https://www.sabah.com.tr/dunya/israil-baglantili-dinleme-skandalinda-yeni-perde-micotakisin-yegenine-gozalti-yunanistan-bunu-konusuyor-7728004"
-      ],
-      "ts": 1798052527482,
-      "score": 80,
-      "originality": 4,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail dinleme skandalı kapsamında Yunanistan’da Başbakan Miçotakis'in yeğeni Grigoris Dimitriadis'e gözaltı kararı verildi; dava ve açıklamalar haber",
-      "focusKeyword": "İsrail dinleme skandalı"
-    },
-    {
       "title": "Ümraniye'de Alışveriş Merkezinde Yangın Çıktı",
       "srcTitles": [
         "Ümraniye'de alışveriş merkezinde yangın: Yurttaşlar tahliye edildi",
@@ -12771,6 +12749,34 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Filistin Kadın İşleri Bakanlığı raporuna göre İsrail'in Gazze saldırılarında 12 bin 500'den fazla kadın öldü, yaklaşık 1 milyon kişi yerinden edildi.",
       "focusKeyword": "İsrail saldırılarında ölen kadın sayısı"
+    },
+    {
+      "title": "Erdoğan ve Bahçeli'den Ahmet Türk'e Taziye Telefonu",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+        "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+        "Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu",
+        "Bahçeli'den Ahmet Türk'e taziye telefonu",
+        "Bahçeli'den Ahmet Türk'e taziye mesajı",
+        "MHP lideri Bahçeli'den Ahmet Türk'e taziye telefonu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogandan-ahmet-turke-taziye-telefonu-3517614",
+        "https://www.sabah.com.tr/gundem/2026/12/30/baskan-erdogandan-ahmet-turke-taziye-telefonu",
+        "https://anlatilaninotesi.com.tr/20261230/bahceliden-ahmet-turke-taziye-telefonu-1111378506.html",
+        "https://www.dunya.com/gundem/bahceliden-ahmet-turke-taziye-telefonu-haberi-852687",
+        "https://www.ntv.com.tr/turkiye/bahceliden-ahmet-turke-bassagligi-mesaji-1758033",
+        "https://www.sabah.com.tr/gundem/2026/12/30/mhp-lideri-bahceliden-ahmet-turke-taziye-telefonu"
+      ],
+      "ts": 1798655482094,
+      "score": 85,
+      "originality": 27,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cumhurbaşkanı Erdoğan ve MHP lideri Bahçeli, kızı Mizgin Türk'ü kaybeden Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü telefonla arayarak başsağlığı",
+      "focusKeyword": "Ahmet Türk"
     }
   ],
   "skipped": [
