@@ -1,68 +1,6 @@
 {
   "items": [
     {
-      "title": "TDK 2026 Yılının Kelimesi İçin Halk Oylamasını Başlattı",
-      "srcTitles": [
-        "TDK 2026 yılının kelimesini halk oylamasına açtı! İşte o seçenekler...",
-        "2026 yılının kelimesini halk seçecek: İşte TDK'nın belirlediği 5 aday"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/tdk-2026-yilinin-kelimesini-halk-oylamasina-acti-iste-o-secenekler-3511413",
-        "https://www.trthaber.com/haber/turkiye/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday-967646.html"
-      ],
-      "ts": 1798043524393,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tdk-2026-ylnn-kelimesi-icin-halk.html",
-      "metaDescription": "Türk Dil Kurumu ve İLAUM iş birliğiyle yürütülen 2026 yılının kelimesi halk oylamasına açıldı. Adayları öğrenmek ve oy kullanmak için tıklayın.",
-      "focusKeyword": "2026 yılının kelimesi"
-    },
-    {
-      "title": "Esenyurt'ta Karavanda Şüpheli İki Erkek Cesedi Bulundu",
-      "srcTitles": [
-        "Esenyurt'ta sır ölüm: Karavanda 2 erkek cesedi bulundu",
-        "Esenyurt'ta şüpheli ölüm: Karavanda 2 erkek cesedi bulundu! Ekipler geniş çaplı inceleme başlattı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/esenyurtta-sir-olum-karavanda-2-erkek-cesedi-bulundu-3511406",
-        "https://www.sabah.com.tr/yasam/esenyurtta-supheli-olum-karavanda-2-erkek-cesedi-bulundu-ekipler-genis-capli-inceleme-baslatti-7728064"
-      ],
-      "ts": 1798043535433,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul Esenyurt'ta boş bir arazide park halindeki karavanda iki erkek cesedi bulundu. Olayla ilgili geniş çaplı inceleme başlatıldı.",
-      "focusKeyword": "karavanda iki erkek cesedi"
-    },
-    {
-      "title": "Polonya’da siber saldırı uyarısı: Yakıt ve nakit para bulundurun",
-      "srcTitles": [
-        "Polonya'da vatandaşlara siber saldırılara karşı yakıt ve nakit para bulundurma çağrısı",
-        "Polonya’da vatandaşlara siber saldırı uyarısı! “Yakıt ve nakit para bulundurun”",
-        "Polonya'da vatandaşlara siber saldırılara karşı yakıt ve nakit para bulundurma çağrısı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi-967668.html",
-        "https://www.sabah.com.tr/dunya/polonyada-vatandaslara-siber-saldiri-uyarisi-yakit-ve-nakit-para-bulundurun-7728105",
-        "https://www.aa.com.tr/tr/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi/4168946"
-      ],
-      "ts": 1798045331043,
-      "score": 80,
-      "originality": 11,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Polonya Enerji Bakan Yardımcısı Piotr Maslowski, artan siber saldırılar nedeniyle Noel ve yılbaşı döneminde vatandaşları yakıt depolarını doldurmaya v",
-      "focusKeyword": "Polonya siber saldırı uyarısı"
-    },
-    {
       "title": "Çaykur Rizespor Türkiye Kupası'nda Son 16'ya Çıktı",
       "srcTitles": [
         "Çaykur Rizespor Türkiye Kupası'ndaki altı gollü maçta turu geçti!",
@@ -12777,6 +12715,66 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/rusya-ukrayna-esir-takas-kapsamnda-700.html",
       "metaDescription": "Rusya Ukrayna esir takası kapsamında 350 Rus ve 350 Ukraynalı asker serbest bırakıldı. ABD ve BAE arabuluculuğunda 700 esir takas edildi.",
       "focusKeyword": "Rusya Ukrayna esir takası"
+    },
+    {
+      "title": "Dünya Nüfusu Yeni Yılda 8,34 Milyara Ulaşacak",
+      "srcTitles": [
+        "Dünya nüfusunun yeni yıla yaklaşık 8,34 milyarla girmesi bekleniyor",
+        "Dünya nüfusunun yeni yıla yaklaşık 8,34 milyarla girmesi bekleniyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/dunya-nufusunun-yeni-yila-yaklasik-834-milyarla-girmesi-bekleniyor-968487.html",
+        "https://www.aa.com.tr/tr/dunya/dunya-nufusunun-yeni-yila-yaklasik-8-34-milyarla-girmesi-bekleniyor/4175901"
+      ],
+      "ts": 1798641091957,
+      "score": 75,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Alman Dünya Nüfusu Vakfı (DSW) tarafından yayımlanan rapora göre, dünya nüfusunun yeni yıla yaklaşık 8,34 milyar kişiyle girmesi bekleniyor.",
+      "focusKeyword": "dünya nüfusu"
+    },
+    {
+      "title": "İsviçre, ABD ve Küba Arasında Diplomatik Arabuluculuğa Hazır",
+      "srcTitles": [
+        "İsviçre, talep halinde ABD ile Küba arasında diplomatik girişimlerde bulunmaya hazır",
+        "İsviçre, talep halinde ABD ile Küba arasında diplomatik girişimlerde bulunmaya hazır"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir/4175910",
+        "https://www.trthaber.com/haber/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir-968480.html"
+      ],
+      "ts": 1798641111118,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/isvicre-abd-ve-kuba-arasnda-diplomatik.html",
+      "metaDescription": "İsviçre, ABD'nin Küba'ya gerçekleştirdiği askeri saldırı sonrası taraflara itidal çağrısında bulunarak diplomatik girişimlere hazır olduğunu duyurdu.",
+      "focusKeyword": "İsviçre"
+    },
+    {
+      "title": "Microsoft AI CEO'su Mustafa Süleyman'dan 2027 Öngörüleri",
+      "srcTitles": [
+        "Microsoft AI CEO'sundan 2027 için 15 ürkütücü öngörü",
+        "Microsoft AI CEO'sundan 2027 öngörüsü"
+      ],
+      "links": [
+        "https://www.bloomberght.com/microsoft-ai-ceosundan-2027-icin-15-urkutucu-ongoru-3799254",
+        "https://www.haberturk.com/ekonomi/microsoft-ai-ceo-sundan-2027-ongorusu-3938847"
+      ],
+      "ts": 1798641116341,
+      "score": 95,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/microsoft-ai-ceosu-mustafa-suleymandan.html",
+      "metaDescription": "Microsoft AI CEO'su Mustafa Süleyman, 2027 yılına dair yapay zeka öngörülerini paylaştı. İş gücü, tıp ve güvenlik alanlarındaki gelişmeler dikkat çeki",
+      "focusKeyword": "yapay zeka"
     }
   ],
   "skipped": [
