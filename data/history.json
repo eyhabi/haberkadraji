@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Japonya, Fukuşima Santrali Takvimini 2027'de Değiştirecek",
-      "srcTitles": [
-        "Japonya, Fukuşima santralinin devreden çıkarılması takvimini 2027'de revize edecek",
-        "Japonya, Fukuşima santralinin devreden çıkarılması takvimini 2027'de revize edecek"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek/4167432",
-        "https://www.trthaber.com/haber/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek-967499.html"
-      ],
-      "ts": 1797951927917,
-      "score": 75,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Japonya hükümeti, 2011'deki afette zarar gören Fukuşima Dai-içi NGS'nin devreden çıkarılma takvimini 2027 yılında revize edecek.",
-      "focusKeyword": "Fukuşima santralinin devreden çıkarılması"
-    },
-    {
-      "title": "TikTok Türkiye Ekonomik Etki Raporu: 2,5 Milyar Dolar GSYH Katkısı",
-      "srcTitles": [
-        "TikTok’tan Ekonomik ve Sosyal Etki Raporu",
-        "TikTok Türkiye Etkisi Ekonomik ve Sosyal Etki Raporu yayımlandı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/tiktok-un-turkiye-deki-ilk-ekonomik-ve-sosyal-etki-raporu-yayimlandi-3936977",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/tiktok-turkiye-etkisi-ekonomik-ve-sosyal-etki-raporu-yayimlandi/4167130"
-      ],
-      "ts": 1797952062418,
-      "score": 100,
-      "originality": 20,
-      "provider": "openrouter",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "TikTok Türkiye Ekonomik Etki Raporu yayımlandı; platform GSYH'ye 2,5 milyar dolar katkı sağladı ve 33 bin istihdamı destekledi.",
-      "focusKeyword": "TikTok Türkiye Ekonomik Etki Raporu"
-    },
-    {
-      "title": "Kemer Country Tenis Kulübü 2026 Sezonu Tamamlandı",
-      "srcTitles": [
-        "2026 Yılı Şampiyonları Kemer Country Tenis Kulübü’nde ödüllerini aldı",
-        "2026 Yılı Şampiyonları Kemer Country Tenis Kulübü’nde ödüllerini aldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/tenis/2026-yili-sampiyonlari-kemer-country-tenis-kulubunde-odullerini-aldi-3510783",
-        "https://www.hurriyet.com.tr/sporarena/2026-yili-sampiyonlari-kemer-country-tenis-kulubunde-odullerini-aldi-43423211"
-      ],
-      "ts": 1797952220100,
-      "score": 75,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Privia Ayın Oyuncusu Tenis Turnuvası 2026 sezonu Kemer Country Tenis Kulübü'nde düzenlenen ödül töreniyle sona erdi. Şampiyonlar belli oldu.",
-      "focusKeyword": "Kemer Country Tenis Kulübü"
-    },
-    {
-      "title": "Adana 01 FK - Amedspor maçı ne zaman, saat kaçta ve hangi kanalda?",
-      "srcTitles": [
-        "ADANA 01- AMED HANGİ KANALDA? ADANA 01- AMED CANLI ŞİFRESİZ İZLE! Adana 01 FK - Amedspor Maçı Ne Zaman, Saat Kaçta? Ziraat Türkiye Kupası Canlı Yayın Bilgileri",
-        "Adana 01 - Amedspor Maçı Hangi Kanalda? Saat Kaçta? Ne Zaman?"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/adana-01-amed-hangi-kanalda-adana-01-amed-canli-sifresiz-izle-adana-01-fk-amedspor-maci-ne-zaman-saat-kacta-ziraat-turkiye-3510669",
-        "https://www.habergazetesi.com.tr/adana-01-amedspor-maci-hangi-kanalda-saat-kacta-ne-zaman"
-      ],
-      "ts": 1797952227050,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/adana-01-fk-amedspor-mac-ne-zaman-saat.html",
-      "metaDescription": "Ziraat Türkiye Kupası 5. eleme turunda Adana 01 FK ile Amedspor maçı ne zaman, saat kaçta ve hangi kanalda canlı yayınlanacak? İşte detaylar.",
-      "focusKeyword": "Adana 01 FK - Amedspor maçı"
-    },
-    {
-      "title": "Belçika'da Eğitim Teknolojileri Şirketi Signpost'a Siber Saldırı",
-      "srcTitles": [
-        "Belçika'daki siber saldırı dalgasında bu kez eğitim teknolojileri şirketi Signpost hedef alındı",
-        "Belçika'daki siber saldırı dalgasında bu kez eğitim teknolojileri şirketi Signpost hedef alındı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291",
-        "https://www.trthaber.com/haber/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi-967486.html"
-      ],
-      "ts": 1797955712880,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Belçika'da son dönemdeki siber saldırı dalgasında eğitim teknolojileri şirketi Signpost hedef alındı. Kişisel verilerin sızdırıldığı öne sürüldü.",
-      "focusKeyword": "Signpost"
-    },
-    {
       "title": "Antalya'da Yeni Kavşaklar Hizmete Girdi: Yol 1 Dakikaya İndi",
       "srcTitles": [
         "10 dakikalık yol 1 dakikaya düştü! Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
@@ -12803,6 +12703,122 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Kuzey Kore lideri Kim Jong-un, ABD'nin Küba'ya yönelik saldırısını barbarca olarak nitelendirirken, Donald Trump'a karşı iyi hisler beslediğini vurgul",
       "focusKeyword": "Kim Jong-un"
+    },
+    {
+      "title": "Milli Savunma Bakanlığı duyurdu: S-400'ler Türkiye'den ayrıldı",
+      "srcTitles": [
+        "SON DAKİKA... MSB açıkladı: S-400'ler Türkiye'den ayrıldı",
+        "MSB doğruladı: S-400'ler Türkiye'den ayrıldı, ABD'ye mektup gönderildi",
+        "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+        "MSB: S-400'ler ülkemizden ayrıldı",
+        "MSB: S-400 sistemleri Türkiye'den ayrıldı, ABD'ye mektup gitti",
+        "Son dakika... MSB duyurdu: S-400'ler ülkemizden ayrıldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-msb-acikladi-s-400ler-turkiyeden-ayrildi-3517256",
+        "https://tr.euronews.com/2026/12/30/msb-dogruladi-s-400ler-turkiyeden-ayrildi-abdye-mektup-gonderildi",
+        "https://www.haberturk.com/gundem/son-dakika-msb-s-400-sistemleri-turkiyeden-ayrildi-3938883",
+        "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239",
+        "https://www.dunya.com/gundem/msb-s-400-sistemleri-turkiyeden-ayrildi-abdye-mektup-gitti-haberi-852637",
+        "https://www.hurriyet.com.tr/gundem/son-dakika-msb-duyurdu-s-400ler-ulkemizden-ayrildi-43431572"
+      ],
+      "ts": 1798619487033,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/milli-savunma-bakanlg-duyurdu-s-400ler.html",
+      "metaDescription": "Milli Savunma Bakanlığı, S-400 sistemlerinin Türkiye'den ayrıldığını ve ABD'ye mektup gönderildiğini duyurdu. Detaylar perşembe günü açıklanacak.",
+      "focusKeyword": "S-400"
+    },
+    {
+      "title": "Kasım ayı işsizlik rakamları açıklandı: İşsizlik yüzde 9,3 oldu",
+      "srcTitles": [
+        "SON DAKİKA | Kasım ayı iş gücü rakamları belli oldu",
+        "Kasım ayı işsizlik rakamları",
+        "Kasım ayı işsizlik rakamları açıklandı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/son-dakika-kasim-ayi-is-gucu-rakamlari-belli-oldu-3517175",
+        "https://www.haberturk.com/gundem/kasim-ayi-issizlik-rakamlari-3938878",
+        "https://www.trthaber.com/haber/ekonomi/kasim-ayi-issizlik-rakamlari-aciklandi-968399.html"
+      ],
+      "ts": 1798619492642,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kasm-ay-issizlik-rakamlar-ackland.html",
+      "metaDescription": "Türkiye İstatistik Kurumu tarafından açıklanan Kasım 2026 işsizlik rakamlarına göre işsizlik oranı bir önceki aya kıyasla 0,9 puan artış gösterdi.",
+      "focusKeyword": "işsizlik rakamları"
+    },
+    {
+      "title": "Arap Birliği’nden Bölgesel Çatışmalar İçin Ateşkes Önerisi",
+      "srcTitles": [
+        "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
+        "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi",
+        "Arap Birliği, bölgedeki çatışma alanlarında ramazan boyunca ateşkes önerdi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-1757937",
+        "https://www.aa.com.tr/tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi/4175319",
+        "https://www.trthaber.com/haber/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-968407.html"
+      ],
+      "ts": 1798619502321,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/arap-birliginden-bolgesel-catsmalar.html",
+      "metaDescription": "Arap Birliği, 8 Şubat 2027 tarihinden itibaren geçerli olmak üzere bölgedeki birçok çatışma alanını kapsayan kapsamlı bir ateşkes önerisinde bulundu.",
+      "focusKeyword": "Arap Birliği"
+    },
+    {
+      "title": "Fon soruşturmasında tahliye: Eski BDDK Daire Başkanı serbest",
+      "srcTitles": [
+        "Fon soruşturmasında yeni gelişme: Eski BDDK 4. Daire Başkanı Taş dahil 4 şüpheli tahliye edildi",
+        "Fon soruşturmasında yeni gelişme. Eski BDDK 4. Daire Başkanı Taş dahil 4 şüpheli tahliye edildi",
+        "Son dakika... Fon vurgununda yeni gelişme: Eski BDDK 4. Daire Başkanı Mustafa Alper Taş dahil 4 kişi tahliye edildi!"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261230/fon-sorusturmasinda-yeni-gelisme-eski-bddk-4-daire-baskani-tas-dahil-4-supheli-tahliye-edildi-1111357392.html",
+        "https://www.ntv.com.tr/turkiye/fon-sorusturmasinda-yeni-gelisme-eski-bddk-4-daire-baskani-tas-dahil-4-supheli-tahliye-edildi-1757909",
+        "https://www.cumhuriyet.com.tr/siyaset/son-dakika-fon-vurgununda-yeni-gelisme-eski-bddk-4-daire-baskani-mustafa-alper-tas-dahil-4-kisi-tahliye-edildi-2569214"
+      ],
+      "ts": 1798619519392,
+      "score": 100,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/fon-sorusturmasnda-tahliye-eski-bddk.html",
+      "metaDescription": "Fon soruşturmasında aralarında eski BDDK 4. Daire Başkanı Mustafa Alper Taş'ın da bulunduğu 4 şüpheli tahliye edildi.",
+      "focusKeyword": "Fon soruşturması"
+    },
+    {
+      "title": "Türk-İş Aralık 2026 Açlık Sınırı ve Yoksulluk Sınırı",
+      "srcTitles": [
+        "Türk-İş açıkladı: Açlık sınırı 40 bin TL'ye yaklaştı",
+        "Türk-İş açlık sınırı 39 bin 801 TL'ye yükseldi",
+        "TÜRK-İŞ açıkladı: Açlık ve yoksulluk sınırı belli oldu"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/turk-is-acikladi-aclik-siniri-40-bin-tl-ye-yaklasti-3938874",
+        "https://www.bloomberght.com/turk-is-aclik-siniri-39-bin-801-tl-ye-yukseldi-3799235",
+        "https://www.dunya.com/ekonomi/turk-is-acikladi-aclik-ve-yoksulluk-siniri-belli-oldu-haberi-852630"
+      ],
+      "ts": 1798619532998,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turk-is-aralk-2026-aclk-snr-ve.html",
+      "metaDescription": "Türk-İş'in Aralık 2026 araştırmasına göre açlık sınırı 39.801 TL, yoksulluk sınırı ise 129.646 TL oldu. Asgari ücret açlık sınırının altında kaldı.",
+      "focusKeyword": "açlık sınırı"
     }
   ],
   "skipped": [
