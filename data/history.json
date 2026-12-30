@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "title": "Büyükelçilik görev değişiklikleri duyuruldu: Yeni atamalar açıklandı",
-      "srcTitles": [
-        "Bakan Fidan bazı büyükelçilikler için yeni görevleri tebliğ etti",
-        "Bakan Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti",
-        "Dışişleri Bakanı Fidan, bazı büyükelçilikler için yeni görevleri tebliğ etti"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html",
-        "https://www.sabah.com.tr/gundem/2026/12/23/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti",
-        "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012"
-      ],
-      "ts": 1798054325666,
-      "score": 85,
-      "originality": 0,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/buyukelcilik-gorev-degisiklikleri.html",
-      "metaDescription": "23 Aralık 2026'da Dışişleri Bakanı Hakan Fidan, Ankara’da büyükelçilik görev değişikliklerini açıkladı; Paris, Londra, Berlin gibi yeni büyükelçiler a",
-      "focusKeyword": "büyükelçilik görev değişiklikleri"
-    },
-    {
       "title": "Corendon Alanyaspor Ziraat Türkiye Kupası'nda Son 16'ya Yükseldi",
       "srcTitles": [
         "Alanyaspor kupada son 16'ya yükseldi",
@@ -12783,6 +12761,30 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi görülmemiş bir siber saldırı dalgasıyla karşı karşıya olduğunu ve savunma kapasitesinin zorlandığını",
       "focusKeyword": "siber saldırı"
+    },
+    {
+      "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi yapıldı",
+      "srcTitles": [
+        "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+        "İstanbul'da metro seferlerine yılbaşı düzenlemesi",
+        "İstanbul'da 9 metro hattı yılbaşı gecesi sabaha kadar çalışacak",
+        "İstanbul'da yılbaşı gecesi 9 metro hattında seferler sabaha kadar sürecek"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/istanbulda-metroya-yilbasi-duzenlemesi-bazi-seferler-sabaha-kadar-surecek-1758042",
+        "https://www.trthaber.com/haber/turkiye/istanbulda-metro-seferlerine-yilbasi-duzenlemesi-968506.html",
+        "https://www.dunya.com/gundem/istanbulda-9-metro-hatti-yilbasi-gecesi-sabaha-kadar-calisacak-haberi-852699",
+        "https://www.sabah.com.tr/yasam/istanbulda-yilbasi-gecesi-9-metro-hattinda-seferler-sabaha-kadar-surecek-7733001"
+      ],
+      "ts": 1798660888918,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul'da yılbaşı gecesi 9 metro hattı sabaha kadar hizmet verecek. 1 Ocak'ta toplu ulaşım kullanımı hakkında detayları inceleyebilirsiniz.",
+      "focusKeyword": "İstanbul'da metro seferlerine yılbaşı düzenlemesi"
     }
   ],
   "skipped": [
