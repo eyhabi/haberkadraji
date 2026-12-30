@@ -1,52 +1,6 @@
 {
   "items": [
     {
-      "title": "Dışişleri Bakanı Fidan, Türk Diplomasi Tarihi Sergisi'ni Gezdi",
-      "srcTitles": [
-        "Dışişleri Bakanı Fidan, Türk Diplomasi Tarihi Sergisi'ni ziyaret etti",
-        "Bakan Fidan, Türk Diplomasi Tarihi Sergisi’ni ziyaret etti",
-        "Bakan Fidan, Türk Diplomasi Tarihi Sergisi’ni ziyaret etti"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/kultur/disisleri-bakani-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti/4169076",
-        "https://www.hurriyet.com.tr/gundem/bakan-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti-43424707",
-        "https://www.trthaber.com/foto-galeri/bakan-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti/79587.html"
-      ],
-      "ts": 1798050763494,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Cumhurbaşkanlığı Millet Kütüphanesi'nde yer alan Türk Diplomasi Tarihi Sergisi'ni ziyaret ederek incelemelerde bulundu.",
-      "focusKeyword": "Türk Diplomasi Tarihi Sergisi"
-    },
-    {
-      "title": "Fransa'da cumhurbaşkanı seçim tarihleri değiştirildi",
-      "srcTitles": [
-        "Fransa'da cumhurbaşkanı seçiminin yeni tarihleri 11 ve 25 Nisan olarak belirlendi",
-        "Fransa'da cumhurbaşkanı seçiminin tarihleri öne çekildi",
-        "Fransa’da, cumhurbaşkanı seçiminin yeni tarihleri belirlendi!",
-        "Fransa'da cumhurbaşkanı seçiminin yeni tarihleri 11 ve 25 Nisan olarak belirlendi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi-967672.html",
-        "https://www.bloomberght.com/fransa-da-cumhurbaskani-seciminin-tarihleri-one-cekildi-3798668",
-        "https://www.sabah.com.tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-belirlendi-7728096",
-        "https://www.aa.com.tr/tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi/4168940"
-      ],
-      "ts": 1798052494461,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fransada-cumhurbaskan-secim-tarihleri.html",
-      "metaDescription": "Fransa'da gelecek yıl düzenlenecek cumhurbaşkanı seçim tarihleri muhalefet itirazları ve müzakereler sonucunda 11 ve 25 Nisan olarak güncellendi.",
-      "focusKeyword": "Fransa'da cumhurbaşkanı seçim tarihleri"
-    },
-    {
       "title": "İsrail Dinleme Skandalı: Miçotakis'in Yeğeni Gözaltı Kararı",
       "srcTitles": [
         "İsrail bağlantılı dinleme skandalında Yunanistan Başbakanı Miçotakis'in yeğenine gözaltı kararı",
@@ -12771,6 +12725,52 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/alfred-schreuder-club-brugge-teknik.html",
       "metaDescription": "Kasımpaşa'nın teknik direktörü Alfred Schreuder, Belçika ekibi Club Brugge ile anlaştı. Lacivert-beyazlı ekipte sezonun ikinci ayrılığı yaşandı.",
       "focusKeyword": "Alfred Schreuder"
+    },
+    {
+      "title": "2026 Yılında CİMER'e 7 Milyon 525 Bin Başvuru Yapıldı",
+      "srcTitles": [
+        "CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı",
+        "CİMER'e 7 milyon 525 bin başvuru yapıldı",
+        "İletişim Başkanlığı açıkladı… CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı",
+        "CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı",
+        "CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/cimere-2026da-7-milyon-525-bin-basvuru-yapildi-7732916",
+        "https://www.trthaber.com/haber/gundem/cimere-7-milyon-525-bin-basvuru-yapildi-968494.html",
+        "https://www.hurriyet.com.tr/gundem/iletisim-baskanligi-acikladi-cimere-2026da-7-milyon-525-bin-basvuru-yapildi-43432386",
+        "https://www.aa.com.tr/tr/gundem/cimere-2026da-7-milyon-525-bin-basvuru-yapildi/4176041",
+        "https://www.haberler.com/guncel/cimer-e-2026-da-7-milyon-525-bin-basvuru-yapildi-20576611-haberi/"
+      ],
+      "ts": 1798646488829,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2026-ylnda-cimere-7-milyon-525-bin.html",
+      "metaDescription": "İletişim Başkanlığı verilerine göre 2026 yılında CİMER'e 7 milyon 525 bin başvuru yapıldı. Başvuru sayıları ve detaylar haberimizde.",
+      "focusKeyword": "CİMER"
+    },
+    {
+      "title": "Gazze'de İsrail saldırılarında ölen kadın sayısı 12 bin 500'ü aştı",
+      "srcTitles": [
+        "Filistin Kadın İşleri Bakanlığı: İsrail, Ekim 2023'ten bu yana Gazze'de 12 bin 500'den fazla kadını öldürdü",
+        "Filistin Kadın İşleri Bakanlığı: İsrail, Ekim 2023'ten bu yana Gazze'de 12 bin 500'den fazla kadını öldürdü"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/filistin-kadin-isleri-bakanligi-israil-ekim-2023ten-bu-yana-gazzede-12-bin-500den-fazla-kadini-oldurdu-968497.html",
+        "https://www.aa.com.tr/tr/dunya/filistin-kadin-isleri-bakanligi-israil-ekim-2023ten-bu-yana-gazzede-12-bin-500den-fazla-kadini-oldurdu-/4176042"
+      ],
+      "ts": 1798646498377,
+      "score": 80,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Filistin Kadın İşleri Bakanlığı raporuna göre İsrail'in Gazze saldırılarında 12 bin 500'den fazla kadın öldü, yaklaşık 1 milyon kişi yerinden edildi.",
+      "focusKeyword": "İsrail saldırılarında ölen kadın sayısı"
     }
   ],
   "skipped": [
