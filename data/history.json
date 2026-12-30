@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Ümraniye'de Alışveriş Merkezinde Yangın Çıktı",
-      "srcTitles": [
-        "Ümraniye'de alışveriş merkezinde yangın: Yurttaşlar tahliye edildi",
-        "Ümraniye'de alışveriş merkezinde yangın"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/umraniye-de-alisveris-merkezinde-yangin-yurttaslar-tahliye-edildi-2567605",
-        "https://www.trthaber.com/haber/turkiye/umraniyede-alisveris-merkezinde-yangin-967679.html"
-      ],
-      "ts": 1798052749359,
-      "score": 85,
-      "originality": 18,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul Ümraniye'de bir alışveriş merkezinde yangın çıktı. Yangın itfaiye ekiplerince söndürülürken, müşteriler ve çalışanlar tahliye edildi.",
-      "focusKeyword": "Ümraniye'de Alışveriş Merkezinde Yangın"
-    },
-    {
       "title": "Ali Yüksel Yeniden Refah Partisi'nden istifa etti",
       "srcTitles": [
         "Yeniden Refah Partisi'nde istifa: Konya Milletvekili Ali Yüksel'in yeni adresi belli oldu",
@@ -12777,6 +12757,30 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Cumhurbaşkanı Erdoğan ve MHP lideri Bahçeli, kızı Mizgin Türk'ü kaybeden Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü telefonla arayarak başsağlığı",
       "focusKeyword": "Ahmet Türk"
+    },
+    {
+      "title": "İran, savaşlarda zarar gören tüm havalimanlarını açtı",
+      "srcTitles": [
+        "İran, hasar gören havalimanlarının yeniden açıldığını duyurdu",
+        "İran, tüm havalimanlarının yeniden hizmete açıldığını duyurdu",
+        "İran, savaşlarda hasar gören tüm havalimanlarının yeniden hizmete açıldığını duyurdu",
+        "İran, savaşlarda hasar gören tüm havalimanlarının yeniden hizmete açıldığını duyurdu"
+      ],
+      "links": [
+        "https://www.bloomberght.com/iran-hasar-goren-havalimanlarinin-yeniden-acildigini-duyurdu-3799267",
+        "https://www.sabah.com.tr/dunya/iran-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu-7732932",
+        "https://www.trthaber.com/haber/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu-968495.html",
+        "https://www.aa.com.tr/tr/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu/4176020"
+      ],
+      "ts": 1798657287267,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/iran-savaslarda-zarar-goren-tum.html",
+      "metaDescription": "İran, ABD ve İsrail saldırılarında hasar gören havalimanlarının onarılarak yeniden hizmet vermeye başladığını duyurdu.",
+      "focusKeyword": "havalimanı"
     }
   ],
   "skipped": [
@@ -12905,7 +12909,9 @@
     "https://www.donanimhaber.com/yurt-disi-telefonlarin-2027-trt-bandrol-ucreti-aciklandi--214846",
     "https://www.webtekno.com/yurt-disi-telefon-bilgisayarlarda-2027-bandrol-ucreti-h231445.html",
     "https://www.trthaber.com/haber/turkiye/organize-suclarla-mucadele-operasyonlarinda-81-supheli-tutuklandi-968474.html",
-    "https://www.aa.com.tr/tr/gundem/7-ildeki-organize-suclarla-mucadele-operasyonlarinda-81-supheli-tutuklandi/4175823"
+    "https://www.aa.com.tr/tr/gundem/7-ildeki-organize-suclarla-mucadele-operasyonlarinda-81-supheli-tutuklandi/4175823",
+    "https://www.cnnturk.com/turkiye/valilik-duyurdu-karsta-egitime-kar-engeli-3517625",
+    "https://www.trthaber.com/haber/turkiye/karsta-egitime-kar-engeli-968507.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
