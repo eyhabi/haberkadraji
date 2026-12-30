@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "title": "ABD'den Orta Doğu'daki Vatandaşlarına Seyahat Uyarısı",
-      "srcTitles": [
-        "ABD'den Orta Doğu'daki vatandaşlarına seyahat uyarısı",
-        "ABD'den Orta Doğu'daki vatandaşlarına güvenlik ve seyahat uyarısı",
-        "ABD'den Orta Doğu'daki vatandaşlarına güvenlik ve seyahat uyarısı"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/abd-den-orta-dogu-daki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-3937044",
-        "https://www.hurriyet.com.tr/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-43423447",
-        "https://www.dunya.com/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-haberi-851888"
-      ],
-      "ts": 1797964285606,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abdden-orta-dogudaki-vatandaslarna.html",
-      "metaDescription": "ABD, artan silahlı saldırı tehditleri nedeniyle Orta Doğu'daki vatandaşlarına yönelik güvenlik ve seyahat uyarısı yayımladı.",
-      "focusKeyword": "seyahat uyarısı"
-    },
-    {
-      "title": "2027 Asgari Ücret ve Yeni Ödeme Kalemleri Belli Oldu",
-      "srcTitles": [
-        "2027 İŞSİZLİK MAAŞI NE KADAR? Asgari ücret ile belli oldu! İşsizlik maaşı kaç TL oldu?",
-        "2027 KIDEM TAZMİNATI NE KADAR? Asgari ücret ile belli oldu! Kıdem tazminatı kaç TL oldu?",
-        "2027 STAJYER ÜCRETİ NE KADAR? Asgari ücret ile belli oldu! Stajyer ücreti kaç TL oldu?",
-        "2027 ASKERLİK VE DOĞUM BORÇLANMASINDA NE KADAR OLDU? Asgari ücret ile belli oldu! Askerlik ve doğum borçlanması kaç TL?",
-        "2027 asgari ücret ne kadar oldu? Asgari ücrete yüzde kaç zam geldi?"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/2027-issizlik-maasi-ne-kadar-asgari-ucret-ile-belli-oldu-issizlik-maasi-kac-tl-oldu-3510858",
-        "https://www.cnnturk.com/ekonomi/2027-kidem-tazminati-ne-kadar-asgari-ucret-ile-belli-oldu-kidem-tazminati-kac-tl-oldu-3510859",
-        "https://www.cnnturk.com/ekonomi/2027-stajyer-ucreti-ne-kadar-asgari-ucret-ile-belli-oldu-stajyer-ucreti-kac-tl-oldu-3510860",
-        "https://www.cnnturk.com/ekonomi/2027-askerlik-ve-dogum-borclanmasinda-ne-kadar-oldu-asgari-ucret-ile-belli-oldu-askerlik-ve-dogum-borclanmasi-kac-tl-3510862",
-        "https://www.cumhuriyet.com.tr/ekonomi/2027-asgari-ucret-ne-kadar-oldu-asgari-ucrete-yuzde-kac-zam-geldi-2567199"
-      ],
-      "ts": 1797964298972,
-      "score": 100,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "2027 yılı asgari ücret zammı sonrasında işsizlik maaşı, kıdem tazminatı, stajyer ücreti ile askerlik ve doğum borçlanması tutarları güncellendi.",
-      "focusKeyword": "2027 asgari ücret"
-    },
-    {
-      "title": "İtalya Savunma Bakanlığından Eurofighter Uçak Yalanlaması",
-      "srcTitles": [
-        "İtalya Savunma Bakanlığı, \"Ukrayna'ya Eurofighter uçakları göndereceği\" haberini yalanladı",
-        "İtalya Savunma Bakanlığı, Ukrayna'ya Eurofighter uçağı gönderme iddiasını yalanladı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/italya-savunma-bakanligi-ukraynaya-eurofighter-ucaklari-gonderecegi-haberini-yalanladi-43423463",
-        "https://www.haberler.com/guncel/italya-savunma-bakanligi-ukrayna-ya-eurofighter-20551854-haberi/"
-      ],
-      "ts": 1797964307677,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/italya-savunma-bakanlgndan-eurofighter.html",
-      "metaDescription": "İtalya Savunma Bakanlığı, Ukrayna'ya Eurofighter savaş uçakları gönderileceği yönündeki iddiaları resmi bir açıklamayla kesin bir dille yalanladı.",
-      "focusKeyword": "Eurofighter"
-    },
-    {
-      "title": "Diego Maradona'nın ölümüne ilişkin davada karar açıklandı",
-      "srcTitles": [
-        "Diego Maradona'nın ölümüyle ilgili davada karar çıktı",
-        "Maradona'nın ölümüyle ilgili davada karar çıktı!",
-        "Diego Armando Maradona'nın ölümü ile ilgili davada karar çıktı!"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753",
-        "https://www.haberturk.com/spor/diego-maradona-nin-olumuyle-ilgili-davada-karar-cikti-3937048",
-        "https://www.cumhuriyet.com.tr/spor/diego-armando-maradona-nin-olumu-ile-ilgili-davada-karar-cikti-2567279"
-      ],
-      "ts": 1797966102635,
-      "score": 85,
-      "originality": 27,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Arjantinli futbol efsanesi Diego Maradona'nın 2020 yılında hayatını kaybetmesiyle ilgili görülen davada sağlık ekibinden altı kişi mahkum edildi.",
-      "focusKeyword": "Diego Maradona"
-    },
-    {
-      "title": "S&P Global, Nvidia'nın Kredi Notunu AA-'ye Düşürdü",
-      "srcTitles": [
-        "S&P, Nvidia'nın kredi notunu düşürdü",
-        "S&P Global, Nvidia'nın kredi notunu düşürdü",
-        "S&P, Nvidia'nın kredi notunu düşürdü"
-      ],
-      "links": [
-        "https://www.bloomberght.com/s-p-nvidia-nin-kredi-notunu-dusurdu-3798539",
-        "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724",
-        "https://www.dunya.com/sirketler/sp-nvidianin-kredi-notunu-dusurdu-haberi-851892"
-      ],
-      "ts": 1797966116560,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/s-global-nvidiann-kredi-notunu-aa-ye.html",
-      "metaDescription": "S&P Global Ratings, iç kontrol eksiklikleri ve süren soruşturmalar nedeniyle Nvidia kredi notunu AA'dan AA-'ye düşürdü ve görünümü negatif belirledi.",
-      "focusKeyword": "Nvidia kredi notu"
-    },
-    {
       "title": "Antalya'da 3 yeni kavşak ulaşıma açıldı",
       "srcTitles": [
         "Antalya'ya 3 yeni kavşak",
@@ -12813,6 +12701,112 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/futbol-dunyasnda-2026-yl-kupa-zaferleri.html",
       "metaDescription": "Futbol dünyasında 2026 yılı kupa zaferleri, astronomik transferler ve Ronaldo, Messi ile Neymar'ın milli takım vedalarıyla geride kaldı.",
       "focusKeyword": "Futbol dünyasında 2026 yılı"
+    },
+    {
+      "title": "Erhan Karaal davasında karar: 9 sanık tahliye edildi",
+      "srcTitles": [
+        "İBB yöneticisi Erhan Karaal'ın kaçırılması davasında 9 tahliye",
+        "İBB yöneticisi Erhan Karaal’ın kaçırılması davasında 9 sanık tahliye edildi",
+        "Karaal'ın kaçırılması davasında 9 tahliye"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/ibb-yoneticisi-erhan-karaalin-kacirilmasi-davasinda-9-tahliye-1757978",
+        "https://www.cumhuriyet.com.tr/turkiye/ibb-yoneticisi-erhan-karaal-in-kacirilmasi-davasinda-9-sanik-tahliye-edildi-2569254",
+        "https://www.haberturk.com/gundem/erhan-karaal-in-kacirilmasina-iliskin-davada-9-sanik-tahliye-edildi-3938929"
+      ],
+      "ts": 1798624884688,
+      "score": 85,
+      "originality": 18,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İBB Kültür AŞ Genel Müdür Yardımcısı Erhan Karaal'ın kaçırılması davasında mahkeme 9 sanığın tahliyesine karar verdi.",
+      "focusKeyword": "Erhan Karaal"
+    },
+    {
+      "title": "TDK 2026 Yılının Kelimesini Belirledi: İşte Yılın Kelimesi Gerçeklik",
+      "srcTitles": [
+        "TDK'nin 2026 yılının kelimesi 'gerçeklik' seçildi, Bakan Ersoy seçimi anlamlı buldu",
+        "Bakan Ersoy duyurdu! 2026 yılının kelimesi “gerçeklik” oldu",
+        "Bakan Ersoy duyurdu! 2026 yılının kelimesi “Gerçeklik” oldu"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/tdk-nin-2026-yilinin-kelimesi-gerceklik-secildi-20575332-haberi/",
+        "https://www.sabah.com.tr/gundem/2026/12/30/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu",
+        "https://www.hurriyet.com.tr/gundem/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu-43431820"
+      ],
+      "ts": 1798624891904,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tdk-2026-ylnn-kelimesini-belirledi-iste.html",
+      "metaDescription": "TDK ve İLAUM iş birliğiyle düzenlenen halk oylamasında 2026 yılının kelimesi gerçeklik seçildi. Bakan Ersoy, bu seçimin doğru bilgiye duyulan ihtiyacı",
+      "focusKeyword": "gerçeklik"
+    },
+    {
+      "title": "Fransa Ulusal Meclisi'nin internet sitesi siber saldırıya uğradı",
+      "srcTitles": [
+        "Fransa'da Ulusal Meclis'in internet sitesi siber saldırıya uğradı",
+        "Fransa'da Ulusal Meclis'in internet sitesi siber saldırıya uğradı",
+        "Fransa'da Ulusal Meclis ve genel seçim siteleri siber saldırıya uğradı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi-968441.html",
+        "https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593",
+        "https://tr.euronews.com/2026/12/30/fransa-ulusal-meclis-siteleri-milletvekili-secimleriyle-birlikte-hedef-alindi"
+      ],
+      "ts": 1798624898307,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fransa'da Ulusal Meclis ve seçim siteleri siber saldırıya uğradı. Siteler geçici olarak kapatılırken, yetkililer veri hırsızlığı bulgusuna rastlamadı.",
+      "focusKeyword": "Fransa Ulusal Meclisi"
+    },
+    {
+      "title": "Moğolistan'ın En Üst Düzey Budist Lideri 11 Yaşındaki Çocuk Oldu",
+      "srcTitles": [
+        "11 yaşındaki çocuk, Moğolistan'ın en üst düzey Budist lideri oldu",
+        "11 yaşındaki çocuk Moğolistan'ın en büyük Budist lideri oldu"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/galeri-11-yasindaki-cocuk-mogolistanin-en-ust-duzey-budist-lideri-oldu-1757976",
+        "https://www.bbc.com/turkce/articles/c68xx4yql5l1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "ts": 1798625072044,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/mogolistann-en-ust-duzey-budist-lideri.html",
+      "metaDescription": "ABD doğumlu 11 yaşındaki A. Altannar, Ulan Batur'da düzenlenen törenle Moğolistan'ın en üst düzey Budist lideri olarak tahta oturdu.",
+      "focusKeyword": "Moğolistan'ın en üst düzey Budist lideri"
+    },
+    {
+      "title": "Antalya'da Halı Saha Maçında Kalp Krizi Geçiren Kişi Öldü",
+      "srcTitles": [
+        "Antalya'da halı saha maçında kalp krizi geçiren kişi hayatını kaybetti",
+        "Halı saha maçında kalp krizi geçiren kişi kurtarılamadı: O anlar kamerada"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/antalyada-hali-saha-macinda-kalp-krizi-geciren-kisi-hayatini-kaybetti/4175609",
+        "https://www.trthaber.com/videolar/hali-saha-macinda-kalp-krizi-geciren-kisi-kurtarilamadi-o-anlar-kamerada-78391.html"
+      ],
+      "ts": 1798625091053,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/antalyada-hal-saha-macnda-kalp-krizi.html",
+      "metaDescription": "Antalya'nın Serik ilçesinde halı saha maçında kalp krizi geçiren 37 yaşındaki Ali Ünal, kaldırıldığı hastanede yaşamını yitirdi.",
+      "focusKeyword": "halı saha maçında kalp krizi"
     }
   ],
   "skipped": [
