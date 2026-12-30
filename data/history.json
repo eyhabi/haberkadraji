@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "DHKP/C Operasyonunda 16 Şüpheli Gözaltına Alındı",
-      "srcTitles": [
-        "İstanbul'da terör örgütü DHKP/C'ye yönelik operasyonlarda 16 şüpheli gözaltına alındı",
-        "İstanbul'da DHKP/C terör örgütüne yönelik operasyon: 16 şüpheli gözaltına alındı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/istanbulda-teror-orgutu-dhkp-cye-yonelik-operasyonlarda-16-supheli-gozaltina-alindi/4167449",
-        "https://www.sabah.com.tr/yasam/istanbulda-dhkpc-teror-orgutune-yonelik-operasyon-16-supheli-gozaltina-alindi-7727261"
-      ],
-      "ts": 1797948213864,
-      "score": 80,
-      "originality": 11,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul'da DHKP/C terör örgütüne yönelik operasyon düzenlendi ve 16 şüpheli gözaltına alındı. Operasyonda 2 LAV silahı ve 10 el bombası ele geçirildi",
-      "focusKeyword": "DHKP/C Operasyonunda"
-    },
-    {
-      "title": "Sevil Aydar Yıldız, Ceyhan Belediye Başkanı olarak seçildi",
-      "srcTitles": [
-        "Ceyhan'da yeni başkan belli oldu: Kadir Aydar'ın yerine Sevil Aydar Yıldız seçildi",
-        "Ceyhan Belediye Başkanı Sevil Aydar Yıldız oldu",
-        "Ceyhan Belediye Başkanı Sevil Aydar Yıldız oldu"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261222/ceyhanda-yeni-baskan-belli-oldu-kadir-aydarin-yerine-sevil-aydar-yildiz-secildi-1111198236.html",
-        "https://www.ntv.com.tr/turkiye/ceyhan-belediye-baskani-sevil-aydar-yildiz-oldu-1756745",
-        "https://www.dunya.com/gundem/ceyhan-belediye-baskani-sevil-aydar-yildiz-oldu-haberi-851839"
-      ],
-      "ts": 1797949943850,
-      "score": 85,
-      "originality": 0,
-      "provider": "groq",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/sevil-aydar-yldz-ceyhan-belediye-baskan.html",
-      "metaDescription": "22 Aralık 2026'da Adana'nın Ceyhan ilçesinde Kadir Aydar'ın yerine Sevil Aydar Yıldız belediye başkanı seçildi. Seçim süreci ve tepkiler haberimizde.",
-      "focusKeyword": "Sevil Aydar Yıldız"
-    },
-    {
-      "title": "İsviçre'de kızamık salgını: Basel'de 73 kişi karantinada",
-      "srcTitles": [
-        "İsviçre'de kızamık salgını: Çok sayıda kişi karantinaya alındı",
-        "İsviçre'de kızamık salgını: 73 kişi karantinaya alındı",
-        "İsviçre'de kızamık teması nedeniyle 73 kişi karantinaya alındı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/isvicrede-kizamik-salgini-cok-sayida-kisi-karantinaya-alindi-43423204",
-        "https://www.sabah.com.tr/dunya/isvicrede-kizamik-salgini-73-kisi-karantinaya-alindi-7727274",
-        "https://www.trthaber.com/haber/dunya/isvicrede-kizamik-temasi-nedeniyle-73-kisi-karantinaya-alindi-967502.html"
-      ],
-      "ts": 1797949952294,
-      "score": 80,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsviçre'nin Basel bölgesinde kızamık salgını nedeniyle 73 kişi, 9'u 6 aydan küçük bebek, karantinaya alındı. Yetkililer 21 günlük kuluçka süresini dik",
-      "focusKeyword": "İsviçre'de kızamık salgını"
-    },
-    {
-      "title": "İstanbul'da DHKP/C Operasyonu: 16 Şüpheli Gözaltında",
-      "srcTitles": [
-        "SON DAKİKA... İstanbul'da terör örgütü DHKP/C'ye operasyon! 2 LAV silahı ve 10 el bombası ele geçirildi",
-        "İstanbul'da DHKP/C'ye yönelik operasyonda 2 LAV silahı ve 10 el bombası ele geçirildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/son-dakika-istanbulda-teror-orgutu-dhkpcye-operasyon-2-lav-silahi-ve-10-el-bombasi-ele-gecirildi-7727260",
-        "https://www.hurriyet.com.tr/gundem/istanbulda-dhkp-cye-yonelik-operasyonda-2-lav-silahi-ve-10-el-bombasi-ele-gecirildi-43423181"
-      ],
-      "ts": 1797950134905,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-dhkpc-operasyonu-16-supheli.html",
-      "metaDescription": "İstanbul'da DHKP/C terör örgütüne yönelik düzenlenen operasyonda 16 şüpheli gözaltına alındı, çok sayıda silah ve mühimmat ele geçirildi.",
-      "focusKeyword": "DHKP/C operasyonu"
-    },
-    {
-      "title": "İmamoğlu suç örgütü davasında para kuleleri detayı",
-      "srcTitles": [
-        "İmamoğlu suç örgütü davasında yeni detaylar! \"Para kuleleri\"ne ilişkin sahte bağış makbuzlarının temin edildiği belirtildi",
-        "İmamoğlu davası mütalaasında para kulelerine ilişkin sahte bağış makbuzlarının temin edildiği belirtildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/22/imamoglu-suc-orgutu-davasinda-yeni-detaylar-para-kulelerine-iliskin-sahte-bagis-makbuzlarinin-temin-edildigi-belirtildi",
-        "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-para-kulelerine-iliskin-sahte-bagis-makbuzlarinin-temin-edildigi-belirtildi-967498.html"
-      ],
-      "ts": 1797950169546,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/imamoglu-suc-orgutu-davasnda-para.html",
-      "metaDescription": "İmamoğlu suç örgütü davası mütalaasında para kuleleri olayına ilişkin sahte bağış makbuzlarının temin edildiği ve delil karartıldığı belirtildi.",
-      "focusKeyword": "İmamoğlu suç örgütü davası"
-    },
-    {
       "title": "DEİK'ten AB'ye: Stratejik ortaklık anlayışını gözetin",
       "srcTitles": [
         "DEİK'ten AB'ye Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme çağrısı",
@@ -12813,6 +12709,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/altn-fiyatlar-30-aralk-2026-gram-altn.html",
       "metaDescription": "Altın fiyatları 30 Aralık 2026 itibarıyla yatırımcılar tarafından yakından izleniyor. Ons altındaki düşüş eğilimi gram altın fiyatlarına yansıyor.",
       "focusKeyword": "Altın fiyatları"
+    },
+    {
+      "title": "İstanbul'da Yılbaşında Trafiğe Kapatılacak Yollar Belli Oldu",
+      "srcTitles": [
+        "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
+        "İstanbul'da yılbaşında hangi yollar kapalı? İlçe ilçe kapanacak yollar ve alternatif güzergâhlar"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/yilbasinda-istanbulda-hangi-yollar-trafige-kapali-31-aralikta-hangi-yollar-kapali-istanbul-valiligi-aciklamasi-alternatif-3516060",
+        "https://www.dunya.com/gundem/istanbulda-yilbasinda-hangi-yollar-kapali-ilce-ilce-kapanacak-yollar-ve-alternatif-guzergahlar-haberi-852621"
+      ],
+      "ts": 1798614083411,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-ylbasnda-trafige-kapatlacak.html",
+      "metaDescription": "İstanbul Valiliği, yılbaşı tedbirleri ve 1 Ocak'taki yürüyüş nedeniyle İstanbul'da trafiğe kapatılacak yolları duyurdu. İşte detaylar.",
+      "focusKeyword": "İstanbul'da trafiğe kapatılacak yollar"
+    },
+    {
+      "title": "Sivil Havacılıkta 2027 İdari Para Cezaları Belli Oldu",
+      "srcTitles": [
+        "Sivil havacılıkta 2027 yılı idari para cezalarında artış",
+        "Sivil havacılıkta 2027'de uygulanacak idari para cezaları belli oldu"
+      ],
+      "links": [
+        "https://www.bloomberght.com/sivil-havacilikta-2027-yili-idari-para-cezalarinda-artis-3799216",
+        "https://www.aa.com.tr/tr/ekonomi/sivil-havacilikta-2027de-uygulanacak-idari-para-cezalari-belli-oldu/4175219"
+      ],
+      "ts": 1798614088289,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/sivil-havaclkta-2027-idari-para-cezalar.html",
+      "metaDescription": "Sivil Havacılık Genel Müdürlüğü, 2027 yılında uygulanacak idari para cezalarını yeniden değerleme oranına göre yüzde 27,83 artırdı.",
+      "focusKeyword": "Sivil Havacılıkta 2027 İdari Para Cezaları"
+    },
+    {
+      "title": "2027 Enerji Verimliliği İdari Para Cezaları Yeniden Belirlendi",
+      "srcTitles": [
+        "Enerji verimliliğine ilişkin 2027'de uygulanacak idari para cezaları artırıldı",
+        "Enerji verimliliğine ilişkin para cezaları artırıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligine-iliskin-2027de-uygulanacak-idari-para-cezalari-artirildi/4175283",
+        "https://www.bloomberght.com/enerji-verimliligi-para-cezalari-artirildi-3799206"
+      ],
+      "ts": 1798614091119,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-enerji-verimliligi-idari-para.html",
+      "metaDescription": "Enerji ve Tabii Kaynaklar Bakanlığı, 2027 yılı için enerji verimliliği idari para cezalarını yüzde 27,83 oranında artırarak güncelledi.",
+      "focusKeyword": "Enerji verimliliği idari para cezaları"
+    },
+    {
+      "title": "TÜRKPATENT 18 Sınai Mülkiyet Uzman Yardımcısı Alımı Yapacak",
+      "srcTitles": [
+        "TÜRKPATENT 18 sınai mülkiyet uzman yardımcısı alacak",
+        "TÜRKPATENT 18 uzman yardımcısı alacak"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/turkpatent-18-sinai-mulkiyet-uzman-yardimcisi-alacak/4175276",
+        "https://www.sabah.com.tr/ekonomi/turkpatent-18-uzman-yardimcisi-alacak-7732571"
+      ],
+      "ts": 1798614108279,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkpatent-18-snai-mulkiyet-uzman.html",
+      "metaDescription": "Türk Patent ve Marka Kurumu (TÜRKPATENT), 18 sınai mülkiyet uzman yardımcısı istihdam etmek için sınav süreci başlatıyor. Başvuru detaylarını inceleyi",
+      "focusKeyword": "TÜRKPATENT 18 sınai mülkiyet uzman yardımcısı"
+    },
+    {
+      "title": "ABD'de yolcu uçağına bomba ihbarı: Yolcular tahliye edildi",
+      "srcTitles": [
+        "ABD’de yolcu uçağında bomba alarmı: Yolcular tahliye edildi",
+        "ABD'de yolcu uçağına bomba ihbarı: Yolcular tahliye edildi"
+      ],
+      "links": [
+        "https://www.dunya.com/dunya/abdde-yolcu-ucaginda-bomba-alarmi-yolcular-tahliye-edildi-haberi-852617",
+        "https://anlatilaninotesi.com.tr/20261230/abdde-yolcu-ucagina-bomba-ihbari-yolcular-tahliye-edildi-1111353712.html"
+      ],
+      "ts": 1798614114221,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abdde-yolcu-ucagna-bomba-ihbar-yolcular.html",
+      "metaDescription": "ABD'de Frontier Airlines uçağına yapılan bomba ihbarı nedeniyle LaGuardia Havalimanı'nda güvenlik önlemleri alınarak yolcular tahliye edildi.",
+      "focusKeyword": "bomba ihbarı"
     }
   ],
   "skipped": [
@@ -12932,7 +12928,10 @@
     "https://shiftdelete.net/google-gemini-4-hydrogen-carbon-kodlari-calindi",
     "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824",
     "https://tr.euronews.com/2026/12/29/googlea-siber-saldiri-gemini-4-modellerinin-kodlari-calindi",
-    "https://www.ntv.com.tr/teknoloji/googlea-siber-saldiri-gemini-modellerinin-kodlari-ele-gecirildi-1757843"
+    "https://www.ntv.com.tr/teknoloji/googlea-siber-saldiri-gemini-modellerinin-kodlari-ele-gecirildi-1757843",
+    "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ile-ssb-arasinda-274-4-milyon-dolarlik-sozlesme-imzalandi/4175286",
+    "https://www.trthaber.com/haber/savunma/aselsan-ile-savunma-sanayii-baskanligi-arasinda-2743-milyon-dolarlik-sozlesme-968386.html",
+    "https://www.bloomberght.com/aselsan-dan-274-milyon-dolarlik-sozlesme-3799210"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
