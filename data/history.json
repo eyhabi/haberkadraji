@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Samsunspor Ziraat Türkiye Kupası'nda Üst Tura Yükseldi",
-      "srcTitles": [
-        "\"Turu geçmeyi hak ettik\"",
-        "Nenad Bjelica: \"Turu geçmeyi hak ettik\""
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/nenad-bjelica-turu-gecmeyi-hak-ettik-3937301",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/23/nenad-bjelica-turu-gecmeyi-hak-ettik"
-      ],
-      "ts": 1798038389709,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/samsunspor-ziraat-turkiye-kupasnda-ust.html",
-      "metaDescription": "Samsunspor, Ziraat Türkiye Kupası 5. turunda Sivasspor'u deplasmanda 2-0 yenerek üst tura adını yazdırdı. Teknik Direktör Nenad Bjelica konuştu.",
-      "focusKeyword": "Ziraat Türkiye Kupası"
-    },
-    {
-      "title": "DESI 1917 yıldızı: 13 milyar yıllık evrenin ilk izleri keşfedildi",
-      "srcTitles": [
-        "13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfedildi",
-        "Bilim insanları, 13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfetti",
-        "Bilim insanları, 13 milyar yıldan daha uzun süredir var olduğu tahmin edilen bir yıldız keşfetti"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/bilim-teknoloji/13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfedildi-2567550",
-        "https://www.aa.com.tr/tr/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti/4168265",
-        "https://www.trthaber.com/haber/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti-967617.html"
-      ],
-      "ts": 1798039943946,
-      "score": 85,
-      "originality": 13,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/desi-1917-yldz-13-milyar-yllk-evrenin.html",
-      "metaDescription": "Avrupa Güney Gözlemevi'nin VLT teleskobuyla incelenen DESI 1917 yıldızı, demiri çok düşük, stronsiyum ve baryum zengini yapısıyla 13 milyar yıldan dah",
-      "focusKeyword": "DESI 1917 yıldızı"
-    },
-    {
-      "title": "Von der Leyen'in Noel videosu Avrupa'da tartışma yarattı",
-      "srcTitles": [
-        "Von der Leyen'in Noel videosu Avrupa basınında alay konusu oldu",
-        "Von der Leyen'in Noel videosu Avrupa basınında alay konusu oldu"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu/4168798",
-        "https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html"
-      ],
-      "ts": 1798040153470,
-      "score": 80,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "AB Komisyonu Başkanı Ursula von der Leyen'in Noel paylaşımı, çekim tarzı ve ışıklandırması nedeniyle sosyal medyada ve Avrupa basınında eleştirildi.",
-      "focusKeyword": "Noel videosu"
-    },
-    {
-      "title": "Bulgaristan Varna'da grip salgını nedeniyle uzaktan eğitim",
-      "srcTitles": [
-        "Bulgaristan'ın Varna kentinde grip salgını nedeniyle uzaktan eğitime geçildi",
-        "Bulgaristan'ın Varna kentinde grip salgını nedeniyle uzaktan eğitime geçildi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi-967649.html",
-        "https://www.aa.com.tr/tr/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi/4168456"
-      ],
-      "ts": 1798040170104,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bulgaristan-varnada-grip-salgn.html",
-      "metaDescription": "Bulgaristan Varna'da grip ve Kovid-19 vakalarındaki artış nedeniyle salgın ilan edilerek uzaktan eğitime geçildi, tedbirler artırıldı.",
-      "focusKeyword": "grip salgını"
-    },
-    {
-      "title": "Trump'tan Küba Açıklaması: Silah Üretilirse Askeri Müdahale Olabilir",
-      "srcTitles": [
-        "Trump, Küba'nın silah ürettiğinin tespiti halinde askeri müdahale olabileceğini söyledi",
-        "Trump: Küba'nın silah ürettiğinin tespiti halinde askeri müdahale olabilir"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilecegini-soyledi/4168678",
-        "https://www.trthaber.com/haber/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilir-967638.html"
-      ],
-      "ts": 1798040177689,
-      "score": 85,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trumptan-kuba-acklamas-silah-uretilirse.html",
-      "metaDescription": "ABD Başkanı Donald Trump, Küba'da silah üretildiğinin tespiti halinde askeri müdahale olabileceğini belirterek durumun inceleneceğini ifade etti.",
-      "focusKeyword": "Trump"
-    },
-    {
       "title": "2027 Asgari Ücretle Alınabilecek En İyi Telefonlar",
       "srcTitles": [
         "2027 Asgari ücret ile alınabilecek telefonlar",
@@ -12779,6 +12677,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/eminonunde-hanzala-balonu-filistin.html",
       "metaDescription": "İstanbul Eminönü'nde Hanzala balonu, 1 Ocak'taki Filistin yürüyüşü öncesinde meydana kuruldu. Dev balon 1 Ocak akşamına kadar sergilenecek.",
       "focusKeyword": "Eminönü'nde Hanzala balonu"
+    },
+    {
+      "title": "Hazine 2027 Yılı Piyasa Yapıcı Bankalar Listesini Açıkladı",
+      "srcTitles": [
+        "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
+        "Hazine ve Maliye Bakanlığı 2027 için piyasa yapıcı bankaları belirledi",
+        "Hazine 2027 için piyasa yapıcı bankaları belirledi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi-7732842",
+        "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligi-2027-icin-piyasa-yapici-bankalari-belirledi/4175835",
+        "https://www.bloomberght.com/hazine-2027-icin-piyasa-yapici-bankalari-belirledi-3799251"
+      ],
+      "ts": 1798637619187,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hazine-2027-yl-piyasa-yapc-bankalar.html",
+      "metaDescription": "Hazine ve Maliye Bakanlığı, 2027 dönemi için piyasa yapıcı bankalar listesini ilan etti. İşte belirlenen 11 banka ve sürecin detayları.",
+      "focusKeyword": "piyasa yapıcı bankalar"
+    },
+    {
+      "title": "Papa 14. Leo'dan ABD ve Küba Arasında Diyalog Çağrısı",
+      "srcTitles": [
+        "Papa 14. Leo'dan ABD ile Küba arasında diyalog ve Küba'nın egemenliğine saygı çağrısı",
+        "Papa 14. Leo'dan ABD ve Küba'nın \"samimi ve yapıcı diyalog\" kurması çağrısı"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/30/papa-14-leodan-abd-ile-kuba-arasinda-diyalog-ve-kubanin-egemenligine-saygi-cagrisi",
+        "https://www.aa.com.tr/tr/dunya/papa-14-leodan-abd-ve-kubanin-samimi-ve-yapici-diyalog-kurmasi-cagrisi/4175722"
+      ],
+      "ts": 1798637630245,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/papa-14-leodan-abd-ve-kuba-arasnda.html",
+      "metaDescription": "Papa 14. Leo, ABD'nin Küba saldırısının ardından Washington ve Havana'ya samimi diyalog ve ülkenin egemenliğine saygı çağrısında bulundu.",
+      "focusKeyword": "Papa 14. Leo"
+    },
+    {
+      "title": "Meta yapay zeka şefi Alexandr Wang aptal sözü için özür diledi",
+      "srcTitles": [
+        "Meta'nın yapay zeka şefi, insanlara 'gerizekalı' dediği ortaya çıkınca özür diledi",
+        "Meta yapay zeka şefi \"aptal\" sözü için özür diledi"
+      ],
+      "links": [
+        "https://tr.euronews.com/2026/12/30/metanin-yapay-zeka-sefi-insanlara-gerizekali-dedigi-ortaya-cikinca-ozur-diledi",
+        "https://www.bloomberght.com/meta-yapay-zeka-sefi-aptal-sozu-icin-ozur-diledi-3799224"
+      ],
+      "ts": 1798637640405,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/meta-yapay-zeka-sefi-alexandr-wang.html",
+      "metaDescription": "Meta yapay zeka şefi Alexandr Wang, kapalı bir toplantıda insanlara hakaret ettiği haberlerinin ardından sosyal medyadan özür diledi.",
+      "focusKeyword": "Meta yapay zeka şefi"
+    },
+    {
+      "title": "Ahmet Özer'in Görevden Uzaklaştırma Kararına MHP'den Tepki",
+      "srcTitles": [
+        "Ahmet Özer kararına MHP'den tepki: 'Ya yargılama sonuçlanmalı ya da görevine dönmeli'",
+        "MHP'li Feti Yıldız'dan Ahmet Özer açıklaması: Ya yargılama sonuçlanmalı ya da görevine dönmeli"
+      ],
+      "links": [
+        "https://www.bbc.com/turkce/articles/cm9wwpw7jyq4o?at_medium=RSS&at_campaign=rss",
+        "https://anlatilaninotesi.com.tr/20261230/mhpli-feti-yildizdan-ahmet-ozer-aciklamasi-ya-yargilama-sonuclanmali-ya-da-gorevine-donmeli-1111365522.html"
+      ],
+      "ts": 1798637650227,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ahmet-ozerin-gorevden-uzaklastrma.html",
+      "metaDescription": "Esenyurt Belediye Başkanı Ahmet Özer'in görevden uzaklaştırma süresinin uzatılmasına MHP'den tepki geldi. Feti Yıldız açıklama yaptı.",
+      "focusKeyword": "Ahmet Özer"
+    },
+    {
+      "title": "Türk Telekom tarifelerindeki zam %20'ye varan artışla başladı",
+      "srcTitles": [
+        "Türk Telekom toptan tarifelerine zam bekleniyor",
+        "Türk Telekom Tarifelerine %20'ye Varan Zam Geldi"
+      ],
+      "links": [
+        "https://shiftdelete.net/turk-telekom-toptan-tarife-zam-yuzde-13-ocak-2027",
+        "https://www.webtekno.com/turk-telekom-tarifelerine-zam-geldi-h231388.html"
+      ],
+      "ts": 1798637843419,
+      "score": 85,
+      "originality": 0,
+      "provider": "groq",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turk-telekom-tarifelerindeki-zam-20ye.html",
+      "metaDescription": "Türk Telekom tarifelerindeki zam, 29 Aralık'tan itibaren faturasız mobil paketlerde %20,7, uydu aramalarında %4.726 artışla yürürlüğe girdi; yeni fiya",
+      "focusKeyword": "Türk Telekom tarifelerindeki zam"
     }
   ],
   "skipped": [
@@ -12905,7 +12905,9 @@
     "https://www.aa.com.tr/tr/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi/4175596",
     "https://www.trthaber.com/haber/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi-968432.html",
     "https://www.donanimhaber.com/yurt-disi-telefonlarin-2027-trt-bandrol-ucreti-aciklandi--214846",
-    "https://www.webtekno.com/yurt-disi-telefon-bilgisayarlarda-2027-bandrol-ucreti-h231445.html"
+    "https://www.webtekno.com/yurt-disi-telefon-bilgisayarlarda-2027-bandrol-ucreti-h231445.html",
+    "https://www.trthaber.com/haber/turkiye/organize-suclarla-mucadele-operasyonlarinda-81-supheli-tutuklandi-968474.html",
+    "https://www.aa.com.tr/tr/gundem/7-ildeki-organize-suclarla-mucadele-operasyonlarinda-81-supheli-tutuklandi/4175823"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
