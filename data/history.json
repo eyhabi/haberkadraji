@@ -1,122 +1,6 @@
 {
   "items": [
     {
-      "title": "Bakan Fidan, 17. Büyükelçiler Konferansı'nda Oturumlara Katıldı",
-      "srcTitles": [
-        "Bakan Fidan, 17. Büyükelçiler Konferansı çerçevesinde bölgesel ve tematik oturumlara katıldı",
-        "Bakan Fidan, 17. Büyükelçiler Konferansı kapsamında bölgesel ve tematik oturumlara katıldı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/bakan-fidan-17-buyukelciler-konferansi-cercevesinde-bolgesel-ve-tematik-oturumlara-katildi/4166428",
-        "https://www.trthaber.com/haber/gundem/bakan-fidan-17-buyukelciler-konferansi-kapsaminda-bolgesel-ve-tematik-oturumlara-katildi-967260.html"
-      ],
-      "ts": 1797879786958,
-      "score": 85,
-      "originality": 0,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-fidan-17-buyukelciler.html",
-      "metaDescription": "Dışişleri Bakanı Hakan Fidan, 19-23 Aralık Antalya'da düzenlenen 17. Büyükelçiler Konferansı'nda bölgesel ve tematik oturumlara katıldı.",
-      "focusKeyword": "Bakan Fidan"
-    },
-    {
-      "title": "Rum Terör Örgütü EOKA'nın Katlettiği Kıbrıs Türkleri Anıldı",
-      "srcTitles": [
-        "AK Parti Sözcüsü Çelik, Rum terör örgütü EOKA'nın katlettiği Kıbrıs Türklerini andı",
-        "MSB, Rum terör örgütü EOKA'nın katlettiği Kıbrıs Türkleri'ni andı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi-43422022",
-        "https://www.trthaber.com/haber/gundem/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi-967307.html"
-      ],
-      "ts": 1797879884373,
-      "score": 85,
-      "originality": 3,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Rum terör örgütü EOKA tarafından 21 Aralık 1963'te katledilen Kıbrıs Türkleri, AK Parti Sözcüsü Ömer Çelik ve Milli Savunma Bakanlığı tarafından andı.",
-      "focusKeyword": "Rum terör örgütü EOKA"
-    },
-    {
-      "title": "İran Ordusu, Hürmüz Boğazı'nda ABD'ye ait MQ-1 tipi İHA'yı düşürdü",
-      "srcTitles": [
-        "İran ordusu: Hürmüz Boğazı'nda ABD’ye ait MQ-1 tipi İHA düşürüldü",
-        "Hürmüz Boğazı'nda ABD’ye ait İHA düşürüldü",
-        "İran Ordusu: ABD'ye ait MQM-170 tipi dron düşürüldü"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485",
-        "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-abdye-ait-iha-dusuruldu-43422199",
-        "https://anlatilaninotesi.com.tr/20261221/iran-ordusu-abdye-ait-mqm-170-tipi-dron-dusuruldu-1111171497.html"
-      ],
-      "ts": 1797881505292,
-      "score": 80,
-      "originality": 7,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran Ordusu, Hürmüz Boğazı'nda ABD'ye ait MQ-1 tipi İHA'yı yeni nesil savunma sistemleriyle düşürdüğünü duyurdu, bölgedeki gerilim tırmanıyor.",
-      "focusKeyword": "ABD'ye ait MQ-1 tipi İHA"
-    },
-    {
-      "title": "Cem Küçük ve Tahir Sarıkaya Tahliye Edildi, 15 Şubat’a Ertelendi",
-      "srcTitles": [
-        "SON DAKİKA! Cem Küçük ve Tahir Sarıkaya tahliye edildi",
-        "Cem Küçük ve Tahir Sarıkaya serbest bırakıldı",
-        "Cem Küçük ve Tahir Sarıkaya'ya tahliye",
-        "Cem Küçük ve Tahir Sarıkaya tahliye edildi",
-        "Son dakika | Cem Küçük ve Tahir Sarıkaya hakkında tahliye kararı",
-        "Cem Küçük ve Tahir Sarıkaya'ya tahliye",
-        "Cem Küçük ve Tahir Sarıkaya tahliye edildi",
-        "Gazeteciler Cem Küçük ve Tahir Sarıkaya tahliye edildi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-3510537",
-        "https://www.bbc.com/turkce/articles/cwyqe433j9no?at_medium=RSS&at_campaign=rss",
-        "https://www.ntv.com.tr/turkiye/cem-kucuk-ve-tahir-sarikayaya-tahliye-1756737",
-        "https://www.haberturk.com/gundem/son-dakika-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-3936906",
-        "https://www.sabah.com.tr/gundem/2026/12/22/son-dakika-cem-kucuk-ve-tahir-sarikaya-hakkinda-tahliye-karari",
-        "https://anlatilaninotesi.com.tr/20261222/cem-kucuk-ve-tahir-sarikayaya-tahliye-1111188659.html",
-        "https://www.dunya.com/gundem/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-haberi-851835",
-        "https://www.hurriyet.com.tr/gundem/gazeteciler-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-43422743"
-      ],
-      "ts": 1797944502923,
-      "score": 75,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cem Küçük ve Tahir Sarıkaya, “halkı yanıltıcı bilgiyi alenen yayma” suçlamasıyla tutuklu bulunurken, İstanbul 65. Asliye Ceza Mahkemesi tarafından tah",
-      "focusKeyword": "Cem Küçük ve Tahir Sarıkaya tahliye edildi"
-    },
-    {
-      "title": "SUNGUR Hava Savunma Füze Sistemi Slovakya yolunda",
-      "srcTitles": [
-        "SUNGUR'a Avrupa yolu göründü",
-        "Milli füze SUNGUR'a Avrupa yolu göründü",
-        "Milli füze SUNGUR"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/milli-fuze-sungur-a-avrupa-yolu-gorundu-3936793",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570",
-        "https://www.trthaber.com/foto-galeri/milli-fuze-sungura-avrupa-yolu-gorundu/79562.html"
-      ],
-      "ts": 1797944830832,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ROKETSAN tarafından geliştirilen milli SUNGUR Hava Savunma Füze Sistemi, Slovakya'nın gerçekleştirmeyi planladığı tedarik ile Avrupa'ya ihraç ediliyor",
-      "focusKeyword": "SUNGUR Hava Savunma Füze Sistemi"
-    },
-    {
       "title": "THY'nin transit yolcuları Türk turizminin yeni hedefi oldu",
       "srcTitles": [
         "THY’nin milyonlarca transit yolcusu Türk turizminin yeni hedefi",
@@ -12813,6 +12697,114 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/altayn-yeni-baskan-26-yasndaki-meric.html",
       "metaDescription": "TFF 3. Lig ekibi Altay'ın olağanüstü genel kurulunda 26 yaşındaki Meriç Yorulmaz yeni başkan seçildi. Kulübün borcu duyuruldu.",
       "focusKeyword": "Meriç Yorulmaz"
+    },
+    {
+      "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+      "srcTitles": [
+        "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+        "\"Türkiye barışı önceleyen kurucu bir konumda\"",
+        "İletişim Başkanı Burhanettin Duran: Türkiye barışı önceleyen kurucu bir konumda",
+        "İletişim Başkanı Duran: Barışı önceleyen kurucu konumdayız",
+        "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda-3516364",
+        "https://www.haberturk.com/gundem/iletisim-baskani-burhanettin-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda-3938818",
+        "https://www.hurriyet.com.tr/gundem/iletisim-baskani-burhanettin-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda-43431275",
+        "https://www.sabah.com.tr/gundem/2026/12/29/iletisim-baskani-duran-barisi-onceleyen-kurucu-konumdayiz",
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101"
+      ],
+      "ts": 1798608682696,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/iletisim-baskan-duran-turkiye-bars.html",
+      "metaDescription": "İletişim Başkanı Burhanettin Duran, Türkiye'nin barışı önceleyen kurucu bir konumda olduğunu belirterek 2027 yılı diplomasi hedeflerini açıkladı.",
+      "focusKeyword": "barışı önceleyen kurucu bir konumda"
+    },
+    {
+      "title": "TAYFUN Blok-3 Füzesi TSK Envanterine Teslim Edildi",
+      "srcTitles": [
+        "TAYFUN Blok-3 TSK’ya teslim",
+        "TAYFUN Blok-3, TSK'ya teslim edildi",
+        "TAYFUN Blok-3 TSK envanterine girdi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/tayfun-blok-3-tskya-teslim-43431308",
+        "https://www.haberturk.com/ekonomi/tayfun-blok-3-fuzesi-tsk-ya-teslim-edildi-3938786",
+        "https://www.sabah.com.tr/ekonomi/tayfun-blok-3-tsk-envanterine-girdi-7732040"
+      ],
+      "ts": 1798608694123,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/tayfun-blok-3-fuzesi-tsk-envanterine.html",
+      "metaDescription": "ROKETSAN tarafından geliştirilen yerli TAYFUN Blok-3 füzesi, düzenlenen törenle Türk Silahlı Kuvvetleri envanterine resmen katıldı.",
+      "focusKeyword": "TAYFUN Blok-3"
+    },
+    {
+      "title": "Adana'da kaçak sigara operasyonu: 32 şüpheli gözaltına alındı",
+      "srcTitles": [
+        "Adana'da kaçak sigara imalathanesine operasyon: 32 gözaltı",
+        "Adana'da kaçak sigara operasyonu: 32 gözaltı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/adanada-kacak-sigara-imalathanesine-operasyon-32-gozalti-43431340",
+        "https://www.sabah.com.tr/yasam/adanada-kacak-sigara-operasyonu-32-gozalti-7732500"
+      ],
+      "ts": 1798608697434,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2026/12/adanada-kacak-sigara-operasyonu-32.html",
+      "metaDescription": "Adana'nın Seyhan ilçesinde düzenlenen kaçak sigara operasyonunda, imalathaneye çevrilen depoda çok sayıda ürün ele geçirildi ve 32 kişi yakalandı.",
+      "focusKeyword": "kaçak sigara operasyonu"
+    },
+    {
+      "title": "Trump: Küba'daki silah teknolojisi İran kaynaklı olabilir",
+      "srcTitles": [
+        "ABD Başkanı Trump: Küba'nın silahları İran'dan gelmiş olabilir",
+        "ABD Başkanı Trump, Küba'daki silahların İran'dan gelmiş olabileceğini savundu"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/abd-baskani-trump-kubanin-silahlari-irandan-gelmis-olabilir-1757874",
+        "https://www.haberler.com/guncel/abd-baskani-trump-kuba-daki-silahlarin-iran-dan-20573937-haberi/"
+      ],
+      "ts": 1798608701121,
+      "score": 95,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trump-kubadaki-silah-teknolojisi-iran.html",
+      "metaDescription": "ABD Başkanı Donald Trump, Küba'da ele geçirilen silah teknolojisinin İran kaynaklı olabileceğini iddia ederek, bu durumun bölgesel tehdit oluşturduğun",
+      "focusKeyword": "Küba'daki silah teknolojisi"
+    },
+    {
+      "title": "Güney Atlantik Anomalisi Genişliyor: NASA Süreci Takip Ediyor",
+      "srcTitles": [
+        "NASA, Dünya'nın manyetik alanındaki dev ve büyüyen anomaliyi izliyor",
+        "Dünya’nın Manyetik Kalkanında Dev Bir Delik Büyüyor: NASA’nın Takibinde"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html",
+        "https://www.webtekno.com/dunyanin-manyetik-alaninda-zayif-bolge-nasa-takibinde-h231376.html"
+      ],
+      "ts": 1798608859711,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/guney-atlantik-anomalisi-genisliyor.html",
+      "metaDescription": "Güney Atlantik Anomalisi bölgesindeki manyetik alan zayıflamaya ve genişlemeye devam ediyor. NASA ve bilim insanları gelişmeleri yakından takip ediyor",
+      "focusKeyword": "Güney Atlantik Anomalisi"
     }
   ],
   "skipped": [
