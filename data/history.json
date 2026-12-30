@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "Antalya'da 3 yeni kavşak ulaşıma açıldı",
-      "srcTitles": [
-        "Antalya'ya 3 yeni kavşak",
-        "Antalya'da 3 yeni kavşak hizmete girdi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/turkiye/antalyaya-3-yeni-kavsak-3510865",
-        "https://www.haberturk.com/ekonomi/antalya-da-3-yeni-kavsak-hizmete-girdi-3936940"
-      ],
-      "ts": 1797966127788,
-      "score": 80,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Antalya'da trafiği rahatlatacak Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşakları ulaşıma açıldı. Yıllık 1 milyar 880 milyon TL tasarruf sağla",
-      "focusKeyword": "Antalya yeni kavşaklar"
-    },
-    {
-      "title": "2027 Yılı Asgari Ücreti Belli Oldu: 36 Bin 521 Lira",
-      "srcTitles": [
-        "Yeni asgari ücret 36 bin 521 lira oldu",
-        "Asgari ücret 36 bin 521 TL oldu"
-      ],
-      "links": [
-        "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
-        "https://www.haberler.com/ekonomi/asgari-ucret-36-bin-521-tl-oldu-20551912-haberi/"
-      ],
-      "ts": 1797966156364,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2027-yl-asgari-ucreti-belli-oldu-36-bin.html",
-      "metaDescription": "2027 yılı için belirlenen asgari ücret 36 bin 521 lira oldu. Yeni rakam önceki döneme göre yaklaşık yüzde 30 artış sağladı.",
-      "focusKeyword": "asgari ücret"
-    },
-    {
-      "title": "Bakan Çiftçi'den Şanlıurfa'da Terörsüz Türkiye Toplantısı",
-      "srcTitles": [
-        "Bakan Çiftçi, Şanlıurfa'da \"Terörsüz Türkiye\" toplantısında kaymakamlarla bir araya gelecek",
-        "Bakan Çiftçi, 'Terörsüz Türkiye' toplantısında kaymakamlarla bir araya gelecek"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/bakan-ciftci-sanliurfada-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek/4167764",
-        "https://www.trthaber.com/haber/gundem/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek-967525.html"
-      ],
-      "ts": 1797966166560,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, yarın Şanlıurfa'da kaymakamlarla bir araya gelerek Terörsüz Türkiye sürecinin yol haritasını değerlendirecek.",
-      "focusKeyword": "Terörsüz Türkiye"
-    },
-    {
-      "title": "Ticaret Bakanı Bolat'tan fahiş fiyat ve asgari ücret açıklaması",
-      "srcTitles": [
-        "Bakan Bolat: Fahiş fiyat artışlarına yeltenenlere fırsat verilmeyecek",
-        "Ticaret Bakanı Bolat: Fahiş fiyat artışlarına yeltenenlere fırsat verilmeyecektir",
-        "Ticaret Bakanı Bolat, fahiş fiyat artışına fırsat verilmeyeceğini söyledi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/bakan-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecek-967530.html",
-        "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecektir/4167793",
-        "https://www.haberler.com/ekonomi/ticaret-bakani-bolat-fahis-fiyat-artisina-firsat-20551991-haberi/"
-      ],
-      "ts": 1797967904725,
-      "score": 80,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ticaret Bakanı Ömer Bolat, 2027 asgari ücret artışını değerlendirerek fahiş fiyat artışlarına ve fırsatçılara asla izin verilmeyeceğini duyurdu.",
-      "focusKeyword": "fahiş fiyat artışları"
-    },
-    {
-      "title": "Güvenlik Güçlerine 2 Yeni KIZILELMA Teslim Edildi",
-      "srcTitles": [
-        "KIZILELMA'nın 2 yeni uçağı güvenlik güçlerine teslim edildi, envanterdeki sayı 5 oldu",
-        "Baykar'ın KIZILELMA'sından 2 yeni uçak daha güvenlik güçlerine teslim edildi",
-        "Güvenlik güçlerine 2 KIZILELMA daha teslim edildi"
-      ],
-      "links": [
-        "https://www.haberler.com/guncel/kizilelma-nin-2-yeni-ucagi-guvenlik-guclerine-20551999-haberi/",
-        "https://www.haberler.com/yerel/baykar-in-kizilelma-sindan-2-yeni-ucak-daha-20551982-haberi/",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/guvenlik-guclerine-2-kizilelma-daha-teslim-edildi/4167776"
-      ],
-      "ts": 1797967939415,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/guvenlik-guclerine-2-yeni-kizilelma.html",
-      "metaDescription": "Baykar tarafından geliştirilen milli insansız savaş uçağı KIZILELMA'dan 2 yeni uçak daha güvenlik güçlerinin envanterine katıldı ve sayı 5 oldu.",
-      "focusKeyword": "KIZILELMA"
-    },
-    {
       "title": "Fenerbahçe Tarfin, Türk derbisinde Beşiktaş Fuzul'ü yendi",
       "srcTitles": [
         "Fenerbahçe Tarfin, deplasmanda Beşiktaş Fuzul'ü 90-71 yendi",
@@ -12807,6 +12703,110 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/antalyada-hal-saha-macnda-kalp-krizi.html",
       "metaDescription": "Antalya'nın Serik ilçesinde halı saha maçında kalp krizi geçiren 37 yaşındaki Ali Ünal, kaldırıldığı hastanede yaşamını yitirdi.",
       "focusKeyword": "halı saha maçında kalp krizi"
+    },
+    {
+      "title": "Türkiye'nin OSB Sayısı 376'ya Yükseldi: İki Yeni Bölge Kuruldu",
+      "srcTitles": [
+        "Bakan Kacır paylaştı! Türkiye'nin OSB sayısı 376'ya yükseldi: İki yeni bölge kuruldu",
+        "Bakan Kacır duyurdu! Türkiye'nin OSB sayısı 376'ya yükseldi: Ankara ve Çorum'a 2 yeni OSB kuruldu",
+        "Ankara ve Çorum’a iki yeni OSB: Türkiye’de OSB sayısı 376’ya ulaştı",
+        "Türkiye'nin OSB sayısı 376'ya ulaştı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/bakan-kacir-paylasti-turkiyenin-osb-sayisi-376ya-yukseldi-iki-yeni-bolge-kuruldu-3517386",
+        "https://www.sabah.com.tr/ekonomi/bakan-kacir-duyurdu-turkiyenin-osb-sayisi-376ya-yukseldi-ankara-ve-coruma-2-yeni-osb-kuruldu-7732759",
+        "https://www.dunya.com/ekonomi/ankara-ve-coruma-iki-yeni-osb-turkiyede-osb-sayisi-376ya-ulasti-haberi-852654",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti/4175590"
+      ],
+      "ts": 1798626678033,
+      "score": 85,
+      "originality": 25,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ankara ve Çorum'da kurulan yeni organize sanayi bölgeleriyle birlikte Türkiye'nin toplam OSB sayısı 376'ya ulaştı. Üretim ve istihdam hedefleniyor.",
+      "focusKeyword": "OSB sayısı"
+    },
+    {
+      "title": "Bedelli Askerlik Ücretine Zam: 31 Aralık Sınırı",
+      "srcTitles": [
+        "Başvuru yapacaklar dikkat: Bir gün geciken 42 bin lira fazla ödeyebilir",
+        "Bedelli askerlik yapacaklar dikkat! Bir gün geciken 42 bin TL'yi aşan fark ödeyebilir"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261230/basvuru-yapacaklar-dikkat-bir-gun-geciken-42-bin-lira-fazla-odeyebilir-1111361570.html",
+        "https://www.sabah.com.tr/ekonomi/bedelli-askerlik-yapacaklar-dikkat-bir-gun-geciken-42-bin-tl-fazla-odeyecek-7732710"
+      ],
+      "ts": 1798626803115,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bedelli-askerlik-ucretine-zam-31-aralk.html",
+      "metaDescription": "Bedelli askerlik ücreti zammından etkilenmemek isteyen yükümlülerin 31 Aralık mesai bitimine kadar başvuru ve ödemelerini tamamlaması gerekiyor.",
+      "focusKeyword": "bedelli askerlik ücreti"
+    },
+    {
+      "title": "2027 Yılında Yurt Dışı Bandrol Bedelleri Değişmeyecek",
+      "srcTitles": [
+        "Yurt dışından getirilen elektronik eşyaların bandrol bedellerinde değişiklik yapılmadı",
+        "Yurt dışından 2027'de getirilecek elektronik eşyaların bandrol bedellerinde değişiklik yapılmadı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/yurt-disindan-getirilen-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi-3938936",
+        "https://www.aa.com.tr/tr/ekonomi/yurt-disindan-2027de-getirilecek-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi/4175306"
+      ],
+      "ts": 1798626841819,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-ylnda-yurt-ds-bandrol-bedelleri.html",
+      "metaDescription": "Yurt dışından ticari amaç dışı getirilecek elektronik cihazlar için 2027 yılında uygulanacak yurt dışı bandrol bedelleri sabit tutuldu.",
+      "focusKeyword": "yurt dışı bandrol bedelleri"
+    },
+    {
+      "title": "ABD Yeni Ulusal Uzay Güvenliği Stratejisi Metnini Yayımladı",
+      "srcTitles": [
+        "ABD'den yeni uzay stratejisi ve misilleme vurgusu: Çin ve Rusya'ya açık mesaj",
+        "Trump gözünü uzaya dikti! ABD'den Çin ve Rusya'ya açık mesaj"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/abdden-yeni-uzay-stratejisi-ve-misilleme-vurgusu-cin-ve-rusyaya-acik-mesaj-7732754",
+        "https://www.dunya.com/dunya/trump-gozunu-uzaya-dikti-abdden-cin-ve-rusyaya-acik-mesaj-haberi-852652"
+      ],
+      "ts": 1798626888051,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abd-yeni-ulusal-uzay-guvenligi.html",
+      "metaDescription": "ABD tarafınca yayımlanan Ulusal Uzay Güvenliği Stratejisi, yapay zeka destekli savunma ağı ve uzaydaki teknolojik üstünlüğü artırmayı hedefliyor.",
+      "focusKeyword": "Ulusal Uzay Güvenliği Stratejisi"
+    },
+    {
+      "title": "Güney Kore'nin sıcaklık artışı küresel ortalamayı katladı",
+      "srcTitles": [
+        "Güney Kore'nin küresel ortalamanın 1,4 katı hızla ısındığı belirlendi",
+        "Güney Kore'nin küresel ortalamanın 1,4 katı hızla ısındığı belirlendi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/guney-korenin-kuresel-ortalamanin-14-kati-hizla-isindigi-belirlendi-968439.html",
+        "https://www.aa.com.tr/tr/dunya/guney-korenin-kuresel-ortalamanin-1-4-kati-hizla-isindigi-belirlendi/4175592"
+      ],
+      "ts": 1798626892906,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/guney-korenin-scaklk-arts-kuresel.html",
+      "metaDescription": "Güney Kore sıcaklık artışı küresel ortalamanın 1,4 katına ulaştı. Meteoroloji raporuyla sıcak hava dalgaları ve mevsimsel değişimler incelendi.",
+      "focusKeyword": "Güney Kore'nin sıcaklık artışı"
     }
   ],
   "skipped": [
