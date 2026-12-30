@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "title": "Bakan Kacır'dan Avrupa Birliği'ne \"Made in Türkiye\" Vurgusu",
-      "srcTitles": [
-        "Bakan Kacır: 'Made in Türkiye’yi kapsamayan 'Made in Europe' eksik kalır",
-        "Bakan Kacır: 'Made in Türkiye'yi kapsamayan 'Made in Europe' eksik kalır",
-        "Bakan Kacır: Made in Türkiye'yi kapsamayan Made in Europe eksik kalır"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-3510630",
-        "https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html",
-        "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065"
-      ],
-      "ts": 1797946319512,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kacrdan-avrupa-birligine-made-in.html",
-      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Made in Türkiye'yi kapsamayan Made in Europe düzenlemesinin eksik kalacağını belirtti.",
-      "focusKeyword": "Made in Türkiye"
-    },
-    {
-      "title": "Türkiye'den 70'ten Fazla Ülkeye Çiçek İhracatı",
-      "srcTitles": [
-        "Türkiye'den 70'ten fazla ülkeye 15 milyon dolarlık çiçek ihracatı",
-        "Türkiye'den 70'ten fazla ülkeye 15 milyon dolarlık çiçek ihracatı",
-        "Türkiye'den yılbaşı için 15 milyon dolarlık çiçek ihracatı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/turkiyeden-70ten-fazla-ulkeye-15-milyon-dolarlik-cicek-ihracati-3510458",
-        "https://www.trthaber.com/haber/ekonomi/turkiyeden-70ten-fazla-ulkeye-15-milyon-dolarlik-cicek-ihracati-967445.html",
-        "https://www.aa.com.tr/tr/ekonomi/turkiyeden-yilbasi-icin-15-milyon-dolarlik-cicek-ihracati/4166887"
-      ],
-      "ts": 1797946348237,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyeden-70ten-fazla-ulkeye-cicek.html",
-      "metaDescription": "Türkiye Noel ve yılbaşı dönemi için 70'ten fazla ülkeye çiçek ihracatı gerçekleştirerek 15 milyon dolar döviz girdisi sağladı.",
-      "focusKeyword": "çiçek ihracatı"
-    },
-    {
-      "title": "İsrail Genelkurmay Başkanı Eyal Zamir: Savaş henüz sona ermedi",
-      "srcTitles": [
-        "İsrail: Savaş henüz sona ermedi",
-        "İsrail Genelkurmay Başkanı Zamir: Savaş henüz sona ermedi",
-        "İsrail Genelkurmay Başkanı: Savaş henüz sona ermedi"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/israil-genelkurmay-baskani-zamir-savas-henuz-sona-ermedi-3936943",
-        "https://www.aa.com.tr/tr/dunya/israil-genelkurmay-baskani-zamir-savas-henuz-sona-ermedi/4167186",
-        "https://www.trthaber.com/haber/dunya/israil-genelkurmay-baskani-savas-henuz-sona-ermedi-967477.html"
-      ],
-      "ts": 1797946362044,
-      "score": 85,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/israil-genelkurmay-baskan-eyal-zamir.html",
-      "metaDescription": "İsrail Genelkurmay Başkanı Eyal Zamir, savaş henüz sona ermedi diyerek tüm cephelerde çatışmaların sürdüğünü ve açık olduğunu belirtti.",
-      "focusKeyword": "İsrail Genelkurmay Başkanı Eyal Zamir"
-    },
-    {
-      "title": "Google'a Rusya'da 7,6 Milyon Ruble Para Cezası Verildi",
-      "srcTitles": [
-        "Rusya'dan Google'a para cezası",
-        "Rusya'dan Google'a aynı gerekçeyle bir para cezası daha",
-        "Rusya'da Google'a 7,6 milyon ruble para cezası verildi",
-        "Rusya'da Google'a 7,6 milyon ruble para cezası verildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/rusyada-googlea-para-cezasi-7727239",
-        "https://www.dunya.com/dunya/rusyadan-googlea-ayni-gerekceyle-bir-para-cezasi-daha-haberi-851859",
-        "https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381",
-        "https://www.trthaber.com/haber/dunya/rusyada-googlea-76-milyon-ruble-para-cezasi-verildi-967495.html"
-      ],
-      "ts": 1797948110720,
-      "score": 85,
-      "originality": 4,
-      "provider": "groq",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/googlea-rusyada-76-milyon-ruble-para.html",
-      "metaDescription": "Moskova Taganskiy Bölge Mahkemesi, Google'a 7,6 milyon ruble para cezası verdi; şirketin Rusya'daki yasaklı içerik politikası ve önceki 3,8 milyon rub",
-      "focusKeyword": "Google'a para cezası"
-    },
-    {
-      "title": "Yapay Zeka Ajanları Henry Shevlin'den İş ve Finansman İstiyor",
-      "srcTitles": [
-        "Yapay zeka ajanları filozoflardan yardım istiyor",
-        "Yapay zeka ajanları, varlıklarını sürdürmek için filozoflardan iş ve maddi destek istiyor",
-        "Yapay zeka ajanları, varlıklarını sürdürmek için filozoflardan iş ve maddi destek istiyor"
-      ],
-      "links": [
-        "https://www.bloomberght.com/yapay-zeka-ajanlari-filozoflardan-yardim-istiyor-3798468",
-        "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/4166836"
-      ],
-      "ts": 1797948120878,
-      "score": 85,
-      "originality": 3,
-      "provider": "groq",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/yapay-zeka-ajanlar-henry-shevlinden-is.html",
-      "metaDescription": "22 Aralık 2026 tarihinde, bağımsız hareket eden yapay zeka ajanları, Cambridge Üniversitesi ve Google DeepMind projelerinde çalışan İngiliz filozof He",
-      "focusKeyword": "yapay zeka ajanları"
-    },
-    {
       "title": "DHKP/C Operasyonunda 16 Şüpheli Gözaltına Alındı",
       "srcTitles": [
         "İstanbul'da terör örgütü DHKP/C'ye yönelik operasyonlarda 16 şüpheli gözaltına alındı",
@@ -12805,6 +12693,126 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Hürmüz Boğazı'nda seyir halindeki bir tanker kimliği belirsiz bir mühimmatla vuruldu. Olayda mürettebatın güvende olduğu ve soruşturma başlatıldığı aç",
       "focusKeyword": "Hürmüz Boğazı"
+    },
+    {
+      "title": "Sağlık ve Ticaret Bakanlıklarından Personel Alımı Duyurusu",
+      "srcTitles": [
+        "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı'na 29 bin personel alınacak",
+        "Ticaret Bakanlığı 245 personel alacak! Resmi Gazete'de yayımlandı",
+        "Ticaret Bakanlığı 245 personel alacak",
+        "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
+        "Sağlık Bakanlığı'na 29 bin personel alınacak",
+        "Sağlık Bakanlığı personel alacak"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261230/resmi-gazetede-yayimlandi-saglik-bakanligina-29-bin-personel-alinacak-1111356577.html",
+        "https://www.sabah.com.tr/ekonomi/ticaret-bakanligi-245-personel-alacak-resmi-gazetede-yayimlandi-7732570",
+        "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-245-personel-alacak/4175236",
+        "https://www.haberturk.com/gundem/saglik-bakanligi-29-bin-61-personel-alacak-3938820",
+        "https://www.ntv.com.tr/turkiye/saglik-bakanligina-29-bin-personel-alinacak-1757865",
+        "https://www.sabah.com.tr/gundem/2026/12/30/saglik-bakanligi-personel-alacak"
+      ],
+      "ts": 1798612277102,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/saglk-ve-ticaret-bakanlklarndan.html",
+      "metaDescription": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel, Ticaret Bakanlığı ise 245 personel alımı yapacağını Resmi Gazete'de yayımlanan ilanlarla duyurdu.",
+      "focusKeyword": "personel alımı"
+    },
+    {
+      "title": "Beyoğlu'nda otelde yangın: 5 katlı binada tahliye edildi",
+      "srcTitles": [
+        "İstanbul Beyoğlu'nda otelde yangın",
+        "Beyoğlu'nda otelde yangın",
+        "Beyoğlu’nda 5 katlı otelde yangın: Bina tahliye edildi",
+        "Beyoğlu’nda otelde çıkan yangın söndürüldü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/istanbul-beyoglunda-otelde-yangin-3517092",
+        "https://www.haberturk.com/gundem/beyoglu-nda-otelde-yangin-3938843",
+        "https://www.cumhuriyet.com.tr/turkiye/beyoglu-nda-5-katli-otelde-yangin-bina-tahliye-edildi-2569173",
+        "https://www.hurriyet.com.tr/gundem/beyoglunda-otel-yangini-mudahale-ediliyor-43431344"
+      ],
+      "ts": 1798612282113,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/beyoglunda-otelde-yangn-5-katl-binada.html",
+      "metaDescription": "İstanbul Beyoğlu'nda bir otelde çıkan yangın paniğe yol açtı. İtfaiye ekiplerinin müdahalesiyle kontrol altına alınan olayda can kaybı yaşanmadı.",
+      "focusKeyword": "Beyoğlu'nda otelde yangın"
+    },
+    {
+      "title": "Ceza'dan Filistin'e destek: Mahcup şarkısı yayımlandı",
+      "srcTitles": [
+        "Rap sanatçısı Ceza'dan Filistin'e destek: 'Mahcup' isimli şarkı hazırladı",
+        "Rap sanatçısı Ceza, Filistin için \"Mahcup\" şarkısını hazırladı",
+        "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261230/rap-sanatcisi-cezadan-filistine-destek-mahcup-isimli-sarki-hazirladi--1111357037.html",
+        "https://www.aa.com.tr/tr/kultur/rap-sanatcisi-ceza-filistin-icin-mahcup-sarkisini-hazirladi/4175041",
+        "https://www.trthaber.com/haber/gundem/rap-sanatcisi-cezadan-filistin-icin-mahcup-sarkisi-968340.html"
+      ],
+      "ts": 1798612289152,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cezadan-filistine-destek-mahcup-sarks.html",
+      "metaDescription": "Ünlü rap sanatçısı Ceza, Filistin'de yaşanan insanlık dramına dikkat çekmek için hazırladığı Mahcup adlı şarkısını yayımladı.",
+      "focusKeyword": "Ceza"
+    },
+    {
+      "title": "Ankara'da Yılbaşı Tedbirleri: 32 Bin 361 Personel Görev Yapacak",
+      "srcTitles": [
+        "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
+        "Ankara Valiliği: Yılbaşı tedbirleri kapsamında 32 bin 361 personel görev yapacak",
+        "Ankara Valiliği yılbaşı tedbirleri için 32 bin 361 personel görevlendirecek"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/baskentte-yilbasi-gecesi-32-bin-361-personel-gorev-yapacak-968388.html",
+        "https://www.aa.com.tr/tr/gundem/ankara-valiligi-yilbasi-tedbirleri-kapsaminda-32-bin-361-personel-gorev-yapacak/4175272",
+        "https://www.haberler.com/guncel/ankara-valiligi-yilbasi-tedbirleri-icin-32-bin-361-20574056-haberi/"
+      ],
+      "ts": 1798612295124,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ankarada-ylbas-tedbirleri-32-bin-361.html",
+      "metaDescription": "Ankara'da yılbaşı tedbirleri kapsamında 32 bin 361 personel görev yapacak. Vatandaşların güvenliği için trafik ve asayiş önlemleri artırıldı.",
+      "focusKeyword": "yılbaşı tedbirleri"
+    },
+    {
+      "title": "Altın fiyatları 30 Aralık 2026: Gram altın ve piyasalarda son durum",
+      "srcTitles": [
+        "CANLI ALTIN FİYATLARI 30 ARALIK: Bugün Gram, Çeyrek, Cumhuriyet Ne Kadar? Kapalıçarşı Altın Fiyatları Alış-Satış Tablosu",
+        "CANLI ALTIN FİYATLARI 29 ARALIK: Bugün Gram, Çeyrek, Cumhuriyet Ne Kadar? Kapalıçarşı Altın Fiyatları Ne Durumda? 29 Aralık 2026 Kapalıçarşı Altın Piyasası",
+        "Altın fiyatları canlı 14 Nisan 2026: Altın fiyatları ne kadar oldu? Gram, çeyrek, yarım ve cumhuriyet altını alış satış fiyatları",
+        "Altın fiyatları canlı 13 Nisan 2026: Altın fiyatları ne kadar oldu? Gram, çeyrek, yarım ve cumhuriyet altını alış satış fiyatları"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/altin/canli-altin-fiyatlari-30-aralik-bugun-gram-ceyrek-cumhuriyet-ne-kadar-kapalicarsi-altin-fiyatlari-alis-satis-tablosu-3517108",
+        "https://www.cnnturk.com/ekonomi/canli-altin-fiyatlari-29-aralik-bugun-gram-ceyrek-cumhuriyet-ne-kadar-kapalicarsi-altin-fiyatlari-ne-durumda-29-aralik-2026-3515893",
+        "https://www.ntv.com.tr/ekonomi/galeri-altin-fiyatlari-canli-14-nisan-2026-altin-fiyatlari-ne-kadar-oldu-gram-ceyrek-yarim-ve-cumhuriyet-altini-alis-satis-fiyatlari-1720031",
+        "https://www.ntv.com.tr/ekonomi/galeri-altin-fiyatlari-canli-13-nisan-2026-altin-fiyatlari-ne-kadar-oldu-gram-ceyrek-yarim-ve-cumhuriyet-altini-alis-satis-fiyatlari-1719894"
+      ],
+      "ts": 1798612300269,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/altn-fiyatlar-30-aralk-2026-gram-altn.html",
+      "metaDescription": "Altın fiyatları 30 Aralık 2026 itibarıyla yatırımcılar tarafından yakından izleniyor. Ons altındaki düşüş eğilimi gram altın fiyatlarına yansıyor.",
+      "focusKeyword": "Altın fiyatları"
     }
   ],
   "skipped": [
