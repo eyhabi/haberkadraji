@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "Antalya'da Yeni Kavşaklar Hizmete Girdi: Yol 1 Dakikaya İndi",
-      "srcTitles": [
-        "10 dakikalık yol 1 dakikaya düştü! Bakan Uraloğlu açıkladı: Yıllık 1,8 milyar TL tasarruf sağlanacak",
-        "Bakan Uraloğlu açıkladı: Antalya'da 10 dakikalık yol 1 dakikaya indi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/10-dakikalik-yol-1-dakikaya-dustu-bakan-uraloglu-acikladi-yillik-18-milyar-tl-tasarruf-saglanacak-7727162",
-        "https://www.dunya.com/gundem/bakan-uraloglu-acikladi-antalyada-10-dakikalik-yol-1-dakikaya-indi-haberi-851844"
-      ],
-      "ts": 1797955947675,
-      "score": 95,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/antalyada-yeni-kavsaklar-hizmete-girdi.html",
-      "metaDescription": "Antalya'da açılan Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşaklar ile 10 dakikalık yol 1 dakikaya indi, yıllık 1.88 milyar TL tasarruf sağlan",
-      "focusKeyword": "Duraliler, Uncalı ve Kocayatak farklı seviyeli kavşaklar"
-    },
-    {
-      "title": "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı",
-      "srcTitles": [
-        "Küresel ham çelik üretimi kasımda azaldı",
-        "Küresel ham çelik üretimi kasımda yüzde 2,4 azaldı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-azaldi-7727160",
-        "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151"
-      ],
-      "ts": 1797955977969,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-ham-celik-uretimi-kasmda-yuzde.html",
-      "metaDescription": "Dünya Çelik Birliği verilerine göre küresel ham çelik üretimi kasım ayında yüzde 2,4 azalarak 137,6 milyon ton seviyesinde gerçekleşti.",
-      "focusKeyword": "küresel ham çelik üretimi"
-    },
-    {
-      "title": "Belgrad Belediye Başkanı Sapic yolsuzluk şüphesiyle gözaltında",
-      "srcTitles": [
-        "Sırbistan'da Belgrad Belediye Başkanı Sapic gözaltına alındı",
-        "Sırbistan'da yolsuzluk iddiası: Belgrad Belediye Başkanı Sapic gözaltına alındı",
-        "Belgrad Belediye Başkanı yolsuzluk şüphesiyle gözaltına alındı"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/dunya/sirbistan-da-belgrad-belediye-baskani-sapic-gozaltina-alindi-2567250",
-        "https://www.sabah.com.tr/dunya/sirbistanda-yolsuzluk-iddiasi-belgrad-belediye-baskani-sapic-gozaltina-alindi-7727331",
-        "https://www.dw.com/tr/belgrad-belediye-başkanı-yolsuzluk-şüphesiyle-gözaltına-alındı/a-80279581?maca=tur-rss-tur-all-1495-rdf"
-      ],
-      "ts": 1797957090684,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/belgrad-belediye-baskan-sapic-yolsuzluk.html",
-      "metaDescription": "Belgrad Belediye Başkanı Aleksandar Sapic, mal varlığı ve gelirini eksik beyan edip gizlediği şüphesiyle Sırbistan'da gözaltına alındı.",
-      "focusKeyword": "Belgrad Belediye Başkanı Sapic"
-    },
-    {
-      "title": "Özgür Özel ve 3 milletvekilinin dokunmazlık kaldırılması TBMM’de",
-      "srcTitles": [
-        "Özgür Özel ve 3 milletvekilinin dokunulmazlık dosyaları Meclis'te",
-        "Özgür Özel dahil dört milletvekilinin dokunulmazlık dosyası Meclis'te",
-        "Özgür Özel ve 3 milletvekiline ait dokunulmazlık dosyaları Meclis'te"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/ozgur-ozel-ve-3-milletvekilinin-dokunulmazlik-dosyalari-mecliste-1756782",
-        "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss",
-        "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html"
-      ],
-      "ts": 1797957121166,
-      "score": 80,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yeni Parti Genel Başkanı Özgür Özel ve üç milletvekilinin dokunmazlık kaldırılması talepleri, 22 Aralık 2026’da TBMM Başkanlığına sunulup Karma Komisy",
-      "focusKeyword": "dokunmazlık kaldırılması"
-    },
-    {
-      "title": "Gaziantep fizyoterapi merkezi yangını: 1 çocuk ve 3 kişi öldü",
-      "srcTitles": [
-        "Gaziantep'te fizyoterapi merkezinde yangın; 1'i çocuk, 3 ölü",
-        "Gaziantep'te fizyoterapi merkezinde yangın. Biri bebek, 3 ölü",
-        "Gaziantep'te fizyoterapi merkezinde yangın faciası! 1'i çocuk 3 kişi hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.haberler.com/guncel/gaziantep-te-fizyoterapi-merkezinde-yangin-1-i-20551647-haberi/",
-        "https://www.ntv.com.tr/turkiye/gaziantepte-fizyoterapi-merkezinde-yangin-biri-cocuk-3-olu-1756765",
-        "https://www.hurriyet.com.tr/gundem/gaziantepte-fizyoterapi-merkezinde-yangin-faciasi-1i-cocuk-3-kisi-hayatini-kaybetti-43423080"
-      ],
-      "ts": 1797958915937,
-      "score": 85,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "22 Aralık 2026'da Gaziantep fizyoterapi merkezi yangını sonucu bir çocuk ve üç kişi hayatını kaybetti. Olayın nedeni ruhsata aykırı işlemler ve klima ",
-      "focusKeyword": "Gaziantep fizyoterapi merkezi yangını"
-    },
-    {
       "title": "Konya'da Otomobil Ağaca Çarptı: 4 Kişi Yaşamını Yitirdi",
       "srcTitles": [
         "Konya'da feci kaza... Otomobil ağaca çarptı: 4 kişi öldü",
@@ -12819,6 +12713,110 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/turk-is-aralk-2026-aclk-snr-ve.html",
       "metaDescription": "Türk-İş'in Aralık 2026 araştırmasına göre açlık sınırı 39.801 TL, yoksulluk sınırı ise 129.646 TL oldu. Asgari ücret açlık sınırının altında kaldı.",
       "focusKeyword": "açlık sınırı"
+    },
+    {
+      "title": "Zonguldak Kilimli'de Kaçak Maden Ocağında Göçük",
+      "srcTitles": [
+        "Zonguldak'ta maden ocağında göçük: 1 işçi hayatını kaybetti",
+        "Zonguldak'ta ruhsatsız maden ocağında göçük",
+        "Kaçak maden ocağında göçük: 1 madenci hayatını kaybetti",
+        "Zonguldak'ta maden ocağında göçük: 1 işçiye ulaşılmaya çalışılıyor, 1 kişi hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/zonguldakta-maden-ocaginda-gocuk-1-isci-hayatini-kaybetti-3517310",
+        "https://www.trthaber.com/haber/turkiye/zonguldakta-ruhsatsiz-maden-ocaginda-gocuk-968426.html",
+        "https://anlatilaninotesi.com.tr/20261230/kacak-maden-ocaginda-gocuk-1-madenci-hayatini-kaybetti-1111358229.html",
+        "https://www.hurriyet.com.tr/gundem/zonguldakta-maden-ocaginda-gocuk-1-isciye-ulasilmaya-calisiliyor-1-kisi-hayatini-kaybetti-43431551"
+      ],
+      "ts": 1798621295353,
+      "score": 80,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Zonguldak Kilimli'de ruhsatsız maden ocağında meydana gelen göçükte 1 işçi hayatını kaybetti, mahsur kalan diğer işçiyi arama çalışmaları sürüyor.",
+      "focusKeyword": "kaçak maden ocağında göçük"
+    },
+    {
+      "title": "Kasım 2026 Hizmet Üretici Fiyat Endeksi Verileri Açıklandı",
+      "srcTitles": [
+        "Hizmet üretici fiyatlarında yıllık artış yüzde 35,11 oldu",
+        "Hizmet üretici fiyatları kasımda geriledi: Yıllık artış yüzde 35'i aştı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/hizmet-uretici-fiyatlarinda-yillik-artis-yuzde-35-11-oldu-3517235",
+        "https://www.dunya.com/ekonomi/hizmet-uretici-fiyatlari-kasimda-geriledi-yillik-artis-yuzde-35i-asti-haberi-852629"
+      ],
+      "ts": 1798621396276,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Hizmet Üretici Fiyat Endeksi kasım ayında aylık yüzde 0,18 gerilerken yıllık artış yüzde 35,11 oldu. Detaylar haberimizde.",
+      "focusKeyword": "Hizmet Üretici Fiyat Endeksi"
+    },
+    {
+      "title": "Barış Alper Yılmaz için Galatasaray'dan transfer kararı",
+      "srcTitles": [
+        "Barış Alper Yılmaz, Ada radarında! Galatasaray kararını verdi",
+        "Galatasaray, Barış Alper Yılmaz için kararını verdi! İngilizler kapıda bekliyor"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/baris-alper-yilmaz-ada-radarinda-galatasaray-kararini-verdi-3517200",
+        "https://www.hurriyet.com.tr/sporarena/galatasaray-baris-alper-yilmaz-icin-kararini-verdi-ingilizler-kapida-bekliyor-43431363"
+      ],
+      "ts": 1798621400203,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bars-alper-ylmaz-icin-galatasaraydan.html",
+      "metaDescription": "Galatasaray forması giyen Barış Alper Yılmaz için İngiltere'den gelen ilgi ve sarı-kırmızılı kulübün devre arası transfer kararı detayları.",
+      "focusKeyword": "Barış Alper Yılmaz"
+    },
+    {
+      "title": "Meteoroloji'den 30 Aralık ve yılbaşı hava durumu raporu",
+      "srcTitles": [
+        "30 Aralık hava durumu: Meteoroloji'den 8 ile uyarı! Bugün yağmur veya kar yağacak mı?",
+        "Yılbaşında Kar Yağacak Mı? 31 Aralık ve 1 Ocak İçin Meteoroloji Hava Durumu Tahmini"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/30-aralik-hava-durumu-meteorolojiden-8-ile-uyari-yarin-yagmur-veya-kar-yagacak-mi-3516346",
+        "https://www.habergazetesi.com.tr/yilbasinda-kar-yagacak-mi-31-aralik-ve-1-ocak-icin-meteoroloji-hava-durumu-tahmini"
+      ],
+      "ts": 1798621404953,
+      "score": 100,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/meteorolojiden-30-aralk-ve-ylbas-hava.html",
+      "metaDescription": "Meteoroloji Genel Müdürlüğü 30 Aralık ve yılbaşı hava durumu tahminlerini açıkladı. 8 il için kuvvetli yağış uyarısı yapıldı.",
+      "focusKeyword": "hava durumu"
+    },
+    {
+      "title": "TRT 2 Ocak Ayı Film Seçkisi \"Emeğin İzi, İnsanın Yeri\" Oldu",
+      "srcTitles": [
+        "TRT 2'nin ocak ayı film seçkisi \"Emeğin İzi, İnsanın Yeri\" temasıyla belirlendi",
+        "TRT 2'nin ocak filmleri 'Emeğin İzi, İnsanın Yeri' temasıyla yayımlanacak"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/kultur/trt-2nin-ocak-ayi-film-seckisi-emegin-izi-insanin-yeri-temasiyla-belirlendi/4175530",
+        "https://www.haberler.com/guncel/trt-2-nin-ocak-filmleri-emegin-izi-insanin-yeri-20575054-haberi/"
+      ],
+      "ts": 1798621439228,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trt-2-ocak-ay-film-seckisi-emegin-izi.html",
+      "metaDescription": "TRT 2 ocak ayı film seçkisi \"Emeğin İzi, İnsanın Yeri\" temasıyla duyuruldu. Ödüllü yapımlar yeni yıl boyunca her akşam 21.30'da izleyiciyle buluşacak.",
+      "focusKeyword": "TRT 2 ocak ayı film seçkisi"
     }
   ],
   "skipped": [
