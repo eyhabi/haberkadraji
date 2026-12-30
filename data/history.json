@@ -1,72 +1,6 @@
 {
   "items": [
     {
-      "title": "Cumhurbaşkanı Erdoğan'dan Büyükelçiler Konferansı Açıklaması",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan: Ülkemizin tuzağa çekilmesine fırsat vermedik",
-        "Başkan Erdoğan: Ülkemizin tuzağa çekilmesine izin vermedik",
-        "'Teyakkuz seviyemizi koruyoruz' Cumhurbaşkanı Erdoğan: Ülkemizin tuzağa çekilmesine fırsat vermedik"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-ulkemizin-tuzaga-cekilmesine-firsat-vermedik-1756908",
-        "https://www.sabah.com.tr/gundem/2026/12/23/17-buyukelciler-konferansi-baskan-erdogandan-onemli-mesajlar",
-        "https://www.hurriyet.com.tr/gundem/teyakkuz-seviyemizi-koruyoruz-cumhurbaskani-erdogan-ulkemizin-tuzaga-cekilmesine-firsat-vermedik-43424268"
-      ],
-      "ts": 1798036243179,
-      "score": 85,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogandan-buyukelciler.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan 17. Büyükelçiler Konferansı'nda Türkiye'nin dış politikasını ve çatışma tuzaklarına karşı atılan adımları değerlendirdi.",
-      "focusKeyword": "Büyükelçiler Konferansı"
-    },
-    {
-      "title": "İspanya Pirene Dağları'nda Helikopter Düştü: 3 Ölü",
-      "srcTitles": [
-        "İspanya'daki Pirene Dağları'nda helikopter düştü. 3 ölü",
-        "İspanya'da helikopter düştü: 3 ölü",
-        "İspanya'da helikopter düştü: 3 kişi öldü"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/ispanyadaki-pirene-daglarinda-helikopter-dustu-3-olu-1756923",
-        "https://www.hurriyet.com.tr/dunya/ispanyada-helikopter-dustu-3-olu-43424469",
-        "https://www.trthaber.com/haber/dunya/ispanyada-helikopter-dustu-3-kisi-oldu-967651.html"
-      ],
-      "ts": 1798036249792,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İspanya'nın kuzeydoğusundaki Pirene Dağları'nda çığ riskini inceleyen helikopterin düşmesi sonucu 3 kişi hayatını kaybetti. Kazayla ilgili soruşturma ",
-      "focusKeyword": "İspanya'da helikopter düştü"
-    },
-    {
-      "title": "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü",
-      "srcTitles": [
-        "SON DAKİKA | ABD ekonomisi bu yılın üçüncü çeyreğinde yüzde 4,3 büyüdü",
-        "ABD ekonomisi üçüncü çeyrekte büyüdü",
-        "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/son-dakika-abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu-3511342",
-        "https://www.haberturk.com/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu-3937298",
-        "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757"
-      ],
-      "ts": 1798038115151,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abd-ekonomisi-ucuncu-ceyrekte-yuzde-43.html",
-      "metaDescription": "ABD ekonomisi 2026 yılı üçüncü çeyreğinde yüzde 4,3 büyüme kaydederek 2023'ten bu yana en yüksek seviyesine ulaştı. Detaylar haberimizde.",
-      "focusKeyword": "ABD ekonomisi"
-    },
-    {
       "title": "Hyundai'den 1.130 km menzilli hidrojenli otobüs tanıtıldı",
       "srcTitles": [
         "Hyundai’den 1.130 km Menzilli Hidrojenli Otobüs: 16 Dakikada Yüzde 95’in Üzerinde Doluluk",
@@ -12785,6 +12719,66 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Adalet Bakanı Akın Gürlek, Ekrem İmamoğlu'nun Belçika'daki üniversite diploması ve cezaevinde eğitim başvurusu hakkında açıklamalarda bulundu.",
       "focusKeyword": "Ekrem İmamoğlu"
+    },
+    {
+      "title": "7 ilde organize suç operasyonu: 81 şüpheli tutuklandı",
+      "srcTitles": [
+        "7 ilde organize suç operasyonu: 153 şüpheli hakkında işlem, 81 tutuklama",
+        "İçişleri Bakanlığı duyurdu: 7 ilde organize suç operasyonu: 153 şüpheliye işlem, 81 tutuklama"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/7-ilde-organize-suc-operasyonu-153-supheli-hakkinda-islem-81-tutuklama-2569286",
+        "https://www.sabah.com.tr/gundem/2026/12/30/icisleri-bakanligi-duyurdu-7-ilde-organize-suc-operasyonu-153-supheliye-islem-81-tutuklama"
+      ],
+      "ts": 1798633883598,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/7-ilde-organize-suc-operasyonu-81.html",
+      "metaDescription": "İçişleri Bakanlığı koordinasyonunda 7 ilde gerçekleştirilen organize suç operasyonu kapsamında 153 şüpheliye işlem yapıldı, 81 kişi tutuklandı.",
+      "focusKeyword": "organize suç operasyonu"
+    },
+    {
+      "title": "Belçika ve Hollanda'daki Bankalarda Siber Saldırı Kısıtlaması",
+      "srcTitles": [
+        "Belçika ve Hollanda'daki bankalardan çevrim içi hizmetlerde kısıtlama",
+        "Belçika ve Hollanda'daki bankalardan çevrim içi hizmetlerde kısıtlama"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama-968473.html",
+        "https://www.aa.com.tr/tr/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama/4175812"
+      ],
+      "ts": 1798633891161,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Belçika ve Hollanda'da yapay zeka destekli siber saldırı tehdidi nedeniyle bankalar çevrim içi hizmetlerini kısıtladı. Finansal sistemde güvenlik önle",
+      "focusKeyword": "siber saldırı"
+    },
+    {
+      "title": "İçişleri Bakanlığından 81 İle Üç Aylar ve Ramazan Genelgesi",
+      "srcTitles": [
+        "İçişleri Bakanlığından 81 il valiliğine üç aylar ve ramazana ilişkin yazı gönderildi",
+        "İçişleri Bakanlığından 81 il valiliğine üç aylar ve ramazana ilişkin yazı gönderildi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazana-iliskin-yazi-gonderildi/4175807",
+        "https://www.haberler.com/guncel/icisleri-bakanligindan-81-il-valiligine-uc-aylar-20575965-haberi/"
+      ],
+      "ts": 1798633900133,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/icisleri-bakanlgndan-81-ile-uc-aylar-ve.html",
+      "metaDescription": "İçişleri Bakanlığı, üç aylar ve Ramazan ayında yürütülecek faaliyetler ile alınacak güvenlik ve sosyal yardımlaşma tedbirlerini 81 il valiliğine bildi",
+      "focusKeyword": "İçişleri Bakanlığı"
     }
   ],
   "skipped": [
