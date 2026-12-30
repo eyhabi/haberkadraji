@@ -1,92 +1,6 @@
 {
   "items": [
     {
-      "title": "DEİK'ten AB'ye: Stratejik ortaklık anlayışını gözetin",
-      "srcTitles": [
-        "DEİK'ten AB'ye Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme çağrısı",
-        "DEİK'ten AB'ye \"Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme\" çağrısı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html",
-        "https://www.aa.com.tr/tr/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi/4167344"
-      ],
-      "ts": 1797950398186,
-      "score": 85,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/deikten-abye-stratejik-ortaklk-anlaysn.html",
-      "metaDescription": "DEİK Türkiye-Avrupa İş Konseyleri Koordinatör Başkanı Mehmet Ali Yalçındağ, Avrupa Birliği'ne Türkiye ile ilişkilerde stratejik ortaklık çağrısı yaptı",
-      "focusKeyword": "stratejik ortaklık"
-    },
-    {
-      "title": "Ömer Çelik'in Özgür Özel'e tepkisi: Sözünün hiçbir hükmü yoktur",
-      "srcTitles": [
-        "Ömer Çelik'ten Özgür Özel'e tepki: \"Sözünün hiçbir hükmü yok\"",
-        "Ömer Çelik'ten Özgür Özel'e tepki: Sözünün hiçbir hükmü yok",
-        "Ömer Çelik'ten Özgür Özel'e tepki. \"Seviyesiz sözleri kınıyoruz\"",
-        "AK Parti Sözcüsü Çelik'ten Özgür Özel'e sert tepki: Sözünün hiçbir hükmü yok"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/omer-celikten-ozgur-ozele-tepki-sozunun-hicbir-hukmu-yok-3510787",
-        "https://www.dunya.com/gundem/omer-celikten-ozgur-ozele-tepki-sozunun-hicbir-hukmu-yok-haberi-851864",
-        "https://www.ntv.com.tr/turkiye/omer-celikten-ozgur-ozele-tepki-seviyesiz-sozleri-kiniyoruz-1756780",
-        "https://www.sabah.com.tr/gundem/2026/12/22/ak-parti-sozcusu-celikten-ozgur-ozele-sert-tepki"
-      ],
-      "ts": 1797951720255,
-      "score": 80,
-      "originality": 9,
-      "provider": "groq",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ömer Çelik, Yeni Parti Genel Başkanı Özgür Özel'in Cumhurbaşkanı Erdoğan ve AK Parti'ye yönelik eleştirilerine 'Sözünün hiçbir hükmü yoktur' diyerek s",
-      "focusKeyword": "Ömer Çelik'in Özgür Özel'e tepkisi"
-    },
-    {
-      "title": "TBMM'de 4 milletvekilinin dokunulmazlık dosyası sevk edildi",
-      "srcTitles": [
-        "SON DAKİKA I Özgür Özel ve Sarıgül de aralarında: 4 ismin fezlekesi TBMM'ye sunuldu",
-        "Son dakika... Özgür Özel ve Mustafa Sarıgül de aralarında: 4 dokunulmazlık dosyası TBMM'de",
-        "Özgür Özel ve Mustafa Sarıgül de aralarında: 4 dokunulmazlık dosyası TBMM'ye sevk edildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/22/son-dakika-i-ozgur-ozel-ve-sarigul-de-aralarinda-4-ismin-fezlekesi-tbmmye-sunuldu",
-        "https://www.cumhuriyet.com.tr/siyaset/son-dakika-ozgur-ozel-ve-mustafa-sarigul-de-aralarinda-4-dokunulmazlik-dosyasi-tbmm-de-2567216",
-        "https://www.hurriyet.com.tr/gundem/ozgur-ozel-ve-mustafa-sarigul-de-aralarinda-4-dokunulmazlik-dosyasi-tbmmye-sevk-edildi-43423227"
-      ],
-      "ts": 1797951737281,
-      "score": 80,
-      "originality": 2,
-      "provider": "groq",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "TBMM, YENİ Parti Genel Başkanı Özgür Özel ve üç milletvekilinin dokunulmazlık dosyasını Anayasa ve Adalet Komisyonu üyelerinden oluşan Karma Komisyona",
-      "focusKeyword": "dokunulmazlık dosyası"
-    },
-    {
-      "title": "Trabzonspor'un Yıldız Transferi Richarlison Türkiye'ye Geliyor",
-      "srcTitles": [
-        "Trabzonspor, Richarlison'a kavuşuyor!",
-        "Trabzonspor Richarlison'a kavuşuyor!"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/22/trabzonspor-richarlisona-kavusuyor",
-        "https://www.haberturk.com/spor/trabzonspor-yeni-transferi-richarlison-a-kavusuyor-3936948"
-      ],
-      "ts": 1797951915875,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonsporun-yldz-transferi.html",
-      "metaDescription": "Trabzonspor'un anlaşma sağladığı Richarlison İngiltere'de sağlık taramasından geçti. Golcü futbolcunun bu akşam özel uçakla Trabzon'a gelmesi bekleniy",
-      "focusKeyword": "Richarlison"
-    },
-    {
       "title": "Japonya, Fukuşima Santrali Takvimini 2027'de Değiştirecek",
       "srcTitles": [
         "Japonya, Fukuşima santralinin devreden çıkarılması takvimini 2027'de revize edecek",
@@ -12809,6 +12723,86 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/abdde-yolcu-ucagna-bomba-ihbar-yolcular.html",
       "metaDescription": "ABD'de Frontier Airlines uçağına yapılan bomba ihbarı nedeniyle LaGuardia Havalimanı'nda güvenlik önlemleri alınarak yolcular tahliye edildi.",
       "focusKeyword": "bomba ihbarı"
+    },
+    {
+      "title": "2027 Yılı Elektronik Cihaz Bandrol Ücretleri Belli Oldu",
+      "srcTitles": [
+        "Telefon, bilgisayar ve televizyon getirecekler dikkat! 2027 ücretleri belli oldu",
+        "Yurt dışından telefon ve bilgisayar getirecekler dikkat! 2027 bandrol ücretleri belli oldu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/telefon-bilgisayar-ve-televizyon-getirecekler-dikkat-2027-ucretleri-belli-oldu-3517168",
+        "https://www.dunya.com/ekonomi/yurt-disindan-telefon-ve-bilgisayar-getirecekler-dikkat-2027-bandrol-ucretleri-belli-oldu-haberi-852616"
+      ],
+      "ts": 1798615718823,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-yl-elektronik-cihaz-bandrol.html",
+      "metaDescription": "Yurt dışından bireysel kullanımla getirilecek cihazların 2027 yılı bandrol ücretleri belli oldu. 2027 elektronik cihaz bandrol ücretleri artış olmadan",
+      "focusKeyword": "2027 elektronik cihaz bandrol ücretleri"
+    },
+    {
+      "title": "Apple iPhone 18e Kamera Denetim Düğmesi ile Gelebilir",
+      "srcTitles": [
+        "iPhone 18e kamera kontrol tuşuyla gelebilir",
+        "iPhone 18e Kamera Denetimi tuşuyla gelebilir"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/iphone-18e-kamera-kontrol-tusuyla-gelebilir--214825",
+        "https://shiftdelete.net/iphone-18e-kamera-denetimi-tusu"
+      ],
+      "ts": 1798615723235,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/apple-iphone-18e-kamera-denetim-dugmesi.html",
+      "metaDescription": "Apple'ın uygun fiyatlı yeni modeli iPhone 18e, Kamera Denetim Düğmesi ve Dynamic Island tasarımı ile standart iPhone 18 modellerine yaklaşıyor.",
+      "focusKeyword": "iPhone 18e"
+    },
+    {
+      "title": "Erzurum, Kars, Ardahan ve Tunceli'de kar etkili oluyor",
+      "srcTitles": [
+        "Erzurum, Kars, Ardahan ve Tunceli'de kar etkili oluyor",
+        "Erzurum, Kars, Ardahan ve Tunceli'de kar etkili oldu; kent merkezleri beyaza büründü"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/erzurum-kars-ardahan-ve-tuncelide-kar-etkili-oluyor/4175347",
+        "https://www.haberler.com/guncel/erzurum-kars-ardahan-ve-tunceli-de-kar-etkili-oldu-20574409-haberi/"
+      ],
+      "ts": 1798615728430,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Erzurum, Kars, Ardahan ve Tunceli'de etkili olan kar yağışı günlük yaşamı zorlaştırırken kent merkezleri beyaz örtüyle kaplandı.",
+      "focusKeyword": "Erzurum, Kars, Ardahan ve Tunceli'de kar etkili oluyor"
+    },
+    {
+      "title": "Kim Jong-un'dan ABD'nin Küba saldırısına tepki ve Trump mesajı",
+      "srcTitles": [
+        "Kim: ABD'nin Küba'ya saldırısı barbarca ama Trump'a iyi hisler besliyorum",
+        "Kim Jong Un: Trump'a iyi hisler besliyorum"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/kim-abdnin-kubaya-saldirisi-barbarca-ama-trumpa-iyi-hisler-besliyorum-1757917",
+        "https://www.trthaber.com/haber/dunya/kim-jong-un-trumpa-iyi-hisler-besliyorum-968390.html"
+      ],
+      "ts": 1798615733029,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kuzey Kore lideri Kim Jong-un, ABD'nin Küba'ya yönelik saldırısını barbarca olarak nitelendirirken, Donald Trump'a karşı iyi hisler beslediğini vurgul",
+      "focusKeyword": "Kim Jong-un"
     }
   ],
   "skipped": [
