@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "title": "Ali Yüksel Yeniden Refah Partisi'nden istifa etti",
-      "srcTitles": [
-        "Yeniden Refah Partisi'nde istifa: Konya Milletvekili Ali Yüksel'in yeni adresi belli oldu",
-        "Yeniden Refah Partisi'nde milletvekili Ali Yüksel istifa etti",
-        "Yeniden Refah Partisi Konya Milletvekili Ali Yüksel, partisinden istifa etti"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261223/yeniden-refah-partisinde-istifa-konya-milletvekili-ali-yukselin-yeni-adresi-belli-oldu-1111230355.html",
-        "https://www.sabah.com.tr/gundem/2026/12/23/yeniden-refah-partisinde-milletvekili-ali-yuksel-istifa-etti",
-        "https://www.cumhuriyet.com.tr/turkiye/yeniden-refah-partisi-konya-milletvekili-ali-yuksel-partisinden-istifa-etti-2567601"
-      ],
-      "ts": 1798054289567,
-      "score": 85,
-      "originality": 23,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yeniden Refah Partisi Konya Milletvekili Ali Yüksel parti yönetimiyle görüş ayrılıkları nedeniyle istifa ederek Yeni Yol Partisi'ne katıldı.",
-      "focusKeyword": "Ali Yüksel"
-    },
-    {
       "title": "Büyükelçilik görev değişiklikleri duyuruldu: Yeni atamalar açıklandı",
       "srcTitles": [
         "Bakan Fidan bazı büyükelçilikler için yeni görevleri tebliğ etti",
@@ -12781,6 +12759,30 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/iran-savaslarda-zarar-goren-tum.html",
       "metaDescription": "İran, ABD ve İsrail saldırılarında hasar gören havalimanlarının onarılarak yeniden hizmet vermeye başladığını duyurdu.",
       "focusKeyword": "havalimanı"
+    },
+    {
+      "title": "Fransa'da siber saldırı alarmı: Eşi görülmemiş bir dalga",
+      "srcTitles": [
+        "Fransa Başbakanı Lecornu: Eşi görülmemiş bir siber saldırı dalgasıyla karşı karşıyayız",
+        "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
+        "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya",
+        "Fransa hükümeti: Ülke eşi benzeri görülmemiş boyuttaki siber saldırı dalgasıyla karşı karşıya"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261230/fransa-basbakani-lecornu-esi-gorulmemis-bir-siber-saldiri-dalgasiyla-karsi-karsiyayiz-1111376875.html",
+        "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
+        "https://www.trthaber.com/haber/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya-968496.html",
+        "https://www.aa.com.tr/tr/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya/4176016"
+      ],
+      "ts": 1798659091235,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fransa Başbakanı Sebastien Lecornu, ülkesinin eşi görülmemiş bir siber saldırı dalgasıyla karşı karşıya olduğunu ve savunma kapasitesinin zorlandığını",
+      "focusKeyword": "siber saldırı"
     }
   ],
   "skipped": [
