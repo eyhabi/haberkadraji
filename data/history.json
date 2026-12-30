@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "title": "Myanmar'da Noel için 36 Saatlik Tek Taraflı Ateşkes",
-      "srcTitles": [
-        "Myanmar hükümetinden Noel için 36 saatlik tek taraflı ateşkes ilanı",
-        "Myanmar Devlet Başkanı Hlaing, Noel için 36 saatlik tek taraflı ateşkes ilan etti"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html",
-        "https://www.haberler.com/guncel/myanmar-devlet-baskani-hlaing-noel-icin-36-saatlik-20555426-haberi/"
-      ],
-      "ts": 1798049129930,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/myanmarda-noel-icin-36-saatlik-tek.html",
-      "metaDescription": "Myanmar Devlet Başkanı Min Aung Hlaing, Noel dolayısıyla ülkede 36 saatlik tek taraflı ateşkes ilan edildiğini duyurdu.",
-      "focusKeyword": "tek taraflı ateşkes"
-    },
-    {
-      "title": "Casusluk davasında gazeteci Merdan Yanardağ tahliye edildi",
-      "srcTitles": [
-        "Casusluk davası: Gazeteci Merdan Yanardağ tahliye edildi",
-        "Gazeteci Merdan Yanardağ ev hapsi tedbiriyle tahliye edildi",
-        "Merdan Yanardağ tahliye edildi",
-        "Gazeteci Merdan Yanardağ tahliye edildi"
-      ],
-      "links": [
-        "https://www.dw.com/tr/casusluk-davası-gazeteci-merdan-yanardağ-tahliye-edildi/a-80289549?maca=tur-rss-tur-all-1495-rdf",
-        "https://www.hurriyet.com.tr/gundem/gazeteci-merdan-yanardag-ev-hapsi-tedbiriyle-tahliye-edildi-43424652",
-        "https://www.sabah.com.tr/yasam/merdan-yanardag-tahliye-edildi-7728124",
-        "https://www.dunya.com/gundem/gazeteci-merdan-yanardag-tahliye-edildi-haberi-852011"
-      ],
-      "ts": 1798050730073,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/casusluk-davasnda-gazeteci-merdan.html",
-      "metaDescription": "Siyasi casusluk davasında yargılanan gazeteci Merdan Yanardağ ev hapsi ve yurt dışı yasağı şartıyla tahliye edildi. İmamoğlu'nun tutukluluğu sürüyor.",
-      "focusKeyword": "Merdan Yanardağ"
-    },
-    {
       "title": "Dışişleri Bakanı Fidan, Türk Diplomasi Tarihi Sergisi'ni Gezdi",
       "srcTitles": [
         "Dışişleri Bakanı Fidan, Türk Diplomasi Tarihi Sergisi'ni ziyaret etti",
@@ -12767,6 +12723,54 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/israil-basbakan-eisenkottan-suriyeden.html",
       "metaDescription": "İsrail Başbakanı Eisenkot, Suriye'den kısmi çekilme iddialarını yalanlarken Şam yönetimiyle ön diyalog kurmaya hazır olduklarını açıkladı.",
       "focusKeyword": "İsrail Başbakanı Eisenkot"
+    },
+    {
+      "title": "Bakan Fidan, Arap Ligi Genel Sekreteri Fehmi ile Görüştü",
+      "srcTitles": [
+        "Bakan Fidan, Arap Birliği Genel Sekreteri Fehmi ile görüştü",
+        "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+        "Bakan Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+        "Dışişleri Bakanı Fidan, Arap Birliği Genel Sekreteri Fehmi ile görüştü",
+        "Dışişleri Bakanı Fidan, Arap Birliği Genel Sekreteri Fehmi ile telefonda görüştü",
+        "Fidan, Arap Birliği Genel Sekreteri Fehmi ile bölgedeki gelişmeleri telefonda görüştü"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20261230/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-1111375930.html",
+        "https://www.ntv.com.tr/turkiye/disisleri-bakani-fidan-arap-ligi-genel-sekreteri-fehmi-ile-gorustu-1758026",
+        "https://www.trthaber.com/haber/gundem/bakan-fidan-arap-ligi-genel-sekreteri-fehmi-ile-gorustu-968491.html",
+        "https://www.hurriyet.com.tr/gundem/disisleri-bakani-fidan-arap-ligi-genel-sekreteri-fehmi-ile-gorustu-43432374",
+        "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-arap-birligi-genel-sekreteri-fehmi-ile-telefonda-gorustu/4176021",
+        "https://www.haberler.com/guncel/fidan-arap-birligi-genel-sekreteri-fehmi-ile-20576578-haberi/"
+      ],
+      "ts": 1798644355719,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-fidan-arap-ligi-genel-sekreteri.html",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, Arap Ligi Genel Sekreteri Nebil Fehmi ile telefonda görüşerek bölgeyi ve ikili ilişkileri ele aldı.",
+      "focusKeyword": "Bakan Fidan"
+    },
+    {
+      "title": "Alfred Schreuder, Club Brugge Teknik Direktörlüğüne Getirildi",
+      "srcTitles": [
+        "Kasımpaşa'nın teknik direktörü Schreuder, Club Brugge'un başına geçti",
+        "Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti"
+      ],
+      "links": [
+        "https://www.haberler.com/spor/kasimpasa-nin-teknik-direktoru-schreuder-club-20576590-haberi/",
+        "https://www.hurriyet.com.tr/sporarena/kasimpasa-teknik-direktoru-schreuder-club-bruggeun-basina-gecti-43432328"
+      ],
+      "ts": 1798644361988,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/alfred-schreuder-club-brugge-teknik.html",
+      "metaDescription": "Kasımpaşa'nın teknik direktörü Alfred Schreuder, Belçika ekibi Club Brugge ile anlaştı. Lacivert-beyazlı ekipte sezonun ikinci ayrılığı yaşandı.",
+      "focusKeyword": "Alfred Schreuder"
     }
   ],
   "skipped": [
