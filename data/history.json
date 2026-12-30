@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "Konya'da Otomobil Ağaca Çarptı: 4 Kişi Yaşamını Yitirdi",
-      "srcTitles": [
-        "Konya'da feci kaza... Otomobil ağaca çarptı: 4 kişi öldü",
-        "Konya’da feci kaza! Otomobil ağaca çarptı, 4 kişi hayatını kaybetti",
-        "Konya'da katliam gibi kaza! Otomobil ağaca çarptı: 4 kişi öldü"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/konya-da-feci-kaza-otomobil-agaca-carpti-4-kisi-oldu-2567274",
-        "https://www.haberler.com/guncel/konya-meram-da-agaca-carpan-otomobildeki-4-kisi-20551725-haberi/",
-        "https://www.sabah.com.tr/yasam/konyada-otomobilin-agaca-carpmasi-sonucu-4-kisi-oldu-7727351"
-      ],
-      "ts": 1797960689738,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Konya'nın Meram ilçesinde kontrolden çıkan otomobilin ağaca çarpması sonucu meydana gelen trafik kazasında 4 kişi hayatını kaybetti.",
-      "focusKeyword": "trafik kazası"
-    },
-    {
-      "title": "Cumhurbaşkanlığı Kültür-Sanat Ödülleri Sahiplerini Buldu",
-      "srcTitles": [
-        "SON DAKİKA HABERİ: Cumhurbaşkanlığı Kültür-Sanat Ödül Töreni! Erdoğan: İnsanlığın ortak defterine imza attık",
-        "SON DAKİKA I Başkan Erdoğan: İnsanlığın ortak defterine imza attık"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/turkiye/son-dakika-haberi-cumhurbaskanligi-kultur-sanat-odul-toreni-erdogandan-onemli-aciklamalar-3510854",
-        "https://www.sabah.com.tr/gundem/2026/12/22/son-dakika-i-baskan-erdogan-kultur-sanat-odulleri-toreninde-konusuyor"
-      ],
-      "ts": 1797960702275,
-      "score": 100,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskanlg-kultur-sanat-odulleri.html",
-      "metaDescription": "Cumhurbaşkanlığı Kültür-Sanat Ödülleri Töreni Beştepe'de gerçekleşti. Cumhurbaşkanı Erdoğan insanlığın ortak defterine imza attıklarını belirtti.",
-      "focusKeyword": "Cumhurbaşkanlığı Kültür-Sanat Ödülleri"
-    },
-    {
-      "title": "Fenerbahçe Erzincanspor Ziraat Türkiye Kupası Maçı Canlı Yayın",
-      "srcTitles": [
-        "FENERBAHÇE ERZİNCANSPOR ATV CANLI İZLE! Türkiye Kupası Fenerbahçe 24 Erzincanspor Maçı Canlı Şifresiz İzle!",
-        "ATV Canlı İzle | Fenerbahçe - Erzincanspor maçı!"
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/fenerbahce-erzincanspor-maci-atv-canli-izle-turkiye-kupasi-fenerbahce-24-erzincanspor-maci-canli-sifresiz-izle-iste-fb-erz-mac-3510639",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/22/atv-canli-izle-fenerbahce-erzincanspor-maci"
-      ],
-      "ts": 1797960717808,
-      "score": 85,
-      "originality": 19,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fenerbahçe Erzincanspor Ziraat Türkiye Kupası 5. eleme turu maçı 22 Aralık 2026 akşamı ATV ekranlarından naklen ve şifresiz olarak yayınlanıyor.",
-      "focusKeyword": "Fenerbahçe Erzincanspor maçı"
-    },
-    {
-      "title": "Adana’da boşanma aşamasındaki eşini silahla vuran şüpheli kaçıyor",
-      "srcTitles": [
-        "Boşanma aşamasındaki eşini göğsünden vurdu!",
-        "Boşanma aşamasındaki eşini vurdu",
-        "Adana’da boşanma aşamasındaki eşini sokak ortasında vurdu"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/bosanma-asamasindaki-esini-gogsunden-vurdu-7727381",
-        "https://www.haberturk.com/gundem/bosanma-asamasindaki-esini-sokak-ortasinda-silahla-agir-yaraladi-3937040",
-        "https://www.cumhuriyet.com.tr/turkiye/adana-da-bosanma-asamasindaki-esini-sokak-ortasinda-vurdu-2567272"
-      ],
-      "ts": 1797962508770,
-      "score": 75,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Adana Yüreğir Yenidoğan Mahallesi'nde boşanma sürecindeki Ümit G., eşini göğsünden vurdu; kadın kritik durumda hastaneye kaldırıldı, polis şüpheliyi a",
-      "focusKeyword": "Adana’da boşanma aşamasındaki eşini silahla vuran şüpheli"
-    },
-    {
-      "title": "Eski Başbakan Milos Vucevic, Novi Sad’da gözaltına alındı",
-      "srcTitles": [
-        "Eski Sırbistan Başbakanı Vucevic gözaltına alındı",
-        "Sırbistan'da eski Başbakan Vucevic gözaltına alındı",
-        "Sırbistan'da eski Başbakan Vucevic gözaltına alındı"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/eski-sirbistan-basbakani-vucevic-gozaltina-alindi-3937042",
-        "https://www.dunya.com/dunya/sirbistanda-eski-basbakan-vucevic-gozaltina-alindi-haberi-851889",
-        "https://www.bloomberght.com/sirbistan-da-eski-basbakan-vucevic-gozaltina-alindi-3798527"
-      ],
-      "ts": 1797962518210,
-      "score": 80,
-      "originality": 5,
-      "provider": "groq",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Sırbistan’da eski Başbakan Milos Vucevic, Novi Sad’da yürütülen soruşturma kapsamında görevi kötüye kullanma, kara para aklama ve vergi kaçakçılığı şü",
-      "focusKeyword": "Milos Vucevic gözaltına alındı"
-    },
-    {
       "title": "ABD'den Orta Doğu'daki Vatandaşlarına Seyahat Uyarısı",
       "srcTitles": [
         "ABD'den Orta Doğu'daki vatandaşlarına seyahat uyarısı",
@@ -12817,6 +12711,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/trt-2-ocak-ay-film-seckisi-emegin-izi.html",
       "metaDescription": "TRT 2 ocak ayı film seçkisi \"Emeğin İzi, İnsanın Yeri\" temasıyla duyuruldu. Ödüllü yapımlar yeni yıl boyunca her akşam 21.30'da izleyiciyle buluşacak.",
       "focusKeyword": "TRT 2 ocak ayı film seçkisi"
+    },
+    {
+      "title": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün Kızı Vefat Etti",
+      "srcTitles": [
+        "Ahmet Türk'ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
+        "Ahmet Türk'ün acı günü: Kızı hayatını kaybetti",
+        "Ahmet Türk’ün acı günü"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/siyaset/ahmet-turk-un-aci-gunu-kizi-mizgin-turk-hayatini-kaybetti-2569244",
+        "https://anlatilaninotesi.com.tr/20261230/ahmet-turkun-aci-gunu-kizi-hayatini-kaybetti-1111359525.html",
+        "https://www.haberturk.com/gundem/ahmet-turk-un-kizi-mizgin-turk-hayatini-kaybetti-3938919"
+      ],
+      "ts": 1798623083574,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün kanser tedavisi gören kızı Mizgin Türk 30 Aralık 2026 sabahı hayatını kaybetti.",
+      "focusKeyword": "Ahmet Türk"
+    },
+    {
+      "title": "Eyüpsultan'da yılbaşı öncesi sahte alkol operasyonu",
+      "srcTitles": [
+        "İstanbul’da yılbaşı öncesi sahte alkol operasyonu: 1 kişi gözaltına alındı",
+        "Eyüpsultan'da yılbaşı öncesi sahte alkol operasyonu: 1 gözaltı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-yilbasi-oncesi-sahte-alkol-operasyonu-1-kisi-gozaltina-alindi-2569243",
+        "https://www.hurriyet.com.tr/gundem/eyupsultanda-yilbasi-oncesi-sahte-alkol-operasyonu-1-gozalti-43431653"
+      ],
+      "ts": 1798623187897,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/eyupsultanda-ylbas-oncesi-sahte-alkol.html",
+      "metaDescription": "Eyüpsultan'da yılbaşı öncesi sahte alkol operasyonu düzenlendi. Operasyonda etil alkol ve dolum malzemeleri ele geçirilirken 1 kişi gözaltına alındı.",
+      "focusKeyword": "sahte alkol operasyonu"
+    },
+    {
+      "title": "2026 Yılında Türk Voleybolundan Tarihi Başarılar",
+      "srcTitles": [
+        "2026 yılında dünya voleyboluna Türk damgası!",
+        "2026 yılında dünya voleyboluna Türkiye damgası"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/2026-yilinda-dunya-voleyboluna-turk-damgasi-3938902",
+        "https://www.aa.com.tr/tr/spor/2026-yilinda-dunya-voleyboluna-turkiye-damgasi/4175434"
+      ],
+      "ts": 1798623194179,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2026-ylnda-turk-voleybolundan-tarihi.html",
+      "metaDescription": "Türk voleybolu 2026 yılında millî takımlar ve kulüpler düzeyinde uluslararası organizasyonlarda altın madalyalar kazanarak adını zirveye yazdırdı.",
+      "focusKeyword": "Türk voleybolu"
+    },
+    {
+      "title": "Reklam Kurulu'ndan Yapay Zeka ve Aldatıcı Reklam Denetimi",
+      "srcTitles": [
+        "Reklam Kurulu gelecek yıl da tüketicileri yanıltan yapay zeka destekli tanıtımları radarına alacak",
+        "Reklam Kurulu gelecek yıl da tüketicileri yanıltan yapay zeka destekli tanıtımları radarına alacak"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/30/reklam-kurulu-gelecek-yil-da-tuketicileri-yaniltan-yapay-zeka-destekli-tanitimlari-radarina-alacak",
+        "https://www.aa.com.tr/tr/ekonomi/reklam-kurulu-gelecek-yil-da-tuketicileri-yaniltan-yapay-zeka-destekli-tanitimlari-radarina-alacak/4175450"
+      ],
+      "ts": 1798623200285,
+      "score": 100,
+      "originality": 20,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Reklam Kurulu Başkanı Avni Dilber, önümüzdeki yıl yapay zeka destekli tanıtımlar ile yanıltıcı reklamların sıkı denetim altında olacağını açıkladı.",
+      "focusKeyword": "Reklam Kurulu"
+    },
+    {
+      "title": "Futbol Dünyasında 2026 Yılı: Kupa Zaferleri ve Vedalar",
+      "srcTitles": [
+        "Futbol dünyasında 2026 yılı böyle geçti!",
+        "Futbol dünyasında 2026 yılı böyle geçti"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/futbol-dunyasinda-2026-yili-boyle-gecti-dunya-kupasi-nda-ispanya-zafere-ulasti-uefa-sampiyonlar-ligi-nde-psg-kupaya-uzandi-3938898",
+        "https://www.aa.com.tr/tr/spor/futbol-dunyasinda-2026-yili-boyle-gecti/4175435"
+      ],
+      "ts": 1798623295939,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/futbol-dunyasnda-2026-yl-kupa-zaferleri.html",
+      "metaDescription": "Futbol dünyasında 2026 yılı kupa zaferleri, astronomik transferler ve Ronaldo, Messi ile Neymar'ın milli takım vedalarıyla geride kaldı.",
+      "focusKeyword": "Futbol dünyasında 2026 yılı"
     }
   ],
   "skipped": [
