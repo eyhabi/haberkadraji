@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "title": "Bilal Erdoğan Putin görüşmesi sonrası Etnospor anlaşması",
-      "srcTitles": [
-        "Bilal Erdoğan, Putin ile görüştü",
-        "Bilal Erdoğan, Rusya Devlet Başkanı Putin ile görüştü",
-        "Dünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Rusya Devlet Başkanı Putin ile görüştü",
-        "Bilal Erdoğan Moskova'da: Putin'le 'festival'i görüştü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bilal-erdogan-1putin-ile-gorustu-3512962",
-        "https://www.haberturk.com/dunya/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu-3937714",
-        "https://www.aa.com.tr/tr/spor/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu/4170575",
-        "https://www.cumhuriyet.com.tr/siyaset/bilal-erdogan-moskova-da-putin-le-festival-i-gorustu-2567949"
-      ],
-      "ts": 1798182120197,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bilal-erdogan-putin-gorusmesi-sonras.html",
-      "metaDescription": "Moskova'da düzenlenen Bilal Erdoğan Putin görüşmesi kapsamında geleneksel sporların yaygınlaştırılması ve 2027 Etnospor Festivali kararı ele alındı.",
-      "focusKeyword": "Bilal Erdoğan Putin görüşmesi"
-    },
-    {
-      "title": "DHMİ 82 personel alacak: Başvuru şartları ve tarihleri",
-      "srcTitles": [
-        "DHMİ, 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
-        "DHMİ Genel Müdürlüğü 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
-        "DHMİ'nin 52 ARFF memuru ve 30 hava trafik kontrolörü alımı için sınav ilanı çıktı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html",
-        "https://www.aa.com.tr/tr/ekonomi/dhmi-genel-mudurlugu-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak/4170582",
-        "https://www.haberler.com/ekonomi/dhmi-nin-52-arff-memuru-ve-30-hava-trafik-20560024-haberi/"
-      ],
-      "ts": 1798182129034,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Devlet Hava Meydanları İşletmesi (DHMİ) taşra teşkilatı için 82 personel alımı yapacağını duyurdu. Başvurular e-Devlet üzerinden alınacak.",
-      "focusKeyword": "DHMİ personel alımı"
-    },
-    {
-      "title": "Tuğba Tekerek ve Kaos GL yöneticileri 101 gün sonra serbest",
-      "srcTitles": [
-        "101 gündür tutuklu gazeteci Tuğba Tekerek ve Kaos GL yöneticileri ilk duruşmada tahliye edildi",
-        "Gazeteci Tuğba Tekerek ve Kaos GL yöneticilerine ilk duruşmada tahliye",
-        "Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri hakkında tahliye kararı"
-      ],
-      "links": [
-        "https://tr.euronews.com/2026/12/25/101-gundur-tutuklu-gazeteci-tugba-tekerek-ve-kaos-gl-yoneticileri-ilk-durusmada-tahliye-ed",
-        "https://www.bbc.com/turkce/articles/c6n00dq5ppxyo?at_medium=RSS&at_campaign=rss",
-        "https://www.dw.com/tr/gazeteci-tuğba-tekerek-ve-kaos-gl-yöneticileri-hakkında-tahliye-kararı/a-80291922?maca=tur-rss-tur-all-1495-rdf"
-      ],
-      "ts": 1798182136340,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tugba-tekerek-ve-kaos-gl-yoneticileri.html",
-      "metaDescription": "101 gündür tutuklu bulunan gazeteci Tuğba Tekerek ve Kaos GL yöneticileri, yargılandıkları davanın ilk duruşmasında tahliye edildi.",
-      "focusKeyword": "Tuğba Tekerek"
-    },
-    {
-      "title": "25 Aralık 2026 Döviz Fiyatları: Dolar ve Euro Ne Kadar Oldu?",
-      "srcTitles": [
-        "Dolar ve Euro kuru bugün ne kadar oldu? 25 Aralık 2026 döviz fiyatları…",
-        "25 Aralık 2026 Samsun Döviz Fiyatları: Dolar ve Euro Kaç TL?",
-        "Dolar kaç TL oldu, Euro ne kadar? (25 Aralık Cuma Döviz Kurları)"
-      ],
-      "links": [
-        "https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-25-aralik-2026-doviz-fiyatlari-pkh2-3798806",
-        "https://www.habergazetesi.com.tr/25-aralik-2026-samsun-doviz-fiyatlari-dolar-ve-euro-kac-tl-1",
-        "https://www.dunya.com/finans/dolar/dolar-kac-tl-oldu-euro-ne-kadar-25-aralik-cuma-doviz-kurlari-haberi-852167"
-      ],
-      "ts": 1798182142848,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "25 Aralık 2026 tarihinde serbest piyasada döviz kurları. Dolar 51,62 TL ve euro 55,27 TL seviyelerinden güne başlarken son piyasa verileri.",
-      "focusKeyword": "Döviz Fiyatları"
-    },
-    {
-      "title": "Akkuyu NGS'de Fiziksel Başlatma Süreci Başlıyor",
-      "srcTitles": [
-        "Akkuyu NGS'de fiziksel başlatma aşamasına geçiliyor: İlk elektrik 2027’de",
-        "Rosatom: Akkuyu NGS'nin ilk ünitesinde fiziksel başlatma aşamasına geçilecek",
-        "Rosatom: Akkuyu NGS'nin ilk ünitesinde fiziksel başlatma aşamasına geçilecek"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/akkuyu-ngs-de-kritik-asamaya-geciliyor-ilk-elektrik-2027-de--214625",
-        "https://www.ntv.com.tr/dunya/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek-1757093",
-        "https://www.aa.com.tr/tr/ekonomi/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek/4169958"
-      ],
-      "ts": 1798182219699,
-      "score": 100,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/akkuyu-ngsde-fiziksel-baslatma-sureci.html",
-      "metaDescription": "Akkuyu NGS'de fiziksel başlatma aşamasına birkaç gün içinde geçileceği açıklandı. Türkiye'nin ilk nükleer santralinde ilk elektrik 2027'de üretilecek.",
-      "focusKeyword": "Akkuyu NGS'de fiziksel başlatma"
-    },
-    {
       "title": "Konya'da çöken bina davasında 6 şüpheli adliyeye sevk edildi",
       "srcTitles": [
         "Konya'da yıkılan bina: Gözaltına alınan şüpheliler adliyeye sevk edildi",
@@ -12713,6 +12601,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/istanbuldaki-havalimanlar-2026y.html",
       "metaDescription": "İstanbul ve Sabiha Gökçen havalimanları 2026'yı rekorlarla bitirdi. İstanbul'daki havalimanları yolcu sayısı ve uçuş trafiğinde zirveye ulaştı.",
       "focusKeyword": "İstanbul'daki havalimanları"
+    },
+    {
+      "title": "Türkiye, 2027 yılında enerjide üretimi artırmayı hedefliyor",
+      "srcTitles": [
+        "Türkiye, 2027'de enerjide üretimi artırmayı planlıyor",
+        "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor",
+        "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/turkiye-2027-de-enerjide-uretimi-artirmayi-planliyor-3939176",
+        "https://www.trthaber.com/haber/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor-968598.html",
+        "https://www.aa.com.tr/tr/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor/4176685"
+      ],
+      "ts": 1798713090839,
+      "score": 90,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiye-2027-ylnda-enerjide-uretimi.html",
+      "metaDescription": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, enerjide 2026 yılı değerlendirmesini ve 2027 hedeflerini paylaştı.",
+      "focusKeyword": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor"
+    },
+    {
+      "title": "Antonio Guterres BM Genel Sekreterliği görevine veda etti",
+      "srcTitles": [
+        "Antonio Guterres, BM Genel Sekreterliği görevine veda etti",
+        "Antonio Guterres BM Genel Sekreterliği görevine veda etti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/antonio-guterres-bm-genel-sekreterligi-gorevine-veda-etti-3517837",
+        "https://www.sabah.com.tr/dunya/antonio-guterres-bm-genel-sekreterligi-gorevine-veda-etti-7733544"
+      ],
+      "ts": 1798713094628,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/antonio-guterres-bm-genel-sekreterligi.html",
+      "metaDescription": "Antonio Guterres 2017 yılından beri yürüttüğü BM Genel Sekreterliği görevinden New York'taki merkezde düzenlenen törenle ayrıldı.",
+      "focusKeyword": "Antonio Guterres BM Genel Sekreterliği"
+    },
+    {
+      "title": "Aziz Yıldırım'dan Fenerbahçe taraftarına yeni yıl mesajı",
+      "srcTitles": [
+        "Aziz Yıldırım’dan yeni yıl mesajı",
+        "Aziz Yıldırım'dan Fenerbahçe taraftarına yeni yıl mesajı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/aziz-yildirimdan-yeni-yil-mesaji-3517838",
+        "https://www.cumhuriyet.com.tr/spor/aziz-yildirim-dan-fenerbahce-taraftarina-yeni-yil-mesaji-2569546"
+      ],
+      "ts": 1798713101828,
+      "score": 80,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçe Başkanı Aziz Yıldırım, 2027 yılı dolayısıyla yayımladığı yeni yıl mesajında sarı-lacivertli camiaya birlik ve başarı dileklerini iletti.",
+      "focusKeyword": "Aziz Yıldırım'dan Fenerbahçe taraftarına yeni yıl mesajı"
+    },
+    {
+      "title": "ABD'den Çin otomobillerine 15 yıllık yasak getirildi",
+      "srcTitles": [
+        "Trump imzaladı: ABD'den Çin otomobillerine 15 yıllık yasak",
+        "ABD Başkanı Trump'tan Çin araçlarına 15 yıllık yasak"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/trump-imzaladi-abdden-cin-otomobillerine-15-yillik-yasak-3517829",
+        "https://www.haberturk.com/ekonomi/abd-baskani-trump-tan-cin-araclarina-15-yillik-yasak-3939108"
+      ],
+      "ts": 1798713107113,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abdden-cin-otomobillerine-15-yllk-yasak.html",
+      "metaDescription": "ABD Başkanı Donald Trump, Çin otomobillerinin en az 2042 yılına kadar satışını ve ithalatını yasaklayan yasayı imzaladı.",
+      "focusKeyword": "Çin otomobillerine"
+    },
+    {
+      "title": "Türkiye 2026 Yılında 70 Ülkeye Çiçek İhracatı Gerçekleştirdi",
+      "srcTitles": [
+        "Türkiye'den 70 ülkeye 152 milyon dolarlık çiçek ihracatı",
+        "Türkiye 2026'da 152 milyon dolarlık çiçek ihraç etti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/turkiyeden-70-ulkeye-152-milyon-dolarlik-cicek-ihracati-3517826",
+        "https://www.aa.com.tr/tr/ekonomi/turkiye-2026da-152-milyon-dolarlik-cicek-ihrac-etti/4176592"
+      ],
+      "ts": 1798713113226,
+      "score": 100,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/turkiye-2026-ylnda-70-ulkeye-cicek.html",
+      "metaDescription": "Türkiye, 2026 yılında süs bitkileri sektöründe 70 ülkeye toplam 152 milyon dolarlık çiçek ihracatı yaparak dış satışlarını sürdürdü.",
+      "focusKeyword": "çiçek ihracatı"
     }
   ],
   "skipped": [
