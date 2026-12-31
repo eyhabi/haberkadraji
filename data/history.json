@@ -1,114 +1,6 @@
 {
   "items": [
     {
-      "title": "Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi'nde Son 16'da",
-      "srcTitles": [
-        "Galatasaray, Basketbol Şampiyonlar Ligi'nde son 16'da!",
-        "Galatasaray, Şampiyonlar Ligi'nde AEK deplasmanında"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/23/galatasaray-basketbol-sampiyonlar-liginde-son-16da",
-        "https://www.trthaber.com/haber/spor/galatasaray-sampiyonlar-liginde-aek-deplasmaninda-965818.html"
-      ],
-      "ts": 1798056134624,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-mct-technic-basketbol.html",
-      "metaDescription": "Galatasaray MCT Technic, Cibona Zagreb'i yenerek Basketbol Şampiyonlar Ligi'nde son 16 turuna yükseldi. Maçın detayları haberimizde.",
-      "focusKeyword": "Galatasaray MCT Technic"
-    },
-    {
-      "title": "Van Muradiye'deki Depremler Sonrası 205 Yaşam Konteyneri Sevk Edildi",
-      "srcTitles": [
-        "AFAD duyurdu: Van Muradiye'ye 205 yaşam konteyneri sevk edildi",
-        "AFAD: Van Muradiye'ye 205 yaşam konteyneri sevk edildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/afad-duyurdu-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-7728197",
-        "https://www.trthaber.com/haber/turkiye/afad-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-967680.html"
-      ],
-      "ts": 1798056143812,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/van-muradiyedeki-depremler-sonras-205.html",
-      "metaDescription": "Van Muradiye'de meydana gelen depremlerin ardından bölgeye sevk edilen 205 yaşam konteynerinin kurulum çalışmaları aralıksız devam ediyor.",
-      "focusKeyword": "yaşam konteyneri"
-    },
-    {
-      "title": "Hatay Belen'de sobadan sızan gaz nedeniyle 1 kişi öldü",
-      "srcTitles": [
-        "Hatay'da sobadan sızan gaz can aldı",
-        "Hatay’da sobadan sızan karbonmonoksit can aldı: 1 ölü, 1 yaralı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html",
-        "https://www.cumhuriyet.com.tr/turkiye/hatay-da-sobadan-sizan-karbonmonoksit-can-aldi-1-olu-1-yarali-2567611"
-      ],
-      "ts": 1798056150127,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hatay Belen'de sobadan sızan karbonmonoksit gazından zehirlenen 73 yaşındaki Mahmut Culha hayatını kaybetti, eşi tedavi altında.",
-      "focusKeyword": "sobadan sızan gaz"
-    },
-    {
-      "title": "Zonguldak'ta Kaçak Madende Kaza: 1 İşçi Ağır Yaralandı",
-      "srcTitles": [
-        "Zonguldak'ta ruhsatsız maden ocağında iş kazası: 1 işçi ağır yaralandı!",
-        "Zonguldak’ta kaçak maden ocağında iş kazası: 1 işçi ağır yaralandı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/zonguldakta-ruhsatsiz-maden-ocaginda-is-kazasi-1-isci-agir-yaralandi-7728251",
-        "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-kacak-maden-ocaginda-is-kazasi-1-isci-agir-yaralandi-2567619"
-      ],
-      "ts": 1798056408715,
-      "score": 80,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Zonguldak Kilimli'deki ruhsatsız maden ocağında vagon halatının kopmasıyla ağır yaralanan işçi tedavi altına alınırken 3 şüpheli tutuklandı.",
-      "focusKeyword": "ruhsatsız maden ocağında"
-    },
-    {
-      "title": "Catherine Pollard geçici genel sekreter: BM’de tarih yazdı",
-      "srcTitles": [
-        "BM, Catherine Pollard'ı geçici genel sekreter olarak atadı",
-        "BM'de Catherine Pollard geçici genel sekreter oldu",
-        "BM tarihinde bir ilk: Catherine Pollard \"ilk kadın\" Geçici Genel Sekreter oldu!",
-        "BM tarihinde bir ilk: Catherine Pollard geçici olarak 'ilk kadın Genel Sekreter' olacak",
-        "BM Genel Kurulu geçici genel sekreter olarak Catherine Pollard'ı atadı",
-        "BM Genel Kurulu, Guterres'in yerine Catherine Pollard'ın \"Geçici Genel Sekreter\" olarak atanmasını onayladı"
-      ],
-      "links": [
-        "https://tr.euronews.com/2026/12/24/bm-catherine-pollardi-gecici-genel-sekreter-olarak-atadi",
-        "https://www.ntv.com.tr/dunya/bmde-catherine-pollard-gecici-genel-sekreter-oldu-1756949",
-        "https://www.cnnturk.com/dunya/bm-tarihinde-bir-ilk-catherine-pollard-ilk-kadin-gecici-genel-sekreter-oldu-3511517",
-        "https://anlatilaninotesi.com.tr/20261224/bm-tarihinde-bir-ilk-catherine-pollard-gecici-olarak-ilk-kadin-genel-sekreter-olacak-1111231488.html",
-        "https://www.trthaber.com/haber/dunya/bm-genel-kurulu-gecici-genel-sekreter-olarak-catherine-pollardi-atadi-967686.html",
-        "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-guterresin-yerine-catherine-pollardin-gecici-genel-sekreter-olarak-atanmasini-onayladi/4169201"
-      ],
-      "ts": 1798093900465,
-      "score": 95,
-      "originality": 2,
-      "provider": "groq",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/catherine-pollard-gecici-genel-sekreter.html",
-      "metaDescription": "Birleşmiş Milletler Genel Kurulu, Antonio Guterres’in görev süresi bitince Guyanalı diplomat Catherine Pollard’ı geçici genel sekreter olarak atadı. P",
-      "focusKeyword": "Catherine Pollard geçici genel sekreter"
-    },
-    {
       "title": "Çanakkale Boğazı'nda Sürüklenen Tekne Kurtarıldı",
       "srcTitles": [
         "Çanakkale Boğazı'nda sürüklenen tekne kurtarıldı",
@@ -12799,6 +12691,114 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/bddkdan-bankaclk-islemlerinde-parasal.html",
       "metaDescription": "BDDK, bankacılık işlemlerinde parasal sınır artışı yaparak kredi ve gayrimenkul değerleme eşiklerini 1 Ocak 2027 itibarıyla güncelledi.",
       "focusKeyword": "bankacılık işlemlerinde parasal sınır artışı"
+    },
+    {
+      "title": "ABD Büyükelçisi Barrack'tan S-400 ve F-35 Süreci Hakkında Açıklama",
+      "srcTitles": [
+        "ABD Büyükelçisi Barrack'tan S-400 ve F-35 açıklaması",
+        "ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı",
+        "Tom Barrack'tan S-400 ve F-35 açıklaması"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/abd-buyukelcisi-barracktan-s-400-ve-f-35-aciklamasi-3517650",
+        "https://www.hurriyet.com.tr/gundem/abdnin-ankara-buyukelcisi-barracktan-s-400-paylasimi-43432583",
+        "https://www.haberturk.com/dunya/abd-nin-ankara-buyukelcisi-barrack-tan-s-400-lere-iliskin-paylasim-3939088"
+      ],
+      "ts": 1798696898969,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abd-buyukelcisi-barracktan-s-400-ve-f.html",
+      "metaDescription": "ABD Büyükelçisi Tom Barrack, Türkiye'nin S-400 sistemlerini elinden çıkarma kararının memnuniyet verici olduğunu ve sürece Kongre'nin dahil olacağını ",
+      "focusKeyword": "S-400"
+    },
+    {
+      "title": "Adalet Bakanlığı 1000 Hâkim ve Savcı Yardımcısı Alacak",
+      "srcTitles": [
+        "Bakan Gürlek: 1000 hâkim ve savcı yardımcısı alınacak",
+        "Bakan Gürlek: Bin hâkim ve savcı yardımcısı alınacak",
+        "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/30/bakan-gurlek-1000-hakim-ve-savci-yardimcisi-alinacak",
+        "https://www.hurriyet.com.tr/gundem/bakan-gurlek-bin-hakim-ve-savci-yardimcisi-alinacak-43432595",
+        "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html"
+      ],
+      "ts": 1798696902881,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/adalet-bakanlg-1000-hakim-ve-savc.html",
+      "metaDescription": "Adalet Bakanı Akın Gürlek, 1000 hâkim ve savcı yardımcısı alımı için sınav sürecinin başladığını duyurdu. İşte detaylar.",
+      "focusKeyword": "hâkim ve savcı yardımcısı"
+    },
+    {
+      "title": "Dışişleri Bakanlığı'ndan Mozambik'teki Terör Saldırılarına Kınama",
+      "srcTitles": [
+        "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
+        "Dışişleri’nden Mozambik’teki terör saldırılarına kınama",
+        "Dışişleri Bakanlığı, Mozambik'te gerçekleştirilen terör saldırılarını şiddetle kınadı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/disisleri-bakanligindan-mozambikteki-teror-saldirilarina-siddetli-kinama-3517644",
+        "https://www.hurriyet.com.tr/gundem/disislerinden-mozambikteki-teror-saldirilarina-kinama-43432565",
+        "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-mozambikte-gerceklestirilen-teror-saldirilarini-siddetle-kinadi/4176310"
+      ],
+      "ts": 1798696907651,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dışişleri Bakanlığı, Mozambik'in kuzeyinde gerçekleşen ve çok sayıda sivilin hayatını kaybettiği terör saldırılarını şiddetle kınadı.",
+      "focusKeyword": "Dışişleri Bakanlığı"
+    },
+    {
+      "title": "Rusya ile Ukrayna Arasında Yılbaşı Ateşkesi Yürürlüğe Girdi",
+      "srcTitles": [
+        "Rusya ile Ukrayna arasında geçici ateşkes başladı",
+        "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
+        "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-7733280",
+        "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi-968516.html",
+        "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307"
+      ],
+      "ts": 1798696911916,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rusya-ile-ukrayna-arasnda-ylbas.html",
+      "metaDescription": "ABD arabuluculuğunda varılan mutabakatla Rusya ve Ukrayna arasında 48 saatlik yılbaşı ateşkese başladı. Çatışmalar 2 Ocak'a kadar duracak.",
+      "focusKeyword": "Rusya ile Ukrayna arasında yılbaşı ateşkese"
+    },
+    {
+      "title": "Titanyum iPhone 20 Pro daha küçük ve farklı tasarımla gelebilir",
+      "srcTitles": [
+        "Titanyum iPhone 20 Pro daha küçük olabilir",
+        "Apple’ın 20. Yıl Sürprizi: iPhone 20 Pro Daha Küçük Ve Titanyum Gövdeli Olabilir"
+      ],
+      "links": [
+        "https://shiftdelete.net/titanyum-iphone-20-pro-daha-kucuk-olabilir",
+        "https://www.webtekno.com/iphone-20-pro-daha-kucuk-ve-titanyum-govdeli-olabilir-h231478.html"
+      ],
+      "ts": 1798696923135,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/titanyum-iphone-20-pro-daha-kucuk-ve.html",
+      "metaDescription": "Apple'ın iPhone 20 Pro modeli, titanyum gövdesi ve daha küçük boyutlarıyla 2027 yılında kullanıcıların karşısına çıkabilir.",
+      "focusKeyword": "iPhone 20 Pro"
     }
   ],
   "skipped": [
