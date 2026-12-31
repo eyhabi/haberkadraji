@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "title": "Muhsin Rızai: İran'a yönelik her saldırıya karşılık verilecek",
-      "srcTitles": [
-        "\"Her türlü saldırıya karşılık vereceğiz\"",
-        "İran: Egemenliğimize yönelik her türlü saldırıya karşılık vereceğiz",
-        "İran: Egemenliğimize yönelik her türlü saldırıya karşılık vereceğiz",
-        "İran: Egemenliğimize yönelik her türlü saldırıya karşılık vereceğiz"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/iran-her-turlu-saldiriya-karsilik-verecegiz-3937622",
-        "https://www.sabah.com.tr/dunya/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz-7728814",
-        "https://www.hurriyet.com.tr/dunya/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz-43425917",
-        "https://www.aa.com.tr/tr/dunya/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz-/4170228"
-      ],
-      "ts": 1798180281592,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yönelik her türlü saldırıya coğrafi sınır gözetmeksizin karşılık verileceğini açı",
-      "focusKeyword": "Muhsin Rızai"
-    },
-    {
-      "title": "İkinci el araç satışında 6 ay 6 bin kilometre kuralı değişti",
-      "srcTitles": [
-        "İkinci el araçta 6 ay 6 bin kilometre şartı değişti: 4 aya indirildi",
-        "İkinci el araç satışında düzenleme. 6 ay 6 bin kilometre şartı değişti",
-        "İkinci el araç satışında 6 ay şartı 4 aya indirildi, kilometre sınırı kaldırıldı"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti--214634",
-        "https://www.ntv.com.tr/turkiye/ikinci-el-arac-satisinda-duzenleme-6-ay-6-bin-kilometre-sarti-degisti-1757127",
-        "https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795"
-      ],
-      "ts": 1798180291449,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ikinci-el-arac-satsnda-6-ay-6-bin.html",
-      "metaDescription": "İkinci el araç satışında 6 ay 6 bin kilometre kuralı değişti. Süre 4 aya düşerken kilometre şartı kaldırıldı. Detaylar ve tarihler haberimizde.",
-      "focusKeyword": "İkinci el araç"
-    },
-    {
-      "title": "Proximus siber saldırısı: Belgeli müşterilerin verileri risk altında",
-      "srcTitles": [
-        "Belçika'nın telekomünikasyon devi siber saldırıya uğradı",
-        "Belçika'nın en büyük telekomünikasyon şirketi siber saldırıya uğradı",
-        "Belçika'nın en büyük telekomünikasyon şirketi siber saldırıya uğradı"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261225/belcikanin-telekomunikasyon-devi-siber-saldiriya-ugradi-1111254692.html",
-        "https://www.trthaber.com/haber/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi-967824.html",
-        "https://www.aa.com.tr/tr/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi/4170470"
-      ],
-      "ts": 1798180397757,
-      "score": 80,
-      "originality": 0,
-      "provider": "groq",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Proximus, 22 Aralık’ta internet sitesine yapılan siber saldırıda kişisel veri dosyalarına yetkisiz erişildiğini açıkladı ve müşterileri phishing’e kar",
-      "focusKeyword": "Proximus siber saldırısı"
-    },
-    {
-      "title": "Diyarbakır'daki özel kreşte şiddet iddiasına soruşturma",
-      "srcTitles": [
-        "Diyarbakır'daki özel kreşte çocuklara şiddet iddiası: Başsavcılıktan açıklama",
-        "Diyarbakır'daki kreşte çocuklara şiddet iddiası: Başsavcılıktan açıklama",
-        "Diyarbakır'daki özel kreşte şiddet skandalı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/diyarbakirdaki-ozel-kreste-cocuklara-siddet-iddiasi-bassavciliktan-aciklama-3512268",
-        "https://anlatilaninotesi.com.tr/20261225/diyarbakirdaki-kreste-cocuklara-siddet-iddiasi-bassavciliktan-aciklama-1111252807.html",
-        "https://www.ntv.com.tr/turkiye/diyarbakirdaki-ozel-kreste-siddet-skandali-1757086"
-      ],
-      "ts": 1798180463642,
-      "score": 85,
-      "originality": 20,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Diyarbakır'daki özel kreşte çocuklara şiddet iddiası üzerine Başsavcılık soruşturmanın titizlikle sürdüğünü açıkladı.",
-      "focusKeyword": "Diyarbakır'daki özel kreşte şiddet"
-    },
-    {
-      "title": "BDDK'dan Kredi Kartı Limit Düzenlemesi ve Süreç Detayları",
-      "srcTitles": [
-        "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-        "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-        "BDDK'dan kredi kartı limitlerine yeni düzenleme"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-43426104",
-        "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html",
-        "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793"
-      ],
-      "ts": 1798180471264,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "BDDK, mevcut kredi kartlarının kullanılmayan limitlerinin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı, bankalara altyapı süresi tanıdı.",
-      "focusKeyword": "kredi kartı limitleri"
-    },
-    {
       "title": "İletişim Başkanı Duran'dan Pakistan'daki saldırıya taziye",
       "srcTitles": [
         "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye",
@@ -12731,6 +12619,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İran Dışişleri Bakanı Abbas Erakçi, ülkesine yönelik askeri tehditlere karşı her zamankinden daha hazırlıklı olduklarını açıkladı.",
       "focusKeyword": "Abbas Erakçi"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan Yeni Yıl Mesajı: 2027'de Fırtına Durulacak",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: 2027'de fırtına durulacak",
+        "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/turkiye/cumhurbaskani-erdogandan-yeni-yil-mesaji-2027de-firtina-durulacak-3517780",
+        "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogandan-yeni-yil-mesaji-3939167"
+      ],
+      "ts": 1798709496207,
+      "score": 100,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogandan-yeni-yl-mesaj.html",
+      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan yayımladığı yeni yıl mesajında 2026 yılını değerlendirdi ve 2027'de fırtına durulacak dedi.",
+      "focusKeyword": "yeni yıl mesajı"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan Yeni Yıl Mesajı: Türk Ekonomisi Büyüdü",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+        "'Türkiye'yi krizlerden koruduk' Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: Türk ekonomisi güçlenmeye devam etti"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-yeni-yil-mesaji-turk-ekonomisi-2026-yili-boyunca-buyumeye-devam-etti-1758132",
+        "https://www.hurriyet.com.tr/gundem/turkiyeyi-krizlerden-koruduk-cumhurbaskani-erdogandan-yeni-yil-mesaji-turk-ekonomisi-guclenmeye-devam-etti-43433012"
+      ],
+      "ts": 1798709500145,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogandan-yeni-yl-mesaj_041746640.html",
+      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan yayımladığı yeni yıl mesajında Türk ekonomisinin 2026 yılı boyunca büyümeye ve güçlenmeye devam ettiğini vurguladı.",
+      "focusKeyword": "Türk ekonomisi"
+    },
+    {
+      "title": "Trabzonspor 2026'da Ziraat Türkiye Kupası'nı kazandı",
+      "srcTitles": [
+        "Trabzonspor, 2026'da Türkiye Kupası'nı kazandı",
+        "Trabzonspor 2026'yı Ziraat Türkiye Kupası'yla kapatıyor"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/trabzonspor-2026-yilinda-ziraat-turkiye-kupasi-ni-kazandi-3939152",
+        "https://www.trthaber.com/haber/gundem/trabzonspor-2026yi-ziraat-turkiye-kupasiyla-kapatiyor-968585.html"
+      ],
+      "ts": 1798709630288,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-2026da-ziraat-turkiye.html",
+      "metaDescription": "Trabzonspor 2026 yılında Ziraat Türkiye Kupası'nı müzesine götürdü. Bordo-mavililer Fatih Tekke yönetiminde kupaya uzandı.",
+      "focusKeyword": "Ziraat Türkiye Kupası"
+    },
+    {
+      "title": "PS Plus Ocak 2027 Ücretsiz Oyunları Açıklandı",
+      "srcTitles": [
+        "PS Plus Ocak 2027 oyunları açıklandı: İşte yeni PS Plus Essential oyunları",
+        "PS Plus Ocak 2027 oyunları belli oldu"
+      ],
+      "links": [
+        "https://www.donanimhaber.com/ps-plus-ocak-2027-oyunlari-aciklandi-3-700-tl-degerinde--214871",
+        "https://shiftdelete.net/ps-plus-ocak-2027-oyunlari-ghost-of-yotei-legends"
+      ],
+      "ts": 1798709635392,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ps-plus-ocak-2027-ucretsiz-oyunlar.html",
+      "metaDescription": "PlayStation Plus Ocak 2027 ücretsiz oyunları duyuruldu. PS Plus Ocak 2027 oyunları arasında Ghost of Yōtei Legends ve diğer yapımlar yer alıyor.",
+      "focusKeyword": "PS Plus Ocak 2027 oyunları"
+    },
+    {
+      "title": "Fenerbahçe futbolda 2026'ya tek kupa sığdırdı",
+      "srcTitles": [
+        "Fenerbahçe futbolda 2026'ya tek kupa sığdırdı",
+        "Fenerbahçe futbolda 2026'ya tek kupa sığdırdı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/fenerbahce-futbolda-2026ya-tek-kupa-sigdirdi-968586.html",
+        "https://www.aa.com.tr/tr/spor/fenerbahce-futbolda-2026ya-tek-kupa-sigdirdi/4176553"
+      ],
+      "ts": 1798709642945,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçe Futbol Takımı, Süper Kupa zaferiyle 2 yıllık kupa hasretini bitirdiği 2026 yılını tek kupayla tamamladı.",
+      "focusKeyword": "Fenerbahçe futbolda 2026'ya tek kupa sığdırdı"
     }
   ],
   "skipped": [
@@ -12875,7 +12863,9 @@
     "https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html",
     "https://www.sabah.com.tr/yasam/karsta-katliam-gibi-kaza-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-7733182",
     "https://www.ntv.com.tr/turkiye/erzurumdaki-tur-otobusu-kazasi-sonrasi-siyasilerden-taziye-mesajlari-1758096",
-    "https://www.hurriyet.com.tr/gundem/erzurumdaki-kaza-sonrasi-siyasilerden-taziye-mesaji-43432657"
+    "https://www.hurriyet.com.tr/gundem/erzurumdaki-kaza-sonrasi-siyasilerden-taziye-mesaji-43432657",
+    "https://www.sabah.com.tr/gundem/2026/12/31/baskan-erdogandan-yeni-yil-mesaji-krizlerin-etkilerinden-buyuk-olcude-korunduk",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
