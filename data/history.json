@@ -1,86 +1,6 @@
 {
   "items": [
     {
-      "title": "Güney Kore'nin gümrük sistemine siber saldırı: 860 bin veri",
-      "srcTitles": [
-        "Güney Kore'nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir",
-        "Güney Kore'nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir/4170863",
-        "https://www.trthaber.com/haber/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir-967873.html"
-      ],
-      "ts": 1798194781271,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Güney Kore gümrük beyannamesi sistemine düzenlenen siber saldırı nedeniyle yaklaşık 860 bin kişinin kişisel verisi sızdırılmış olabilir.",
-      "focusKeyword": "Güney Kore'nin gümrük sistemine siber saldırı"
-    },
-    {
-      "title": "Trabzonspor'un Yeni Transferi Richarlison Tarihe Geçti",
-      "srcTitles": [
-        "Richarlison, Trabzonspor'un 210’uncu yabancısı oldu",
-        "Richarlison, Trabzonspor'un 210’uncu yabancısı oldu"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/25/richarlison-trabzonsporun-210uncu-yabancisi-oldu",
-        "https://www.hurriyet.com.tr/sporarena/richarlison-trabzonsporun-210uncu-yabancisi-oldu-43426675"
-      ],
-      "ts": 1798194785087,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonsporun-yeni-transferi.html",
-      "metaDescription": "Trabzonspor'un yeni transferi Richarlison kulübün 210'uncu yabancı futbolcusu olurken, Brezilyalı oyuncu istatistiklerinde de 20. sıraya yerleşti.",
-      "focusKeyword": "Trabzonspor"
-    },
-    {
-      "title": "Trabzonspor Başkanı Ertuğrul Doğan'dan Richarlison açıklaması",
-      "srcTitles": [
-        "Ertuğrul Doğan'dan transfer müjdesi! \"Richarlison sadece başlangıç\"",
-        "Ertuğrul Doğan'dan transfer müjdesi: 'Richarlison yalnızca bir başlangıç'"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/25/ertugrul-dogandan-transfer-mujdesi-richarlison-sadece-baslangic",
-        "https://www.cumhuriyet.com.tr/spor/ertugrul-dogan-dan-transfer-mujdesi-richarlison-yalnizca-bir-baslangic-2567992"
-      ],
-      "ts": 1798194788202,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trabzonspor-baskan-ertugrul-dogandan_0231386520.html",
-      "metaDescription": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan, Richarlison transferinin yalnızca bir başlangıç olduğunu ve yeni sürprizlerin yolda bulunduğunu açıkladı.",
-      "focusKeyword": "Richarlison"
-    },
-    {
-      "title": "PFDK'den Süper Lig Kulüplerine Para ve Bloke Cezası Yağdı",
-      "srcTitles": [
-        "PFDK'den 4 Süper Lig kulübüne para cezası!",
-        "PFDK'den 4 Süper Lig kulübüne para cezası"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/pfdk-den-4-super-lig-kulubune-para-cezasi-3937789",
-        "https://www.aa.com.tr/tr/spor/pfdkden-4-super-lig-kulubune-para-cezasi/4170824"
-      ],
-      "ts": 1798194793074,
-      "score": 80,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye Futbol Federasyonu Profesyonel Futbol Disiplin Kurulu, Trendyol Süper Lig'in yanı sıra çeşitli liglerdeki kulüp ve isimlere cezalar açıkladı.",
-      "focusKeyword": "PFDK"
-    },
-    {
       "title": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
       "srcTitles": [
         "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
@@ -12705,6 +12625,90 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/2027-yeni-yl-kutlamalar-dunya-yeni-yla.html",
       "metaDescription": "Dünya genelinde 2027 yeni yıl kutlamaları başlarken, yeni yıla ilk giren ülke Pasifik'teki Kiribati oldu ve küresel takvim ilerliyor.",
       "focusKeyword": "2027 yeni yıl kutlamaları"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan ve Bakan Güler Konya'da Mehmetçikle Buluştu",
+      "srcTitles": [
+        "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
+        "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
+        "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
+        "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mehmetcikin-yeni-yilini-kutladi/4177152",
+        "https://www.trthaber.com/videolar/cumhurbaskani-erdogan-mehmetcigin-yeni-yilini-kutladi-78398.html",
+        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-mehmetcigin-yeni-yilini-kutladi-968639.html",
+        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-mehmetcikin-yeni-yilini-kutladi-43433404"
+      ],
+      "ts": 1798727477850,
+      "score": 100,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Cumhurbaşkanı Erdoğan ve Millî Savunma Bakanı Yaşar Güler, Konya'daki 3'üncü Ana Jet Üs Komutanlığı'nda görev yapan Mehmetçiklerin yeni yılını kutladı",
+      "focusKeyword": "Mehmetçik"
+    },
+    {
+      "title": "TMO Ocak Ayında Hububat Satış Kapsamını Genişletiyor",
+      "srcTitles": [
+        "TMO, ocakta hububat satışlarının kapsamını genişletecek",
+        "TMO, ocakta hububat satışlarının kapsamını genişletecek"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/tmo-ocakta-hububat-satislarinin-kapsamini-genisletecek-968645.html",
+        "https://www.aa.com.tr/tr/ekonomi/tmo-ocakta-hububat-satislarinin-kapsamini-genisletecek/4177116"
+      ],
+      "ts": 1798727481620,
+      "score": 75,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Toprak Mahsulleri Ofisi, ocak ayında hububat satış kapsamını genişletiyor; No.1 kalite buğday ve ELÜS stokları satışa çıkıyor.",
+      "focusKeyword": "hububat satışlarının kapsamını genişletecek"
+    },
+    {
+      "title": "Filistin Devlet Başkanı Abbas: Önceliğimiz Gazze'deki acılar",
+      "srcTitles": [
+        "Filistin Devlet Başkanı Abbas: Önceliğimiz Gazze'deki acıların sona erdirilmesi",
+        "Filistin Devlet Başkanı Abbas, Gazze'de acıların sona ermesine öncelik verdi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/filistin-devlet-baskani-abbas-onceligimiz-gazzedeki-acilarin-sona-erdirilmesi-968647.html",
+        "https://www.haberler.com/guncel/filistin-devlet-baskani-abbas-gazze-de-acilarin-20580088-haberi/"
+      ],
+      "ts": 1798727486288,
+      "score": 75,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Filistin Devlet Başkanı Mahmud Abbas, Fetih'in kuruluş yıl dönümünde yaptığı açıklamada önceliklerinin Gazze'deki acıların bitmesi olduğunu belirtti.",
+      "focusKeyword": "Gazze'deki acıların sona erdirilmesi"
+    },
+    {
+      "title": "Rojin Kabaiş soruşturmasında 502 kişiden kan ve DNA örneği alındı",
+      "srcTitles": [
+        "Rojin Kabaiş soruşturmasında 502 kişiden kan ve DNA örneği alındı",
+        "Rojin Kabaiş'in ölümüne ilişkin soruşturmada 502 kişiden kan ve DNA örneği alındı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alindi-968642.html",
+        "https://www.aa.com.tr/tr/gundem/rojin-kabaisin-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi/4177138"
+      ],
+      "ts": 1798727491324,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/rojin-kabais-sorusturmasnda-502-kisiden.html",
+      "metaDescription": "Rojin Kabaiş soruşturmasında 502 kişiden kan ve DNA örneği alındı. Van Cumhuriyet Başsavcısı Kara, iki yıllık soruşturmada eşleşme olmadığını belirtti",
+      "focusKeyword": "Rojin Kabaiş soruşturmasında 502 kişiden kan ve DNA örneği alındı"
     }
   ],
   "skipped": [
