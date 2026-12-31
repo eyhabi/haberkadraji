@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Hazine ve Maliye Bakanlığı'nda üst düzey atama kararları",
-      "srcTitles": [
-        "Hazine ve Maliye Bakanlığı'nda üst düzey atama: 5 yeni görevlendirme yapıldı",
-        "Hazine ve Maliye Bakanlığı’nda atama kararları",
-        "Hazine ve Maliye Bakanlığı'nda üst düzey atamalar",
-        "Resmi Gazete'de yayımlandı: Hazine ve Maliye Bakanlığı'nda yeni atamalar"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261224/hazine-ve-maliye-bakanliginda-ust-duzey-atama-5-yeni-gorevlendirme-yapildi-1111232006.html",
-        "https://www.haberturk.com/ekonomi/hazine-ve-maliye-bakanligi-nda-atama-kararlari-3937376",
-        "https://www.ntv.com.tr/turkiye/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-1756953",
-        "https://www.dunya.com/gundem/resmi-gazetede-yayimlandi-hazine-ve-maliye-bakanliginda-yeni-atamalar-haberi-852035"
-      ],
-      "ts": 1798095247389,
-      "score": 75,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hazine ve Maliye Bakanlığı yönetim kadrosunda üst düzey atamalar yapıldı. Resmi Gazete'de yayımlanan kararla 5 yeni görevlendirme gerçekleştirildi.",
-      "focusKeyword": "Hazine ve Maliye Bakanlığı"
-    },
-    {
-      "title": "Yapay zeka ve teknolojik cihazlar sınav güvenliğini tehdit ediyor",
-      "srcTitles": [
-        "Yapay zeka yeni kopya yöntemlerini beraberinde getirdi",
-        "Yapay zekanın yaygınlaşması yeni kopya yöntemlerini beraberinde getirdi",
-        "Yapay zekanın yaygınlaşması yeni kopya yöntemlerini beraberinde getirdi"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/yapay-zekanin-yayginlasmasi-yeni-kopya-yontemlerini-beraberinde-getirdi-3937420",
-        "https://www.ntv.com.tr/dunya/galeri-yapay-zekanin-yayginlasmasi-yeni-kopya-yontemlerini-beraberinde-getirdi-1756904",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/-yapay-zekanin-yayginlasmasi-yeni-kopya-yontemlerini-beraberinde-getirdi/4168149"
-      ],
-      "ts": 1798095259151,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/yapay-zeka-ve-teknolojik-cihazlar-snav.html",
-      "metaDescription": "Yapay zeka ve akıllı cihazların sınav kopya çekme amacıyla kullanılması küresel çapta güvenliği tehdit ediyor. Yetkililer yeni önlemler alıyor.",
-      "focusKeyword": "sınav güvenliği"
-    },
-    {
-      "title": "Galatasaray Transfer Haberi: Okan Buruk Açıkladı",
-      "srcTitles": [
-        "Okan Buruk'tan transfer açıklaması: 'Karar vermemiz gerekiyor!'",
-        "Okan Buruk'tan transfer açıklaması!",
-        "Okan Buruk'tan zemin ve transfer açıklaması!"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/okan-buruktan-transfer-aciklamasi-karar-vermemiz-gerekiyor-43424772",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/23/okan-buruktan-transfer-aciklamasi",
-        "https://www.haberturk.com/spor/galatasaray-da-okan-buruk-tan-zemin-ve-transfer-aciklamasi-3937369"
-      ],
-      "ts": 1798095383213,
-      "score": 85,
-      "originality": 4,
-      "provider": "cloudflare",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-transfer-haberi-okan-buruk.html",
-      "metaDescription": "Galatasaray Teknik Direktörü Okan Buruk, transfer döneminde takımını geliştirecek oyuncuları kadroya katmak istediklerini açıkladı. Okan Buruk, yabanc",
-      "focusKeyword": "Galatasaray Transfer Haberi"
-    },
-    {
-      "title": "Çin'de Kimya Fabrikasında Patlama: 2 Ölü, 4-5 Kayıp Var",
-      "srcTitles": [
-        "Çin'de kimya fabrikasında patlama. 2 ölü, 4 kayıp",
-        "Çin'de kimya fabrikasında patlama: En az 2 ölü, 5 kayıp!"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/cinde-kimya-fabrikasinda-patlama-2-olu-4-kayip-1757001",
-        "https://www.sabah.com.tr/dunya/cinde-kimya-fabrikasinda-patlama-en-az-2-olu-5-kayip-7728460"
-      ],
-      "ts": 1798095419082,
-      "score": 85,
-      "originality": 26,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çin'in Şansi eyaletindeki bir kimya fabrikasında meydana gelen patlamada en az 2 kişi hayatını kaybetti, 4-5 işçiden haber alınamıyor.",
-      "focusKeyword": "Çin'de kimya fabrikasında patlama"
-    },
-    {
-      "title": "2027 en düşük emekli maaşı ne kadar olacak? Yeni zam tahminleri",
-      "srcTitles": [
-        "2027 MEMUR EMEKLİ ZAMMI NE KADAR OLACAK? Refah Payı ve Seyyanen Zam Gelecek Mi? En Düşük Emekli Maaşı Ne Kadar Olacak? SSK ve Bağ-Kur Maaş Hesaplaması",
-        "2027 En düşük emekli maaşı ne kadar olacak? SSK BAĞ-KUR emekli maaş zammı ne kadar, yüzde kaç olacak?",
-        "2027 EN DÜŞÜK EMEKLİ MAAŞI NE KADAR OLACAK? En düşük emekli maaşına yüzde kaç zam gelecek? Seyyanen zam gelecek mi?"
-      ],
-      "links": [
-        "https://www.cnnturk.com/ekonomi/2027-memur-emekli-zammi-ne-kadar-olacak-refah-payi-ve-seyyanen-zam-gelecek-mi-en-dusuk-emekli-maasi-ne-kadar-olacak-ssk-ve-bag-kur-3510536",
-        "https://www.cumhuriyet.com.tr/ekonomi/2027-en-dusuk-emekli-maasi-ne-kadar-olacak-ssk-bag-kur-emekli-maas-zammi-ne-kadar-yuzde-kac-olacak-2567667",
-        "https://www.cnnturk.com/ekonomi/2027-en-dusuk-emekli-maasi-ne-kadar-olacak-en-dusuk-emekli-maasina-yuzde-kac-zam-gelecek-seyyanen-zam-gelecek-mi-3511518"
-      ],
-      "ts": 1798095707055,
-      "score": 85,
-      "originality": 1,
-      "provider": "groq",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2027-en-dusuk-emekli-maas-ne-kadar.html",
-      "metaDescription": "2027 yılı Ocak ayında uygulanacak en düşük emekli maaşı, yüzde 9,49‑10,43 zam aralığı ve olası refah payı ile 25 900‑26 008 TL arasında değişebilir. D",
-      "focusKeyword": "2027 en düşük emekli maaşı"
-    },
-    {
       "title": "1 Ocak'tan itibaren yeni asgari ücretin birçok ödeme kalemine etkisi",
       "srcTitles": [
         "Asgari ücretteki artış birçok ödeme kalemini değiştirecek",
@@ -12785,6 +12675,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/esnafn-hazine-faiz-destekli-kredilerine.html",
       "metaDescription": "Hazine faiz destekli esnaf kredilerinde kullanım şartları esnetildi, komisyon oranları düşürüldü. İşte finansman desteğine dair yeni düzenlemeler.",
       "focusKeyword": "Hazine faiz destekli esnaf kredileri"
+    },
+    {
+      "title": "Galatasaray'da Leroy Sane krizi: Yıldız oyuncudan şaşırtan karar",
+      "srcTitles": [
+        "Galatasaray'da Leroy Sane krizi",
+        "Galatasaray'da Leroy Sane krizi!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/galatasarayda-leroy-sane-krizi-3517666",
+        "https://www.hurriyet.com.tr/sporarena/galatasarayda-leroy-sane-krizi-43432688"
+      ],
+      "ts": 1798700481541,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galatasarayda-leroy-sane-krizi-yldz.html",
+      "metaDescription": "Galatasaray'da ayrılık planları yapılan Leroy Sane, gelen teklifleri yetersiz bularak şimdilik takımda kalma kararı aldı. İşte detaylar.",
+      "focusKeyword": "Leroy Sane"
+    },
+    {
+      "title": "Küresel piyasalarda yılın son işlem gününde belirsizlik sürüyor",
+      "srcTitles": [
+        "Piyasalarda yılın son gününde yön arayışı",
+        "Küresel piyasalarda yılın son işlem gününde yön arayışı öne çıkıyor"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/kuresel-piyasalarda-yilin-son-islem-gununde-yon-arayisi-one-cikiyor-3939118",
+        "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yilin-son-islem-gununde-yon-arayisi-one-cikiyor/4176402"
+      ],
+      "ts": 1798700489260,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kuresel-piyasalarda-yln-son-islem.html",
+      "metaDescription": "Küresel piyasalar, Fed'in faiz artırım beklentileri, jeopolitik gerilimler ve siber saldırı riskleri gölgesinde yılı kararsız bir seyirle kapatıyor.",
+      "focusKeyword": "Küresel piyasalar"
+    },
+    {
+      "title": "Güvenli Ödeme Sistemi Taşınmaz Satışlarında Zorunlu Hale Geliyor",
+      "srcTitles": [
+        "Taşınmaz satışlarında Güvenli Ödeme Sistemi yarından itibaren zorunlu oluyor",
+        "Taşınmaz satışlarında güvenli ödeme yıl başından itibaren zorunlu oluyor"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-yarindan-itibaren-zorunlu-oluyor/4176446",
+        "https://www.bloomberght.com/tasinmaz-satislarinda-guvenli-odeme-yil-basindan-itibaren-zorunlu-oluyor-3799302"
+      ],
+      "ts": 1798700497364,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/guvenli-odeme-sistemi-tasnmaz.html",
+      "metaDescription": "Taşınmaz satışlarında Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale geliyor. Dolandırıcılığı önleyecek sistemin detayları haberimizde.",
+      "focusKeyword": "Güvenli Ödeme Sistemi"
+    },
+    {
+      "title": "Adana ve Kars'ta trafik kazaları: 4 ölü, 4 yaralı",
+      "srcTitles": [
+        "Adana'da feci kaza: 1 kişi hayatını kaybetti 1 kişi yaralı",
+        "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/adanada-feci-kaza-1-kisi-hayatini-kaybetti-1-kisi-yarali-7733379",
+        "https://www.ntv.com.tr/turkiye/cenaze-donusu-feci-kaza-3-kisi-hayatini-kaybetti-1758055"
+      ],
+      "ts": 1798700500809,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'nin farklı şehirlerinde meydana gelen iki ayrı trafik kazasında toplam 4 kişi yaşamını yitirdi, 4 kişi ise ağır yaralandı.",
+      "focusKeyword": "trafik kazaları"
+    },
+    {
+      "title": "31 Aralık Okullar Yarım Gün Mü? Bugün Ders Var Mı?",
+      "srcTitles": [
+        "Bugün okullar yarım gün mü, 31 Aralık Perşembe öğleden sonra ders var mı, yok mu?",
+        "Bugün okullar yarım gün mü? 31 Aralık Perşembe günü öğleden sonra ders var mı?"
+      ],
+      "links": [
+        "https://www.haberler.com/haber/bugun-okullar-yarim-gun-mu-31-aralik-persembe-20577737-haberi/",
+        "https://www.ntv.com.tr/turkiye/galeri-bugun-okullar-yarim-gun-mu-31-aralik-persembe-gunu-ogleden-sonra-ders-var-mi-1758101"
+      ],
+      "ts": 1798700504870,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/31-aralk-okullar-yarm-gun-mu-bugun-ders.html",
+      "metaDescription": "31 Aralık okullar yarım gün mü sorusu öğrenciler tarafından araştırılıyor. MEB takvimine göre bugün ders işlenip işlenmeyeceği belli oldu.",
+      "focusKeyword": "31 Aralık okullar yarım gün mü"
     }
   ],
   "skipped": [
@@ -12927,7 +12917,9 @@
     "https://www.sabah.com.tr/yasam/son-dakika-erzurumda-otobus-sarampole-devrildi-olu-ve-yaralilar-var-7733288",
     "https://www.haberler.com/guncel/erzurum-artvin-yolunda-sarampole-devrilen-otobuste-20577365-haberi/",
     "https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html",
-    "https://www.sabah.com.tr/yasam/karsta-katliam-gibi-kaza-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-7733182"
+    "https://www.sabah.com.tr/yasam/karsta-katliam-gibi-kaza-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-7733182",
+    "https://www.ntv.com.tr/turkiye/erzurumdaki-tur-otobusu-kazasi-sonrasi-siyasilerden-taziye-mesajlari-1758096",
+    "https://www.hurriyet.com.tr/gundem/erzurumdaki-kaza-sonrasi-siyasilerden-taziye-mesaji-43432657"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
