@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "MİLGEM İ Sınıfı Fırkateynler HAVELSAN Sistemleriyle Donatılıyor",
-      "srcTitles": [
-        "Milli gemiler milli teknolojilerle donatılıyor",
-        "Milli gemiler milli teknolojilerle donatılıyor"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/savunma/milli-gemiler-milli-teknolojilerle-donatiliyor-967871.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/milli-gemiler-milli-teknolojilerle-donatiliyor/4169634"
-      ],
-      "ts": 1798192950045,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/milgem-i-snf-frkateynler-havelsan.html",
-      "metaDescription": "MİLGEM İ Sınıfı fırkateynler için HAVELSAN tarafından geliştirilen sistemlerin liman kabul testleri 2026 yılı boyunca başarıyla tamamlandı.",
-      "focusKeyword": "MİLGEM İ Sınıfı fırkateynler"
-    },
-    {
-      "title": "İmamoğlu davası mütalaasında Boğaziçi İmar yapılanması detayları",
-      "srcTitles": [
-        "436 sanıklı İmamoğlu davasının mütalaasında Boğaziçi İmar'daki yapılanma anlatıldı",
-        "İmamoğlu davasının mütalaasında örgütün Boğaziçi İmar Müdürlüğündeki yapılanması anlatıldı"
-      ],
-      "links": [
-        "https://www.haberler.com/guncel/436-sanikli-imamoglu-davasinin-mutalaasinda-20561039-haberi/",
-        "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-orgutun-bogazici-imar-mudurlugundeki-yapilanmasi-anlatildi-967870.html"
-      ],
-      "ts": 1798192958319,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/imamoglu-davas-mutalaasnda-bogazici.html",
-      "metaDescription": "İmamoğlu çıkar amaçlı suç örgütü davasında savcılık mütalaası açıklandı. Boğaziçi İmar Müdürlüğü'ndeki usulsüzlük iddiaları detaylandırıldı.",
-      "focusKeyword": "İmamoğlu davası"
-    },
-    {
-      "title": "Ekşi Sözlük Veri Sızıntısı İle Sarsıldı: Detaylar Belli Oldu",
-      "srcTitles": [
-        "Ekşi Sözlük'te veri sızıntısı yaşandı",
-        "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?"
-      ],
-      "links": [
-        "https://shiftdelete.net/eksi-sozluk-veri-sizintisi",
-        "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html"
-      ],
-      "ts": 1798192990589,
-      "score": 100,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/eksi-sozluk-veri-sznts-ile-sarsld.html",
-      "metaDescription": "Ekşi Sözlük veri sızıntısı olayına ilişkin detaylar belli oldu. Kullanıcı verilerinin etkilendiği siber saldırının ayrıntıları açıklandı.",
-      "focusKeyword": "Ekşi Sözlük veri sızıntısı"
-    },
-    {
-      "title": "Gümrük Birliği'nin güncellenmesi 2027'de AB ile ana gündem olacak",
-      "srcTitles": [
-        "2027'nin gündemi Gümrük Birliği ve \"Made in Europe\"",
-        "Türkiye-AB ekonomik ilişkilerinde 2027'nin gündemi Gümrük Birliği ve \"Made in Europe\" olacak"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/gumruk-birligi-ve-made-in-europe-2027-de-de-turkiye-ab-gundeminin-basinda-olacak-3937777",
-        "https://www.aa.com.tr/tr/ekonomi/turkiye-ab-ekonomik-iliskilerinde-2027nin-gundemi-gumruk-birligi-ve-made-in-europe-olacak-/4170693"
-      ],
-      "ts": 1798193074801,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/gumruk-birliginin-guncellenmesi-2027de.html",
-      "metaDescription": "İKV Başkanı Ayhan Zeytinoğlu, Gümrük Birliği'nin güncellenmesi ve Made in Europe kapsamının 2027'de Türkiye-AB ilişkilerinde öne çıkacağını belirtti.",
-      "focusKeyword": "Gümrük Birliği'nin güncellenmesi"
-    },
-    {
-      "title": "Ekrem İmamoğlu diploma davası 29 Ocak'a ertelendi",
-      "srcTitles": [
-        "SON DAKİKA... Ekrem İmamoğlu'na diploma davası 29 Ocak'a ertelendi",
-        "Ekrem İmamoğlu'nun diploma davası 29 Ocak'a ertelendi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-ekrem-imamogluna-diploma-davasi-29-ocaka-ertelendi-3513173",
-        "https://www.hurriyet.com.tr/gundem/ekrem-imamoglu-diploma-davasinda-6-kez-hakim-karsisinda-43426541"
-      ],
-      "ts": 1798194772957,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ekrem-imamoglu-diploma-davas-29-ocaka.html",
-      "metaDescription": "Ekrem İmamoğlu diploma davası Silivri'de görülen 6. duruşmanın ardından 29 Ocak tarihine ertelendi. Sanık 8 yıl 9 aya kadar hapisle yargılanıyor.",
-      "focusKeyword": "Ekrem İmamoğlu diploma davası"
-    },
-    {
       "title": "Güney Kore'nin gümrük sistemine siber saldırı: 860 bin veri",
       "srcTitles": [
         "Güney Kore'nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir",
@@ -12697,6 +12597,114 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/gazzedeki-cocuklardan-turkiyeye.html",
       "metaDescription": "Gazze'de yıkılan evlerin enkazı arasında bir araya gelen çocuklar Türkiye'ye teşekkür etti. İstanbul yeni yılda Filistin için yürüyecek.",
       "focusKeyword": "Türkiye'ye teşekkür"
+    },
+    {
+      "title": "KAAN P1 İkinci Uçuşunu Başarıyla Tamamladı",
+      "srcTitles": [
+        "SON DAKİKA! KAAN P1 ikinci uçuşunu yaptı",
+        "KAAN P1 ikinci uçuşunu gerçekleştirdi",
+        "KAAN P1 ikinci uçuşunu gerçekleştirdi",
+        "KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-kaan-p1-ikinci-ucusunu-yapti-3517947",
+        "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473",
+        "https://www.ntv.com.tr/turkiye/kaan-p1-ikinci-ucusunu-gerceklestirdi-1758172",
+        "https://www.trthaber.com/videolar/kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-78376.html"
+      ],
+      "ts": 1798725680490,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kaan-p1-ikinci-ucusunu-basaryla-tamamlad.html",
+      "metaDescription": "Türkiye'nin milli muharip uçağı KAAN P1, 2026'nın son gününde ikinci uçuşunu başarıyla gerçekleştirdi. Gelişmeler ve teslimat takvimi haberimizde.",
+      "focusKeyword": "KAAN P1"
+    },
+    {
+      "title": "Orta Doğu'daki arz endişeleriyle petrol fiyatları yüzde 5 arttı",
+      "srcTitles": [
+        "Petrolde yüzde 5'lik yükseliş! Orta Doğu'da artan arz endişeleri etkili oldu",
+        "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
+        "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/petrolde-yuzde-5lik-yukselis-orta-doguda-artan-arz-endiseleri-etkili-oldu-7733690",
+        "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119",
+        "https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html"
+      ],
+      "ts": 1798725686802,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/orta-dogudaki-arz-endiseleriyle-petrol.html",
+      "metaDescription": "Orta Doğu'daki arz endişeleri, Trump'ın İran'a yönelik iddiaları ve Husilerin saldırıları nedeniyle petrol fiyatları yüzde 5 yükseldi.",
+      "focusKeyword": "petrol fiyatları"
+    },
+    {
+      "title": "Milli basketbolcu Ömer Faruk Yurtseven PAOK ile anlaştı",
+      "srcTitles": [
+        "Ömer Faruk Yurtseven, 2029'a kadar PAOK'ta!",
+        "Ömer Faruk Yurtseven resmen PAOK'ta!",
+        "Milli basketbolcu Ömer Faruk Yurtseven, 2029'a kadar PAOK'ta"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/basketbol/2026/12/31/omer-faruk-yurtseven-2029a-kadar-paokta",
+        "https://www.haberturk.com/spor/omer-faruk-yurtseven-resmen-paok-ta-3939230",
+        "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-faruk-yurtseven-2029a-kadar-paokta/4177074"
+      ],
+      "ts": 1798725690368,
+      "score": 75,
+      "originality": 21,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Milli basketbolcu Ömer Faruk Yurtseven, Cedi Osman'ın da formasını giydiği Yunanistan'ın PAOK takımına transfer olarak sözleşme imzaladı.",
+      "focusKeyword": "Ömer Faruk Yurtseven"
+    },
+    {
+      "title": "Türkiye'nin ham çelik üretimi 11 ayda %4,8 arttı",
+      "srcTitles": [
+        "Türkiye'nin ham çelik üretimi 11 ayda yüzde 4,8 arttı",
+        "Türkiye'nin ham çelik üretimi 11 ayda yüzde 4,8 yükselişle 36,3 milyon tona çıktı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/turkiyenin-ham-celik-uretimi-11-ayda-yuzde-4-8-artti-3517951",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ham-celik-uretimi-11-ayda-yuzde-4-8-yukselisle-36-3-milyon-tona-cikti/4177036"
+      ],
+      "ts": 1798725694669,
+      "score": 85,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye'nin ham çelik üretimi 2026'nın 11 ayında yüzde 4,8 artarak 36,3 milyon tona ulaştı. Dış ticaret açığında iyileşme kaydedildi.",
+      "focusKeyword": "ham çelik üretimi"
+    },
+    {
+      "title": "2027 yeni yıl kutlamaları: Dünya yeni yıla girdi",
+      "srcTitles": [
+        "2027’ye merhaba diyen ülkeler: Yeni yıl kutlamaları başladı",
+        "2027: Dünyada yeni yıl kutlamaları başladı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/2027ye-merhaba-diyen-ulkeler-yeni-yil-kutlamalari-basladi-3517922",
+        "https://www.bbc.com/turkce/articles/cmgrrgdx8vqno?at_medium=RSS&at_campaign=rss"
+      ],
+      "ts": 1798725697656,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-yeni-yl-kutlamalar-dunya-yeni-yla.html",
+      "metaDescription": "Dünya genelinde 2027 yeni yıl kutlamaları başlarken, yeni yıla ilk giren ülke Pasifik'teki Kiribati oldu ve küresel takvim ilerliyor.",
+      "focusKeyword": "2027 yeni yıl kutlamaları"
     }
   ],
   "skipped": [
