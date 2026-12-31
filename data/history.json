@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "İtalya'da Meloni hükümeti 2026'yı geride bıraktı",
-      "srcTitles": [
-        "İtalya'da Meloni hükümeti 2026'yı sınamalarla geçirdi, gözler 2027 seçimlerinde",
-        "Meloni hükümeti İtalya'da 2026'yı sınamalarla geçirdi, en uzun ömürlü hükümet oldu"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/italyada-meloni-hukumeti-2026yi-sinamalarla-gecirdi-gozler-2027-secimlerinde/4170736",
-        "https://www.haberler.com/guncel/meloni-hukumeti-italya-da-2026-yi-sinamalarla-20560624-haberi/"
-      ],
-      "ts": 1798187480419,
-      "score": 100,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/italyada-meloni-hukumeti-2026y-geride.html",
-      "metaDescription": "İtalya'da Giorgia Meloni liderliğindeki sağ koalisyon hükümeti 2026'yı geride bırakırken gözler 2027'deki genel seçimlere çevrildi.",
-      "focusKeyword": "Meloni hükümeti"
-    },
-    {
-      "title": "2026 Yılı Ekonomik Gelişmeleri ve Küresel Piyasalar",
-      "srcTitles": [
-        "Ekonomide 2026 böyle geçti",
-        "Finansal piyasalarda 2026 böyle geçti",
-        "Enerjide 2026 böyle geçti",
-        "Ekonomide 2026 böyle geçti"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/ekonomide-2026-boyle-gecti-3937751",
-        "https://www.aa.com.tr/tr/ekonomi/finansal-piyasalarda-2026-boyle-gecti/4170670",
-        "https://www.aa.com.tr/tr/ekonomi/enerjide-2026-boyle-gecti/4170666",
-        "https://www.aa.com.tr/tr/ekonomi/ekonomide-2026-boyle-gecti/4170660"
-      ],
-      "ts": 1798187491847,
-      "score": 100,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2026-yl-ekonomik-gelismeleri-ve-kuresel.html",
-      "metaDescription": "2026 yılı ekonomik gelişmeleri, büyüme oranları, küresel piyasalardaki jeopolitik etkiler ve Türkiye'nin ekonomi politikaları.",
-      "focusKeyword": "ekonomik gelişmeleri"
-    },
-    {
-      "title": "El Nino 2026'da Rekor Sıcaklık ve Afetlere Yol Açtı",
-      "srcTitles": [
-        "El Nino hava olayı, 2026'da rekor sıcaklıklar ve afetlerle etkisini gösterdi",
-        "El Nino hava olayı, 2026'da rekor sıcaklıklar ve afetlerle etkisini gösterdi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi-967857.html",
-        "https://www.aa.com.tr/tr/gundem/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi/4170706"
-      ],
-      "ts": 1798187498802,
-      "score": 100,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/el-nino-2026da-rekor-scaklk-ve-afetlere.html",
-      "metaDescription": "2026 yılında etkisini gösteren El Nino hava olayı, küresel sıcaklık rekorları ve sel ile kuraklık gibi doğal afetleri beraberinde getirdi.",
-      "focusKeyword": "El Nino"
-    },
-    {
-      "title": "Kelechi Iheanacho 1. Lig'de İlk Yarının Gol Rekorunu Kırdı",
-      "srcTitles": [
-        "1. Lig'in ilk devresine Bursasporlu Iheanacho damga vurdu",
-        "1. Lig'in ilk devresine Bursasporlu Iheanacho damga vurdu"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/25/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu",
-        "https://www.aa.com.tr/tr/spor/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu/4170680"
-      ],
-      "ts": 1798187562516,
-      "score": 100,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kelechi-iheanacho-1-ligde-ilk-yarnn-gol.html",
-      "metaDescription": "Bursasporlu Kelechi Iheanacho, Trendyol 1. Lig'in ilk devresinde attığı 22 golle 2001-2002 sezonundan bu yana elde edilen en yüksek ilk yarı skoruna u",
-      "focusKeyword": "Kelechi Iheanacho"
-    },
-    {
-      "title": "Avustralya'da Supre'ye siber saldırı: Kart bilgileri çalındı",
-      "srcTitles": [
-        "Avustralya'da giyim markasına yönelik siber saldırıda binlerce müşterinin kart bilgileri ele geçirildi",
-        "Avustralya'da giyim markasına yönelik siber saldırıda binlerce müşterinin kart bilgileri ele geçirildi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi-967848.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi/4170586"
-      ],
-      "ts": 1798187566840,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Avustralya'daki Supre giyim markasına düzenlenen siber saldırıda 32 binden fazla müşterinin kart ve kişisel bilgileri ele geçirildi.",
-      "focusKeyword": "siber saldırı"
-    },
-    {
       "title": "Yunanistan'da grip ve Covid-19 salgınında 33 can kaybı",
       "srcTitles": [
         "Yunanistan'da kabus büyüyor! 1 haftada grip nedeniyle 33 kişi hayatını kaybetti",
@@ -12697,6 +12593,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/istanbul-basaksehirin-yeni-isim.html",
       "metaDescription": "Trendyol Süper Lig ekiplerinden İstanbul Başakşehir'in yeni isim sponsoru YKT Filo oldu. Takım sezon sonuna kadar bu adla sahaya çıkacak.",
       "focusKeyword": "Başakşehir'in yeni isim sponsoru"
+    },
+    {
+      "title": "Antalya'da Diş Hekimi Serhan Arıkan Evinde Ölü Bulundu",
+      "srcTitles": [
+        "Alanya'da evinde ölü bulunan 38 yaşındaki diş hekimi toprağa verildi",
+        "Genç diş hekimi evinde ölü bulundu",
+        "Diş hekimi evinde ölü bulundu"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/alanya-da-evinde-olu-bulunan-38-yasindaki-dis-20579476-haberi/",
+        "https://www.hurriyet.com.tr/gundem/genc-dis-hekimi-evinde-olu-bulundu-43433262",
+        "https://www.haberturk.com/gundem/dis-hekimi-evinde-olu-bulundu-3939210"
+      ],
+      "ts": 1798718482330,
+      "score": 75,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Antalya'nın Alanya ilçesinde evinde ölü bulunan diş hekimi Serhan Arıkan toprağa verildi. Olayın detayları ve gelişmeler haberimizde.",
+      "focusKeyword": "diş hekimi evinde ölü bulundu"
+    },
+    {
+      "title": "Erzurum'da Tur Otobüsü Şarampole Devrildi: 23 Ölü",
+      "srcTitles": [
+        "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yedi yaralı entübe edildi",
+        "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?"
+      ],
+      "links": [
+        "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo?at_medium=RSS&at_campaign=rss",
+        "https://www.ntv.com.tr/turkiye/galeri-erzurumda-23-kisinin-hayatini-kaybettigi-otobus-kazasinin-sebebi-ne-1758102"
+      ],
+      "ts": 1798718487647,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Diyarbakır'dan Tiflis'e giden tur otobüsünün Erzurum'da şarampole devrilmesi sonucu 23 kişi hayatını kaybetti, 26 kişi yaralandı.",
+      "focusKeyword": "Erzurum'da tur otobüsü şarampole devrildi"
+    },
+    {
+      "title": "Rusya: Ukrayna yılbaşı ateşkesini 420 kez ihlal etti",
+      "srcTitles": [
+        "Rusya: Ukrayna, yılbaşı dolayısıyla ilan edilen ateşkesi 420 kez ihlal etti",
+        "Rusya: Ukrayna, yılbaşı dolayısıyla ilan edilen ateşkesi 420 kez ihlal etti"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti/4176986",
+        "https://www.trthaber.com/haber/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti-968612.html"
+      ],
+      "ts": 1798718494453,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Rusya Savunma Bakanlığı, Ukrayna ordusunun yılbaşı dolayısıyla ilan edilen geçici ateşkesi 420 kez ihlal ettiğini duyurdu.",
+      "focusKeyword": "ateşkes"
+    },
+    {
+      "title": "Merkez Bankası rezervleri 146,4 milyar dolara yükseldi",
+      "srcTitles": [
+        "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
+        "Merkez Bankası'nın rezervleri yükseldi: Haftalık artış 3,1 milyar dolar"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu/4176980",
+        "https://www.dunya.com/ekonomik-veriler/merkez-bankasinin-rezervleri-yukseldi-haftalik-artis-31-milyar-dolar-haberi-852759"
+      ],
+      "ts": 1798718499722,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/merkez-bankas-rezervleri-1464-milyar.html",
+      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası rezervleri 25 Aralık haftasında artarak 146,4 milyar dolara ulaştı. Güncel ekonomi verileri detayları.",
+      "focusKeyword": "Merkez Bankası rezervleri"
+    },
+    {
+      "title": "İstanbul'da Gazze yürüyüşü nedeniyle ulaşıma geçici ayar",
+      "srcTitles": [
+        "İstanbul'da Gazze yürüyüşü nedeniyle bazı toplu ulaşım seferlerine geçici düzenleme",
+        "İstanbul'da Gazze yürüyüşü nedeniyle bazı ulaşım seferlerine düzenleme"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-toplu-ulasim-seferlerine-gecici-duzenleme/4176972",
+        "https://www.trthaber.com/haber/turkiye/istanbulda-gazze-yuruyusu-nedeniyle-bazi-ulasim-seferlerine-duzenleme-968622.html"
+      ],
+      "ts": 1798718503704,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-gazze-yuruyusu-nedeniyle.html",
+      "metaDescription": "İstanbul'da Galata Köprüsü'nde düzenlenecek Gazze yürüyüşü nedeniyle otobüs, tramvay ve vapur seferlerinde geçici düzenlemeler yapıldı.",
+      "focusKeyword": "Gazze yürüyüşü"
     }
   ],
   "skipped": [
