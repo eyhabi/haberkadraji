@@ -1,120 +1,6 @@
 {
   "items": [
     {
-      "title": "Çanakkale Boğazı'nda Sürüklenen Tekne Kurtarıldı",
-      "srcTitles": [
-        "Çanakkale Boğazı'nda sürüklenen tekne kurtarıldı",
-        "Çanakkale Boğazı’nda tekne sürüklendi, 2 kişi kurtarıldı",
-        "Çanakkale Boğazı'nda sürüklenen teknedeki 2 kişi kurtarıldı"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/canakkale-bogazi-nda-suruklenen-tekne-kurtarildi-2567670",
-        "https://anlatilaninotesi.com.tr/20261224/canakkale-bogazinda-tekne-suruklendi-2-kisi-kurtarildi-1111235132.html",
-        "https://www.trthaber.com/haber/turkiye/canakkale-bogazinda-suruklenen-teknedeki-2-kisi-kurtarildi-967712.html"
-      ],
-      "ts": 1798094060345,
-      "score": 80,
-      "originality": 21,
-      "provider": "cloudflare",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çanakkale Boğazı'nda makine arızası nedeniyle sürüklenen tekne kurtarıldı. İçinde 2 kişinin bulunduğu tekne, yedeklenip Karakova Balıkçı Barınağı'na y",
-      "focusKeyword": "Çanakkale Boğazı"
-    },
-    {
-      "title": "ABD ve Çin, Busan mutabakatını 2027'ye kadar uzattı",
-      "srcTitles": [
-        "ABD ve Çin, Busan mutabakatını uzatma konusunda anlaştı",
-        "ABD ve Çin, Busan mutabakatını uzatma kararı aldı",
-        "ABD ve Çin, Busan mutabakatını 10 Temmuz 2027'ye kadar uzatma konusunda anlaştı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/abd-ve-cin-busan-mutabakatini-uzatma-konusunda-anlasti-967692.html",
-        "https://www.sabah.com.tr/ekonomi/abd-ve-cin-busan-mutabakatini-uzatma-karari-aldi-7728384",
-        "https://www.aa.com.tr/tr/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027ye-kadar-uzatma-konusunda-anlasti/4169249"
-      ],
-      "ts": 1798094092947,
-      "score": 100,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abd-ve-cin-busan-mutabakatn-2027ye.html",
-      "metaDescription": "ABD ve Çin, Busan mutabakatını 6 ay daha uzatarak 10 Temmuz 2027'ye kadar yürürlükte tutma konusunda anlaşmaya varıldığını duyurdu.",
-      "focusKeyword": "Busan mutabakatı"
-    },
-    {
-      "title": "Paraguay'da El Nino ve Seller Nedeniyle İklim Felaketi İlan Edildi",
-      "srcTitles": [
-        "Paraguay'da 120 gün 'iklim felaketi' ilan edildi",
-        "Paraguay'da El Nino alarmı. 120 günlük \"iklim felaketi\" ilan edildi",
-        "Paraguay'da El Nino nedeniyle 120 gün süreyle \"iklim felaketi\" ilan edildi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/paraguayda-120-gun-iklim-felaketi-ilan-edildi-967689.html",
-        "https://www.ntv.com.tr/dunya/hazine-ve-maliye-bakanliginda-ust-duzey-atama-ve-gorevden-alma-1756956",
-        "https://www.aa.com.tr/tr/dunya/paraguayda-el-nino-nedeniyle-120-gun-sureyle-iklim-felaketi-ilan-edildi/4169248"
-      ],
-      "ts": 1798094102124,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/paraguayda-el-nino-ve-seller-nedeniyle.html",
-      "metaDescription": "Paraguay, El Nino hava olayının yol açtığı şiddetli seller ve fırtına nedeniyle 120 gün süreyle iklim felaketi ilan ettiğini duyurdu.",
-      "focusKeyword": "iklim felaketi"
-    },
-    {
-      "title": "Türkiye'den Peru'daki Heyelanlar İçin Taziye Mesajı",
-      "srcTitles": [
-        "SON DAKİKA HABERİ: Türkiye’den Peru’ya taziye mesajı",
-        "Türkiye'den Peru'ya taziye mesajı",
-        "Türkiye’den Peru’ya taziye mesajı",
-        "Türkiye'den Sudan'a taziye mesajı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-haberi-turkiyeden-peruya-taziye-mesaji-3511504",
-        "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html",
-        "https://www.haberturk.com/dunya/turkiye-den-peru-ya-taziye-mesaji-3937364",
-        "https://www.haberturk.com/dunya/turkiye-den-sudan-a-taziye-mesaji-3937071"
-      ],
-      "ts": 1798094109147,
-      "score": 85,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye, Peru'da meydana gelen ve can kayıplarına yol açan yıkıcı heyelanlar nedeniyle Dışişleri Bakanlığı aracılığıyla taziye mesajı yayımladı.",
-      "focusKeyword": "Türkiye'den Peru'ya taziye mesajı"
-    },
-    {
-      "title": "ABD Başkanı Trump 5 Yıllık Tarım Yasasını İmzaladı",
-      "srcTitles": [
-        "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
-        "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
-        "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
-        "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-7728385",
-        "https://www.trthaber.com/haber/dunya/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-967688.html",
-        "https://www.haberturk.com/dunya/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-3937381",
-        "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261"
-      ],
-      "ts": 1798095237147,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abd-baskan-trump-5-yllk-tarm-yasasn.html",
-      "metaDescription": "ABD Başkanı Donald Trump, tarım ve beslenme programlarını kapsayan yeni tarım yasasını imzaladı. 1,4 trilyon dolarlık paket detayları.",
-      "focusKeyword": "tarım yasası"
-    },
-    {
       "title": "Hazine ve Maliye Bakanlığı'nda üst düzey atama kararları",
       "srcTitles": [
         "Hazine ve Maliye Bakanlığı'nda üst düzey atama: 5 yeni görevlendirme yapıldı",
@@ -12799,6 +12685,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/titanyum-iphone-20-pro-daha-kucuk-ve.html",
       "metaDescription": "Apple'ın iPhone 20 Pro modeli, titanyum gövdesi ve daha küçük boyutlarıyla 2027 yılında kullanıcıların karşısına çıkabilir.",
       "focusKeyword": "iPhone 20 Pro"
+    },
+    {
+      "title": "ABD'den Türkiye'nin S-400 kararına ilişkin açıklama",
+      "srcTitles": [
+        "SON DAKİKA | Türkiye'nin S-400 hamlesine ABD'den ilk mesaj",
+        "Türkiye'nin S-400 kararına ABD'den ilk mesaj: Memnuniyetle karşıladık"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/son-dakika-turkiyenin-s-400-hamlesine-abdden-ilk-mesaj-3517637",
+        "https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516"
+      ],
+      "ts": 1798698672970,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abdden-turkiyenin-s-400-kararna-iliskin.html",
+      "metaDescription": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 füze savunma sistemini elden çıkarma kararını memnuniyetle karşıladığını ve F-35 işbirliği için yol açıldığ",
+      "focusKeyword": "S-400"
+    },
+    {
+      "title": "Ankara'da 60 yıl hapis cezası bulunan hükümlü yakalandı",
+      "srcTitles": [
+        "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
+        "Ankara'da 60 yıl hapisle aranan hükümlü yakalandı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/60-yil-hapisle-araniyordu-ankarada-yakalandi-3517663",
+        "https://www.hurriyet.com.tr/gundem/ankarada-60-yil-hapisle-aranan-hukumlu-yakalandi-43432634"
+      ],
+      "ts": 1798698675376,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/ankarada-60-yl-hapis-cezas-bulunan.html",
+      "metaDescription": "Ankara'da 60 yıl hapis cezası ile aranan şahıs, Etimesgut'ta düzenlenen operasyonla yakalanarak cezaevine gönderildi.",
+      "focusKeyword": "60 yıl hapis cezası"
+    },
+    {
+      "title": "Anthropic Yapay Zeka Güvenliği İçin Yatırımlarını Artıracak",
+      "srcTitles": [
+        "Anthropic, yapay zeka güvenliğine yönelik yatırımlarını artıracak",
+        "Anthropic, yapay zeka güvenliğine yönelik yatırımlarını artıracak"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-guvenligine-yonelik-yatirimlarini-artiracak-968557.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zeka-guvenligine-yonelik-yatirimlarini-artiracak/4176405"
+      ],
+      "ts": 1798698681786,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/anthropic-yapay-zeka-guvenligi-icin.html",
+      "metaDescription": "Anthropic CEO'su Dario Amodei, yeni yılda yapay zeka güvenliği yatırımlarını öncelik haline getireceklerini ve sektöre çağrıda bulunduklarını duyurdu.",
+      "focusKeyword": "yapay zeka güvenliği"
+    },
+    {
+      "title": "Anayasa Mahkemesi Üyeliğine Şükran Doğan Seçildi",
+      "srcTitles": [
+        "AYM üyeliğine Şükran Doğan seçildi",
+        "AYM üyeliğine Şükran Doğan seçildi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/aym-uyeligine-sukran-dogan-secildi-968555.html",
+        "https://www.hurriyet.com.tr/gundem/aym-uyeligine-sukran-dogan-secildi-43432674"
+      ],
+      "ts": 1798698684481,
+      "score": 75,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Anayasa Mahkemesi üyeliğine Danıştay üyesi Şükran Doğan getirildi. Cumhurbaşkanı kararıyla gerçekleşen atamaya dair tüm detaylar.",
+      "focusKeyword": "Anayasa Mahkemesi üyeliğine Şükran Doğan"
+    },
+    {
+      "title": "Esnafın Hazine faiz destekli kredilerine erişimi kolaylaştırıldı",
+      "srcTitles": [
+        "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı",
+        "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı getirildi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/hazine-faiz-destekli-esnaf-kredilerine-kullanim-kolayligi-968553.html",
+        "https://www.aa.com.tr/tr/ekonomi/hazine-faiz-destekli-esnaf-kredilerine-kullanim-kolayligi-getirildi/4176384"
+      ],
+      "ts": 1798698689806,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/esnafn-hazine-faiz-destekli-kredilerine.html",
+      "metaDescription": "Hazine faiz destekli esnaf kredilerinde kullanım şartları esnetildi, komisyon oranları düşürüldü. İşte finansman desteğine dair yeni düzenlemeler.",
+      "focusKeyword": "Hazine faiz destekli esnaf kredileri"
     }
   ],
   "skipped": [
