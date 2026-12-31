@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "1 Ocak'tan itibaren yeni asgari ücretin birçok ödeme kalemine etkisi",
-      "srcTitles": [
-        "Asgari ücretteki artış birçok ödeme kalemini değiştirecek",
-        "Asgari ücretteki artış birçok ödeme kalemini etkileyecek"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html",
-        "https://www.aa.com.tr/tr/gundem/asgari-ucretteki-artis-bircok-odeme-kalemini-etkileyecek/4169358"
-      ],
-      "ts": 1798095716993,
-      "score": 80,
-      "originality": 2,
-      "provider": "groq",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yeni asgari ücretin 1 Ocak 2027'de yürürlüğe girmesiyle işsizlik ödeneği, kıdem tazminatı, GSS primi ve staj ücretleri gibi birçok ödeme kalemi artaca",
-      "focusKeyword": "asgari ücret"
-    },
-    {
-      "title": "ABD'li Kongre Üyesi Al Green'den Filistin Hamlesi",
-      "srcTitles": [
-        "ABD'li Kongre üyesinden Filistin hamlesi. Devlet olarak tanınması için tasarı sunacak",
-        "ABD'li Kongre üyesinden Filistin'in tanınması için tasarı",
-        "ABD'li Kongre üyesi Filistin'in devlet olarak tanınması için karar tasarısı sunacak",
-        "ABD'li Kongre üyesi Filistin'in devlet olarak tanınması için karar tasarısı sunacak",
-        "ABD'li Kongre üyesi Filistin'in devlet olarak tanınması için karar tasarısı sunacak"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/abdli-kongre-uyesinden-filistin-hamlesi-devlet-olarak-taninmasi-icin-tasari-sunacak-1757006",
-        "https://www.haberturk.com/dunya/abd-li-kongre-uyesi-filistin-in-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-3937418",
-        "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-/4169338",
-        "https://www.trthaber.com/haber/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-967726.html",
-        "https://www.trthaber.com/haber/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-967718.html"
-      ],
-      "ts": 1798097478285,
-      "score": 80,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD'li Demokrat Kongre Üyesi Al Green, Filistin Devleti'nin resmi olarak tanınması amacıyla Kongre'ye karar tasarısı sunacağını açıkladı.",
-      "focusKeyword": "Filistin Devleti"
-    },
-    {
-      "title": "Kalkınma Yolu Projesi İçin Tarihi İmza Atıldı",
-      "srcTitles": [
-        "Kalkınma Yolu'nda tarihi imza",
-        "Kalkınma Yolu’nda tarihi imza: İnşaat ve finansman detaylarını içeren mutabakat zaptı",
-        "Kalkınma Yolu'nda tarihi imza"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi-3937438",
-        "https://www.sabah.com.tr/ekonomi/kalkinma-yolunda-tarihi-imza-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-7728495",
-        "https://www.trthaber.com/haber/gundem/kalkinma-yolunda-tarihi-imza-967733.html"
-      ],
-      "ts": 1798097489483,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kalknma-yolu-projesi-icin-tarihi-imza.html",
-      "metaDescription": "Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptı Ankara'da imzalandı. Finansmanda Türkiye merkez olacak.",
-      "focusKeyword": "Kalkınma Yolu Projesi"
-    },
-    {
-      "title": "Elektrik sayaçlarında muayene ve değişim zorunluluğu",
-      "srcTitles": [
-        "Elektrik sayaçlarında muayene ve değişim zorunluluğu: Son tarih 31 Aralık 2027",
-        "Elektrik sayaçlarında 10 yılını dolduranlar dikkat! Son tarih 31 Aralık 2027",
-        "Elektrik sayaçlarında yeni düzenleme! 10 yılını dolduranlar için son tarih belli oldu"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261224/elektrik-sayaclarinda-muayene-ve-degisim-zorunlulugu-son-tarih-31-aralik-2027-1111235854.html",
-        "https://www.sabah.com.tr/ekonomi/elektrik-sayaclarinda-10-yilini-dolduranlar-dikkat-son-tarih-31-aralik-2027-7728467",
-        "https://www.dunya.com/gundem/elektrik-sayaclarinda-yeni-duzenleme-10-yilini-dolduranlar-icin-son-tarih-belli-oldu-haberi-852058"
-      ],
-      "ts": 1798097502794,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/elektrik-sayaclarnda-muayene-ve-degisim.html",
-      "metaDescription": "Elektrik sayaçlarında muayene ve değişim zorunluluğu getirildi. 10 yılını dolduran sayaçlar için son tarih 31 Aralık 2027 olarak açıklandı.",
-      "focusKeyword": "Elektrik sayaçlarında muayene ve değişim zorunluluğu"
-    },
-    {
-      "title": "Adalet Bakanı Akın Gürlek'ten Yargıda Birlik Derneği'ne Ziyaret",
-      "srcTitles": [
-        "Bakan Gürlek'ten Yargıda Birlik Derneğine ziyaret!",
-        "Bakan Gürlek'ten Yargıda Birlik Derneği'ne ziyaret"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/gundem/2026/12/24/bakan-gurlekten-yargida-birlik-dernegine-ziyaret",
-        "https://www.trthaber.com/haber/gundem/bakan-gurlekten-yargida-birlik-dernegine-ziyaret-967698.html"
-      ],
-      "ts": 1798097511459,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneği'ni ziyaret ederek yargıdaki yeni atama ve terfi düzenlemeleri ile hedef süre uygulamalarını açıkladı",
-      "focusKeyword": "Yargıda Birlik Derneği"
-    },
-    {
       "title": "Senatör Sanders, İsrail'e 2,8 milyar Silah Satışını Engelliyor",
       "srcTitles": [
         "ABD'li Senatör Sanders, İsrail'e 2,8 milyar dolarlık silah satışını engellemek için çalışacağını belirtti",
@@ -12775,6 +12665,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/31-aralk-okullar-yarm-gun-mu-bugun-ders.html",
       "metaDescription": "31 Aralık okullar yarım gün mü sorusu öğrenciler tarafından araştırılıyor. MEB takvimine göre bugün ders işlenip işlenmeyeceği belli oldu.",
       "focusKeyword": "31 Aralık okullar yarım gün mü"
+    },
+    {
+      "title": "Bursa'da kaçak ve sahte içki operasyonu: 4 kişi gözaltına alındı",
+      "srcTitles": [
+        "Bursa'da 280 şişe kaçak ve sahte içki ele geçirildi: 4 gözaltı",
+        "Bursa'da kaçak ve sahte içki ele geçirildi: 4 kişi gözaltına alındı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/bursa-da-280-sise-kacak-ve-sahte-icki-ele-gecirildi-4-gozalti-2569484",
+        "https://www.hurriyet.com.tr/gundem/bursada-kacak-ve-sahte-icki-ele-gecirildi-4-kisi-gozaltina-alindi-43432761"
+      ],
+      "ts": 1798702271457,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bursada-kacak-ve-sahte-icki-operasyonu.html",
+      "metaDescription": "Bursa'da yılbaşı öncesi düzenlenen operasyonlarda çok miktarda kaçak ve sahte içki ele geçirildi. Bursa'da kaçak ve sahte içki operasyonu düzenlendi.",
+      "focusKeyword": "Bursa'da kaçak ve sahte içki operasyonu"
+    },
+    {
+      "title": "İş Yerlerinde Otomatik Şok Cihazı Dönemi Başlıyor",
+      "srcTitles": [
+        "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu",
+        "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu getirildi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html",
+        "https://www.aa.com.tr/tr/gundem/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-getirildi/4176465"
+      ],
+      "ts": 1798702276397,
+      "score": 80,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı (OED) bulundurma zorunluluğu getirildi. Uygulama kademeli olarak hayata geçecek.",
+      "focusKeyword": "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu"
+    },
+    {
+      "title": "Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi Yayımlandı",
+      "srcTitles": [
+        "Hukuk Muhakemeleri Kanunu Hakem Ücretleri Resmi Gazete'de yayımlandı",
+        "Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi Resmi Gazete'de"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/hukuk-muhakemeleri-kanunu-hakem-ucretleri-resmi-gazetede-yayimlandi-968566.html",
+        "https://www.aa.com.tr/tr/ekonomi/hukuk-muhakemeleri-kanunu-hakem-ucret-tarifesi-resmi-gazetede/4176457"
+      ],
+      "ts": 1798702280449,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hukuk-muhakemeleri-kanunu-hakem-ucret.html",
+      "metaDescription": "Adalet Bakanlığı tarafından hazırlanan Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+      "focusKeyword": "Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi"
+    },
+    {
+      "title": "ABD Savunma Bakanı Hegseth'in başkan adaylığına hazırlandığı iddiası",
+      "srcTitles": [
+        "ABD Savunma Bakanı Hegseth'in başkan adaylığına hazırlandığı iddiası",
+        "ABD'li gazeteci Carlson'dan Savunma Bakanı Hegseth'in başkan adaylığına hazırlandığı iddiası"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/abd-savunma-bakani-hegsethin-baskan-adayligina-hazirlandigi-iddiasi-968565.html",
+        "https://www.aa.com.tr/tr/dunya/abdli-gazeteci-carlsondan-savunma-bakani-hegsethin-baskan-adayligina-hazirlandigi-iddiasi/4176439"
+      ],
+      "ts": 1798702284088,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abd-savunma-bakan-hegsethin-baskan.html",
+      "metaDescription": "ABD Savunma Bakanı Pete Hegseth'in başkan adayı olmayı planladığı iddia ediliyor. Gazeteci Tucker Carlson, Hegseth'in hazırlık yaptığını öne sürdü.",
+      "focusKeyword": "ABD Savunma Bakanı Hegseth"
+    },
+    {
+      "title": "Yurt dışı telefonlar 1 Ocak 2027'de açılacak mı? IMEI detayları",
+      "srcTitles": [
+        "Yurt dışı telefonlar 1 Ocak 2027'de açılacak mı? IMEI kullanım süresi sıfırlanacak mı?",
+        "Yurt dışından getirilen telefonlar ne zaman açılacak? IMEI 1 Ocak 2027'de sıfırlanacak mı?"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/yasam/yurt-disi-telefonlar-1-ocak-2027-de-acilacak-mi-imei-kullanim-suresi-sifirlanacak-mi-2569476",
+        "https://www.ntv.com.tr/turkiye/galeri-yurt-disindan-getirilen-telefonlar-ne-zaman-acilacak-imei-1-ocak-2027de-sifirlanacak-mi-1758094"
+      ],
+      "ts": 1798702287800,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yurt-ds-telefonlar-1-ocak-2027de.html",
+      "metaDescription": "Yurt dışı telefonlar 1 Ocak 2027 tarihinde açılacak mı? IMEI kullanım süresi ve kayıt hakkına dair merak edilen tüm güncel bilgiler haberimizde.",
+      "focusKeyword": "Yurt dışı telefonlar"
     }
   ],
   "skipped": [
