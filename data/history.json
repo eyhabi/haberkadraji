@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Yunanistan'da grip ve Covid-19 salgınında 33 can kaybı",
-      "srcTitles": [
-        "Yunanistan'da kabus büyüyor! 1 haftada grip nedeniyle 33 kişi hayatını kaybetti",
-        "Yunanistan'da bir haftada Covid-19 ve gripten 33 kişi hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/dunya/yunanistanda-kabus-buyuyor-1-haftada-grip-nedeniyle-33-kisi-hayatini-kaybetti-7729349",
-        "https://www.ntv.com.tr/dunya/yunanistanda-bir-haftada-covid-19-ve-gripten-33-kisi-hayatini-kaybetti-1757102"
-      ],
-      "ts": 1798189292011,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yunanistan'da 14-20 Aralık döneminde grip ve Covid-19 salgını nedeniyle 33 kişi hayatını kaybetti, hastane yatışları arttı.",
-      "focusKeyword": "grip ve Covid-19"
-    },
-    {
-      "title": "Milli sporcular 2026'da 6 bin 801 madalya kazandı",
-      "srcTitles": [
-        "Milli sporculardan 2026'da 6 bin 801 madalya",
-        "Milli sporcular 2026'da 2 bin 91'i altın olmak üzere 6 bin 801 madalya kazandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/spor/milli-sporculardan-2026da-6-bin-801-madalya-967863.html",
-        "https://www.aa.com.tr/tr/spor/milli-sporcular-2026da-2-bin-91i-altin-olmak-uzere-6-bin-801-madalya-kazandi/4170681"
-      ],
-      "ts": 1798189296771,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/milli-sporcular-2026da-6-bin-801.html",
-      "metaDescription": "Milli sporcular 2026 yılında uluslararası organizasyonlarda toplam 6 bin 801 madalya kazanarak önemli bir başarıya imza attı.",
-      "focusKeyword": "milli sporcular 2026'da 6 bin 801 madalya"
-    },
-    {
-      "title": "Bolu Belediyesi İrtikap Davasında Gerekçeli Karar Açıklandı",
-      "srcTitles": [
-        "Bolu Belediyesi'ne yönelik 'irtikap' davasında gerekçeli karar açıklandı",
-        "Bolu Belediyesine yönelik \"irtikap\" davasının gerekçeli kararı açıklandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turkiye/bolu-belediyesine-yonelik-irtikap-davasinda-gerekceli-karar-aciklandi-967862.html",
-        "https://www.sabah.com.tr/gundem/2026/12/25/bolu-belediyesine-yonelik-irtikap-davasinin-gerekceli-karari-aciklandi"
-      ],
-      "ts": 1798189302728,
-      "score": 75,
-      "originality": 20,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Bolu Belediyesi'ne yönelik irtikap davasında görevden uzaklaştırılan Tanju Özcan'ın da aralarında bulunduğu 19 sanık hakkındaki gerekçeli karar açıkla",
-      "focusKeyword": "Bolu Belediyesi"
-    },
-    {
-      "title": "Tüketici hakem heyeti başvuru limiti 237 bin TL oldu",
-      "srcTitles": [
-        "Tüketici hakem heyeti başvuru limiti artırıldı",
-        "Tüketici hakem heyeti başvuru sınırı artırıldı",
-        "Tüketici hakem heyeti başvuru sınırı artırıldı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/tuketici-hakem-heyetlerine-basvurularda-parasal-limit-237-bin-liraya-cikarildi-3937760",
-        "https://www.haberturk.com/ekonomi/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3937688",
-        "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797"
-      ],
-      "ts": 1798189306383,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tuketici-hakem-heyeti-basvuru-limiti.html",
-      "metaDescription": "Tüketici hakem heyeti başvuru limiti 2027 yılı için 237 bin liraya yükseltildi. Resmi Gazete'de yayımlanan tebliğ detayları haberimizde.",
-      "focusKeyword": "tüketici hakem heyeti başvuru limiti"
-    },
-    {
-      "title": "İtalya'da Solunum Yolu Enfeksiyonu Vakaları Arttı",
-      "srcTitles": [
-        "İtalya'da bir haftada yaklaşık 835 bin solunum yolu enfeksiyonu vakası bildirildi",
-        "İtalya'da bir haftada yaklaşık 835 bin solunum yolu enfeksiyonu vakası bildirildi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/italyada-bir-haftada-yaklasik-835-bin-solunum-yolu-enfeksiyonu-vakasi-bildirildi-967860.html",
-        "https://www.aa.com.tr/tr/dunya/italyada-bir-haftada-yaklasik-835-bin-solunum-yolu-enfeksiyonu-vakasi-bildirildi/4170748"
-      ],
-      "ts": 1798189313310,
-      "score": 80,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İtalya'da 14-20 Aralık haftasında yaklaşık 835 bin solunum yolu enfeksiyonu vakası bildirildi. Kasım ortasından bu yana toplam sayı 5,5 milyona ulaştı",
-      "focusKeyword": "solunum yolu enfeksiyonu vakası"
-    },
-    {
       "title": "Fransa'da trafik cezası ödeme sistemi siber şüpheyle kapatıldı",
       "srcTitles": [
         "Fransa'da trafik cezası ödeme sistemi siber saldırı şüphesiyle devre dışı bırakıldı",
@@ -12695,6 +12593,112 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-gazze-yuruyusu-nedeniyle.html",
       "metaDescription": "İstanbul'da Galata Köprüsü'nde düzenlenecek Gazze yürüyüşü nedeniyle otobüs, tramvay ve vapur seferlerinde geçici düzenlemeler yapıldı.",
       "focusKeyword": "Gazze yürüyüşü"
+    },
+    {
+      "title": "MHP Lideri Bahçeli'den Yeni Yıl Mesajı: Terörsüz Türkiye Süreci",
+      "srcTitles": [
+        "MHP lideri Bahçeli'den yeni yıl mesajı",
+        "Devlet Bahçeli'den yeni yıl mesajı",
+        "Devlet Bahçeli'den yeni yıl mesajı",
+        "MHP lideri Devlet Bahçeli'den Erzurum'daki kazaya ilişkin başsağlığı mesajı",
+        "MHP lideri Devlet Bahçeli'den Erzurum'daki tur faciası sonrası başsağlığı mesajı"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/son-dakika-mhp-lideri-bahceliden-terorsuz-turkiye-aciklamasi-3939218",
+        "https://www.trthaber.com/haber/gundem/devlet-bahceliden-yeni-yil-mesaji-968627.html",
+        "https://www.ntv.com.tr/turkiye/devlet-bahceliden-yeni-yil-mesaji-1758160",
+        "https://www.sabah.com.tr/gundem/2026/12/31/mhp-lideri-devlet-bahceliden-erzurumdaki-kazaya-iliskin-bassagligi-mesaji",
+        "https://www.sabah.com.tr/gundem/2026/12/31/mhp-lideri-devlet-bahceliden-erzurumdaki-tur-faciasi-sonrasi-bassagligi-mesaji"
+      ],
+      "ts": 1798720270923,
+      "score": 80,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "MHP Genel Başkanı Devlet Bahçeli yeni yıl mesajında Terörsüz Türkiye sürecine değinerek tarihi fırsatın heder edilmeyeceğini vurguladı.",
+      "focusKeyword": "Devlet Bahçeli"
+    },
+    {
+      "title": "Hindistan'da Çığ Felaketi: Cammu Keşmir'de 65'ten Fazla Can Kaybı",
+      "srcTitles": [
+        "Hindistan’da çığ felaketi: 65’ten fazla kişi hayatını kaybetti",
+        "Hindistan'da çığ felaketi! 65 kişi hayatını kaybetti: Çok sayıda kişi kayıp"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/dunya/hindistan-da-cig-felaketi-65-ten-fazla-kisi-hayatini-kaybetti-2569583",
+        "https://www.hurriyet.com.tr/dunya/hindistanda-cig-felaketi-en-az-12-olu-60-kisi-kayip-43433185"
+      ],
+      "ts": 1798720278855,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Hindistan'ın Cammu Keşmir bölgesinde meydana gelen çığ felaketinde 65'ten fazla kişi hayatını kaybetti. Arama kurtarma çalışmaları sürüyor.",
+      "focusKeyword": "çığ felaketi"
+    },
+    {
+      "title": "Fransa'da siber saldırılar: Bu yıl 1000 saldırı doğrulandı",
+      "srcTitles": [
+        "Fransa'da bu yıl yaklaşık 1000 doğrulanmış siber saldırı düzenlendi",
+        "FrenchBreaches'e göre Fransa'da bu yıl 1000'e yakın doğrulanmış siber saldırı yapıldı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/fransada-bu-yil-yaklasik-1000-dogrulanmis-siber-saldiri-duzenlendi/4177032",
+        "https://www.haberler.com/guncel/frenchbreaches-e-gore-fransa-da-bu-yil-1000-e-20579610-haberi/"
+      ],
+      "ts": 1798720284436,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fransa'da bu yıl yaklaşık 1000 doğrulanmış siber saldırı gerçekleşti. Uzmanlar ve yetkililer yapay zekanın tehditleri artırdığına dikkat çekti.",
+      "focusKeyword": "siber saldırı"
+    },
+    {
+      "title": "İran'a Yeni Saldırı İddiası ve Petrol Fiyatlarındaki Yükseliş",
+      "srcTitles": [
+        "İran'a yeni saldırı iddiası petrolü uçurdu! Brent ve WTI'da yüzde 6'ya yakın yükseliş",
+        "İran'a yeni saldırı iddiası petrolü uçurdu! Fiyatlar yüzde 6'ya yakın yükseldi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-brent-ve-wtida-yuzde-6ya-yakin-yukselis-7733614",
+        "https://www.dunya.com/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-fiyatlar-yuzde-6ya-yakin-yukseldi-haberi-852755"
+      ],
+      "ts": 1798720287551,
+      "score": 90,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran'a yeni saldırı iddiası petrolü uçurdu. Brent ve WTI fiyatları yüzde 6'ya yakın yükselirken küresel piyasalarda hareketlilik yaşandı.",
+      "focusKeyword": "İran'a yeni saldırı iddiası"
+    },
+    {
+      "title": "Yeni Zelanda ve Pasifik 2027 yılına giriş yaptı",
+      "srcTitles": [
+        "2027'ye ilk merhaba",
+        "Yeni Zelanda 2027'ye \"Merhaba\" dedi"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/dunyada-yilbasi-coskusu-basladi-yeni-zelanda-2027-ye-merhaba-dedi-3939205",
+        "https://www.ntv.com.tr/dunya/video-yeni-zelanda-2027ye-merhaba-dedi-1758152"
+      ],
+      "ts": 1798720291365,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dünya genelinde 2027 yılı kutlamaları Pasifik'ten başladı. Yeni Zelanda ve Kiritimati Adası yeni yıla ilk merhaba diyen bölgeler oldu.",
+      "focusKeyword": "2027 yılına giriş"
     }
   ],
   "skipped": [
@@ -12841,7 +12845,9 @@
     "https://www.ntv.com.tr/turkiye/erzurumdaki-tur-otobusu-kazasi-sonrasi-siyasilerden-taziye-mesajlari-1758096",
     "https://www.hurriyet.com.tr/gundem/erzurumdaki-kaza-sonrasi-siyasilerden-taziye-mesaji-43432657",
     "https://www.sabah.com.tr/gundem/2026/12/31/baskan-erdogandan-yeni-yil-mesaji-krizlerin-etkilerinden-buyuk-olcude-korunduk",
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html"
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html",
+    "https://www.cnnturk.com/spor/futbol/dursun-ozbekten-yeni-yil-mesaji-3517868",
+    "https://www.haberturk.com/spor/galatasaray-baskani-dursun-ozbek-ten-yeni-yil-mesaji-3939219"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
