@@ -1,86 +1,6 @@
 {
   "items": [
     {
-      "title": "Trablus Uluslararası Havaalanı'nda 12 yıl sonra ilk uçuş",
-      "srcTitles": [
-        "Uluslararası Trablus Havaalanı'nda 12 yıl aradan sonra ilk ticari uçuş bugün gerçekleştirilecek",
-        "Trablus Uluslararası Havaalanı'nda 12 yıl sonra ilk ticari uçuş bugün yapılacak"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/uluslararasi-trablus-havaalaninda-12-yil-aradan-sonra-ilk-ticari-ucus-bugun-gerceklestirilecek/4170889",
-        "https://www.haberler.com/guncel/trablus-uluslararasi-havaalani-nda-12-yil-sonra-20561234-haberi/"
-      ],
-      "ts": 1798196505560,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/trablus-uluslararas-havaalannda-12-yl.html",
-      "metaDescription": "Libya'nın başkenti Trablus'ta Uluslararası Trablus Havaalanı'nda 12 yıl aradan sonra ilk ticari uçuş bugün Trablus-Bingazi arasında yapılıyor.",
-      "focusKeyword": "Uluslararası Trablus Havaalanı"
-    },
-    {
-      "title": "Yapay Zeka Şirketlerinin Kitap İmha Etmesi Endişe Yaratıyor",
-      "srcTitles": [
-        "Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor",
-        "Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor-967875.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor/4170883"
-      ],
-      "ts": 1798196509137,
-      "score": 80,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yapay zeka şirketlerinin kitapları dijitalleştirip imha etmesi bilginin tekelleşmesi endişesini artırıyor. Detaylar haberimizde.",
-      "focusKeyword": "bilginin tekelleşmesi"
-    },
-    {
-      "title": "Beşiktaş'ta İlk Yarıda En Çok Süre Alan İsim Alexander Nübel Oldu",
-      "srcTitles": [
-        "Beşiktaş'ta sezonun ilk yarısında en çok süre alan futbolcu Alexander Nübel",
-        "Beşiktaş'ta sezonun ilk bölümünde en çok süre alan futbolcu Alexander Nübel"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/sporarena/besiktasta-sezonun-ilk-yarisinda-en-cok-sure-alan-futbolcu-alexander-nubel-43426747",
-        "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708"
-      ],
-      "ts": 1798198287419,
-      "score": 100,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Trendyol Süper Lig'in ilk yarısında Beşiktaş'ta Alexander Nübel 1440 dakikayla en çok süre alan futbolcu olarak öne çıktı.",
-      "focusKeyword": "Alexander Nübel"
-    },
-    {
-      "title": "2026 Yılı Bitkisel Üretim İstatistikleri Açıklandı",
-      "srcTitles": [
-        "Bitkisel üretim tahıllar ve diğer bitkisel ürünlerde arttı",
-        "Bitkisel üretim bu yıl tahıllar ve diğer bitkisel ürünlerde yüzde 17,1 arttı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html",
-        "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-bu-yil-tahillar-ve-diger-bitkisel-urunlerde-yuzde-17-1-artti/4170633"
-      ],
-      "ts": 1798198294857,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2026-yl-bitkisel-uretim-istatistikleri.html",
-      "metaDescription": "Türkiye İstatistik Kurumu tarafından duyurulan 2026 yılı bitkisel üretim istatistiklerine göre tahıl ve meyve üretiminde belirgin artışlar yaşandı.",
-      "focusKeyword": "bitkisel üretim"
-    },
-    {
       "title": "E-Ruhsat ve iskan dönemi ile onay süreci 1 güne düşecek",
       "srcTitles": [
         "E-Ruhsat ve iskan dönemi başlıyor: Onay süreci 1 güne düşecek",
@@ -12709,6 +12629,88 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Erzurum'daki otobüs kazası sonrası Azerbaycan'dan Türkiye'ye taziye mesajı geldi. Kazada hayatını kaybedenler ve yaralılar için başsağlığı dilendi.",
       "focusKeyword": "Erzurum otobüs kazası"
+    },
+    {
+      "title": "Bakan Çiftçi'den Yılbaşında Görevli Personele Telsiz Mesajı",
+      "srcTitles": [
+        "Bakan Çiftçi, yılbaşında görevli personele telsizden seslendi",
+        "İçişleri Bakanı Çiftçi, yılbaşında görevli personele telsizden seslendi",
+        "Bakan Çiftçi’den yeni yıl mesajı: Görevli personele telsizden seslendi!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/bakan-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi-43433582",
+        "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi/4177230",
+        "https://www.sabah.com.tr/gundem/2026/12/31/bakan-ciftciden-yeni-yil-mesaji-gorevli-personele-telsizden-seslendi"
+      ],
+      "ts": 1798731073580,
+      "score": 80,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi yılbaşında görevli personele telsizden seslendi. Yeni yıl mesajında fedakarlık vurgusu yapıldı.",
+      "focusKeyword": "İçişleri Bakanı Mustafa Çiftçi"
+    },
+    {
+      "title": "Lisanssız elektrik üretiminde 14,5 bin MW yeni yatırım",
+      "srcTitles": [
+        "Lisanssız elektrik üretiminde 14,5 bin megavatlık yeni yatırım yolda",
+        "Türkiye'de lisanssız elektrik üretiminde 14 bin megavatı aşan yatırım yolda"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/lisanssiz-elektrik-uretiminde-14-5-bin-megavatlik-yeni-yatirim-yolda-3517973",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyede-lisanssiz-elektrik-uretiminde-14-bin-megavati-asan-yatirim-yolda/4176604"
+      ],
+      "ts": 1798731082759,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/lisanssz-elektrik-uretiminde-145-bin-mw.html",
+      "metaDescription": "Türkiye'de lisanssız elektrik üretiminde 14,5 bin megavatlık yeni yatırım süreci sürerken, kurulu gücün 41 bin megavatı aşması bekleniyor.",
+      "focusKeyword": "lisanssız elektrik üretimi"
+    },
+    {
+      "title": "Arsenal, Max Dowman ile uzun süreli sözleşme imzaladı",
+      "srcTitles": [
+        "Arsenal'dan Max Dowman'a uzun süreli sözleşme!",
+        "Arsenal'den Max Dowman'a uzun süreli sözleşme!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/arsenal-dan-max-dowman-a-uzun-sureli-sozlesme-2569647",
+        "https://www.sabah.com.tr/spor/futbol/2026/12/31/arsenalden-max-dowmana-uzun-sureli-sozlesme"
+      ],
+      "ts": 1798731085314,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/arsenal-max-dowman-ile-uzun-sureli.html",
+      "metaDescription": "İngiltere Premier Lig ekibi Arsenal, 17 yaşına giren sağ kanat oyuncusu Max Dowman ile uzun süreli sözleşme imzaladığını duyurdu.",
+      "focusKeyword": "Max Dowman"
+    },
+    {
+      "title": "Dışişleri Bakanlığından İsrail'in Suriye'deki saldırılarına kınama",
+      "srcTitles": [
+        "Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
+        "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/disisleri-bakanligindan-israilin-suriyeye-yonelik-saldirilarina-kinama-43433584",
+        "https://www.sabah.com.tr/gundem/2026/12/31/disislerinden-israilin-suriyedeki-saldirilarina-kinama"
+      ],
+      "ts": 1798731193259,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dışişleri Bakanlığı, İsrail'in Suriye'deki saldırılarına kınama mesajı yayımlayarak uluslararası hukuka uyulması çağrısında bulundu.",
+      "focusKeyword": "İsrail'in Suriye'deki saldırılarına kınama"
     }
   ],
   "skipped": [
@@ -12859,7 +12861,11 @@
     "https://www.cnnturk.com/spor/futbol/dursun-ozbekten-yeni-yil-mesaji-3517868",
     "https://www.haberturk.com/spor/galatasaray-baskani-dursun-ozbek-ten-yeni-yil-mesaji-3939219",
     "https://www.trthaber.com/haber/gundem/tugva-baskani-besinciden-galata-koprusunde-duzenlenecek-filistin-yuruyusune-katilim-cagrisi-968631.html",
-    "https://www.aa.com.tr/tr/gundem/tugva-baskani-besinciden-galata-koprusunde-duzenlenecek-filistin-yuruyusune-katilim-cagrisi/4177000"
+    "https://www.aa.com.tr/tr/gundem/tugva-baskani-besinciden-galata-koprusunde-duzenlenecek-filistin-yuruyusune-katilim-cagrisi/4177000",
+    "https://www.trthaber.com/haber/turkiye/eyupsultanda-220-litre-etil-alkol-ele-gecirildi-968652.html",
+    "https://www.haberturk.com/gundem/eyupsultan-da-220-litre-etil-alkol-ele-gecirildi-3939207",
+    "https://www.hurriyet.com.tr/gundem/30-yil-hapis-cezasiyla-aranan-firari-hukumlu-tas-ocagindaki-kayalarin-arasinda-yakalandi-43433532",
+    "https://www.cumhuriyet.com.tr/turkiye/firari-hukumlu-tas-ocagindaki-kayalarin-arasinda-yakalandi-2569633"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
