@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Corendon Alanyaspor Ziraat Türkiye Kupası'nda Son 16'ya Yükseldi",
-      "srcTitles": [
-        "Alanyaspor kupada son 16'ya yükseldi",
-        "Alanyaspor kupada son 16'ya kaldı!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/alanyaspor-3-trabzon-fk-2-mac-sonucu-ozeti-ve-golleri-3937357",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/23/alanyaspor-kupada-son-16ya-kaldi"
-      ],
-      "ts": 1798054509039,
-      "score": 85,
-      "originality": 9,
-      "provider": "cloudflare",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/corendon-alanyaspor-ziraat-turkiye.html",
-      "metaDescription": "Corendon Alanyaspor, Ziraat Türkiye Kupası 5. tur maçında 1461 Trabzon FK'yı 3-2 mağlup ederek son 16 turuna yükseldi.",
-      "focusKeyword": "Corendon Alanyaspor"
-    },
-    {
-      "title": "Edirne'de İşçi Servisi Tarlaya Devrildi: 14 Yaralı",
-      "srcTitles": [
-        "İşçi servisi tarlaya devrildi. 14 yaralı",
-        "Edirne'de işçi servisi devrildi: 14 yaralı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/isci-servisi-tarlaya-devrildi-14-yarali-1756940",
-        "https://www.trthaber.com/haber/turkiye/edirnede-isci-servisi-devrildi-14-yarali-967667.html"
-      ],
-      "ts": 1798054537661,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/edirnede-isci-servisi-tarlaya-devrildi.html",
-      "metaDescription": "Edirne'de tarım işçilerini taşıyan servis minibüsünün tarlaya devrilmesi sonucu 14 kişi yaralandı. Hayati tehlikesi bulunan yaralı yok.",
-      "focusKeyword": "işçi servisi"
-    },
-    {
-      "title": "Suudi Arabistan Süper Kupa'sını Al Nassr kazandı",
-      "srcTitles": [
-        "Al Nassr, Suudi Arabistan Süper Kupa'nın sahibi oldu",
-        "Süper Kupa'nın sahibi Al Nassr!"
-      ],
-      "links": [
-        "https://www.dunya.com/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu-haberi-852027",
-        "https://www.haberturk.com/spor/al-ahli-1-al-nassr-3-mac-sonucu-ozeti-ve-golleri-3937342"
-      ],
-      "ts": 1798054544115,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Suudi Arabistan Süper Kupa finalinde Al Ahli'yi 3-1 mağlup eden Al Nassr şampiyon oldu. Maçın detayları haberimizde.",
-      "focusKeyword": "Suudi Arabistan Süper Kupa"
-    },
-    {
-      "title": "Bakan Ersoy'dan Moskova'da 2027 Turizm ve Uçuş Teması",
-      "srcTitles": [
-        "Bakan Ersoy'dan ikinci Moskova çıkarması",
-        "Bakan Ersoy’dan bir haftada ikinci Moskova çıkarması"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/turkiye-ile-rusya-arasinda-haftalik-750-ucus-gundeme-geldi-3937347",
-        "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-bir-haftada-ikinci-moskova-cikarmasi-43424694"
-      ],
-      "ts": 1798056114057,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-ersoydan-moskovada-2027-turizm-ve.html",
-      "metaDescription": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2027 sezonu hazırlıkları kapsamında Moskova'da uçuş kapasitesi ve vize muafiyeti görüşmeleri gerçekleştirdi",
-      "focusKeyword": "Bakan Ersoy"
-    },
-    {
-      "title": "Irak Başbakanı Zeydi'den komşu ülkelere saldırı mesajı",
-      "srcTitles": [
-        "Irak Başbakanı: Topraklarımızın komşu ülkelere yönelik saldırılar için kullanılmasına izin vermeyeceğiz",
-        "Irak Başbakanı: Topraklarımızın komşu ülkelere yönelik saldırılar için kullanılmasına izin vermeyeceğiz"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz-967684.html",
-        "https://www.aa.com.tr/tr/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz/4169144"
-      ],
-      "ts": 1798056122580,
-      "score": 80,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Irak Başbakanı Ali ez-Zeydi, topraklarının komşu ülkelere yönelik tehdit ve saldırılar için kullanılmasına izin vermeyeceklerini açıkladı.",
-      "focusKeyword": "komşu ülkelere yönelik saldırılar"
-    },
-    {
       "title": "Galatasaray MCT Technic, Basketbol Şampiyonlar Ligi'nde Son 16'da",
       "srcTitles": [
         "Galatasaray, Basketbol Şampiyonlar Ligi'nde son 16'da!",
@@ -12785,6 +12685,120 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İstanbul'da yılbaşı gecesi 9 metro hattı sabaha kadar hizmet verecek. 1 Ocak'ta toplu ulaşım kullanımı hakkında detayları inceleyebilirsiniz.",
       "focusKeyword": "İstanbul'da metro seferlerine yılbaşı düzenlemesi"
+    },
+    {
+      "title": "Trump'tan Kongre'ye Küba saldırısı hakkında resmi bildirim",
+      "srcTitles": [
+        "Trump, Küba saldırısı konusunda Kongre’ye resmi bildirimde bulundu",
+        "Trump, Küba saldırısı konusunda Kongre’ye resmi bildirimde bulundu",
+        "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongreye resmi bildirimde bulundu",
+        "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongre’ye resmi bildirimde bulundu"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/trump-kuba-saldirisi-konusunda-kongreye-resmi-bildirimde-bulundu-1758071",
+        "https://www.sabah.com.tr/dunya/trump-kuba-saldirisi-konusunda-kongreye-resmi-bildirimde-bulundu-7733178",
+        "https://www.trthaber.com/haber/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongreye-resmi-bildirimde-bulundu-968515.html",
+        "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315"
+      ],
+      "ts": 1798695073105,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Donald Trump, Küba'ya yönelik gerçekleştirdiği askeri saldırılara ilişkin 1973 tarihli Savaş Yetkileri Yasası kapsamında Kongre'ye bildiri",
+      "focusKeyword": "Küba saldırısı"
+    },
+    {
+      "title": "Sigara ve akaryakıtta ÖTV düzenlemesi: 2027 başında neler değişecek?",
+      "srcTitles": [
+        "Sigara ve akaryakıtta yeni ÖTV düzenlemesi! İlk 6 ay geçerli olacak",
+        "Sigara ve akaryakıtta ÖTV düzenlemesi",
+        "Sigara ve akaryakıtta ÖTV düzenlemesi! Yeni oranlar Resmi Gazete'de"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/sigara-ve-akaryakitta-yeni-otv-duzenlemesi-ilk-6-ay-gecerli-olacak-3517660",
+        "https://www.haberturk.com/ekonomi/sigara-ve-tutunde-otv-yuzde-40-a-indirildi-akaryakitta-artis-durduruldu-3939095",
+        "https://www.haberler.com/haberler/sigara-ve-akaryakitta-otv-duzenlemesi-yeni-20577377-haberi/"
+      ],
+      "ts": 1798695076556,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Resmi Gazete'de yayımlanan karar ile sigarada ÖTV oranı güncellenirken, akaryakıt ve tütün ürünlerinde otomatik vergi artışı durduruldu.",
+      "focusKeyword": "ÖTV düzenlemesi"
+    },
+    {
+      "title": "Erzurum'da Tur Otobüsü Kazası: 23 Kişi Hayatını Kaybetti",
+      "srcTitles": [
+        "SON DAKİKA... Erzurum'da katliam gibi kaza: 23 kişi hayatını kaybetti",
+        "Erzurum'da katliam gibi kaza: Yolcu otobüsü şarampole devrildi, 23 kişi hayatını kaybetti, 25 kişi yaralandı",
+        "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/son-dakika-erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-3517651",
+        "https://anlatilaninotesi.com.tr/20261231/erzurumda-katliam-gibi-kaza-yolcu-otobusu-sarampole-devrildi-23-kisi-hayatini-kaybetti-25-kisi-1111400451.html",
+        "https://www.hurriyet.com.tr/gundem/erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-43432615"
+      ],
+      "ts": 1798695081698,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Erzurum'un Tortum ilçesinde meydana gelen tur otobüsü kazasında 23 kişi yaşamını yitirdi, 25 kişi yaralandı. İşte kaza ile ilgili son bilgiler.",
+      "focusKeyword": "Erzurum'da tur otobüsü kazası"
+    },
+    {
+      "title": "Devlet tahvili ve kira sertifikalarında sıfır stopaj süresi uzatıldı",
+      "srcTitles": [
+        "Tahvil, bono ve kira sertifikalarında sıfır stopaj 2027'de de sürecek",
+        "Devlet tahvili ve kira sertifikalarında yüzde sıfır stopaj uzatıldı",
+        "Devlet tahvili ve kira sertifikalarında %0 stopaj 1 yıl uzatıldı"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/tahvil-bono-ve-kira-sertifikalarinda-sifir-stopaj-2027de-de-surecek-haberi-852714",
+        "https://www.haberturk.com/ekonomi/devlet-tahvili-ve-kira-sertifikalarinda-yuzde-sifir-stopaj-1-yil-uzatildi-3939099",
+        "https://www.bloomberght.com/devlet-tahvili-ve-kira-sertifikalarinda-0-stopaj-1-yil-uzatildi-3799287"
+      ],
+      "ts": 1798695084979,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/devlet-tahvili-ve-kira-sertifikalarnda.html",
+      "metaDescription": "Devlet tahvili, Hazine bonosu ve kira sertifikalarında uygulanan yüzde sıfır stopaj oranı, Cumhurbaşkanı Kararı ile 2027 yılı sonuna kadar uzatıldı.",
+      "focusKeyword": "sıfır stopaj"
+    },
+    {
+      "title": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı kararı",
+      "srcTitles": [
+        "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+        "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+        "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+        "BDDK'dan bankacılık işlemlerinde parasal sınır artışı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3939098",
+        "https://www.haberturk.com/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti-3939068",
+        "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html",
+        "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273"
+      ],
+      "ts": 1798695102609,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bddkdan-bankaclk-islemlerinde-parasal.html",
+      "metaDescription": "BDDK, bankacılık işlemlerinde parasal sınır artışı yaparak kredi ve gayrimenkul değerleme eşiklerini 1 Ocak 2027 itibarıyla güncelledi.",
+      "focusKeyword": "bankacılık işlemlerinde parasal sınır artışı"
     }
   ],
   "skipped": [
