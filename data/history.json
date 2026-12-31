@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "İletişim Başkanı Duran'dan Pakistan'daki saldırıya taziye",
-      "srcTitles": [
-        "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye",
-        "İletişim Başkanı Duran’dan Pakistan’daki terör saldırısına kınama",
-        "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye mesajı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-967822.html",
-        "https://www.sabah.com.tr/gundem/2026/12/24/iletisim-baskani-durandan-pakistandaki-teror-saldirisina-kinama",
-        "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-mesaji/4170463"
-      ],
-      "ts": 1798180876058,
-      "score": 85,
-      "originality": 28,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İletişim Başkanı Burhanettin Duran, Pakistan'ın Hayber Pahtunhva eyaletinde cenaze namazında düzenlenen terör saldırısı için taziye mesajı yayımladı.",
-      "focusKeyword": "İletişim Başkanı Duran"
-    },
-    {
-      "title": "KAAN'ın İlk Prototipi İlk Uçuşunu Başarıyla Gerçekleştirdi",
-      "srcTitles": [
-        "SON DAKİKA | Cumhurbaşkanı Erdoğan'dan KAAN paylaşımı: \"Türkiye Yüzyılı, KAAN'ın kanatlarında yükselişini sürdürecek\"",
-        "Cumhurbaşkanı Erdoğan: Türkiye Yüzyılı, KAAN’ın kanatlarında yükselecek",
-        "Cumhurbaşkanı Erdoğan: Türkiye Yüzyılı KAANın kanatlarında yükselişini sürdürecek"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-cumhurbaskani-erdogandan-kaan-paylasimi-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-3511974",
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselecek-1757112",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html"
-      ],
-      "ts": 1798180879468,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kaann-ilk-prototipi-ilk-ucusunu.html",
-      "metaDescription": "Milli muharip uçak KAAN'ın seri üretime esas ilk prototipi ilk uçuşunu yaptı. Cumhurbaşkanı Erdoğan Türkiye Yüzyılı mesajı paylaştı.",
-      "focusKeyword": "KAAN"
-    },
-    {
-      "title": "Resmi Gazete'de yayımlandı: Yeni atama ve görevden almalar",
-      "srcTitles": [
-        "Atama ve görevden alma kararları Resmi Gazete'de",
-        "Atama ve görevden alma kararları Resmi Gazete'de",
-        "Atama ve görevden alma kararları Resmi Gazete'de"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede/4170518",
-        "https://www.sabah.com.tr/gundem/2026/12/24/atama-ve-gorevden-alma-kararlari-resmi-gazetede",
-        "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-967713.html"
-      ],
-      "ts": 1798180884243,
-      "score": 80,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Resmi Gazete'de yayımlanan kararlarla mülki idare amirlikleri, bakanlıklar ve AFAD bünyesinde çok sayıda yeni atama ve görevden alma gerçekleşti.",
-      "focusKeyword": "atama ve görevden alma kararları"
-    },
-    {
-      "title": "Volkan Demirel'den Gaziantep FK İçin Belirsizlik Vurgusu",
-      "srcTitles": [
-        "Volkan Demirel: Belirsizliğin bir an önce ortadan kalkması lazım",
-        "Volkan Demirel: 'Belirsizliğin bir an önce ortadan kalkması lazım!'",
-        "\"Belirsizliğin ortadan kalkması lazım!\""
-      ],
-      "links": [
-        "https://www.cnnturk.com/spor/futbol/volkan-demirel-belirsizligin-bir-an-once-ortadan-kalkmasi-lazim-3511891",
-        "https://www.hurriyet.com.tr/sporarena/volkan-demirel-belirsizligin-bir-an-once-ortadan-kalkmasi-lazim-43425692",
-        "https://www.haberturk.com/spor/gaziantep-fk-da-volkan-demirel-belirsizligin-ortadan-kalkmasi-lazim-3937572"
-      ],
-      "ts": 1798180887888,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/volkan-demirelden-gaziantep-fk-icin.html",
-      "metaDescription": "Gaziantep FK Teknik Direktörü Volkan Demirel, Ziraat Türkiye Kupası maçı sonrası kulüpteki belirsizliğin bir an önce giderilmesi gerektiğini açıkladı.",
-      "focusKeyword": "Volkan Demirel"
-    },
-    {
-      "title": "Yunanistan'da DIAS sistemine siber saldırı: Veriler çalındı",
-      "srcTitles": [
-        "Yunanistan'da bankalar arası ödeme şirketine siber saldırı",
-        "Yunanistan'da bankalar arası ödeme sistemine siber saldırı düzenlendi",
-        "Yunanistan'da bankalar arası ödeme sistemine siber saldırı düzenlendi"
-      ],
-      "links": [
-        "https://www.bloomberght.com/yunanistan-da-bankalar-arasi-odeme-sirketine-siber-saldiri-3798756",
-        "https://www.trthaber.com/haber/dunya/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi-967789.html",
-        "https://www.aa.com.tr/tr/ekonomi/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi/4170146"
-      ],
-      "ts": 1798180892937,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yunanistan'da bankalar arası ödeme sistemini işleten DIAS yapay zeka destekli siber saldırıya uğradı. Kişisel veriler çalındı, hizmetler etkilenmedi.",
-      "focusKeyword": "siber saldırı"
-    },
-    {
       "title": "Bilal Erdoğan Putin görüşmesi sonrası Etnospor anlaşması",
       "srcTitles": [
         "Bilal Erdoğan, Putin ile görüştü",
@@ -12719,6 +12609,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Fenerbahçe Futbol Takımı, Süper Kupa zaferiyle 2 yıllık kupa hasretini bitirdiği 2026 yılını tek kupayla tamamladı.",
       "focusKeyword": "Fenerbahçe futbolda 2026'ya tek kupa sığdırdı"
+    },
+    {
+      "title": "ABD'de Savaş, Terör ve Ölüm Üzerine Bahis Oynamak Yasaklandı",
+      "srcTitles": [
+        "Trump imzaladı. ABD'de savaş ve ölüm bahisleri yasaklandı",
+        "Trump imzaladı: Savaş, terör ve ölüm üzerine bahis oynamak yasaklandı",
+        "Trump, savaş ve ölüm gibi olaylar üzerine bahis oynanmasını yasaklayan yasayı imzaladı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/trump-imzaladi-abdde-savas-ve-olum-bahisleri-yasaklandi-1758131",
+        "https://www.dunya.com/dunya/trump-imzaladi-savas-teror-ve-olum-uzerine-bahis-oynamak-yasaklandi-haberi-852744",
+        "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html"
+      ],
+      "ts": 1798710017888,
+      "score": 80,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Donald Trump, savaş, ölüm ve terörizm olaylarında tahmine dayalı bahis oynanmasını yasaklayan Ölüm Bahisleri Yasası'nı imzaladı.",
+      "focusKeyword": "savaş ve ölüm üzerine bahis"
+    },
+    {
+      "title": "S-400 hava savunma sistemleri Türkiye'den gönderildi",
+      "srcTitles": [
+        "\"S-400'lerin devredildiği ülke açıklanmayacak\"",
+        "MSB'den kritik S-400 açıklaması: 'Devredildiği ülke açıklanmayacak'",
+        "MSB’den S-400 açıklaması: Devredilen ülke güvenlik nedeniyle açıklanmayacak"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/msb-s-400-lerin-devredildigi-ulke-aciklanmayacak-3939171",
+        "https://www.cumhuriyet.com.tr/turkiye/msb-den-kritik-s-400-aciklamasi-devredildigi-ulke-aciklanmayacak-2569525",
+        "https://www.hurriyet.com.tr/gundem/msbden-s-400-aciklamasi-devredilen-ulke-guvenlik-nedeniyle-aciklanmayacak-43433001"
+      ],
+      "ts": 1798710028717,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/s-400-hava-savunma-sistemleri.html",
+      "metaDescription": "Türkiye, S-400 hava savunma sistemlerinin devir sürecini tamamlayarak sistemleri ülke dışına gönderdi. Gelişme sonrası F-35 beklentisi öne çıktı.",
+      "focusKeyword": "S-400 hava savunma sistemleri"
+    },
+    {
+      "title": "Yapay zeka özel eğitim almadan otomobil kullanmayı başardı",
+      "srcTitles": [
+        "Yapay zeka, özel bir eğitim almadan otomobil kullanmayı başardı",
+        "Genel amaçlı yapay zeka modelleri, özel bir eğitim almadan otomobil kullanmayı başardı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/yapay-zeka-ozel-bir-egitim-almadan-otomobil-kullanmayi-basardi-968592.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/genel-amacli-yapay-zeka-modelleri-ozel-bir-egitim-almadan-otomobil-kullanmayi-basardi/4176637"
+      ],
+      "ts": 1798710202554,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/yapay-zeka-ozel-egitim-almadan-otomobil.html",
+      "metaDescription": "Genel amaçlı yapay zeka modelleri, özel bir sürüş eğitimi almadan trafiğe kapalı alanda otomobil kullanmayı başardı.",
+      "focusKeyword": "Yapay zeka"
+    },
+    {
+      "title": "ABD Başkanı Trump, Somali'ye Para Transferlerini Yasakladı",
+      "srcTitles": [
+        "Trump, ABD'den Somali'ye para transferini yasaklayan kararnameyi imzaladı",
+        "Trump, ABD'den Somali'ye para transferini yasaklayan kararnameyi imzaladı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/trump-abdden-somaliye-para-transferini-yasaklayan-kararnameyi-imzaladi/4176621",
+        "https://www.trthaber.com/haber/dunya/trump-abdden-somaliye-para-transferini-yasaklayan-kararnameyi-imzaladi-968587.html"
+      ],
+      "ts": 1798710228419,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/abd-baskan-trump-somaliye-para.html",
+      "metaDescription": "ABD Başkanı Donald Trump, ulusal güvenlik gerekçesiyle Somali'ye yapılan tüm para transferlerini yasaklayan bir başkanlık kararnamesini imzaladı.",
+      "focusKeyword": "Somali'ye para transferleri"
+    },
+    {
+      "title": "İstanbul'daki havalimanları 2026'yı rekorlarla bitirdi",
+      "srcTitles": [
+        "İstanbul'daki havalimanları 2026'yı rekorlarla bitirdi",
+        "İstanbul'daki havalimanları 2026'yı rekorlarla bitirdi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi/4176598",
+        "https://www.trthaber.com/haber/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi-968581.html"
+      ],
+      "ts": 1798710297855,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbuldaki-havalimanlar-2026y.html",
+      "metaDescription": "İstanbul ve Sabiha Gökçen havalimanları 2026'yı rekorlarla bitirdi. İstanbul'daki havalimanları yolcu sayısı ve uçuş trafiğinde zirveye ulaştı.",
+      "focusKeyword": "İstanbul'daki havalimanları"
     }
   ],
   "skipped": [
