@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "Senatör Sanders, İsrail'e 2,8 milyar Silah Satışını Engelliyor",
-      "srcTitles": [
-        "ABD'li Senatör Sanders, İsrail'e 2,8 milyar dolarlık silah satışını engellemek için çalışacağını belirtti",
-        "ABD'li Senatör Sanders, İsrail'e 2,8 milyar dolarlık silah satışını engellemek için çalışacağını belirtti"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/abdli-senator-sanders-israile-28-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti-967738.html",
-        "https://www.sabah.com.tr/dunya/abdli-senator-sanders-israile-28-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti-7728511"
-      ],
-      "ts": 1798097550211,
-      "score": 80,
-      "originality": 11,
-      "provider": "groq",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD Senatörü Bernie Sanders, 24 Aralık 2026'da Washington'da İsrail'e 2,8 milyar dolarlık silah satışını engellemek için Kongre'de oylama başlatacağın",
-      "focusKeyword": "İsrail'e 2,8 milyar silah satışı"
-    },
-    {
-      "title": "ABD ile Çin ticaret ateşkesi 6 ay daha uzatıldı",
-      "srcTitles": [
-        "ABD-Çin ticaret ateşkesi 6 ay uzadı",
-        "ABD duyurdu: Çin ile ticaret ateşkesi altı ay daha uzatılıyor",
-        "ABD ile Çin, ticari ateşkesi 6 ay daha uzattı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027-ye-kadar-uzatma-konusunda-anlasti-3937456",
-        "https://www.dunya.com/ekonomi/abd-duyurdu-cin-ile-ticaret-ateskesi-alti-ay-daha-uzatiliyor-haberi-852042",
-        "https://www.ntv.com.tr/dunya/abd-ile-cin-ticari-ateskesi-6-ay-daha-uzatti-1756958"
-      ],
-      "ts": 1798099289418,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abd-ile-cin-ticaret-ateskesi-6-ay-daha.html",
-      "metaDescription": "ABD ile Çin, Busan mutabakatını 10 Temmuz 2027 tarihine kadar uzatma kararı alarak ticaret ateşkesini altı ay uzattı.",
-      "focusKeyword": "ticaret ateşkesi"
-    },
-    {
-      "title": "OpenAI CEO'su Sam Altman'dan federal yapay zeka kurumu çağrısı",
-      "srcTitles": [
-        "OpenAI CEO'su Altman: Yapay zeka bazı açılardan insanları geçti, federal kurum kurulsun",
-        "OpenAI CEO'su Altman, yapay zeka için federal kurum kurulmasını önerdi",
-        "OpenAI CEO'su Altman, yapay zeka için federal kurum kurulmasını önerdi"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/openai-ceosu-altman-yapay-zeka-bazi-acilardan-insanlari-gecti-federal-kurum-kurulsun-1757013",
-        "https://www.trthaber.com/haber/dunya/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi-967710.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/4169293"
-      ],
-      "ts": 1798099299531,
-      "score": 100,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/openai-ceosu-sam-altmandan-federal.html",
-      "metaDescription": "OpenAI CEO'su Sam Altman, yapay zeka modellerinin bazı açılardan insanları geçtiğini belirterek federal bir kurum kurulmasını önerdi.",
-      "focusKeyword": "yapay zeka"
-    },
-    {
-      "title": "Samsung Galaxy Fit 4 özellikleri ve fiyatı sızdırıldı",
-      "srcTitles": [
-        "Samsung Galaxy Fit 4 fiyatı ve özellikleri sızdırıldı",
-        "Galaxy Fit 4 fiyatı ve özellikleri sızdı"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/samsung-galaxy-fit-4-fiyati-ve-ozellikleri-sizdirildi--214595",
-        "https://shiftdelete.net/galaxy-fit-4-fiyati-ve-ozellikleri-sizdi"
-      ],
-      "ts": 1798099331268,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/samsung-galaxy-fit-4-ozellikleri-ve.html",
-      "metaDescription": "Samsung Galaxy Fit 4 özellikleri ve fiyatı perakende listelerinde ortaya çıktı. Yeni akıllı bileklik hakkında tüm detaylar haberimizde.",
-      "focusKeyword": "Samsung Galaxy Fit 4"
-    },
-    {
-      "title": "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu",
-      "srcTitles": [
-        "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu",
-        "Türk kulüplerinin FIBA organizasyonlarındaki rakipleri belli oldu"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/24/turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu",
-        "https://www.aa.com.tr/tr/spor/turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu/4169460"
-      ],
-      "ts": 1798099341002,
-      "score": 80,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türk erkek basketbol takımlarının Basketbol Şampiyonlar Ligi ve FIBA Avrupa Kupası'ndaki üst tur rakipleri belli oldu. Detaylar haberimizde.",
-      "focusKeyword": "FIBA organizasyonlarındaki rakipleri"
-    },
-    {
       "title": "2027 Asgari Ücret Kararı Resmi Gazete'de Yayımlandı",
       "srcTitles": [
         "Asgari ücret kararı Resmi Gazete'de!",
@@ -12765,6 +12661,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/yurt-ds-telefonlar-1-ocak-2027de.html",
       "metaDescription": "Yurt dışı telefonlar 1 Ocak 2027 tarihinde açılacak mı? IMEI kullanım süresi ve kayıt hakkına dair merak edilen tüm güncel bilgiler haberimizde.",
       "focusKeyword": "Yurt dışı telefonlar"
+    },
+    {
+      "title": "2027 yılı elektrik ve doğal gaz abonelik ücretleri açıklandı",
+      "srcTitles": [
+        "Elektrik ve doğal gaz abonelik ücretleri değişti! İşte 2027 yılı yeni tarifeleri",
+        "Elektrik ve doğalgaz abonelik ücretleri değişti: 2027 tarifeleri belli oldu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/elektrik-ve-dogal-gaz-abonelik-ucretleri-degisti-iste-2027-yili-yeni-tarifeleri-3517665",
+        "https://www.cumhuriyet.com.tr/ekonomi/elektrik-ve-dogalgaz-abonelik-ucretleri-degisti-2027-tarifeleri-belli-oldu-2569495"
+      ],
+      "ts": 1798704078622,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-yl-elektrik-ve-dogal-gaz-abonelik.html",
+      "metaDescription": "Enerji Piyasası Düzenleme Kurumu, 2027 yılı elektrik ve doğal gaz abonelik ücretleri ile yeni bağlantı ve güvence bedellerini duyurdu.",
+      "focusKeyword": "elektrik ve doğal gaz abonelik ücretleri"
+    },
+    {
+      "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
+      "srcTitles": [
+        "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
+        "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede/4176535",
+        "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html"
+      ],
+      "ts": 1798704083985,
+      "score": 85,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'nin mükerrer sayısında yayımlandı ve 1 Ocak 2027 itibarıyla yürürlüğe giriyor.",
+      "focusKeyword": "2027 Yılı Merkezi Yönetim Bütçe Kanunu"
+    },
+    {
+      "title": "Erzurum Tortum'da Otobüs Kazası: 23 Ölü, 26 Yaralı",
+      "srcTitles": [
+        "Erzurum Tortum'da otobüs uçuruma devrildi, 23 ölü, 26 yaralı; Bingöl molası kaydedildi",
+        "Erzurum'da otobüs uçuruma devrildi: 23 ölü"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/erzurum-tortum-da-otobus-ucuruma-devrildi-23-olu-20578145-haberi/",
+        "https://www.dw.com/tr/erzurum-da-otobüs-uçuruma-devrildi-23-ölü/a-80323907?maca=tur-rss-tur-all-1495-rdf"
+      ],
+      "ts": 1798704088499,
+      "score": 80,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Erzurum Tortum'da tur otobüsünün uçuruma devrilmesi sonucu 23 kişi hayatını kaybetti, 26 kişi yaralandı. Olayla ilgili soruşturma başlatıldı.",
+      "focusKeyword": "Erzurum Tortum'da otobüs kazası"
+    },
+    {
+      "title": "Ara transfer dönemi yarın başlıyor: Tarihler açıklandı",
+      "srcTitles": [
+        "Ara transfer dönemi yarın başlıyor",
+        "Futbolda ara transfer dönemi yarın başlayacak"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/turk-futbolunda-devre-arasi-transfer-donemi-yarin-basliyor-3939136",
+        "https://www.aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-yarin-baslayacak/4176515"
+      ],
+      "ts": 1798704092807,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türk futbolunda 2026-2027 sezonu ara transfer dönemi yarın başlıyor. TFF takvimi ve detaylar haberimizde.",
+      "focusKeyword": "ara transfer dönemi"
+    },
+    {
+      "title": "Garanti BBVA ve IFC'den Türkiye'de ilk sentetik seküritizasyon",
+      "srcTitles": [
+        "Garanti BBVA ve IFC'den sentetik seküritizasyon işlemi",
+        "Garanti BBVA ve IFC'den Türkiye'de ilk sentetik seküritizasyon işlemi"
+      ],
+      "links": [
+        "https://www.bloomberght.com/garanti-bbva-ve-ifc-den-sentetik-sekuritizasyon-islemi-3799317",
+        "https://www.haberturk.com/ekonomi/garanti-bbva-ve-ifc-den-turkiye-de-ilk-sentetik-sekuritizasyon-islemi-3939132"
+      ],
+      "ts": 1798704098024,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Garanti BBVA ve IFC, Türkiye'de bir ilk olan sentetik seküritizasyon işlemine imza atarak reel ekonominin finansman kapasitesini artırmayı hedefliyor.",
+      "focusKeyword": "sentetik seküritizasyon"
     }
   ],
   "skipped": [
