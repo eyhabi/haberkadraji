@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "E-Ruhsat ve iskan dönemi ile onay süreci 1 güne düşecek",
-      "srcTitles": [
-        "E-Ruhsat ve iskan dönemi başlıyor: Onay süreci 1 güne düşecek",
-        "E-Ruhsat ve iskan dönemi başlıyor"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261225/e-ruhsat-ve-iskan-donemi-basliyor-onay-sureci-1-gune-dusecek-1111258335.html",
-        "https://www.haberturk.com/ekonomi/e-ruhsat-ve-iskan-donemi-basliyor-3937727"
-      ],
-      "ts": 1798198302130,
-      "score": 100,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "E-Ruhsat ve iskan dönemi başlıyor; yapı ruhsatı ve yapı kullanma izin belgelerinde onay süreci 1 güne düşecek. Detaylar haberimizde.",
-      "focusKeyword": "E-Ruhsat"
-    },
-    {
-      "title": "Teknolojik Ürün Belgesi Alan AR-GE Ürünü Sayısı 600'ü Aştı",
-      "srcTitles": [
-        "Teknolojik Ürün Belgesi sahibi ARGE ürünü sayısı 600'ü aştı",
-        "Teknolojik Ürün Belgesi sahibi AR-GE ürünü sayısı 600'ü aştı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti-967856.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti/4170694"
-      ],
-      "ts": 1798198307505,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/teknolojik-urun-belgesi-alan-ar-ge.html",
-      "metaDescription": "Teknolojik Ürün Belgesi alan AR-GE ürünü sayısı 600'ü geçerken, bu belgenin kamu alımları ve yerli katkı oranlarındaki avantajları açıklandı.",
-      "focusKeyword": "Teknolojik Ürün Belgesi"
-    },
-    {
       "title": "EPDK, 2027 Yılı Enerji Cezalarını Yüzde 27,83 Artırdı",
       "srcTitles": [
         "EPDK, 2027'de uygulanacak idari para cezalarını yeniden belirledi",
@@ -12711,6 +12671,48 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Dışişleri Bakanlığı, İsrail'in Suriye'deki saldırılarına kınama mesajı yayımlayarak uluslararası hukuka uyulması çağrısında bulundu.",
       "focusKeyword": "İsrail'in Suriye'deki saldırılarına kınama"
+    },
+    {
+      "title": "Real Madrid'de Thibaut Courtois Sakatlığı Şoku Yaşanıyor",
+      "srcTitles": [
+        "Real Madrid'de Thibaut Courtois şoku!",
+        "Real Madrid'e Thibaut Courtois'dan kötü haber!",
+        "Real Madrid'e Courtois'dan kötü haber!"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2026/12/31/real-madridde-thibaut-courtois-soku",
+        "https://www.hurriyet.com.tr/sporarena/real-madride-thibaut-courtoisdan-kotu-haber-43433391",
+        "https://www.haberturk.com/spor/real-madrid-e-thibaut-courtois-ten-kotu-haber-3939201"
+      ],
+      "ts": 1798732972162,
+      "score": 100,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2026/12/real-madridde-thibaut-courtois-sakatlg.html",
+      "metaDescription": "Real Madrid'in yılın son antrenmanında Thibaut Courtois sakatlığı yaşandı. Belçikalı kalecinin sağ ayak bileğinde burkulma tespit edildi.",
+      "focusKeyword": "Thibaut Courtois sakatlığı"
+    },
+    {
+      "title": "İstanbul'da Yılbaşı Trafik Yoğunluğu Yüzde 80'e Ulaştı",
+      "srcTitles": [
+        "İstanbul'da yeni yıl öncesi trafik yoğunluğu yüzde 80'e ulaştı",
+        "İstanbul’da yılbaşı öncesi trafik yoğunluğu: Yüzde 80’e ulaştı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/istanbulda-yeni-yil-oncesi-trafik-yogunlugu-yuzde-80e-ulasti-3518022",
+        "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-yilbasi-oncesi-trafik-yogunlugu-yuzde-80-e-ulasti-2569641"
+      ],
+      "ts": 1798732983069,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-ylbas-trafik-yogunlugu-yuzde.html",
+      "metaDescription": "Yeni yıla saatler kala İstanbul'da yılbaşı trafik yoğunluğu yüzde 80 seviyesine ulaştı. Ana arterlerde sürücüler ilerlemekte zorlanıyor.",
+      "focusKeyword": "yılbaşı trafik yoğunluğu"
     }
   ],
   "skipped": [
