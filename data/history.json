@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "EPDK, 2027 Yılı Enerji Cezalarını Yüzde 27,83 Artırdı",
-      "srcTitles": [
-        "EPDK, 2027'de uygulanacak idari para cezalarını yeniden belirledi",
-        "EPDK, enerji piyasalarında 2027'de uygulanacak idari para cezalarını yeniden belirledi"
-      ],
-      "links": [
-        "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810",
-        "https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577"
-      ],
-      "ts": 1798198312478,
-      "score": 80,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "EPDK, 2027 yılında elektrik, doğalgaz, petrol ve LPG piyasalarında uygulanacak idari para cezalarını yüzde 27,83 oranında artırarak Resmi Gazete'de ya",
-      "focusKeyword": "idari para cezaları"
-    },
-    {
-      "title": "Muğla'da bazaya sıkışarak hayatını kaybeden Erva öğretmen defnedildi",
-      "srcTitles": [
-        "Muğla'da Erva öğretmen son yolculuğuna uğurlandı",
-        "Erva öğretmen son yolculuğuna uğurlandı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/muglada-erva-ogretmen-son-yolculuguna-ugurlandi-3513183",
-        "https://www.sabah.com.tr/yasam/erva-ogretmen-son-yolculuguna-ugurlandi-7729406"
-      ],
-      "ts": 1798200079641,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/muglada-bazaya-sksarak-hayatn-kaybeden.html",
-      "metaDescription": "Muğla'da evinde bazaya sıkışarak vefat eden İngilizce öğretmeni Erva Özdemir memleketi Adana'da son yolculuğuna uğurlandı.",
-      "focusKeyword": "Erva öğretmen"
-    },
-    {
-      "title": "46 ilde sahte alkol operasyonu: 350 milyonluk vurgun",
-      "srcTitles": [
-        "İçişleri Bakanlığı duyurdu! 46 ilde sahte alkol operasyonu: 350 milyon TL'lik sahte içki ele geçirildi",
-        "46 ilde sahte içki operasyonu. 350 milyon liralık kaçak alkol ele geçirildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/icisleri-bakanligi-duyurdu-46-ilde-sahte-alkol-operasyonu-350-milyon-tllik-sahte-icki-ele-gecirildi-7729428",
-        "https://www.ntv.com.tr/turkiye/46-ilde-sahte-icki-operasyonu-350-milyon-liralik-kacak-alkol-ele-gecirildi-1757218"
-      ],
-      "ts": 1798200082877,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/46-ilde-sahte-alkol-operasyonu-350.html",
-      "metaDescription": "İçişleri Bakanlığı koordinesinde 46 ilde düzenlenen sahte alkol operasyonlarında 350 milyon TL değerinde kaçak ürün ele geçirildi, 148 şüpheli yakalan",
-      "focusKeyword": "sahte alkol operasyonu"
-    },
-    {
-      "title": "Aston Villa, Emiliano Buendia'nın Sözleşmesini Uzattı",
-      "srcTitles": [
-        "Aston Villa, Buendia'nın sözleşmesini uzattı!",
-        "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/aston-villa-emiliano-buendia-nin-sozlesmesini-uzatti-3937821",
-        "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941"
-      ],
-      "ts": 1798200087683,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/aston-villa-emiliano-buendiann.html",
-      "metaDescription": "Aston Villa, Fenerbahçe'nin transfer gündemindeki Emiliano Buendia ile 2029 yılına kadar yeni sözleşme imzaladığını duyurdu.",
-      "focusKeyword": "Emiliano Buendia"
-    },
-    {
-      "title": "Milli İstihbarat Akademisi ilk mezunlarını verdi",
-      "srcTitles": [
-        "Milli İstihbarat Akademisi ilk mezunlarını verdi",
-        "Milli İstihbarat Akademisi ilk mezunlarını verdi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/egitim/milli-istihbarat-akademisi-ilk-mezunlarini-verdi-967882.html",
-        "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910"
-      ],
-      "ts": 1798200091447,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/milli-istihbarat-akademisi-ilk.html",
-      "metaDescription": "Milli İstihbarat Akademisi ilk mezunlarını verdi. MİT Başkanı İbrahim Kalın, törende yaptığı konuşmada kavram üretmenin önemine dikkat çekti.",
-      "focusKeyword": "Milli İstihbarat Akademisi"
-    },
-    {
       "title": "Finlandiya'da Düşürülen Cisim Rus Seyir Füzesi Çıktı",
       "srcTitles": [
         "Finlandiya Cumhurbaşkanı Stubb, düşürülen cismin Rus seyir füzesi olduğunu doğruladı",
@@ -12713,6 +12613,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-ylbas-trafik-yogunlugu-yuzde.html",
       "metaDescription": "Yeni yıla saatler kala İstanbul'da yılbaşı trafik yoğunluğu yüzde 80 seviyesine ulaştı. Ana arterlerde sürücüler ilerlemekte zorlanıyor.",
       "focusKeyword": "yılbaşı trafik yoğunluğu"
+    },
+    {
+      "title": "Milli Muharip Uçak KAAN'dan Kritik Test Başarısı",
+      "srcTitles": [
+        "KAAN'dan kritik test başarısı: İniş takımlarını ilk kez topladı",
+        "KAAN test uçuşunda ilk kez iniş takımlarını kapattı"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/kaandan-kritik-test-basarisi-inis-takimlarini-ilk-kez-topladi-haberi-852807",
+        "https://www.trthaber.com/videolar/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-78401.html"
+      ],
+      "ts": 1798779920419,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/milli-muharip-ucak-kaandan-kritik-test.html",
+      "metaDescription": "Milli Muharip Uçak KAAN, yeni test uçuşunda önemli bir aşamayı geride bırakarak iniş takımlarını başarıyla gövde içine aldı.",
+      "focusKeyword": "Milli Muharip Uçak KAAN"
+    },
+    {
+      "title": "Bakan Kacır duyurdu: 2026 yılı Togg üretim verileri açıklandı",
+      "srcTitles": [
+        "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+        "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2026/12/31/bakan-kacir-toggun-2026-uretim-verilerini-paylasti",
+        "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481"
+      ],
+      "ts": 1798779931071,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kacr-duyurdu-2026-yl-togg-uretim.html",
+      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılı Togg üretim verilerini paylaştı. Yollara çıkan toplam Togg sayısı belli oldu.",
+      "focusKeyword": "Togg üretim verileri"
+    },
+    {
+      "title": "Fransa'da siber saldırı nedeniyle resmi işlemler durduruldu",
+      "srcTitles": [
+        "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
+        "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi-968689.html",
+        "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi/4177429"
+      ],
+      "ts": 1798779940511,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fransa'da kimlik, pasaport ve ehliyet işlemlerinin yapıldığı France Titres sitesi veri sızıntısı nedeniyle geçici olarak askıya alındı.",
+      "focusKeyword": "Fransa'da siber saldırı"
+    },
+    {
+      "title": "İsrail'in Batı Şeria baskıları Filistin'de krizi tetikledi",
+      "srcTitles": [
+        "İsrail'in 2026'da işgal altındaki Batı Şeria'da artan baskısı Filistinlileri ekonomik ve insani krize sürükledi",
+        "Soykırımcı İsrail 2026'da da Filistinlileri ekonomik ve insani krize sürükledi"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/israilin-2026da-isgal-altindaki-bati-seriada-artan-baskisi-filistinlileri-ekonomik-ve-insani-krize-surukledi/4177419",
+        "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-da-filistinlileri-ekonomik-ve-insani-krize-surukledi-968665.html"
+      ],
+      "ts": 1798779949167,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2026/12/israilin-bat-seria-basklar-filistinde.html",
+      "metaDescription": "İsrail'in 2026 yılında Batı Şeria ve Doğu Kudüs'te artırdığı baskılar, Filistinlileri ekonomik ve insani krize sürükledi.",
+      "focusKeyword": "Batı Şeria baskıları"
+    },
+    {
+      "title": "SPK 2027 Yılı Yeniden Değerleme ve Finansal Sınırları Açıkladı",
+      "srcTitles": [
+        "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
+        "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-haberi-852803",
+        "https://www.haberturk.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-3939289"
+      ],
+      "ts": 1798779957203,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Sermaye Piyasası Kurulu SPK, 2027 yılı için yeniden değerleme oranını yüzde 27,83 olarak belirlerken halka arz ve yatırım sınırlarını güncelledi.",
+      "focusKeyword": "SPK"
     }
   ],
   "skipped": [
