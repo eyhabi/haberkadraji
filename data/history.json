@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "İletişim Başkanı Duran'dan F-35 ve S-400 Açıklaması",
-      "srcTitles": [
-        "SON DAKİKA! İletişim Başkanı Duran: F-35 süreci önemli aşamada",
-        "İletişim Başkanı Duran: S-400 ve F-35 süreci önemli bir aşamada",
-        "İletişim Başkanı Duran, İstanbul'da medya temsilcileriyle bir araya geldi: S-400 ve F-35 önemli bir aşamada",
-        "İletişim Başkanı Duran'dan F-35 açıklaması: S-400, F-35, CAATSA'da önemli gelişme var"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/iletisim-baskani-duran-f-35-sureci-onemli-asamada-3513250",
-        "https://www.haberturk.com/dunya/iletisim-baskani-duran-istanbul-da-medya-temsilcileriyle-bir-araya-geldi-s-400-ve-f-35-sureci-onemli-bir-asamada-3937849",
-        "https://www.hurriyet.com.tr/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-s-400-f-35-ve-caatsa-konusunda-onemli-gelismeler-ortaya-cikti-43426986",
-        "https://www.sabah.com.tr/gundem/2026/12/25/iletisim-baskani-durandan-f-35-aciklamasi-s-400-f-35-caatsada-onemli-gelisme-var"
-      ],
-      "ts": 1798205480466,
-      "score": 80,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İletişim Başkanı Burhanettin Duran, İstanbul'daki toplantıda S-400, F-35 ve CAATSA süreçlerinin önemli bir aşamada olduğunu duyurdu.",
-      "focusKeyword": "F-35"
-    },
-    {
-      "title": "Pentagon'un göçmen sınır dışı uçuşlarına destek vereceği iddiası",
-      "srcTitles": [
-        "Pentagon göçmenlere yönelik sınır dışı uçuşlara destek vereceği iddia edildi",
-        "ABD Savunma Bakanlığının göçmenlere yönelik sınır dışı uçuşlara destek vereceği iddia edildi",
-        "Pentagon'un ICE sınır dışı uçuşlarına 800 saat hava desteği vereceği iddia edildi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/pentagon-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi-967897.html",
-        "https://www.aa.com.tr/tr/dunya/abd-savunma-bakanliginin-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi/4171051",
-        "https://www.haberler.com/guncel/pentagon-un-ice-sinir-disi-ucuslarina-800-saat-20561847-haberi/"
-      ],
-      "ts": 1798205487099,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/pentagonun-gocmen-snr-ds-ucuslarna.html",
-      "metaDescription": "Pentagon'un göçmen sınır dışı uçuşlarına destek vereceği iddia edildi. ABD'deki operasyonlar ve detaylar haberimizde.",
-      "focusKeyword": "göçmen sınır dışı uçuşları"
-    },
-    {
-      "title": "Yunanistan'da Grip ve Kovid-19 Vakaları Nedeniyle Hastaneler Alarmda",
-      "srcTitles": [
-        "Yunanistan'da grip ve Kovid-19 vakalarındaki artış nedeniyle hastaneler alarma geçti",
-        "Yunanistan'da grip ve COVID19 vakalarındaki artış nedeniyle hastaneler alarma geçti"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti/4171043",
-        "https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html"
-      ],
-      "ts": 1798205495073,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Yunanistan'da grip ve Kovid-19 vakalarındaki artış hastanelerde yoğunluğa yol açarken, bir haftada 33 kişi hayatını kaybetti.",
-      "focusKeyword": "grip ve Kovid-19 vakalarındaki artış"
-    },
-    {
-      "title": "Konya'da Enkazdan Kurtarılan Mehmet Nur Yaşadıklarını Anlattı",
-      "srcTitles": [
-        "Enkaz altındayken telefonla 112 ekiplerini yönlendiren 7 yaşındaki çocuk yaşadıklarını anlattı",
-        "Konya'da enkaz altındayken ekipleri yönlendiren 7 yaşındaki Mehmet yaşadıklarını anlattı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/enkaz-altindayken-telefonla-112-ekiplerini-yonlendiren-7-yasindaki-cocuk-yasadiklarini-anlatti/4171016",
-        "https://www.trthaber.com/haber/turkiye/konyada-enkaz-altindayken-ekipleri-yonlendiren-7-yasindaki-mehmet-yasadiklarini-anlatti-967892.html"
-      ],
-      "ts": 1798205500807,
-      "score": 85,
-      "originality": 18,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Konya Karatay'da kısmen çöken 6 katlı binanın enkazından 7 saat sonra kurtarılan Mehmet Nur, ekipleri yönlendirdiği anları paylaştı.",
-      "focusKeyword": "Mehmet Nur"
-    },
-    {
-      "title": "YASED'den Made in EU Uyarısı: Türkiye Dışlanamaz",
-      "srcTitles": [
-        "YASED'den 'Made in EU' uyarısı: Türkiye'yi dışlamak AB'ye 21 milyar euroya mâl olabilir",
-        "YASED: Türkiye'yi dışlamak AB'ye 21 milyar euroya mal olabilir"
-      ],
-      "links": [
-        "https://www.dunya.com/ekonomi/yasedden-made-in-eu-uyarisi-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-haberi-852219",
-        "https://www.bloomberght.com/yased-turkiyeyi-dislamak-abye-21-milyar-euroya-mal-olabilir-3798914"
-      ],
-      "ts": 1798205508320,
-      "score": 100,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/yasedden-made-in-eu-uyars-turkiye.html",
-      "metaDescription": "YASED Başkanı Ali Fuat Orhonoğlu, Made in EU politikasında Türkiye'nin dışlanmasının AB otomotiv sektörüne maliyetini açıkladı.",
-      "focusKeyword": "Made in EU"
-    },
-    {
       "title": "Garanti BBVA ve GİRVAK'tan Kadın Teknoloji Girişimcilerine Destek",
       "srcTitles": [
         "Garanti BBVA'dan genç kadın teknoloji girişimcilerine yeni program",
@@ -12743,6 +12637,110 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/siper-1-seri-uretim-kabul-atsn-basaryla.html",
       "metaDescription": "Uzun menzilli hava ve füze savunma sistemi SİPER 1 seri üretim kabul atışını başarıyla tamamlayarak yeni bataryasıyla envantere katıldı.",
       "focusKeyword": "SİPER 1"
+    },
+    {
+      "title": "Galata Köprüsü'nde Gazze yürüyüşü: Binlerce kişi toplandı",
+      "srcTitles": [
+        "7'den 70'e tek yürek! Türkiye'nin vicdanı Gazze için atıyor",
+        "CANLI- Türkiye Gazze için tek yürek! Merhametin kalbi İstanbul'da atıyor",
+        "Türkiye Gazze için tek yürek! Merhametin kalbi İstanbul'da atacak"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/live-7den-70e-tek-yurek-turkiyenin-vicdani-gazze-icin-atiyor-3519190",
+        "https://www.sabah.com.tr/gundem/2027/01/01/canli-turkiye-gazze-icin-tek-yurek-merhametin-kalbi-istanbulda-atiyor",
+        "https://www.sabah.com.tr/gundem/2027/01/01/turkiye-gazze-icin-tek-yurek"
+      ],
+      "ts": 1798786877035,
+      "score": 100,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye Gençlik Vakfı öncülüğünde Filistin'deki katliama dur demek için Galata Köprüsü'nde düzenlenen Gazze yürüyüşü başladı.",
+      "focusKeyword": "Gazze yürüyüşü"
+    },
+    {
+      "title": "2027 yılının ilk bebekleri Türkiye'nin farklı illerinde doğdu",
+      "srcTitles": [
+        "2027'nin ilk bebekleri dünyaya geldi!",
+        "Van'da 2027'nin ilk bebeği dünyaya geldi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-3518597",
+        "https://www.haberturk.com/gundem/van-da-2027-nin-ilk-bebegi-dunyaya-geldi-3939326"
+      ],
+      "ts": 1798786884470,
+      "score": 100,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-ylnn-ilk-bebekleri-turkiyenin.html",
+      "metaDescription": "Türkiye'de 2027 yılının ilk bebekleri Van, Adana ve Malatya'da sağlıklı şekilde dünyaya gözlerini açtı. Aileler büyük bir sevinç yaşadı.",
+      "focusKeyword": "2027 yılının ilk bebekleri"
+    },
+    {
+      "title": "1 Ocak 2027 Son Depremler: Türkiye'de Nerede Deprem Oldu?",
+      "srcTitles": [
+        "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
+        "Son dakika depremler! Deprem mi oldu? 1 Ocak 2027 nerede, ne zaman deprem oldu?"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-01-ocak-2027-1758192",
+        "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremler-deprem-mi-oldu-1-ocak-2027-nerede-ne-zaman-deprem-oldu-2569722"
+      ],
+      "ts": 1798786890118,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/1-ocak-2027-son-depremler-turkiyede.html",
+      "metaDescription": "1 Ocak 2027 tarihinde Türkiye genelinde meydana gelen son depremler, AFAD ve Kandilli Rasathanesi son deprem verileriyle araştırılıyor.",
+      "focusKeyword": "son depremler"
+    },
+    {
+      "title": "Galata Köprüsü'nde 670 bin kişiden Filistin'e destek yürüyüşü",
+      "srcTitles": [
+        "Herkes sussa biz susmayız diyen 670 bin kişi yılın ilk gününde Galata Köprüsü'nde",
+        "Herkes sussa biz susmayız diyen on binlerce kişi Galata Köprüsü'nde",
+        "Yılın ilk gününde Galata Köprüsü'nde tarihi buluşma! 670 bin kişi Filistin için yürüdü"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html",
+        "https://www.trthaber.com/videolar/herkes-sussa-biz-susmayiz-diyen-on-binlerce-kisi-galata-koprusunde-78403.html",
+        "https://www.dunya.com/video-galeri/gundem/yilin-ilk-gununde-galata-koprusunde-tarihi-bulusma-670-bin-kisi-filistin-icin-yurudu-video-852826"
+      ],
+      "ts": 1798786903241,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/galata-koprusunde-670-bin-kisiden.html",
+      "metaDescription": "Yeni yılın ilk gününde Galata Köprüsü'nde düzenlenen Filistin'e destek yürüyüşüne yaklaşık 670 bin kişi katılarak tepki gösterdi.",
+      "focusKeyword": "Galata Köprüsü"
+    },
+    {
+      "title": "Hatay Antakya'da Yılbaşı Kutlamasında Yorgun Mermi Olayı",
+      "srcTitles": [
+        "Park halindeki otomobilin camına yorgun mermi isabet etti",
+        "Park halindeki otomobilin camına yorgun mermi isabet etti"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/park-halindeki-otomobilin-camina-yorgun-mermi-isabet-etti-43434140",
+        "https://www.cumhuriyet.com.tr/turkiye/park-halindeki-otomobilin-camina-yorgun-mermi-isabet-etti-2569737"
+      ],
+      "ts": 1798786908526,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hatay-antakyada-ylbas-kutlamasnda.html",
+      "metaDescription": "Hatay Antakya'da yılbaşı kutlamaları sırasında havaya açılan ateş sonucu park halindeki bir otomobilin camına yorgun mermi isabet etti.",
+      "focusKeyword": "yorgun mermi"
     }
   ],
   "skipped": [
@@ -12905,7 +12903,9 @@
     "https://www.dunya.com/gundem/milli-piyango-yilbasi-cekilisinde-1-milyar-tllik-buyuk-ikramiye-kazanan-numara-belli-oldu-haberi-852806",
     "https://www.cumhuriyet.com.tr/turkiye/2027-milli-piyango-yilbasi-cekilis-sonuclari-belli-oldu-iste-kazanan-numaralar-2569709",
     "https://www.hurriyet.com.tr/gundem/kaandan-yilin-son-gununde-de-gokyuzundeydi-ilk-kez-inis-takimlari-kapali-uctu-43433875",
-    "https://www.aa.com.tr/tr/bilim-teknoloji/kaan-ilk-kez-inis-takimlari-kapali-uctu/4177506"
+    "https://www.aa.com.tr/tr/bilim-teknoloji/kaan-ilk-kez-inis-takimlari-kapali-uctu/4177506",
+    "https://www.haberler.com/haberler/bilal-erdogan-galatadan-dunyaya-seslendi-20581861-haberi/",
+    "https://www.sabah.com.tr/yasam/necmeddin-bilal-erdogan-filistini-yok-edemeyeceksiniz-7734138"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
