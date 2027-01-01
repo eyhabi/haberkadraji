@@ -1,132 +1,6 @@
 {
   "items": [
     {
-      "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu Atandı",
-      "srcTitles": [
-        "Resmi Gazete'de yayımlandı: Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-        "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-        "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-        "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-        "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-        "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
-        "Resmi Gazete'de yayımlandı: Sivil Havacılık Genel Müdürlüğü'ne yeni atama"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/resmi-gazetede-yayimlandi-sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-3513514",
-        "https://www.ntv.com.tr/turkiye/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-1757263",
-        "https://www.trthaber.com/haber/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-967937.html",
-        "https://www.sabah.com.tr/gundem/2026/12/25/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi",
-        "https://www.hurriyet.com.tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-43427408",
-        "https://www.aa.com.tr/tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi/4171448",
-        "https://www.dunya.com/gundem/resmi-gazetede-yayimlandi-sivil-havacilik-genel-mudurlugune-yeni-atama-haberi-852250"
-      ],
-      "ts": 1798266673972,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı. Resmi Gazete'de yayımlanan karar ile Kemal Yüksek görevden alındı.",
-      "focusKeyword": "Sivil Havacılık Genel Müdürlüğü"
-    },
-    {
-      "title": "Ankara'da Sanal Tetik operasyonu: 11 şüpheli yakalandı",
-      "srcTitles": [
-        "Ankara’da ‘Sanal Tetik’ operasyonu! 11 gözaltı",
-        "Ankara'da 'Sanal Tetik' operasyonu: 11 çocuk gözaltına alındı",
-        "Başkentte sanal tetik operasyonu: 11 şüpheli gözaltına alındı",
-        "Başkentte \"sanal tetik\" operasyonlarında 11 şüpheli gözaltına alındı",
-        "Ankara'da 'sanal tetik' operasyonlarında 11 kişi gözaltına alındı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/ankarada-sanal-tetik-operasyonu-11-gozalti-7729884",
-        "https://www.cumhuriyet.com.tr/turkiye/ankara-da-sanal-tetik-operasyonu-11-cocuk-gozaltina-alindi-2568167",
-        "https://www.hurriyet.com.tr/gundem/baskentte-sanal-tetik-operasyonu-11-supheli-gozaltina-alindi-43427480",
-        "https://www.aa.com.tr/tr/gundem/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi/4171467",
-        "https://www.trthaber.com/haber/turkiye/ankarada-sanal-tetik-operasyonlarinda-11-kisi-gozaltina-alindi-967946.html"
-      ],
-      "ts": 1798266678814,
-      "score": 75,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ankara'da sosyal medyada silahlı paylaşım yapan çocuklara yönelik Sanal Tetik operasyonu düzenlendi. 11 şüpheli gözaltına alındı.",
-      "focusKeyword": "Sanal Tetik operasyonu"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan ve BM Genel Sekreteri Guterres Görüştü",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan, BM Genel Sekreteri Antonio Guterres ile görüştü",
-        "Cumhurbaşkanı Erdoğan, BM Genel Sekreteri Guterres ile görüştü",
-        "Cumhurbaşkanı Erdoğan, BM Genel Sekreteri Guterres'le görüştü",
-        "Cumhurbaşkanı Erdoğan, BM genel Sekreteri Guterres ile görüştü",
-        "Cumhurbaşkanı Erdoğan, BM Genel Sekreteri Guterres ile görüştü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-bm-genel-sekreteri-antonio-guterres-ile-gorustu-3513385",
-        "https://www.dunya.com/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-haberi-852235",
-        "https://anlatilaninotesi.com.tr/20261225/cumhurbaskani-erdogan-bm-genel-sekreteri-guterresle-gorustu-1111271423.html",
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-1757246",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html"
-      ],
-      "ts": 1798266686838,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-ve-bm-genel.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan ile BM Genel Sekreteri Guterres telefon görüşmesi gerçekleştirdi. Görüşmede Gazze ve Sudan'daki insani krizler ele alındı.",
-      "focusKeyword": "BM Genel Sekreteri Guterres"
-    },
-    {
-      "title": "Peru'da toprak kayması felaketi: Can kaybı 73'e yükseldi",
-      "srcTitles": [
-        "Peru'da toprak kayması sonucu can kaybı 73'e yükseldi",
-        "Peru'da toprak kayması felaketi! Can kaybı giderek artıyor: Ölü sayısı 73'e yükseldi",
-        "Peru'da toprak kayması sonucu ölenlerin sayısı 73'e yükseldi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-can-kaybi-73e-yukseldi-967945.html",
-        "https://www.sabah.com.tr/dunya/peruda-toprak-kaymasi-felaketi-can-kaybi-giderek-artiyor-olu-sayisi-73e-yukseldi-7729732",
-        "https://www.aa.com.tr/tr/dunya/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-73e-yukseldi/4171445"
-      ],
-      "ts": 1798266694736,
-      "score": 75,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Peru'nun güneyinde meydana gelen toprak kayması felaketinde can kaybı 73'e çıktı. Arama kurtarma çalışmaları ve bölgedeki son durum.",
-      "focusKeyword": "toprak kayması"
-    },
-    {
-      "title": "Bakan Kacır'dan KAAN Açıklaması: TÜBİTAK İmzası Var",
-      "srcTitles": [
-        "Bakan Kacır: \"Birçok kritik teknolojide TÜBİTAK imzası var\"",
-        "Bakan Kacır'dan KAAN paylaşımı: Geliştirilmesinde TÜBİTAK imzası var",
-        "KAAN’a TÜBİTAK imzası... Bakan Kacır'dan projedeki tüm paydaşlara tebrik"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/bakan-kacir-bircok-kritik-teknolojide-tubitak-imzasi-var-3513407",
-        "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kacirdan-kaan-paylasimi-gelistirilmesinde-tubitak-imzasi-var",
-        "https://www.hurriyet.com.tr/gundem/kaana-tubitak-imzasi-bakan-kacirdan-projedeki-tum-paydaslara-tebrik-43427367"
-      ],
-      "ts": 1798266700432,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, milli muharip uçak KAAN'ın geliştirilmesinde TÜBİTAK enstitülerinin kritik görevler üstlendiğini açıkla",
-      "focusKeyword": "KAAN"
-    },
-    {
       "title": "Mal varlıkları donduruldu kararı Resmi Gazete'de yayımlandı",
       "srcTitles": [
         "Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu",
@@ -12739,6 +12613,112 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/gazzede-5-bin-200-cocuk-tedavi-icin.html",
       "metaDescription": "İsrail'in kısıtlamaları sebebiyle Gazze'de 5 bin 200 çocuk yurt dışına tedaviye çıkamıyor. Hasta yakınları ve yetkililer acil sevk çağrısı yaptı.",
       "focusKeyword": "Gazze'de 5 bin 200 çocuk"
+    },
+    {
+      "title": "Türkiye'nin avro ile dış ticareti 1 trilyon avroyu aştı",
+      "srcTitles": [
+        "Türkiye'nin avroyla ticareti 5 yılda 1 trilyon avroyu aştı",
+        "Türkiye'nin euroyla dış ticareti yaklaşık 5 yılda 1 trilyon euroyu aştı",
+        "Türkiye'nin avroyla dış ticareti yaklaşık 5 yılda 1 trilyon avroyu aştı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/turkiyenin-avroyla-ticareti-5-yilda-1-trilyon-avroyu-asti-3519641",
+        "https://www.trthaber.com/haber/ekonomi/turkiyenin-euroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-euroyu-asti-968743.html",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-avroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-avroyu-asti/4177737"
+      ],
+      "ts": 1798795882022,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/turkiyenin-avro-ile-ds-ticareti-1.html",
+      "metaDescription": "Türkiye'nin avro ile dış ticaret hacmi son beş yılda 1 trilyon avroyu geride bırakarak 98,9 milyar avro dış ticaret fazlası kaydetti.",
+      "focusKeyword": "avroyla dış ticareti"
+    },
+    {
+      "title": "Türkiye'nin enerji diplomasisi 2026'da dört kıtaya uzandı",
+      "srcTitles": [
+        "Berat Albayrak'ın vizyonu Türkiye'yi 2040'a taşıyor! Enerji diplomasisi 2026'da dört kıtaya uzandı",
+        "Türkiye'nin enerji diplomasisi 2026'da dört kıtaya uzandı",
+        "Türkiye'nin enerji diplomasisi 2026'da dört kıtaya uzandı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/berat-albayrakin-vizyonu-turkiyeyi-2040a-tasiyor-enerji-diplomasisi-2026da-dort-kitaya-uzandi-7734220",
+        "https://www.haberturk.com/ekonomi/turkiye-nin-enerji-diplomasisi-2026-da-dort-kitaya-uzandi-3939374",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-enerji-diplomasisi-2026da-dort-kitaya-uzandi/4177783"
+      ],
+      "ts": 1798795900363,
+      "score": 95,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/turkiyenin-enerji-diplomasisi-2026da.html",
+      "metaDescription": "Türkiye, 2026 yılında enerji ve madencilik alanındaki uluslararası işbirliklerini genişleterek arz güvenliğini güçlendirdi ve yeni anlaşmalara imza at",
+      "focusKeyword": "enerji diplomasisi"
+    },
+    {
+      "title": "Motorlu bisikletlerde zorunlu trafik sigortası başladı",
+      "srcTitles": [
+        "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
+        "Motorlu bisikletlerde zorunlu trafik sigortası başladı: İşte 2027 sigorta ücretleri",
+        "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html",
+        "https://www.dunya.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-basladi-iste-2027-sigorta-ucretleri-haberi-852838",
+        "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi/4177735"
+      ],
+      "ts": 1798795908371,
+      "score": 100,
+      "originality": 29,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ekonomik avantajıyla bilinen motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 itibarıyla hayata geçti.",
+      "focusKeyword": "motorlu bisikletlerde zorunlu trafik sigortası"
+    },
+    {
+      "title": "Demir yollarında 2026 yılında yaklaşık 294 milyon yolcu taşındı",
+      "srcTitles": [
+        "Demir yollarında 294 milyon yolcu taşındı",
+        "Demir yollarında 2026'da yaklaşık 294 milyon yolcu seyahat etti"
+      ],
+      "links": [
+        "https://www.dunya.com/ekonomi/demir-yollarinda-294-milyon-yolcu-tasindi-haberi-852842",
+        "https://www.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782"
+      ],
+      "ts": 1798795917201,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/demir-yollarnda-2026-ylnda-yaklask-294.html",
+      "metaDescription": "Türkiye genelinde demir yolları 2026'da yaklaşık 294 milyon yolcuya hizmet verdi. Yük taşımacılığı ve hat dağılımı detayları haberimizde.",
+      "focusKeyword": "demir yollarında"
+    },
+    {
+      "title": "Diyarbakır Fiskaya Caddesi üst geçit talebi kazalar sonrası arttı",
+      "srcTitles": [
+        "Torununu kaybettiği yolda kendisi de yaralandı: Üst geçit yapılsın, millet kurtulsun",
+        "Torununu aynı yolda kaybetti, bu kez kendisi ölümden döndü: 'Üst geçit yapılsın, millet kurtulsun'"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/torununu-kaybettigi-yolda-kendisi-de-yaralandi-ust-gecit-yapilsin-millet-kurtulsun-43434311",
+        "https://www.cumhuriyet.com.tr/turkiye/torununu-ayni-yolda-kaybetti-bu-kez-kendisi-olumden-dondu-ust-gecit-yapilsin-millet-kurtulsun-2569772"
+      ],
+      "ts": 1798795959627,
+      "score": 100,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Diyarbakır Fiskaya Caddesi üst geçit talebi ile gündemde. Sık yaşanan kazalar nedeniyle mahalle sakinleri yetkililerden acil önlem alınmasını istiyor.",
+      "focusKeyword": "Diyarbakır Fiskaya Caddesi üst geçit talebi"
     }
   ],
   "skipped": [
@@ -12903,7 +12883,12 @@
     "https://www.hurriyet.com.tr/gundem/kaandan-yilin-son-gununde-de-gokyuzundeydi-ilk-kez-inis-takimlari-kapali-uctu-43433875",
     "https://www.aa.com.tr/tr/bilim-teknoloji/kaan-ilk-kez-inis-takimlari-kapali-uctu/4177506",
     "https://www.haberler.com/haberler/bilal-erdogan-galatadan-dunyaya-seslendi-20581861-haberi/",
-    "https://www.sabah.com.tr/yasam/necmeddin-bilal-erdogan-filistini-yok-edemeyeceksiniz-7734138"
+    "https://www.sabah.com.tr/yasam/necmeddin-bilal-erdogan-filistini-yok-edemeyeceksiniz-7734138",
+    "https://www.cnnturk.com/video/turkiye/bilal-erdogan-insanliga-uyanma-cagrisi-yapiyoruz-3519491",
+    "https://www.aa.com.tr/tr/gundem/bilal-erdogan-filistini-yok-edemeyeceksiniz-filistinin-bagimsizlik-atesini-sonduremeyeceksiniz/4177769",
+    "https://www.trthaber.com/haber/gundem/bilal-erdogan-filistini-yok-edemeyeceksiniz-bagimsizlik-atesini-sonduremeyeceksiniz-968733.html",
+    "https://www.aa.com.tr/tr/spor/spor-camiasi-filistin-icin-galata-koprusunde-bulustu/4177844",
+    "https://www.haberler.com/guncel/spor-camiasi-filistin-icin-galata-koprusu-nde-20582364-haberi/"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
