@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı",
-      "srcTitles": [
-        "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı",
-        "İstanbul Boğazı'nda gemi trafiği askıya alındı",
-        "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı!"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi/4171007",
-        "https://www.hurriyet.com.tr/gundem/istanbul-bogazinda-gemi-trafigi-askiya-alindi-43426941",
-        "https://www.sabah.com.tr/yasam/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi-7729459"
-      ],
-      "ts": 1798203698829,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/istanbul-bogaznda-gemi-trafigi-cift.html",
-      "metaDescription": "Karadeniz açıklarında saldırıya uğrayan BARRA yük gemisinin geçişi nedeniyle İstanbul Boğazı'nda gemi trafiği geçici olarak çift yönlü askıya alındı.",
-      "focusKeyword": "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı"
-    },
-    {
-      "title": "Ziraat Türkiye Kupası son 16 turu kura çekimi tamamlandı",
-      "srcTitles": [
-        "Ziraat Türkiye Kupası'nda son 16 turu eşleşmeleri belli oldu",
-        "Ziraat Türkiye Kupası'nda son 16 turu kura çekimi yapıldı",
-        "Kura çekimi yapıldı: Türkiye Kupası'nda son 16 eşleşmeleri belli oldu"
-      ],
-      "links": [
-        "https://www.dunya.com/spor/ziraat-turkiye-kupasinda-son-16-turu-eslesmeleri-belli-oldu-haberi-852218",
-        "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978",
-        "https://www.cumhuriyet.com.tr/spor/kura-cekimi-yapildi-turkiye-kupasi-nda-son-16-eslesmeleri-belli-oldu-2568038"
-      ],
-      "ts": 1798203738450,
-      "score": 85,
-      "originality": 18,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ziraat Türkiye Kupası son 16 turu kura çekimi İstanbul'da tamamlandı. 12-14 Ocak 2027 tarihindeki eşleşmeler belli oldu.",
-      "focusKeyword": "Ziraat Türkiye Kupası son 16 turu kura çekimi"
-    },
-    {
-      "title": "Ziraat Türkiye Kupası’nda son 16 turu eşleşmeleri belli oldu",
-      "srcTitles": [
-        "Ziraat Türkiye Kupası’nda son 16 kuraları çekildi",
-        "SON DAKİKA | Ziraat Türkiye Kupası'nda dev eşleşmeler! Son 16 turu kuraları çekildi"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261225/ziraat-turkiye-kupasinda-son-16-kuralari-cekildi-1111265743.html",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/25/canli-ziraat-turkiye-kupasinda-kura-vakti-son-16-turu-eslesmeleri-netlesiyor"
-      ],
-      "ts": 1798203748376,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ziraat-turkiye-kupasnda-son-16-turu.html",
-      "metaDescription": "Ziraat Türkiye Kupası son 16 turu kuraları çekildi. 12-14 Ocak 2027 tarihlerinde oynanacak maçların eşleşmeleri ve tüm detaylar haberimizde.",
-      "focusKeyword": "Ziraat Türkiye Kupası"
-    },
-    {
-      "title": "İran'dan ABD'nin yapay zeka tesislerine yönelik saldırı tehdidi",
-      "srcTitles": [
-        "İran'dan yapay zeka altyapısına saldırı tehdidi",
-        "İran'dan yapay zeka yatırımlarına saldırı tehdidi"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/irandan-yapay-zeka-altyapisina-saldiri-tehdidi-43426937",
-        "https://www.bloomberght.com/iran-dan-yapay-zeka-yatirimlarina-saldiri-tehdidi-3798960"
-      ],
-      "ts": 1798203754750,
-      "score": 80,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran, olası bir ABD askeri müdahalesine karşı bölgedeki devasa yapay zeka yatırımlarını hedef alabileceğini duyurarak ekonomik uyarıda bulundu.",
-      "focusKeyword": "yapay zeka yatırımları"
-    },
-    {
-      "title": "Saraybosna'daki restoran yangınında 2 Türk vatandaşı öldü",
-      "srcTitles": [
-        "Saraybosna'da yangın felaketi: 2 Türk vatandaşı hayatını kaybetti",
-        "Saraybosna'daki restoran yangınında 2'si Türk vatandaşı 3 kişi hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/saraybosnada-yangin-felaketi-2-turk-vatandasi-hayatini-kaybetti-43426883",
-        "https://www.aa.com.tr/tr/dunya/saraybosnadaki-restoran-yangininda-2si-turk-vatandasi-3-kisi-hayatini-kaybetti/4170926"
-      ],
-      "ts": 1798203766224,
-      "score": 80,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Bosna Hersek'in başkenti Saraybosna'da bir restoranda çıkan yangında iki Türk vatandaşı dahil üç kişi yaşamını yitirdi, inceleme başlatıldı.",
-      "focusKeyword": "Saraybosna'daki restoran yangınında"
-    },
-    {
       "title": "İletişim Başkanı Duran'dan F-35 ve S-400 Açıklaması",
       "srcTitles": [
         "SON DAKİKA! İletişim Başkanı Duran: F-35 süreci önemli aşamada",
@@ -12735,6 +12631,118 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/2027-imei-kayt-ucreti-ve-yurt-ds-cks.html",
       "metaDescription": "1 Ocak 2027 itibarıyla Resmi Gazete'de yayımlanan kararla IMEI kayıt ücreti, yurt dışı çıkış harcı, MTV ve pasaport ücretleri yeniden belirlendi.",
       "focusKeyword": "IMEI kayıt ücreti"
+    },
+    {
+      "title": "Trump'tan Soğuk Savaş Dönemi Yasası İçin Kararname",
+      "srcTitles": [
+        "Trump'tan 'Soğuk Savaş' kararnamesi: Komünist Kontrol Yasası'nı imzaladı",
+        "Trump'tan \"Komünist Kontrol Yasası\"nın uygulanması için kararname",
+        "Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasasının uygulanması için kararname imzaladı",
+        "Trump, Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması için kararname imzaladı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/dunya/trump-tan-soguk-savas-kararnamesi-komunist-kontrol-yasasi-ni-imzaladi-2569733",
+        "https://www.bloomberght.com/trump-tan-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-3799412",
+        "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html",
+        "https://www.aa.com.tr/tr/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi/4177622"
+      ],
+      "ts": 1798785079706,
+      "score": 95,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Donald Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasası'nın uygulanması için başkanlık kararnamesi imzaladı.",
+      "focusKeyword": "Komünist Kontrol Yasası"
+    },
+    {
+      "title": "Litvanya, AB dönem başkanlığını İrlanda'dan devraldı",
+      "srcTitles": [
+        "AB dönem başkanlığı Litvanya'ya geçti: İşte 6 aylık dönemin öncelikleri",
+        "AB dönem başkanlığı Litvanya'ya geçti",
+        "AB dönem başkanlığı Litvanya'ya geçti"
+      ],
+      "links": [
+        "https://www.dunya.com/dunya/ab-donem-baskanligi-litvanyaya-gecti-iste-6-aylik-donemin-oncelikleri-haberi-852820",
+        "https://www.trthaber.com/haber/dunya/ab-donem-baskanligi-litvanyaya-gecti-968730.html",
+        "https://www.aa.com.tr/tr/dunya/ab-donem-baskanligi-litvanyaya-gecti/4177649"
+      ],
+      "ts": 1798785088549,
+      "score": 100,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/litvanya-ab-donem-baskanlgn-irlandadan.html",
+      "metaDescription": "Litvanya, AB dönem başkanlığını 6 aylığına İrlanda'dan devraldı. Yeni dönemde savunma, Ukrayna'ya destek ve ekonomik rekabet öncelikli olacak.",
+      "focusKeyword": "AB dönem başkanlığı"
+    },
+    {
+      "title": "Gabar'da günlük petrol üretimi 86 bin 600 varili aştı",
+      "srcTitles": [
+        "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+        "Gabar'da günlük petrol üretimi 86 bin 600 varile ulaştı",
+        "Gabar'da günlük petrol üretiminde rekor kırıldı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/gabarda-petrol-uretiminde-yeni-rekor-gunkuk-86-bin-600-varile-ulasildi-1758183",
+        "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315",
+        "https://www.trthaber.com/haber/ekonomi/gabarda-gunluk-petrol-uretiminde-rekor-kirildi-968670.html"
+      ],
+      "ts": 1798785096344,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/gabarda-gunluk-petrol-uretimi-86-bin.html",
+      "metaDescription": "Enerji Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekor seviyesine ulaştığını duyurdu.",
+      "focusKeyword": "Gabar"
+    },
+    {
+      "title": "Hazine ve Maliye Bakanlığından KDV Uygulamalarında Yeni Düzenleme",
+      "srcTitles": [
+        "KDV uygulamalarında düzenleme",
+        "Genel KDV uygulamalarında düzenleme",
+        "Genel KDV uygulamalarında düzenleme yapıldı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/genel-kdv-uygulamalarinda-duzenleme-resmi-gazete-de-3939283",
+        "https://www.trthaber.com/haber/ekonomi/genel-kdv-uygulamalarinda-duzenleme-968673.html",
+        "https://www.aa.com.tr/tr/ekonomi/genel-kdv-uygulamalarinda-duzenleme-yapildi/4177308"
+      ],
+      "ts": 1798785105356,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/hazine-ve-maliye-bakanlgndan-kdv.html",
+      "metaDescription": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı, KDV uygulamalarına ilişkin usul ve esasları Resmi Gazete'de yayımlanan tebliğle yeniden düzenledi",
+      "focusKeyword": "KDV uygulamaları"
+    },
+    {
+      "title": "SİPER 1 seri üretim kabul atışını başarıyla tamamladı",
+      "srcTitles": [
+        "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+        "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+        "Çelik Kubbe'ye SİPER 1 takviyesi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/celik-kubbe-siper-1in-yeni-bataryasiyla-guclendi-1758182",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/celik-kubbe-siper-1in-yeni-bataryasiyla-guclendi/4177325",
+        "https://www.haberturk.com/ekonomi/savunma-sanayii-baskani-gorgun-siper-1-i-envantere-kazandirdik-3939271"
+      ],
+      "ts": 1798785112600,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/siper-1-seri-uretim-kabul-atsn-basaryla.html",
+      "metaDescription": "Uzun menzilli hava ve füze savunma sistemi SİPER 1 seri üretim kabul atışını başarıyla tamamlayarak yeni bataryasıyla envantere katıldı.",
+      "focusKeyword": "SİPER 1"
     }
   ],
   "skipped": [
