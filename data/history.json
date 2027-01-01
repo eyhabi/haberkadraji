@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "Kadınlar Türkiye Kupası'nda Finalin Adı: Fenerbahçe ve Galatasaray",
-      "srcTitles": [
-        "Fenerbahçe Tarfin, Halkbank Kadınlar Türkiye Kupası'nda finale yükseldi",
-        "Galatasaray, Kadınlar Basketbol Türkiye Kupası'nda finale yükseldi!",
-        "Galatasaray Çağdaş Faktoring Türkiye Kupası'nda finalde",
-        "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Türkiye Kupası'nda adını finale yazdırdı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356",
-        "https://www.hurriyet.com.tr/sporarena/galatasaray-kadinlar-basketbol-turkiye-kupasinda-finale-yukseldi-43427334",
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/25/galatasaray-cagdas-faktoring-turkiye-kupasinda-finalde",
-        "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200"
-      ],
-      "ts": 1798270277906,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kadnlar-turkiye-kupasnda-finalin-ad.html",
-      "metaDescription": "Halkbank Kadınlar Basketbol Türkiye Kupası'nda yarı final maçları tamamlandı. Fenerbahçe Tarfin ve Galatasaray Çağdaş Faktoring finale yükseldi.",
-      "focusKeyword": "Kadınlar Türkiye Kupası"
-    },
-    {
-      "title": "İngiltere'de akıllı gözlük kullanımına halk tepkisi",
-      "srcTitles": [
-        "İngiltere'de halkın yüzde 60'ı akıllı gözlük kullanımından rahatsız",
-        "İngilizlerin yüzde 60'ı akıllı gözlük kullanımından rahatsız oluyor",
-        "İngilizlerin yüzde 60'ı akıllı gözlük kullanımından rahatsız oluyor"
-      ],
-      "links": [
-        "https://www.bloomberght.com/ingiltere-de-halkin-yuzde-60-i-akilli-gozluk-kullanimindan-rahatsiz-3798975",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325",
-        "https://www.trthaber.com/haber/dunya/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor-967920.html"
-      ],
-      "ts": 1798270284909,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ingilterede-akll-gozluk-kullanmna-halk.html",
-      "metaDescription": "İngiltere'de yapılan son anket çalışmasına göre halkın yüzde 60'ı çevrelerinde akıllı gözlük kullanımından rahatsızlık duyduğunu belirtti.",
-      "focusKeyword": "akıllı gözlük"
-    },
-    {
-      "title": "Adem Bona'lı Philadelphia 76ers Los Angeles Lakers'ı yendi",
-      "srcTitles": [
-        "NBA'de Adem Bonalı Philadelphia 76ers, Los Angeles Lakers'ı yendi",
-        "NBA'de Adem Bonalı Philadelphia 76ers, Los Angeles Lakers'ı 126-104 yendi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/26/nbade-adem-bonali-philadelphia-76ers-los-angeles-lakersi-yendi",
-        "https://www.aa.com.tr/tr/spor/nbade-adem-bonali-philadelphia-76ers-los-angeles-lakersi-126-104-yendi/4171495"
-      ],
-      "ts": 1798270291118,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/adem-bonal-philadelphia-76ers-los.html",
-      "metaDescription": "Adem Bona'nın formasını giydiği Philadelphia 76ers, deplasmanda Los Angeles Lakers'ı 126-104 mağlup ederek sezonun 20. galibiyetini aldı.",
-      "focusKeyword": "Philadelphia 76ers"
-    },
-    {
-      "title": "ABD savaş gemisi Küba açıklarında görüntülendi",
-      "srcTitles": [
-        "'ABD savaş gemisi Küba açıklarında görüntülendi'",
-        "ABD savaş gemisi Küba açıklarında: Gerilim tırmanıyor!"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261226/abd-savas-gemisi-kuba-aciklarinda-goruntulendi-1111276005.html",
-        "https://www.dunya.com/dunya/abd-savas-gemisi-kuba-aciklarinda-gerilim-tirmaniyor-haberi-852256"
-      ],
-      "ts": 1798270298143,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abd-savas-gemisi-kuba-acklarnda.html",
-      "metaDescription": "ABD savaş gemisi Küba açıklarında görüntülendi ve iki ülke arasındaki askeri hareketlilik tırmanıyor. Güncel gelişmeler haberimizde.",
-      "focusKeyword": "ABD savaş gemisi Küba açıklarında"
-    },
-    {
-      "title": "Aksaray'da pencereden düşen Özge Koca hayatını kaybetti",
-      "srcTitles": [
-        "Ölmeden önce son çığlık... \"Abla beni kurtar\"",
-        "Özge’nin ölmeden önce yardım çığlığı: Abla beni kurtar"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/son-dakika-haber-olmeden-once-ozge-koca-dan-son-ciglik-abla-beni-kurtar-3937928",
-        "https://www.hurriyet.com.tr/gundem/ozgenin-olmeden-once-yardim-cigligi-abla-beni-kurtar-43427446"
-      ],
-      "ts": 1798270302776,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Aksaray'da 4. kattaki pencereden düşerek hayatını kaybeden Özge Koca'nın ölümüne ilişkin soruşturma sürerken, olay öncesi yardım istediği ortaya çıktı",
-      "focusKeyword": "Özge Koca"
-    },
-    {
       "title": "İran Dışişleri Bakanı Erakçi: Ateşkes Girişimi Yok",
       "srcTitles": [
         "İran Dışişleri Bakanı Erakçi, ABD'den ateşkese dair ciddi girişim görmediğini söyledi",
@@ -12713,6 +12607,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Milliyetçi Hareket Partisi, Genel Başkan Devlet Bahçeli'nin doğum günü nedeniyle resmi sosyal medya hesabı üzerinden kutlama mesajı yayımladı.",
       "focusKeyword": "Devlet Bahçeli'nin doğum günü"
+    },
+    {
+      "title": "Ankara'da 1920 Koşusu İçin Kayıt Dönemi Başladı",
+      "srcTitles": [
+        "Ankara'da düzenlenecek 1920 Koşusu'nun kayıtları başladı",
+        "1920 Koşusu'nun kayıtları başladı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/ankara-da-duzenlenecek-1920-kosusu-nun-kayitlari-basladi-2569805",
+        "https://www.aa.com.tr/tr/spor/1920-kosusunun-kayitlari-basladi/4177893"
+      ],
+      "ts": 1798799477166,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/ankarada-1920-kosusu-icin-kayt-donemi.html",
+      "metaDescription": "Anadolu Ajansının kuruluşunun 107. yılı kapsamında Ankara'da düzenlenecek 1920 Koşusu için kayıt işlemleri başladı.",
+      "focusKeyword": "1920 Koşusu"
+    },
+    {
+      "title": "Josh Childress'tan Hidayet Türkoğlu'na övgü dolu sözler",
+      "srcTitles": [
+        "ABD'li eski basketbolcu Childress'tan Hidayet Türkoğlu'na övgü",
+        "ABD'li eski basketbolcu Josh Childress'tan Hidayet Türkoğlu'na övgü"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/abdli-eski-basketbolcu-childresstan-hidayet-turkogluna-ovgu-968771.html",
+        "https://www.aa.com.tr/tr/spor/abdli-eski-basketbolcu-josh-childresstan-hidayet-turkogluna-ovgu/4177806"
+      ],
+      "ts": 1798799492571,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/josh-childresstan-hidayet-turkogluna.html",
+      "metaDescription": "ABD'li eski basketbolcu Josh Childress, TBF Başkanı Hidayet Türkoğlu hakkında övgü dolu açıklamalarda bulunarak Türk basketboluna katkılarını değerlen",
+      "focusKeyword": "Josh Childress"
+    },
+    {
+      "title": "Galatasaray'ı ocak ayında yoğun fikstür ve 8 maç bekliyor",
+      "srcTitles": [
+        "Galatasaray'ı ocak ayında yoğun fikstür bekliyor!",
+        "Galatasaray'ı ocak ayında yoğun fikstür bekliyor"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2027/01/01/galatasarayi-ocak-ayinda-yogun-fikstur-bekliyor",
+        "https://www.hurriyet.com.tr/sporarena/galatasarayi-ocak-ayinda-yogun-fikstur-bekliyor-43434385"
+      ],
+      "ts": 1798799500112,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/galatasaray-ocak-aynda-yogun-fikstur-ve.html",
+      "metaDescription": "Galatasaray, Turkcell Süper Kupa'da finale yükselmesi halinde ocak ayında 28 günlük süreçte toplam 8 resmi maça çıkacak.",
+      "focusKeyword": "Galatasaray"
+    },
+    {
+      "title": "Gümüş 2026'da son 45 yılın en sert düşüşünü yaşadı",
+      "srcTitles": [
+        "Gümüş 2026'yı son 45 yılın en sert düşüşüyle kapattı",
+        "Gümüş 2026'yı son 45 yılın en sert düşüşüyle kapattı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti-968746.html",
+        "https://www.aa.com.tr/tr/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti/4177758"
+      ],
+      "ts": 1798799516124,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/gumus-2026da-son-45-yln-en-sert.html",
+      "metaDescription": "Gümüş ons fiyatı yüksek enflasyon ve faizler nedeniyle 2026 yılında yüzde 40,6 değer kaybederek son 45 yılın en sert yıllık düşüşünü kaydetti.",
+      "focusKeyword": "Gümüş"
+    },
+    {
+      "title": "ABD borsaları 2026 yılını son dört yılın en zayıf artışıyla kapattı",
+      "srcTitles": [
+        "ABD borsaları 2026'yı son dört yılın en zayıf artışlarıyla tamamladı",
+        "ABD borsaları dalgalı geçen 2026'yı son dört yılın en zayıf artışlarıyla tamamladı"
+      ],
+      "links": [
+        "https://www.bloomberght.com/abd-borsalari-2026-yi-son-dort-yilin-en-zayif-artislariyla-tamamladi-3799418",
+        "https://www.aa.com.tr/tr/dunya/abd-borsalari-dalgali-gecen-2026yi-son-dort-yilin-en-zayif-artislariyla-tamamladi/4177752"
+      ],
+      "ts": 1798799526079,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/abd-borsalar-2026-yln-son-dort-yln-en.html",
+      "metaDescription": "ABD borsaları 2026 yılında enflasyon baskıları, enerji maliyetleri ve tarihi halka arzların etkisiyle son dört yılın en zayıf performansını sergiledi.",
+      "focusKeyword": "ABD borsaları"
     }
   ],
   "skipped": [
@@ -12889,7 +12883,9 @@
     "https://www.trthaber.com/haber/gundem/galata-koprusundeki-eylemde-katilimcilardan-filistine-destek-mesaji-968765.html",
     "https://www.aa.com.tr/tr/gundem/galata-koprusundeki-eylemde-katilimcilardan-filistine-destek-mesajlari/4177850",
     "https://www.sabah.com.tr/yasam/erzurumdaki-otobus-kazasinda-hayatini-kaybeden-2-kardes-topraga-verildi-7734214",
-    "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-otobus-kazasinda-hayatini-kaybetmisti-mardin-de-topraga-verildi-2569780"
+    "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-otobus-kazasinda-hayatini-kaybetmisti-mardin-de-topraga-verildi-2569780",
+    "https://www.trthaber.com/haber/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusune-geldi-968769.html",
+    "https://www.aa.com.tr/tr/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusunde-bulustu/4177872"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
