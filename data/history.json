@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Garanti BBVA ve GİRVAK'tan Kadın Teknoloji Girişimcilerine Destek",
-      "srcTitles": [
-        "Garanti BBVA'dan genç kadın teknoloji girişimcilerine yeni program",
-        "Garanti BBVA’dan kadın teknoloji girişimcilerine özel destek: Başvurular başladı"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/garanti-bbva-ve-girisimcilik-vakfi-ndan-teknolojide-genc-kadin-girisimcilere-ozel-program-yng-women-tech-3937851",
-        "https://www.dunya.com/sirketler/garanti-bbvadan-kadin-teknoloji-girisimcilerine-ozel-destek-basvurular-basladi-haberi-852201"
-      ],
-      "ts": 1798207292229,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/garanti-bbva-ve-girvaktan-kadn.html",
-      "metaDescription": "Garanti BBVA ve Girişimcilik Vakfı iş birliğiyle hayata geçirilen YNG Women Tech programı ile kadın teknoloji girişimcilerine başvurular başladı.",
-      "focusKeyword": "kadın teknoloji girişimcilerine"
-    },
-    {
-      "title": "MEB 2'nci Ortak Sınavlara İlişkin Kılavuz Yayımlandı",
-      "srcTitles": [
-        "MEB, 2'nci ortak sınavlara ilişkin kılavuz yayımladı",
-        "MEB 2'nci ortak sınavlara ilişkin kılavuz yayımladı"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/meb-2-nci-ortak-sinavlara-iliskin-kilavuz-yayimladi-3937850",
-        "https://www.trthaber.com/haber/egitim/meb-2nci-ortak-sinavlara-iliskin-kilavuz-yayimladi-967895.html"
-      ],
-      "ts": 1798207302402,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/meb-2nci-ortak-snavlara-iliskin-klavuz.html",
-      "metaDescription": "MEB 2'nci ortak sınavlara ilişkin kılavuz yayımlandı. 7 ve 9'uncu sınıf öğrencilerini kapsayan sınav takvimi ve detaylar belli oldu.",
-      "focusKeyword": "MEB 2'nci ortak sınavlara ilişkin kılavuz yayımlandı"
-    },
-    {
-      "title": "YÖK Başkanı Özvar'dan Burdur'da Mehmet Akif Ersoy vurgusu",
-      "srcTitles": [
-        "YÖK Başkanı Özvar: Mehmet Akif Ersoy hiç şüphesiz tarihimizin bizlere armağan ettiği müstesna şahsiyetlerden biridir",
-        "YÖK Başkanı Özvar Burdur'da! 'Mehmet Akif Ersoy, tarihimizin bizlere armağan ettiği müstesna şahsiyetlerden biridir'"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/-yok-baskani-ozvar-mehmet-akif-ersoy-hic-suphesiz-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir/4171054",
-        "https://www.sabah.com.tr/gundem/2026/12/25/yok-baskani-ozvar-burdurda-mehmet-akif-ersoy-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir"
-      ],
-      "ts": 1798207308960,
-      "score": 85,
-      "originality": 22,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "YÖK Başkanı Erol Özvar, Burdur'da düzenlenen 7. Uluslararası Mehmet Akif Ersoy Bilim ve Sanat Ödül Töreni'ne katılarak önemli açıklamalarda bulundu.",
-      "focusKeyword": "Mehmet Akif Ersoy"
-    },
-    {
-      "title": "İngiltere'de COVID-19 vakaları geçen yılın iki katını aştı",
-      "srcTitles": [
-        "İngiltere'de COVID19 vakaları geçen yılın iki katından fazla",
-        "İngiltere'de Kovid-19 vakaları geçen yılın iki katından fazla"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/ingilterede-covid-19-vakalari-gecen-yilin-iki-katindan-fazla-967884.html",
-        "https://www.aa.com.tr/tr/dunya/ingilterede-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla/4170942"
-      ],
-      "ts": 1798207320475,
-      "score": 85,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ingilterede-covid-19-vakalar-gecen-yln.html",
-      "metaDescription": "İngiltere'de COVID-19 vakaları geçen yılın aynı dönemine göre iki katından fazla arttı. Sağlık sistemi ve hastanelerdeki son durum.",
-      "focusKeyword": "İngiltere'de COVID-19 vakaları"
-    },
-    {
-      "title": "Vincenzo Italiano transfer açıklaması: Önceliğimiz stoper",
-      "srcTitles": [
-        "Italiano'dan maç sonu transfer itirafı!",
-        "Vincenzo Italiano'dan maç sonu transfer itirafı: 'Hemen el atmalıyız'"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/vincenzo-italiano-dan-mac-sonu-transfer-itirafi-hemen-bir-el-atmamiz-gerekiyor-3937668",
-        "https://www.hurriyet.com.tr/sporarena/vincenzo-italianodan-mac-sonu-transfer-itirafi-el-atmaliyiz-43426101"
-      ],
-      "ts": 1798207353986,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/vincenzo-italiano-transfer-acklamas.html",
-      "metaDescription": "Beşiktaş Teknik Direktörü Vincenzo Italiano transfer açıklaması yaparak ocak ayında stoper bölgesine takviye yapmayı öncelik haline getirdiklerini dil",
-      "focusKeyword": "Vincenzo Italiano transfer açıklaması"
-    },
-    {
       "title": "İran'dan Avustralya Deniz Kuvvetleri'ne terör örgütü kararı",
       "srcTitles": [
         "İran'dan misilleme. Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti",
@@ -12741,6 +12641,108 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/hatay-antakyada-ylbas-kutlamasnda.html",
       "metaDescription": "Hatay Antakya'da yılbaşı kutlamaları sırasında havaya açılan ateş sonucu park halindeki bir otomobilin camına yorgun mermi isabet etti.",
       "focusKeyword": "yorgun mermi"
+    },
+    {
+      "title": "Otoyol ve köprü geçiş ücretlerine zam: 2027 tarifesi",
+      "srcTitles": [
+        "Otoyol ve köprü geçiş ücretlerine zam",
+        "Köprü ve otoyol geçiş ücretlerine zam: İşte 2027 yılı yeni tarifeleri",
+        "Köprü ve otoyol geçiş ücretlerine yeni yıl tarifesi"
+      ],
+      "links": [
+        "https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+        "https://www.dunya.com/foto-galeri/ekonomi/kopru-ve-otoyol-gecis-ucretlerine-zam-iste-2027-yili-yeni-tarifeleri-galeri-852813",
+        "https://www.haberturk.com/ekonomi/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-3939308"
+      ],
+      "ts": 1798788670239,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Otoyol ve köprü geçiş ücretleri 1 Ocak 2027 tarihi itibarıyla yeniden düzenlendi. Yeni tarife detayları ve araç sınıfı ücretleri haberimizde.",
+      "focusKeyword": "Otoyol ve köprü geçiş ücretleri"
+    },
+    {
+      "title": "Akaryakıtta Yeni Yıl Tarifesi: Benzine Zam, Motorine İndirim",
+      "srcTitles": [
+        "Akaryakıtta yeni yılın ilk fiyat değişikliği: Benzine zam, motorine indirim geldi",
+        "Akaryakıtta tabela değişti! Motorine indirim, benzine zam"
+      ],
+      "links": [
+        "https://www.haberler.com/haberler/akaryakitta-yeni-yilin-ilk-fiyat-degisikligi-20581957-haberi/",
+        "https://www.dunya.com/enerji/akaryakitta-tabela-degisti-motorine-indirim-benzine-zam-haberi-852824"
+      ],
+      "ts": 1798788681046,
+      "score": 95,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/akaryaktta-yeni-yl-tarifesi-benzine-zam.html",
+      "metaDescription": "Yeni yılın ilk gününde akaryakıt fiyatları değişti. Benzine zam yapılırken motorin litre fiyatı düştü, ÖTV artışından vazgeçildi.",
+      "focusKeyword": "akaryakıt fiyatları"
+    },
+    {
+      "title": "Anthropic'ten veri gizliliği skandalı sonrası resmi özür",
+      "srcTitles": [
+        "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi",
+        "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi-968737.html",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi/4177689"
+      ],
+      "ts": 1798788689900,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/anthropicten-veri-gizliligi-skandal.html",
+      "metaDescription": "Yapay zeka şirketi Anthropic, sistemlerinde tespit edilen veri koruma ve dolandırıcılık hataları nedeniyle özür diledi, veri politikalarını yeniliyor.",
+      "focusKeyword": "Anthropic"
+    },
+    {
+      "title": "Emel Sayın'dan Tarık Akan İtirafı: 4 Yıllık Aşk",
+      "srcTitles": [
+        "Emel Sayın'dan Tarık Akan itirafı",
+        "Emel Sayın'dan yıllar sonra Tarık Akan itirafı! Vefatından bir gün önce bakın ne söylemiş"
+      ],
+      "links": [
+        "https://www.haberturk.com/magazin/foto/emel-sayin-gercek-bir-askti-3939298",
+        "https://www.sabah.com.tr/magazin/emel-sayindan-yillar-sonra-tarik-akan-itirafi-vefatindan-bir-gun-once-bakin-ne-soylemis-7734121"
+      ],
+      "ts": 1798788699255,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Magazin",
+      "url": "https://haberkadraji.blogspot.com/2026/12/emel-sayndan-tark-akan-itiraf-4-yllk-ask.html",
+      "metaDescription": "Emel Sayın merhum oyuncu Tarık Akan ile 4 süren ilişkisini, ayrılık nedenini ve vefatından önceki son telefon görüşmesini anlattı.",
+      "focusKeyword": "Emel Sayın"
+    },
+    {
+      "title": "Kanada'dan ABD'nin gümrük vergisi artışı kararna tepki",
+      "srcTitles": [
+        "Kanada Başbakanı Carney, ABD'nin gümrük vergisi artışının hiçbir haklı gerekçesi olmadığını belirtti",
+        "Kanada Başbakanı Carney, ABD'nin gümrük vergisi artışının hiçbir haklı gerekçesi olmadığını belirtti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/kanada-basbakani-carney-abdnin-gumruk-vergisi-artisinin-hicbir-hakli-gerekcesi-olmadigini-belirtti-968735.html",
+        "https://www.aa.com.tr/tr/dunya/kanada-basbakani-carney-abdnin-gumruk-vergisi-artisinin-hicbir-hakli-gerekcesi-olmadigini-belirtti/4177667"
+      ],
+      "ts": 1798788716474,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2026/12/kanadadan-abdnin-gumruk-vergisi-arts.html",
+      "metaDescription": "Kanada Başbakanı Mark Carney, ABD'nin binek araçlara yönelik gümrük vergisini yüzde 35'e çıkarma kararının gerekçesiz olduğunu belirtti.",
+      "focusKeyword": "gümrük vergisi"
     }
   ],
   "skipped": [
