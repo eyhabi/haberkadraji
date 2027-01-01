@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "title": "Yiyecek ve İçecek Sektöründe 27 Teşebbüse Rekabet Soruşturması",
-      "srcTitles": [
-        "Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması",
-        "Yiyecek ve içecek sektörüne rekabet soruşturması"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html",
-        "https://www.bloomberght.com/yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi-3798984"
-      ],
-      "ts": 1798281078511,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/yiyecek-ve-icecek-sektorunde-27.html",
-      "metaDescription": "Rekabet Kurulu yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında franchise ve fiyatlandırma iddialarıyla kapsamlı soruşturma başlatt",
-      "focusKeyword": "yiyecek ve içecek sektöründe 27 teşebbüse rekabet soruşturması"
-    },
-    {
-      "title": "Endonezya'dan S-400 Açıklaması: Satın Alma İddiaları Yalanlandı",
-      "srcTitles": [
-        "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı",
-        "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı"
-      ],
-      "links": [
-        "https://www.haberler.com/dunya/endonezya-turkiye-den-s-400-hava-savunma-sistemi-20563877-haberi/",
-        "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss"
-      ],
-      "ts": 1798281084045,
-      "score": 95,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-acklamas-satn-alma.html",
-      "metaDescription": "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alacağı yönündeki iddiaları yalanladı. Devre ilişkin haberlerin gerçeği yansıtmadığı duyuruldu",
-      "focusKeyword": "S-400 hava savunma sistemi"
-    },
-    {
-      "title": "Endonezya'dan S-400 yalanlaması: Sevkiyat iddiası reddedildi",
-      "srcTitles": [
-        "Endonezya S-400 iddialarını yalanladı",
-        "Endonezya, Türkiye'den S-400 alacağı iddialarını bir kez daha yalanladı"
-      ],
-      "links": [
-        "https://www.dunya.com/dunya/endonezya-s-400-iddialarini-yalanladi-haberi-852281",
-        "https://tr.euronews.com/2026/12/26/endonezya-turkiyeden-s-400-alacagi-iddialarini-bir-kez-daha-yalanladi"
-      ],
-      "ts": 1798281089179,
-      "score": 85,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/endonezyadan-s-400-yalanlamas-sevkiyat.html",
-      "metaDescription": "Endonezya Savunma Bakanlığı, Türkiye'nin elindeki S-400 hava savunma sistemlerinin ülkeye devredileceği yönündeki haberleri yalanladı.",
-      "focusKeyword": "S-400"
-    },
-    {
       "title": "Süper Lig gol raporu açıklandı: Zirvede Gift Orban var",
       "srcTitles": [
         "Süper Lig'in gol raporu!",
@@ -12701,6 +12641,68 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Ukrayna'da yılbaşı ateşkesi ihlali sonucu 6 sivil hayatını kaybetti. Genelkurmay Başkanlığı Rus ordusunun binlerce kez ihlal yaptığını duyurdu.",
       "focusKeyword": "yılbaşı ateşkesi ihlali"
+    },
+    {
+      "title": "Mehmet Şimşek'ten 2027 Ekonomi Öncelikleri Açıklaması",
+      "srcTitles": [
+        "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz",
+        "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-3519790",
+        "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html"
+      ],
+      "ts": 1798810272439,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/mehmet-simsekten-2027-ekonomi.html",
+      "metaDescription": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı ekonomi önceliklerini açıkladı. Emeklilerin alım gücü ve gençlerin istihdamı artırılacak.",
+      "focusKeyword": "Mehmet Şimşek"
+    },
+    {
+      "title": "Hind Receb'in Annesi Visam Galata'da Filistin İçin Ses Verdi",
+      "srcTitles": [
+        "İsrail askerlerince öldürülen Hind Receb'in annesi Visam, Galata'da Gazze'deki annelerle çocukların sesi oldu",
+        "İsrail askerlerince öldürülen Hind Receb'in annesi Visam, Galata'da Gazze'deki annelerle çocukların sesi oldu"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/israil-askerlerince-oldurulen-hind-recebin-annesi-visam-galatada-gazzedeki-annelerle-cocuklarin-sesi-oldu-43434576",
+        "https://www.aa.com.tr/tr/gundem/israil-askerlerince-oldurulen-hind-recebin-annesi-visam-galatada-gazzedeki-annelerle-cocuklarin-sesi-oldu/4178052"
+      ],
+      "ts": 1798810291104,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail'in Gazze'de öldürdüğü 6 yaşındaki Hind Receb'in annesi Visam, İstanbul Galata Köprüsü'ndeki eylemde dünya halklarına çağrıda bulundu.",
+      "focusKeyword": "Hind Receb'in annesi Visam"
+    },
+    {
+      "title": "Basketbol Süper Ligi'nde Yılın İlk Derbisi Heyecanı",
+      "srcTitles": [
+        "Basketbol Süper Ligi'nde yılın ilk derbisi yarın oynanacak",
+        "Basketbol Süper Ligi'nde yılın ilk derbisi yarın oynanacak",
+        "Basketbol Süper Ligi'nde 14. haftanın perdesi yarın açılacak"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/basketbol-super-ligi-nde-yilin-ilk-derbisi-yarin-oynanacak-2569845",
+        "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-yilin-ilk-derbisi-yarin-oynanacak/4177989",
+        "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-14-haftanin-perdesi-yarin-acilacak/4176678"
+      ],
+      "ts": 1798810301357,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye Sigorta Basketbol Süper Ligi 14. hafta mücadelesinde Fenerbahçe Tarfin ile Galatasaray MCT Technic yarın karşı karşıya geliyor.",
+      "focusKeyword": "yılın ilk derbisi"
     }
   ],
   "skipped": [
@@ -12879,7 +12881,9 @@
     "https://www.sabah.com.tr/yasam/erzurumdaki-otobus-kazasinda-hayatini-kaybeden-2-kardes-topraga-verildi-7734214",
     "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-otobus-kazasinda-hayatini-kaybetmisti-mardin-de-topraga-verildi-2569780",
     "https://www.trthaber.com/haber/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusune-geldi-968769.html",
-    "https://www.aa.com.tr/tr/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusunde-bulustu/4177872"
+    "https://www.aa.com.tr/tr/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusunde-bulustu/4177872",
+    "https://www.cnnturk.com/turkiye/bozcaada-geyikli-hattina-firtina-engeli-yarin-8-feribot-seferi-iptal-3519783",
+    "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
