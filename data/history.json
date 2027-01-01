@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Finlandiya'da Düşürülen Cisim Rus Seyir Füzesi Çıktı",
-      "srcTitles": [
-        "Finlandiya Cumhurbaşkanı Stubb, düşürülen cismin Rus seyir füzesi olduğunu doğruladı",
-        "Finlandiya: Düşürülen nesne Rus seyir füzesi"
-      ],
-      "links": [
-        "https://www.haberler.com/guncel/finlandiya-cumhurbaskani-stubb-dusurulen-cismin-20561499-haberi/",
-        "https://www.bloomberght.com/finlandiya-dusurulen-nesne-rus-seyir-fuzesi-3798890"
-      ],
-      "ts": 1798200096076,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/finlandiyada-dusurulen-cisim-rus-seyir.html",
-      "metaDescription": "Finlandiya'da düşürülen hava cisminin Rus seyir füzesi olduğu doğrulandı. Cumhurbaşkanı Stubb askeri tehdit bulunmadığını açıkladı.",
-      "focusKeyword": "Rus seyir füzesi"
-    },
-    {
       "title": "Galaxy S27 serisi sızdırıldı: Dört yeni model geliyor",
       "srcTitles": [
         "Galaxy S27 serisinin özellikleri sızdırıldı: Dört model geliyor",
@@ -12713,6 +12693,34 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Sermaye Piyasası Kurulu SPK, 2027 yılı için yeniden değerleme oranını yüzde 27,83 olarak belirlerken halka arz ve yatırım sınırlarını güncelledi.",
       "focusKeyword": "SPK"
+    },
+    {
+      "title": "İstanbul'da Gazze yürüyüşü nedeniyle yollar kapatıldı",
+      "srcTitles": [
+        "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+        "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
+        "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+        "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+        "İstanbul’da \"Büyük Filistin Yürüyüşü\" öncesinde bazı yollar trafiğe kapatıldı",
+        "İstanbul’da \"Büyük Filistin Yürüyüşü\" öncesinde bazı yollar trafiğe kapatıldı"
+      ],
+      "links": [
+        "https://www.dunya.com/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak-haberi-852811",
+        "https://www.sabah.com.tr/gundem/2027/01/01/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak",
+        "https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4177623",
+        "https://www.trthaber.com/haber/turkiye/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak-968713.html",
+        "https://www.sabah.com.tr/yasam/istanbulda-buyuk-filistin-yuruyusu-oncesinde-bazi-yollar-trafige-kapatildi-7734108",
+        "https://www.haberler.com/yerel/istanbul-da-buyuk-filistin-yuruyusu-oncesinde-bazi-20581655-haberi/"
+      ],
+      "ts": 1798781469055,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-gazze-yuruyusu-nedeniyle_01477148221.html",
+      "metaDescription": "İstanbul'da Galata Köprüsü'ndeki Gazze yürüyüşü sebebiyle Fatih ve Beyoğlu'nda kapatılan yollar, alternatif güzergahlar ve toplu ulaşım düzenlemeleri.",
+      "focusKeyword": "Gazze yürüyüşü"
     }
   ],
   "skipped": [
