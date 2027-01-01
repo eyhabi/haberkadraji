@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Galaxy S27 serisi sızdırıldı: Dört yeni model geliyor",
-      "srcTitles": [
-        "Galaxy S27 serisinin özellikleri sızdırıldı: Dört model geliyor",
-        "Samsung Galaxy S27 Serisinin Özellikleri Sızdırıldı: Dört Model Geliyor"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/galaxy-s27-serisinin-ozellikleri-sizdirildi-dort-model-geliyor--214646",
-        "https://www.webtekno.com/samsung-galaxy-s27-serisinin-ozellikleri-sizdirildi-h231236.html"
-      ],
-      "ts": 1798201890797,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/galaxy-s27-serisi-szdrld-dort-yeni.html",
-      "metaDescription": "Samsung Galaxy S27 serisinin işlemci, kamera ve ekran özellikleri sızdırıldı. Ocak sonu veya şubat başında dört yeni model tanıtılacak.",
-      "focusKeyword": "Galaxy S27 serisi"
-    },
-    {
-      "title": "AK Parti Sözcüsü Ömer Çelik'ten Suriye'deki saldırıya kınama",
-      "srcTitles": [
-        "AK Parti Sözcüsü Çelik: Suriyenin egemenliğine ve huzuruna dönük her türlü saldırının karşısındayız",
-        "AK Parti Sözcüsü Çelik: Suriye’nin huzuruna dönük her türlü saldırının karşısındayız"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-suriyenin-egemenligine-ve-huzuruna-donuk-her-turlu-saldirinin-karsisindayiz-967883.html",
-        "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-suriyenin-huzuruna-donuk-her-turlu-saldirinin-karsisindayiz-43426842"
-      ],
-      "ts": 1798201895405,
-      "score": 85,
-      "originality": 23,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "AK Parti Sözcüsü Ömer Çelik, Suriye'nin başkenti Şam'da düzenlenen bombalı terör saldırısını lanetleyerek egemenlik vurgusu yaptı.",
-      "focusKeyword": "Ömer Çelik"
-    },
-    {
-      "title": "Dışişleri Bakanlığından Şam'daki Bombalı Saldırıya Kınama",
-      "srcTitles": [
-        "Dışişleri Bakanlığı, Suriye'deki saldırıyı kınadı",
-        "Dışişleri Bakanlığı, Suriye'deki bombalı saldırıyı en güçlü şekilde kınadı"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/disisleri-bakanligi-suriye-deki-bombali-saldiriyi-en-guclu-sekilde-kinadi-3937824",
-        "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938"
-      ],
-      "ts": 1798201903396,
-      "score": 85,
-      "originality": 27,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye Dışişleri Bakanlığı, Suriye'nin başkenti Şam'da gerçekleşen ve can kayıplarına yol açan bombalı saldırıyı en güçlü şekilde kınadı.",
-      "focusKeyword": "Dışişleri Bakanlığı"
-    },
-    {
-      "title": "Ekrem İmamoğlu'nun Kişisel Verileri Yayma Davası Başladı",
-      "srcTitles": [
-        "İmamoğlu'nun kişisel verileri hukuka aykırı olarak yaymak suçundan yargılanmasına başlandı",
-        "Ekrem İmamoğlu'nun \"kişisel verileri hukuka aykırı olarak yaymak\" suçundan yargılanmasına başlandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi-967880.html",
-        "https://www.aa.com.tr/tr/gundem/ekrem-imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi/4170917"
-      ],
-      "ts": 1798201908397,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Görevden uzaklaştırılan Ekrem İmamoğlu kişisel verileri hukuka aykırı yaymak suçuyla 7 yıla kadar hapis istemiyle hâkim karşısına çıktı.",
-      "focusKeyword": "kişisel verileri hukuka aykırı olarak yaymak"
-    },
-    {
-      "title": "ABD Başkanı Trump'tan çip ihracatı kısıtlamalarına onay",
-      "srcTitles": [
-        "Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalayacağını belirtti",
-        "Trump, çip ihracatına yönelik kısıtlamaları sıkılaştıran yasa tasarısını imzalayacağını belirtti"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti-967844.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti/4170565"
-      ],
-      "ts": 1798201913435,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abd-baskan-trumptan-cip-ihracat.html",
-      "metaDescription": "ABD Başkanı Donald Trump, çip sektörü ve iki ülke ilişkilerine dair çekincelere rağmen çip ihracatı kısıtlamalarını imzalayacağını duyurdu.",
-      "focusKeyword": "çip ihracatı"
-    },
-    {
       "title": "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı",
       "srcTitles": [
         "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı",
@@ -12721,6 +12621,120 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-gazze-yuruyusu-nedeniyle_01477148221.html",
       "metaDescription": "İstanbul'da Galata Köprüsü'ndeki Gazze yürüyüşü sebebiyle Fatih ve Beyoğlu'nda kapatılan yollar, alternatif güzergahlar ve toplu ulaşım düzenlemeleri.",
       "focusKeyword": "Gazze yürüyüşü"
+    },
+    {
+      "title": "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu seçildi",
+      "srcTitles": [
+        "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu oldu",
+        "Alperen Şengün, NBA’de yılın en iyi Avrupalı oyuncusu",
+        "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu!",
+        "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu oldu"
+      ],
+      "links": [
+        "https://www.dunya.com/spor/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-oldu-haberi-852814",
+        "https://www.cnnturk.com/spor/basketbol/alperen-sengun-nbade-yilin-en-iyi-avrupali-oyuncusu-3518069",
+        "https://www.hurriyet.com.tr/sporarena/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-43433636",
+        "https://www.aa.com.tr/tr/spor/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-oldu/4177295"
+      ],
+      "ts": 1798783277065,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/alperen-sengun-nbade-2026-ylnn-en-iyi.html",
+      "metaDescription": "Millî basketbolcu Alperen Şengün, FIBA tarafından 2026 yılının en iyi Avrupalı oyuncusu seçilerek kariyerinde önemli bir başarıya imza attı.",
+      "focusKeyword": "en iyi Avrupalı oyuncu"
+    },
+    {
+      "title": "ABD'nin Virginia Eyaletinde Siber Tehdit Nedeniyle OHAL İlan Edildi",
+      "srcTitles": [
+        "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+        "ABD'nin Virginia eyaletinde olağanüstü hal ilan edildi",
+        "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+        "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190",
+        "https://www.haberturk.com/dunya/abd-nin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-3939291",
+        "https://www.trthaber.com/haber/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-968686.html",
+        "https://www.aa.com.tr/tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi/4177398"
+      ],
+      "ts": 1798783285490,
+      "score": 80,
+      "originality": 22,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin Virginia eyaletinde artan siber tehditler ve kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi.",
+      "focusKeyword": "siber tehditler"
+    },
+    {
+      "title": "BDDK'den Kapital Faktoring'in faaliyet iznine iptal kararı",
+      "srcTitles": [
+        "BDDK, Kapital Faktoringin faaliyet iznini iptal etti",
+        "BDDK, Kapital Faktoringin faaliyet iznini iptal etti",
+        "BDDK, Kapital Faktoring'in faaliyet iznini iptal etti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-968698.html",
+        "https://www.dunya.com/sirketler/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-haberi-852805",
+        "https://www.bloomberght.com/bddk-kapital-faktoring-in-faaliyet-iznini-iptal-etti-3799409"
+      ],
+      "ts": 1798783294381,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2026/12/bddkden-kapital-faktoringin-faaliyet.html",
+      "metaDescription": "Bankacılık Düzenleme ve Denetleme Kurulu, Kapital Faktoring AŞ'nin faaliyet iznini şirketin kendi talebi doğrultusunda iptal etti.",
+      "focusKeyword": "Kapital Faktoring"
+    },
+    {
+      "title": "ABD, İran Bağlantılı 475 Milyon Dolarlık Dijital Varlığa El Koydu",
+      "srcTitles": [
+        "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+        "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
+        "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu"
+      ],
+      "links": [
+        "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407",
+        "https://www.trthaber.com/haber/dunya/abd-2026da-iranla-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-968678.html",
+        "https://www.aa.com.tr/tr/ekonomi/abd-2026da-iranla-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu/4177324"
+      ],
+      "ts": 1798783304908,
+      "score": 80,
+      "originality": 25,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Merkez Kuvvetler Komutanlığı, 2026'da İran bağlantılı yaklaşık 475 milyon dolarlık dijital varlığa el konulduğunu ve mağdurlara dağıtılacağını açı",
+      "focusKeyword": "dijital varlığa el koydu"
+    },
+    {
+      "title": "2027 IMEI kayıt ücreti ve yurt dışı çıkış harcı ne kadar",
+      "srcTitles": [
+        "Yurt dışı çıkış harcı 2027'de 1.590 TL oldu",
+        "Resmi Gazete'de yayımlandı: 2027'de IMEI, MTV ve yurt dışı çıkış harcı ne kadar oldu?",
+        "2027'de yeni ücretler yürürlüğe giriyor: Yurt dışına çıkış harcı bin 590 TL oldu"
+      ],
+      "links": [
+        "https://shiftdelete.net/yurt-disi-cikis-harci-2027",
+        "https://www.donanimhaber.com/2027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu--214911",
+        "https://anlatilaninotesi.com.tr/20261231/2027de-yeni-ucretler-yururluge-giriyor-yurt-disina-cikis-harci-bin-590-tl-oldu-1111445833.html"
+      ],
+      "ts": 1798783316464,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2026/12/2027-imei-kayt-ucreti-ve-yurt-ds-cks.html",
+      "metaDescription": "1 Ocak 2027 itibarıyla Resmi Gazete'de yayımlanan kararla IMEI kayıt ücreti, yurt dışı çıkış harcı, MTV ve pasaport ücretleri yeniden belirlendi.",
+      "focusKeyword": "IMEI kayıt ücreti"
     }
   ],
   "skipped": [
