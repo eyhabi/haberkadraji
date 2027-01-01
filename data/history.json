@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Uluslararası aranan Sergey Magin Antalya'da yakalandı",
-      "srcTitles": [
-        "Rusya'nın difüzyon mesajıyla uluslararası aranan Sergey Magin Antalya'da yakalandı",
-        "Uluslararası aranıyordu! Rusya tarafından difüzyon mesajıyla aranan Sergey Magin Antalya’da yakalandı"
-      ],
-      "links": [
-        "https://www.haberler.com/3-sayfa/rusya-nin-difuzyon-mesajiyla-uluslararasi-aranan-20563469-haberi/",
-        "https://www.sabah.com.tr/yasam/uluslararasi-araniyordu-rusya-tarafindan-difuzyon-mesajiyla-aranan-sergey-magin-antalyada-yakalandi-7729957"
-      ],
-      "ts": 1798273879717,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/uluslararas-aranan-sergey-magin.html",
-      "metaDescription": "Rusya'nın difüzyon mesajıyla uluslararası düzeyde aradığı Sergey Magin, Antalya'da düzenlenen operasyonla yakalanarak gözaltına alındı.",
-      "focusKeyword": "Sergey Magin"
-    },
-    {
-      "title": "ABD'de Yapay Zeka Talebi Veri Merkezlerinin Enerjisini Artırıyor",
-      "srcTitles": [
-        "ABD'deki yapay zeka talebi veri merkezlerinin su ve enerji ihtiyacını artırıyor",
-        "ABD'deki yapay zeka talebi veri merkezlerinin su ve enerji ihtiyacını artırıyor"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor-967960.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor/4171528"
-      ],
-      "ts": 1798273886149,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/abdde-yapay-zeka-talebi-veri.html",
-      "metaDescription": "ABD'de yapay zeka talebinin artması veri merkezlerinin elektrik ve su tüketimini yükseltirken, 2030 tahminleri dikkat çekiyor.",
-      "focusKeyword": "yapay zeka talebi"
-    },
-    {
-      "title": "Ford Otosan Üst Yönetiminde Yeni Dönem Başlıyor",
-      "srcTitles": [
-        "Ford Otosan'da üst yönetim değişti",
-        "Ford Otosan'da üst yönetim değişikliği"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/ford-otosan-da-ust-yonetim-degisti-3937939",
-        "https://www.bloomberght.com/ford-otosan-da-ust-yonetim-degisikligi-3798976"
-      ],
-      "ts": 1798273891322,
-      "score": 100,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ford-otosan-ust-yonetiminde-yeni-donem.html",
-      "metaDescription": "Ford Otosan üst yönetiminde gerçekleşen yeni görevlendirmeler kapsamında Soner Arıcı ve Emine Coşkun yeni rollerini devralıyor.",
-      "focusKeyword": "Ford Otosan üst yönetim"
-    },
-    {
-      "title": "İçme Suyu Arıtma Tesislerini İşletecek Personele Sertifika Şartı",
-      "srcTitles": [
-        "İçme suyu arıtma tesislerini işletecek personele sertifika verilecek",
-        "İçme suyu arıtma tesislerini işletecek personele sertifika verilecek"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek-967953.html",
-        "https://www.aa.com.tr/tr/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek/4171470"
-      ],
-      "ts": 1798273897216,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/icme-suyu-artma-tesislerini-isletecek.html",
-      "metaDescription": "İçme suyu arıtma tesislerini işletecek personelin eğitimi ve sertifikalandırılmasına yönelik usul ve esaslar Resmi Gazete'de yayımlandı.",
-      "focusKeyword": "İçme suyu arıtma tesislerini işletecek personele sertifika"
-    },
-    {
-      "title": "DEATHLOOP, Epic Games Store'da ücretsiz olarak sunuldu",
-      "srcTitles": [
-        "Sonunda büyük oyun: DEATHLOOP, Epic Games'te ücretsiz oldu!",
-        "DEATHLOOP Epic Games'te ücretsiz oldu"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/steam-de-1-800-tl-ye-satilan-oyun-epic-games-te-ucretsiz--214678",
-        "https://shiftdelete.net/deathloop-epic-games-ucretsiz"
-      ],
-      "ts": 1798273911056,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/deathloop-epic-games-storeda-ucretsiz.html",
-      "metaDescription": "DEATHLOOP oyunu Epic Games Store üzerinde yılbaşı kampanyası kapsamında ücretsiz oldu. Teklif 24 saat süreyle geçerlidir.",
-      "focusKeyword": "DEATHLOOP"
-    },
-    {
       "title": "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
       "srcTitles": [
         "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
@@ -12707,6 +12607,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İsrail'in 2026 yılında Gazze ve Batı Şeria'da gerçekleştirdiği saldırılarda hayatını kaybeden Filistinli sayısı açıklandı.",
       "focusKeyword": "İsrail'in 2026 saldırıları"
+    },
+    {
+      "title": "İran'dan Trump'ın Küba'ya İHA ve silah iddialarına yalanlama",
+      "srcTitles": [
+        "İran'dan Trump’ın \"Küba'ya silah sevkiyatı\" iddialarına yalanlama",
+        "İran, Küba'ya İHA ve silah sevkiyatı iddiasını yalanladı",
+        "İran, Küba'ya İHA ve silah sevkiyatı iddiasını yalanladı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/irandan-trumpin-kubaya-silah-sevkiyati-iddialarina-yalanlama-3519693",
+        "https://www.aa.com.tr/tr/dunya/iran-kubaya-iha-ve-silah-sevkiyati-iddiasini-yalanladi/4177609",
+        "https://www.sabah.com.tr/dunya/iran-kubaya-iha-ve-silah-sevkiyati-iddiasini-yalanladi-7734071"
+      ],
+      "ts": 1798803076919,
+      "score": 80,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran, ABD Başkanı Trump'ın Küba'nın İran'dan insansız hava aracı ve savunma silahı aldığı iddialarını tamamen yalanladı.",
+      "focusKeyword": "İHA ve silah iddiaları"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan Rize Sahil Camii'nde cuma namazı kıldı",
+      "srcTitles": [
+        "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+        "Cuma namazını Rize Sahil Camii'nde kıldı",
+        "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/baskan-erdogan-cuma-namazini-rize-sahil-camiinde-kildi-baba-ocaginda-sevgi-seli-7734245",
+        "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-cuma-namazini-rize-sahil-camii-nde-kildi-3939404",
+        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-cuma-namazi-icin-sahil-camiine-geldi-43434404"
+      ],
+      "ts": 1798803083807,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/cumhurbaskan-erdogan-rize-sahil.html",
+      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan yeni yıl tatilini geçirdiği memleketi Rize'de Sahil Camii'nde cuma namazını kıldı ve Valiliğe geçti.",
+      "focusKeyword": "Rize Sahil Camii"
+    },
+    {
+      "title": "Çubuklu-İstinye Arabalı Vapur Hattı Seferleri Başlıyor",
+      "srcTitles": [
+        "Çubuklu-İstinye Arabalı Vapur Hattı yeniden hizmete başlıyor",
+        "Çubuklu-İstinye arabalı vapur seferleri yeniden başlıyor"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270101/cubuklu-istinye-arabali-vapur-hatti-yeniden-hizmete-basliyor-1111460311.html",
+        "https://www.dunya.com/gundem/cubuklu-istinye-arabali-vapur-seferleri-yeniden-basliyor-haberi-852849"
+      ],
+      "ts": 1798803094656,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/cubuklu-istinye-arabal-vapur-hatt.html",
+      "metaDescription": "Çubuklu-İstinye Arabalı Vapur Hattı seferleri önümüzdeki hafta yeniden başlıyor. Ulaşım ve trafik yoğunluğundaki son gelişmeler detaylarıyla haberimiz",
+      "focusKeyword": "Çubuklu-İstinye Arabalı Vapur Hattı"
+    },
+    {
+      "title": "İngiltere'de ömür boyu sigara yasağı yürürlüğe girdi",
+      "srcTitles": [
+        "İngiltere'de 18 yaş altı için ömür boyu sigara yasağı yürürlüğe girdi",
+        "İngiltere'de 18 yaş altı için ömür boyu sigara yasağı başladı"
+      ],
+      "links": [
+        "https://www.bbc.com/turkce/articles/c6233m8l4mpxo?at_medium=RSS&at_campaign=rss",
+        "https://www.trthaber.com/haber/dunya/ingilterede-18-yas-alti-icin-omur-boyu-sigara-yasagi-basladi-968719.html"
+      ],
+      "ts": 1798803101469,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/ingilterede-omur-boyu-sigara-yasag.html",
+      "metaDescription": "İngiltere'de 1 Ocak 2009 ve sonrasında doğanlar için ömür boyu sigara yasağı yürürlüğe girdi. Yeni uygulama ile sigarasız nesil hedefleniyor.",
+      "focusKeyword": "ömür boyu sigara yasağı"
+    },
+    {
+      "title": "İzmir Bornova'da kaçakçılık operasyonu: Parmak maymun ele geçirildi",
+      "srcTitles": [
+        "İzmir'de kaçakçılık operasyonunda parmak maymun ele geçirildi",
+        "İzmir'de kaçak hayvan ticaretine operasyon! Bir parmak maymunu ele geçirildi"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/izmirde-kacakcilik-operasyonunda-parmak-maymun-ele-gecirildi-43434475",
+        "https://www.sabah.com.tr/yasam/izmirde-kacak-hayvan-ticaretine-operasyon-bir-parmak-maymunu-ele-gecirildi-7734225"
+      ],
+      "ts": 1798803107461,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/izmir-bornovada-kacakclk-operasyonu.html",
+      "metaDescription": "İzmir Bornova'da düzenlenen kaçakçılık operasyonunda CITES korumasındaki parmak maymun ele geçirildi, 1 şüpheliye adli işlem yapıldı.",
+      "focusKeyword": "parmak maymun"
     }
   ],
   "skipped": [
