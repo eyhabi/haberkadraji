@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Alihan Kuriş Suç Örgütü Operasyonunda 14 Şüpheli Tutuklandı",
-      "srcTitles": [
-        "Alihan Kuriş örgütüne operasyon. 14 şüpheli tutuklandı",
-        "14 ilde Alihan Kuriş suç örgütüne operasyon: 14 şüpheli tutuklandı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/alihan-kuris-orgutune-operasyon-14-supheli-tutuklandi-1757253",
-        "https://www.trthaber.com/haber/gundem/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi-967924.html"
-      ],
-      "ts": 1798281806535,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/alihan-kuris-suc-orgutu-operasyonunda.html",
-      "metaDescription": "Alihan Kuriş suç örgütü soruşturması kapsamında 14 ilde düzenlenen operasyonlarda gözaltına alınan 26 kişiden 14'ü tutuklanarak cezaevine gönderildi.",
-      "focusKeyword": "Alihan Kuriş suç örgütü"
-    },
-    {
-      "title": "Irak'ın Babil Vilayetindeki Patlamada 5 Kişi Yaşamını Yitirdi",
-      "srcTitles": [
-        "Irak’ta yeni saldırı bilmecesi: 5 ölü",
-        "Irak'ta Ketaib Hizbullah'a saldırı: 5 ölü"
-      ],
-      "links": [
-        "https://www.cnnturk.com/video/dunya/irakta-yeni-saldiri-bilmecesi-5-olu-3513369",
-        "https://www.haberturk.com/dunya/son-dakika-irak-ta-ketaib-hizbullah-a-saldiri-5-olu-3937654"
-      ],
-      "ts": 1798281810205,
-      "score": 80,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Irak'ın Babil vilayetinde iki kamyonette meydana gelen patlama sonucu 5 kişi hayatını kaybetti. Bölgedeki saldırı iddiaları belirsizliğini koruyor.",
-      "focusKeyword": "Babil vilayetinde iki kamyonette meydana gelen patlama"
-    },
-    {
-      "title": "Batı Şeria'da Filistinlilere saldırı: Çiftçi darbedildi",
-      "srcTitles": [
-        "İşgalci İsrailliler Batı Şeria'da Filistinlilere saldırdı",
-        "Filistin topraklarını gasbeden İsrailliler Batı Şeria'da Filistinlilere saldırdı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bati-seriada-filistinlilere-saldirdi-967923.html",
-        "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-saldirdi/4171323"
-      ],
-      "ts": 1798281841207,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İşgal altındaki Batı Şeria'da Filistinlilere saldırı düzenleyen İsrailliler bir çiftçiyi yaraladı, ordunun Nablus baskınında gazdan etkilenenler oldu.",
-      "focusKeyword": "Batı Şeria'da Filistinlilere saldırı"
-    },
-    {
-      "title": "Bakan Ömer Bolat: AB ile Ticaret Ortaklığı Korunacak",
-      "srcTitles": [
-        "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
-        "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html",
-        "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264"
-      ],
-      "ts": 1798281883036,
-      "score": 85,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-omer-bolat-ab-ile-ticaret-ortaklg.html",
-      "metaDescription": "Ticaret Bakanı Ömer Bolat, AB ile ticaret ortaklığı ve güçlü entegrasyonun devam etmesi için gerekli adımların atılacağını belirtti.",
-      "focusKeyword": "AB ile ticaret ortaklığı"
-    },
-    {
-      "title": "TÜGİAD'dan AB'ye Made with Europe Stratejisi Çağrısı",
-      "srcTitles": [
-        "TÜGİAD'dan AB'ye \"Made with Europe\" çağrısı",
-        "TÜGİAD'dan AB'ye \"Made with Europe\" çağrısı",
-        "TÜGİAD'dan AB'ye \"Made in Europe\" yerine \"Made with Europe\" çağrısı"
-      ],
-      "links": [
-        "https://www.bloomberght.com/tugiad-dan-ab-ye-made-with-europe-cagrisi-3798989",
-        "https://www.haberturk.com/ekonomi/tugiad-dan-ab-ye-made-in-europe-yerine-made-with-europe-cagrisi-3938004",
-        "https://www.aa.com.tr/tr/ekonomi/tugiaddan-abye-made-in-europe-yerine-made-with-europe-cagrisi/4171645"
-      ],
-      "ts": 1798282886359,
-      "score": 100,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/tugiaddan-abye-made-with-europe.html",
-      "metaDescription": "Türkiye Genç İş İnsanları Derneği Başkanı Aykut Çakmaklı, Avrupa Birliği'ne Made with Europe çağrısında bulunarak ortak üretim vurgusu yaptı.",
-      "focusKeyword": "Made with Europe"
-    },
-    {
       "title": "Cumhurbaşkanı Erdoğan: İzmir'i aklımızdan çıkarmadık",
       "srcTitles": [
         "Cumhurbaşkanı Erdoğan: İzmir'i kalbimizden hiçbir zaman çıkarmadık",
@@ -12703,6 +12601,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerinin kararlılıkla süreceğini belirtti.",
       "focusKeyword": "petrol ve doğal gaz aramaları"
+    },
+    {
+      "title": "Paris Saint-Germain'den Kenan Yıldız'a dev transfer teklifi",
+      "srcTitles": [
+        "PSG'den Kenan Yıldız'a dev teklif hazırlığı",
+        "PSG'den Kenan'a dev teklif!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/psg-den-kenan-yildiz-a-dev-teklif-hazirligi-2569878",
+        "https://www.haberturk.com/spor/foto/psg-den-kenan-yildiz-a-dev-teklif-3939402"
+      ],
+      "ts": 1798813879881,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/paris-saint-germainden-kenan-yldza-dev.html",
+      "metaDescription": "Paris Saint-Germain, Juventus forması giyen milli futbolcu Kenan Yıldız için yıllık 10 milyon Euro maaş ve imza bonusu içeren teklif hazırlıyor.",
+      "focusKeyword": "Kenan Yıldız"
+    },
+    {
+      "title": "Diyanet İşleri Başkanlığının Stratejik Planı güncellendi",
+      "srcTitles": [
+        "Diyanet İşleri Başkanlığının Stratejik Planı güncellendi",
+        "Diyanet İşleri Başkanlığının 2024-2028 Stratejik Planı güncellendi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/diyanet-isleri-baskanliginin-stratejik-plani-guncellendi-968799.html",
+        "https://www.aa.com.tr/tr/gundem/diyanet-isleri-baskanliginin-2024-2028-stratejik-plani-guncellendi/4178086"
+      ],
+      "ts": 1798813888973,
+      "score": 80,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Diyanet İşleri Başkanlığı 2024-2028 Stratejik Planı'nı güncelledi. Din hizmetlerinin niteliği artırılacak ve istismarla mücadele edilecek.",
+      "focusKeyword": "Diyanet İşleri Başkanlığının Stratejik Planı"
+    },
+    {
+      "title": "Çin'den ABD'nin Saldırdığı Küba'ya Elektrik Desteği",
+      "srcTitles": [
+        "Çin'den Küba'ya elektrik desteği",
+        "Çin'den ABD'nin saldırdığı Küba'ya elektrik desteği"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/cinden-kubaya-elektrik-destegi-43434627",
+        "https://www.dunya.com/dunya/cinden-abdnin-saldirdigi-kubaya-elektrik-destegi-haberi-852865"
+      ],
+      "ts": 1798813897168,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çin, ABD'nin askeri saldırısı ve abluka altındaki Küba'ya elektrik yardımının süreceğini duyurdu. Havana'da yeni enerji depolama ünitesi devreye alınd",
+      "focusKeyword": "Küba'ya elektrik desteği"
+    },
+    {
+      "title": "Ismail Jakobs'tan Joe Willock'a Galatasaray'a gel çağrısı",
+      "srcTitles": [
+        "Ismail Jakobs'tan Beşiktaş'ın gündemindeki Willock'a çağrı: 'Galatasaray'a gel'",
+        "Jakobs'tan Willock'a çağrı: Galatasaray'a gel!"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/ismail-jakobs-tan-besiktas-in-gundemindeki-willock-a-cagri-galatasaray-a-gel-2569875",
+        "https://www.haberturk.com/spor/ismail-jakobs-tan-joe-willock-a-cagri-galatasaray-a-gel-3939449"
+      ],
+      "ts": 1798813905318,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/ismail-jakobstan-joe-willocka.html",
+      "metaDescription": "Galatasaraylı futbolcu Ismail Jakobs, Beşiktaş'ın transfer gündemindeki Joe Willock'un paylaşımına sarı-kırmızılı takıma gelmesi için yorum yaptı.",
+      "focusKeyword": "Ismail Jakobs"
+    },
+    {
+      "title": "Filistinli alimlerden Galata Köprüsü'ndeki dayanışmaya övgü",
+      "srcTitles": [
+        "Filistinli alimlerden Galata Köprüsü'ndeki dayanışmaya övgü",
+        "Filistinli alimlerden Galata Köprüsü'ndeki dayanışmaya övgü, Arap ve İslam ülkelerine ortak adım çağrısı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/turkiye/filistinli-alimlerden-galata-koprusundeki-dayanismaya-ovgu-968798.html",
+        "https://www.aa.com.tr/tr/gundem/filistinli-alimlerden-galata-koprusundeki-dayanismaya-ovgu-arap-ve-islam-ulkelerine-ortak-adim-cagrisi/4178056"
+      ],
+      "ts": 1798813930425,
+      "score": 80,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul'da Galata Köprüsü'ndeki Filistin'e destek eylemine katılan alimler, Türk halkının dayanışmasını övdü ve İslam ülkelerine birlik çağrısı yaptı",
+      "focusKeyword": "Galata Köprüsü'ndeki Filistin'e destek eylemi"
     }
   ],
   "skipped": [
