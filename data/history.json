@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Mal varlıkları donduruldu kararı Resmi Gazete'de yayımlandı",
-      "srcTitles": [
-        "Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu",
-        "Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu",
-        "Terörle mücadele kapsamında bazı kişilerin mal varlıkları dondurulurken bazılarına yönelik karar kaldırıldı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-donduruldu-1757297",
-        "https://www.hurriyet.com.tr/gundem/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-donduruldu-43427489",
-        "https://www.aa.com.tr/tr/gundem/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-dondurulurken-bazilarina-yonelik-karar-kaldirildi/4171469"
-      ],
-      "ts": 1798268485603,
-      "score": 75,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Terörle mücadele kapsamında Hazine ve Maliye Bakanlığı kararıyla mal varlıkları donduruldu. Resmi Gazete'de yayımlanan kararın detayları haberimizde.",
-      "focusKeyword": "mal varlıkları donduruldu"
-    },
-    {
-      "title": "ABD donanma gemisinin Küba'ya seyrettiği iddiası gündemde",
-      "srcTitles": [
-        "ABD donanmasına ait savaş gemisinin 24 Aralık'ta Küba'ya doğru seyrettiği iddiası",
-        "ABD donanmasına ait savaş gemisinin 24 Aralık'ta Küba'ya doğru seyrettiği öne sürüldü",
-        "ABD donanmasına ait savaş gemisinin 24 Aralık'ta Küba'ya doğru seyrettiği iddiası"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/abd-donanmasina-ait-savas-gemisinin-24-aralikta-kubaya-dogru-seyrettigi-iddiasi-967949.html",
-        "https://www.haberler.com/guncel/abd-donanmasina-ait-savas-gemisinin-24-aralik-ta-20562927-haberi/",
-        "https://www.aa.com.tr/tr/dunya/abd-donanmasina-ait-savas-gemisinin-24-aralikta-kubaya-dogru-seyrettigi-iddiasi/4171482"
-      ],
-      "ts": 1798268492382,
-      "score": 80,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD donanmasına ait bir savaş gemisinin 24 Aralık'ta Küba'ya doğru seyrettiği iddia edildi. Gelişmeler ve resmi açıklamalar haberimizde.",
-      "focusKeyword": "ABD donanmasına ait savaş gemisinin 24 Aralık'ta Küba'ya doğru seyrettiği iddiası"
-    },
-    {
-      "title": "Nijerya'da difteri salgını: Kano'da 118 kişi hayatını kaybetti",
-      "srcTitles": [
-        "Nijerya'nın Kano eyaletinde difteri nedeniyle 118 kişi hayatını kaybetti",
-        "Nijerya'da difteri salgını: Kano eyaletinde 118 kişi hayatını kaybetti",
-        "Nijerya'da difteri nedeniyle 118 kişi hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/nijeryanin-kano-eyaletinde-difteri-nedeniyle-118-kisi-hayatini-kaybetti/4171457",
-        "https://www.sabah.com.tr/dunya/nijeryada-difteri-salgini-kano-eyaletinde-118-kisi-hayatini-kaybetti-7729842",
-        "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html"
-      ],
-      "ts": 1798268525354,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Nijerya'da difteri salgını nedeniyle Kano eyaletinde 118 kişi hayatını kaybetti. Sağlık yetkilileri ve doktorlar aşılama için acil müdahale çağrısı ya",
-      "focusKeyword": "Nijerya'da difteri salgını"
-    },
-    {
-      "title": "Türkiye'den Kongo Demokratik Cumhuriyeti'ne Sel Taziyesi",
-      "srcTitles": [
-        "Dışişleri Bakanlığından Kongo Demokratik Cumhuriyeti için taziye mesajı!",
-        "Türkiye'den Kongo Demokratik Cumhuriyeti'ne taziye mesajı",
-        "Kongo DC'ye taziye mesajı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/disisleri-bakanligindan-kongo-demokratik-cumhuriyeti-icin-taziye-mesaji-3513389",
-        "https://www.trthaber.com/haber/gundem/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji-967912.html",
-        "https://www.haberturk.com/dunya/disisleri-bakanligi-kinsasa-daki-sellerde-hayatini-kaybedenler-icin-taziye-mesaji-yayimladi-3937886"
-      ],
-      "ts": 1798268621282,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkiyeden-kongo-demokratik.html",
-      "metaDescription": "Türkiye, Kongo Demokratik Cumhuriyeti'nin başkenti Kinşasa'da meydana gelen ve 115 kişinin ölümüne yol açan sel felaketi için taziye mesajı yayımladı.",
-      "focusKeyword": "Kongo Demokratik Cumhuriyeti"
-    },
-    {
-      "title": "Ketaib Hizbullah'tan Kuveyt'teki ABD Üssüne İHA Saldırısı",
-      "srcTitles": [
-        "Irak’taki İran destekli Ketaib Hizbullah’tan Kuveyt’teki ABD üssüne saldırı",
-        "Ketaib Hizbullah duyurdu: Kuveyt'teki ABD üssüne saldırı düzenlendi!",
-        "Irak’taki İran destekli Ketaib Hizbullah’tan Kuveyt’teki ABD üssüne saldırı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/iraktaki-iran-destekli-ketaib-hizbullahtan-kuveytteki-abd-ussune-saldiri-43427385",
-        "https://www.sabah.com.tr/dunya/ketaib-hizbullah-duyurdu-kuveytteki-abd-ussune-saldiri-duzenlendi-7729684",
-        "https://www.aa.com.tr/tr/dunya/irak-taki-iran-destekli-ketaib-hizbullah-tan-kuveyt-teki-abd-ussune-saldiri/4171382"
-      ],
-      "ts": 1798268628168,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Irak'taki İran destekli Ketaib Hizbullah, ABD'nin saldırılarına misilleme olarak Kuveyt'teki bir Amerikan askeri üssüne İHA saldırısı düzenledi.",
-      "focusKeyword": "Ketaib Hizbullah"
-    },
-    {
       "title": "Kadınlar Türkiye Kupası'nda Finalin Adı: Fenerbahçe ve Galatasaray",
       "srcTitles": [
         "Fenerbahçe Tarfin, Halkbank Kadınlar Türkiye Kupası'nda finale yükseldi",
@@ -12719,6 +12609,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Diyarbakır Fiskaya Caddesi üst geçit talebi ile gündemde. Sık yaşanan kazalar nedeniyle mahalle sakinleri yetkililerden acil önlem alınmasını istiyor.",
       "focusKeyword": "Diyarbakır Fiskaya Caddesi üst geçit talebi"
+    },
+    {
+      "title": "İstanbul aralık enflasyonu açıklandı: Yüzde 32,98 oldu",
+      "srcTitles": [
+        "İstanbul'un aralık enflasyonu belli oldu",
+        "İstanbul’un aralık enflasyonu belli oldu",
+        "İstanbul enflasyonu Aralık'ta yüzde 1,73 arttı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/istanbul-enflasyonu-aralikta-yuzde-1-73-artti-3939388",
+        "https://www.dunya.com/ekonomi/istanbulun-aralik-enflasyonu-belli-oldu-haberi-852846",
+        "https://www.bloomberght.com/istanbul-enflasyonu-aylik-yuzde-1-73-artti-3799419"
+      ],
+      "ts": 1798797675221,
+      "score": 75,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul Ticaret Odası verilerine göre İstanbul aralık enflasyonu perakende bazda yüzde 1,73 artarak yıllık yüzde 32,98 olarak gerçekleşti.",
+      "focusKeyword": "İstanbul aralık enflasyonu"
+    },
+    {
+      "title": "2027 Yılı Gelir Vergisi Dilimleri ve İstisnaları Açıklandı",
+      "srcTitles": [
+        "GELİR VERGİSİ DİLİMLERİ AÇIKLANDI! 2027 gelir vergisi dilimleri belli oldu mu, Resmi Gazete'de yayımlandı mı?",
+        "2027'nin gelir vergisi dilimleri belli oldu",
+        "2027 gelir vergisi dilimleri belli oldu"
+      ],
+      "links": [
+        "https://www.haberler.com/haber/gelir-vergisi-dilimleri-aciklandi-2027-gelir-20582459-haberi/",
+        "https://www.trthaber.com/haber/ekonomi/2027nin-gelir-vergisi-dilimleri-belli-oldu-968682.html",
+        "https://www.bloomberght.com/2027-gelir-vergisi-dilimleri-belli-oldu-3799399"
+      ],
+      "ts": 1798797681518,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/2027-yl-gelir-vergisi-dilimleri-ve.html",
+      "metaDescription": "2027 yılında uygulanacak gelir vergisi dilimleri ve yemek ile yol parası istisnaları Resmi Gazete'de yayımlandı. İlk vergi dilimi 240 bin TL oldu.",
+      "focusKeyword": "gelir vergisi dilimleri"
+    },
+    {
+      "title": "Tarımsal Kredilerde Yeni Dönem: Üreticiye Destek Koşulları Yenilendi",
+      "srcTitles": [
+        "Kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek",
+        "Türkiye'nin kırsal kalkınma hamlesi yeni destek koşullarıyla güçlenecek"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek-968749.html",
+        "https://www.aa.com.tr/tr/ekonomi/turkiyenin-kirsal-kalkinma-hamlesi-yeni-destek-kosullariyla-guclenecek/4177736"
+      ],
+      "ts": 1798797712936,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/tarmsal-kredilerde-yeni-donem-ureticiye.html",
+      "metaDescription": "Türkiye'nin gıda arz güvenliğini destekleyen tarımsal kredilerde yeni kurallar, üst limitler ve faiz indirim oranları 1 Ocak 2027 itibarıyla yürürlüğe",
+      "focusKeyword": "tarımsal krediler"
+    },
+    {
+      "title": "Bakan Ersoy sahne sanatları 2026 karnesini açıkladı",
+      "srcTitles": [
+        "Bakan Ersoy, sahne sanatlarında 2026 yılının karnesini açıkladı",
+        "Bakan Ersoy açıkladı: Sahne sanatlarında 2026 karnesi!"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/bakan-ersoy-sahne-sanatlarinda-2026-yilinin-karnesini-acikladi-43434303",
+        "https://www.sabah.com.tr/yasam/bakan-ersoy-acikladi-sahne-sanatlarinda-2026-karnesi-7734195"
+      ],
+      "ts": 1798797719128,
+      "score": 95,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/bakan-ersoy-sahne-sanatlar-2026.html",
+      "metaDescription": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Devlet Tiyatroları ve Devlet Opera ve Balesi'nin 2026 yılı çalışmalarını ve seyirci sayılarını duyurdu.",
+      "focusKeyword": "sahne sanatları 2026 karnesi"
+    },
+    {
+      "title": "MHP'den Devlet Bahçeli'nin Doğum Gününe Özel Kutlama Mesajı",
+      "srcTitles": [
+        "MHP, Bahçeli'nin doğum gününü kutladı",
+        "MHP, Bahçeli'nin doğum gününü kutladı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/siyaset/mhp-bahceli-nin-dogum-gununu-kutladi-2569779",
+        "https://www.haberturk.com/gundem/mhp-bahceli-nin-dogum-gununu-kutladi-3939371"
+      ],
+      "ts": 1798797727946,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Milliyetçi Hareket Partisi, Genel Başkan Devlet Bahçeli'nin doğum günü nedeniyle resmi sosyal medya hesabı üzerinden kutlama mesajı yayımladı.",
+      "focusKeyword": "Devlet Bahçeli'nin doğum günü"
     }
   ],
   "skipped": [
@@ -12888,7 +12882,14 @@
     "https://www.aa.com.tr/tr/gundem/bilal-erdogan-filistini-yok-edemeyeceksiniz-filistinin-bagimsizlik-atesini-sonduremeyeceksiniz/4177769",
     "https://www.trthaber.com/haber/gundem/bilal-erdogan-filistini-yok-edemeyeceksiniz-bagimsizlik-atesini-sonduremeyeceksiniz-968733.html",
     "https://www.aa.com.tr/tr/spor/spor-camiasi-filistin-icin-galata-koprusunde-bulustu/4177844",
-    "https://www.haberler.com/guncel/spor-camiasi-filistin-icin-galata-koprusu-nde-20582364-haberi/"
+    "https://www.haberler.com/guncel/spor-camiasi-filistin-icin-galata-koprusu-nde-20582364-haberi/",
+    "https://www.trthaber.com/haber/gundem/osman-nuri-kabaktepe-zaman-israilin-aleyhine-islemektedir-968766.html",
+    "https://www.trthaber.com/haber/gundem/filistine-destek-platformu-baskani-kabaktepe-zaman-israilin-aleyhine-islemektedir-968747.html",
+    "https://www.aa.com.tr/tr/gundem/filistine-destek-platformu-baskani-kabaktepe-zaman-israilin-aleyhine-islemektedir/4177766",
+    "https://www.trthaber.com/haber/gundem/galata-koprusundeki-eylemde-katilimcilardan-filistine-destek-mesaji-968765.html",
+    "https://www.aa.com.tr/tr/gundem/galata-koprusundeki-eylemde-katilimcilardan-filistine-destek-mesajlari/4177850",
+    "https://www.sabah.com.tr/yasam/erzurumdaki-otobus-kazasinda-hayatini-kaybeden-2-kardes-topraga-verildi-7734214",
+    "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-otobus-kazasinda-hayatini-kaybetmisti-mardin-de-topraga-verildi-2569780"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
