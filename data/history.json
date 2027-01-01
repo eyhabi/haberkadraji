@@ -1,46 +1,6 @@
 {
   "items": [
     {
-      "title": "Şanlıurfa'da asansör boşluğuna düşen işçi hayatını kaybetti",
-      "srcTitles": [
-        "Şanlıurfa'da iş cinayeti: Asansör boşluğuna düşen 24 yaşındaki işçi hayatını kaybetti",
-        "Şanlıurfa'da asansör boşluğuna düşen 24 yaşındaki işçi 11 gün sonra yaşamını yitirdi"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/sanliurfa-da-is-cinayeti-asansor-bosluguna-dusen-24-yasindaki-isci-hayatini-kaybetti-2568247",
-        "https://www.haberler.com/guncel/sanliurfa-da-asansor-bosluguna-dusen-24-yasindaki-20564041-haberi/"
-      ],
-      "ts": 1798284667973,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Şanlıurfa'da inşaatta asansör boşluğuna düşerek yaralanan 24 yaşındaki işçi Bilal Tatlı, hastanedeki 11 günlük yaşam mücadelesini kaybetti.",
-      "focusKeyword": "asansör boşluğuna düşen işçi"
-    },
-    {
-      "title": "Belçika'da iktidar ortağı MR partisi siber saldırıya uğradı",
-      "srcTitles": [
-        "Belçika'da siber saldırıların hedefi olan kurum ve kuruluşlara iktidar ortağı MR de eklendi",
-        "Belçika'da siber saldırıların hedefi olan kurum ve kuruluşlara iktidar ortağı MR de eklendi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/belcikada-siber-saldirilarin-hedefi-olan-kurum-ve-kuruluslara-iktidar-ortagi-mr-de-eklendi-967978.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/belcikada-siber-saldirilarin-hedefi-olan-kurum-ve-kuruluslara-iktidar-ortagi-mr-de-eklendi/4171688"
-      ],
-      "ts": 1798284672711,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Belçika'da son haftalarda artan siber saldırılara iktidar ortağı Reformist Hareket MR partisi de eklendi, parti yöneticilerinin verileri sızdırıldı.",
-      "focusKeyword": "siber saldırı"
-    },
-    {
       "title": "Merih Demiral'dan Fenerbahçe açıklaması ve çocukluk hayali",
       "srcTitles": [
         "Merih Demiral'dan F.Bahçe açıklaması!",
@@ -12701,6 +12661,50 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/barcelona-erkek-basketbol-takm-paolo.html",
       "metaDescription": "Barcelona Erkek Basketbol Takımı, başantrenörlük görevi için İtalyan çalıştırıcı Paolo Galbiati ile 30 Haziran 2029'a kadar sürecek sözleşme imzaladı.",
       "focusKeyword": "Paolo Galbiati"
+    },
+    {
+      "title": "Kojo Oppong: Süper Kupa'yı kazanmak istiyoruz",
+      "srcTitles": [
+        "Kojo Oppong: Süper Kupa’yı kazanmak istiyoruz",
+        "Fenerbahçe'de Kojo Oppong'dan Süper Kupa hedefi!",
+        "Kojo Oppong: 'Süper Kupa’yı kazanmak istiyoruz!'",
+        "\"Süper Kupa’yı kazanmak istiyoruz!\""
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/kojo-oppong-super-kupayi-kazanmak-istiyoruz-3519833",
+        "https://www.sabah.com.tr/spor/futbol/2027/01/01/fenerbahcede-kojo-oppongdan-super-kupa-hedefi",
+        "https://www.hurriyet.com.tr/sporarena/kojo-oppong-super-kupayi-kazanmak-istiyoruz-43434636",
+        "https://www.haberturk.com/spor/kojo-oppong-super-kupayi-kazanmak-istiyoruz-3939453"
+      ],
+      "ts": 1798817480352,
+      "score": 80,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Fenerbahçeli futbolcu Kojo Oppong, Antalya kampında yaptığı açıklamada Turkcell Süper Kupa'yı yeniden kazanmak istediklerini belirtti.",
+      "focusKeyword": "Süper Kupa'yı kazanmak istiyoruz"
+    },
+    {
+      "title": "Tuzla'da kaçak silah imalathanesine operasyon: 103 tabanca yakalandı",
+      "srcTitles": [
+        "Tuzla'da kaçak silah imalathanesine operasyon",
+        "Tuzla'da kaçak silah imalathanesine operasyon"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270101/tuzlada-kacak-silah-imalathanesine-operasyon-1111463011.html",
+        "https://www.trthaber.com/haber/gundem/tuzlada-kacak-silah-imalathanesine-operasyon-968800.html"
+      ],
+      "ts": 1798817494045,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/tuzlada-kacak-silah-imalathanesine.html",
+      "metaDescription": "İstanbul Tuzla'da kaçak silah imalathanesine düzenlenen operasyonda 103 ruhsatsız tabanca ele geçirildi, 2 şüpheli gözaltına alındı.",
+      "focusKeyword": "Tuzla'da kaçak silah imalathanesine operasyon"
     }
   ],
   "skipped": [
