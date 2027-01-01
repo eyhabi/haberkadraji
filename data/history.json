@@ -1,26 +1,6 @@
 {
   "items": [
     {
-      "title": "Merih Demiral'dan Fenerbahçe açıklaması ve çocukluk hayali",
-      "srcTitles": [
-        "Merih Demiral'dan F.Bahçe açıklaması!",
-        "Merih Demiral'dan Fenerbahçe açıklaması!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/merih-demiral-dan-ht-spor-a-ozel-aciklamalar-fenerbahce-milli-takim-al-ahli-3937893",
-        "https://www.hurriyet.com.tr/sporarena/merih-demiraldan-fenerbahce-aciklamasi-43427247"
-      ],
-      "ts": 1798284681431,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/merih-demiraldan-fenerbahce-acklamas-ve.html",
-      "metaDescription": "Al Ahli forması giyen Merih Demiral, Fenerbahçe iddiaları ve çocukluk hayalleri hakkında HT Spor'a önemli açıklamalarda bulundu.",
-      "focusKeyword": "Merih Demiral"
-    },
-    {
       "title": "Suriye'de Devrik Rejimin Savunma Bakan Yardımcısı Yakalandı",
       "srcTitles": [
         "Suriye'de devrik rejimin Savunma Bakan Yardımcısı Talal Tlas ve oğlu yakalandı",
@@ -12705,6 +12685,28 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/tuzlada-kacak-silah-imalathanesine.html",
       "metaDescription": "İstanbul Tuzla'da kaçak silah imalathanesine düzenlenen operasyonda 103 ruhsatsız tabanca ele geçirildi, 2 şüpheli gözaltına alındı.",
       "focusKeyword": "Tuzla'da kaçak silah imalathanesine operasyon"
+    },
+    {
+      "title": "ROKETSAN 2026'da Rekor İhracata İmza Attı ve TAYFUN Envanterde",
+      "srcTitles": [
+        "ROKETSAN 2026'yı küresel başarı ve rekorlarla kapattı",
+        "ROKETSAN 2026’yı küresel başarı ve rekorlarla kapattı!",
+        "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti-968802.html",
+        "https://www.sabah.com.tr/yasam/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti-7734350",
+        "https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148"
+      ],
+      "ts": 1798819378313,
+      "score": 85,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/roketsan-2026da-rekor-ihracata-imza-att.html",
+      "metaDescription": "ROKETSAN 2026 yılını rekor ihracat ve küresel başarılarla kapattı. TAYFUN Blok-3 envantere girdi, yeni tesisler açıldı.",
+      "focusKeyword": "ROKETSAN"
     }
   ],
   "skipped": [
