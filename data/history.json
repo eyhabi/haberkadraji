@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "İran'dan Avustralya Deniz Kuvvetleri'ne terör örgütü kararı",
-      "srcTitles": [
-        "İran'dan misilleme. Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti",
-        "İran, Avustralya Deniz Kuvvetlerini terör örgütü ilan etti"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/irandan-misilleme-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1757240",
-        "https://www.trthaber.com/haber/dunya/iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-967887.html"
-      ],
-      "ts": 1798208695320,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran, Avustralya'nın Devrim Muhafızları Ordusu kararına misilleme olarak Avustralya Deniz Kuvvetleri'ni terör örgütü ilan etti.",
-      "focusKeyword": "Avustralya Deniz Kuvvetleri"
-    },
-    {
-      "title": "Mardin'de sokak ortasında vahşet: Esra Özkan hayatını kaybetti",
-      "srcTitles": [
-        "Mardin'de sokak ortasında katledildi: İki kardeşe önce araçla çarptı, sonra inip bıçakladı!",
-        "Yer Mardin! İki kardeşe kabusu yaşattı! Önce araçla çarptı ardından bıçakladı: Genç kadın sokak ortasında katledildi!"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/mardin-de-sokak-ortasinda-katledildi-iki-kardese-once-aracla-carpti-sonra-inip-bicakladi-2568080",
-        "https://www.sabah.com.tr/yasam/yer-mardin-iki-kardese-kabusu-yasatti-once-aracla-carpti-ardindan-bicakladi-genc-kadin-sokak-ortasinda-katledildi-7729478"
-      ],
-      "ts": 1798208706643,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Mardin'in Artuklu ilçesinde iki kız kardeşe araçla çarpıp bıçaklı saldırıda bulunan şüpheli, 25 yaşındaki Esra Özkan'ın ölümüne neden oldu.",
-      "focusKeyword": "Esra Özkan"
-    },
-    {
-      "title": "Arda Güler La Liga'da Aralık Ayının En İyi 11'ine Seçildi",
-      "srcTitles": [
-        "Arda Güler, Aralık ayı en iyi 11’ine seçildi",
-        "Arda Güler, Marca’nın Aralık ayı en iyi 11’ine seçildi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/25/arda-guler-aralik-ayi-en-iyi-11ine-secildi",
-        "https://www.hurriyet.com.tr/sporarena/arda-guler-marcanin-aralik-ayi-en-iyi-11ine-secildi-43426694"
-      ],
-      "ts": 1798208743072,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/arda-guler-la-ligada-aralk-aynn-en-iyi.html",
-      "metaDescription": "Real Madrid forması giyen Arda Güler, sergilediği performansla Radio Marca tarafından La Liga'da Aralık ayının en iyi 11'ine dahil edildi.",
-      "focusKeyword": "Arda Güler"
-    },
-    {
-      "title": "Türkiye, Selçuklu ve İlhanlı Dönemi Eserlerini İran'a İade Ediyor",
-      "srcTitles": [
-        "Türkiye, Selçuklu ve İlhanlı dönemlerine ait 18 eseri İran’a iade ediyor",
-        "Selçuklu ve İlhanlı dönemlerine ait İran kökenli 18 tarihî eser İran’a teslim edilecek"
-      ],
-      "links": [
-        "https://tr.euronews.com/2026/12/25/turkiye-selcuklu-ve-ilhanli-donemlerine-ait-18-eseri-irana-iade-ediyor",
-        "https://www.hurriyet.com.tr/gundem/selcuklu-ve-ilhanli-donemlerine-ait-iran-kokenli-18-tarihi-eser-irana-teslim-edilecek-43426703"
-      ],
-      "ts": 1798208746847,
-      "score": 95,
-      "originality": 18,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye, İstanbul'daki bir koleksiyonerin başvurusuyla ortaya çıkan Selçuklu ve İlhanlı dönemine ait 18 tarihi eseri İran'a iade ediyor.",
-      "focusKeyword": "Selçuklu ve İlhanlı dönemine ait 18 tarihî eser"
-    },
-    {
-      "title": "Rafadan Tayfa Gordion filminin Ankara galası düzenlendi",
-      "srcTitles": [
-        "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası Ankara'da yapıldı",
-        "Rafadan Tayfa Gordion filminin galası İstanbul'da yapıldı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373",
-        "https://www.trthaber.com/videolar/rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi-78368.html"
-      ],
-      "ts": 1798208753692,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/rafadan-tayfa-gordion-filminin-ankara.html",
-      "metaDescription": "TRT ve ISF Studios ortak yapımı Rafadan Tayfa Gordion animasyon filminin Ankara ön gösterimi yapıldı. İşte detaylar.",
-      "focusKeyword": "Rafadan Tayfa Gordion"
-    },
-    {
       "title": "AK Parti'li Zorlu'dan KAAN ve Maturidi Vurgusu",
       "srcTitles": [
         "AK Parti Genel Başkan Yardımcısı Zorlu'dan KAAN için \"Türk aklının zaferi\" değerlendirmesi",
@@ -12743,6 +12643,106 @@
       "url": "https://haberkadraji.blogspot.com/2026/12/kanadadan-abdnin-gumruk-vergisi-arts.html",
       "metaDescription": "Kanada Başbakanı Mark Carney, ABD'nin binek araçlara yönelik gümrük vergisini yüzde 35'e çıkarma kararının gerekçesiz olduğunu belirtti.",
       "focusKeyword": "gümrük vergisi"
+    },
+    {
+      "title": "2026'da ölen ABD askeri sayısı önceki 4 yılın toplamını geçti",
+      "srcTitles": [
+        "2026'da çatışmalarda ölen ABD askeri sayısı, önceki 4 yılın toplamının iki katını aştı",
+        "2026'da çatışmalarda ölen ABD askeri sayısı, önceki 4 yılın toplamının iki katını aştı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/2026da-catismalarda-olen-abd-askeri-sayisi-onceki-4-yilin-toplaminin-iki-katini-asti-968740.html",
+        "https://www.aa.com.tr/tr/dunya/2026da-catismalarda-olen-abd-askeri-sayisi-onceki-4-yilin-toplaminin-iki-katini-asti/4177720"
+      ],
+      "ts": 1798790497857,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin 2026 yılında çatışmalarda hayatını kaybeden asker sayısı önceki dört yılın toplamını aştı. Pentagon ve verilerin detayları.",
+      "focusKeyword": "ölen ABD askeri sayısı"
+    },
+    {
+      "title": "1 Ocak 2027 Güncel Altın Fiyatları: Gram ve Çeyrek Altın Ne Kadar?",
+      "srcTitles": [
+        "ALTINDA SON DURUM: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (1 Ocak 2027)",
+        "Güncel altın fiyatları: 1 Ocak 2027 Cuma gram ve çeyrek altın ne kadar oldu?"
+      ],
+      "links": [
+        "https://www.dunya.com/finans/altin/altinda-son-durum-gram-ve-ceyrek-altin-kac-tl-oldu-altin-fiyatlari-ne-kadar-1-ocak-2027-haberi-852831",
+        "https://www.bloomberght.com/guncel-altin-fiyatlari-1-ocak-2027-cuma-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3799416"
+      ],
+      "ts": 1798790502958,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/1-ocak-2027-guncel-altn-fiyatlar-gram.html",
+      "metaDescription": "1 Ocak 2027 tarihinde güncel altın fiyatları piyasalardaki hareketlilikle takip ediliyor. Gram altın ve çeyrek altın ne kadar oldu?",
+      "focusKeyword": "güncel altın fiyatları"
+    },
+    {
+      "title": "Denizli'de feci yangın: Oğlunu kurtarmak isteyen baba öldü",
+      "srcTitles": [
+        "Oğlunu kurtarmak için canını verdi",
+        "Oğlunu kurtarmak isterken can verdi"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/oglunu-kurtarmak-icin-canini-verdi-3939311",
+        "https://www.ntv.com.tr/turkiye/oglunu-kurtarmak-isterken-can-verdi-1758204"
+      ],
+      "ts": 1798790508968,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/denizlide-feci-yangn-oglunu-kurtarmak.html",
+      "metaDescription": "Denizli Pamukkale'de çıkan yangında oğlunu kurtarmak için alevlerin arasına giren Nurettin Güntekin hayatını kaybetti, oğlu ağır yaralandı.",
+      "focusKeyword": "Denizli'de yangın"
+    },
+    {
+      "title": "Kapadokya'da sıcak hava balonları Gazze için havalandı",
+      "srcTitles": [
+        "Kapadokya’da sıcak hava balonları, Gazze için havalandı",
+        "Kapadokya'da sıcak hava balonları Filistin için kefiye ile havalandı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/kapadokyada-sicak-hava-balonlari-gazze-icin-havalandi-43434135",
+        "https://www.trthaber.com/haber/turkiye/kapadokyada-sicak-hava-balonlari-filistin-icin-kefiye-ile-havalandi-968731.html"
+      ],
+      "ts": 1798790515011,
+      "score": 85,
+      "originality": 24,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Kapadokya'da sıcak hava balonları Gazze'deki insani krizle dayanışma amacıyla kefiyeler ve pankartlarla gökyüzüne yükseldi.",
+      "focusKeyword": "Kapadokya'da sıcak hava balonları"
+    },
+    {
+      "title": "Türkiye Sigorta Basketbol Süper Ligi 14. Hafta Programı",
+      "srcTitles": [
+        "Türkiye Sigorta Basketbol Süper Ligi'nde 14. hafta karşılaşmaları oynanacak",
+        "Basketbol Süper Ligi'nde 14. hafta heyecanı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/spor/turkiye-sigorta-basketbol-super-liginde-14-hafta-karsilasmalari-oynanacak/4177653",
+        "https://www.haberturk.com/spor/basketbol-super-ligi-nde-14-hafta-heyecani-3939178"
+      ],
+      "ts": 1798790524470,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/turkiye-sigorta-basketbol-super-ligi-14.html",
+      "metaDescription": "Türkiye Sigorta Basketbol Süper Ligi'nde 14. hafta karşılaşmalarının programı açıklandı. Maç takvimi detayları haberimizde.",
+      "focusKeyword": "Türkiye Sigorta Basketbol Süper Ligi"
     }
   ],
   "skipped": [
