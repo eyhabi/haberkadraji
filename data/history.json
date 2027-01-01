@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "title": "Süper Lig gol raporu açıklandı: Zirvede Gift Orban var",
-      "srcTitles": [
-        "Süper Lig'in gol raporu!",
-        "Süper Lig'de ilk yarının gol raporu"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/super-lig-in-gol-raporu-3937987",
-        "https://www.aa.com.tr/tr/spor/super-ligde-ilk-yarinin-gol-raporu/4171532"
-      ],
-      "ts": 1798281136627,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/super-lig-gol-raporu-ackland-zirvede.html",
-      "metaDescription": "Süper Lig gol raporu sonuçlarına göre geride kalan 16 haftada 429 gol atılırken Beşiktaş 40 golle en golcü takım, Gift Orban ise 16 golle zirvede yer ",
-      "focusKeyword": "Süper Lig gol raporu"
-    },
-    {
-      "title": "İsrail'den Batı Şeria'daki yasa dışı yerleşim hamlesi",
-      "srcTitles": [
-        "İsrail, 2023'ten bu yana Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi",
-        "İşgalci İsrail, Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/israil-2023ten-bu-yana-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-43427467",
-        "https://www.trthaber.com/haber/dunya/isgalci-israil-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-967940.html"
-      ],
-      "ts": 1798281142163,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail'in işgali kalıcı kılmak için 2023'ten bu yana Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdiği bildirildi.",
-      "focusKeyword": "yasa dışı yerleşim yerinin adını değiştirdi"
-    },
-    {
-      "title": "Ünlü oyuncu Deniz Baysal'ın acı günü: Annesi vefat etti",
-      "srcTitles": [
-        "Ünlü oyuncu Deniz Baysal'ın acı günü",
-        "Deniz Baysal'ın acı günü"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261226/unlu-oyuncu-deniz-baysalin-aci-gunu-1111278164.html",
-        "https://www.haberturk.com/magazin/foto/deniz-baysal-in-aci-gunu-3937940"
-      ],
-      "ts": 1798281781942,
-      "score": 85,
-      "originality": 29,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Magazin",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ünlü oyuncu Deniz Baysal'ın uzun süredir kanser tedavisi gören annesi Canan İve hayatını kaybetti. Magazin dünyasından üzücü haber.",
-      "focusKeyword": "Deniz Baysal"
-    },
-    {
       "title": "Alihan Kuriş Suç Örgütü Operasyonunda 14 Şüpheli Tutuklandı",
       "srcTitles": [
         "Alihan Kuriş örgütüne operasyon. 14 şüpheli tutuklandı",
@@ -12703,6 +12643,66 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Türkiye Sigorta Basketbol Süper Ligi 14. hafta mücadelesinde Fenerbahçe Tarfin ile Galatasaray MCT Technic yarın karşı karşıya geliyor.",
       "focusKeyword": "yılın ilk derbisi"
+    },
+    {
+      "title": "Gazzeli Rim'in babasından Türk halkına teşekkür",
+      "srcTitles": [
+        "Dünyanın ruhumun ruhu sözleriyle tanıdığı Gazzeli Rim'in babasından Türk halkına teşekkür",
+        "Dünyanın \"ruhumun ruhu\" sözleriyle tanıdığı Gazzeli Rim'in babasından Türk halkına teşekkür"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/dunyanin-ruhumun-ruhu-sozleriyle-tanidigi-gazzeli-rimin-babasindan-turk-halkina-tesekkur-968793.html",
+        "https://www.aa.com.tr/tr/gundem/dunyanin-ruhumun-ruhu-sozleriyle-tanidigi-gazzeli-rimin-babasindan-turk-halkina-tesekkur/4178076"
+      ],
+      "ts": 1798812081950,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/gazzeli-rimin-babasndan-turk-halkna.html",
+      "metaDescription": "Gazzeli Rim'in babası Ali Bedvan, İstanbul Galata Köprüsü'ndeki Filistin'e destek eyleminde Türk halkına teşekkür etti.",
+      "focusKeyword": "Gazzeli Rim"
+    },
+    {
+      "title": "Seul Ulusal Üniversitesine Siber Saldırı: Veriler Sızdı",
+      "srcTitles": [
+        "Güney Kore'de Seul Ulusal Üniversitesine yönelik siber saldırıda kişisel veriler sızdırıldı",
+        "Güney Kore'de Seul Ulusal Üniversitesine yönelik siber saldırıda kişisel veriler sızdırıldı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi-968776.html",
+        "https://www.aa.com.tr/tr/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi/4177915"
+      ],
+      "ts": 1798812103068,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Güney Kore'deki Seul Ulusal Üniversitesine düzenlenen siber saldırıda öğrenci, akademisyen ve çalışanların kişisel bilgileri sızdırıldı.",
+      "focusKeyword": "Seul Ulusal Üniversitesi"
+    },
+    {
+      "title": "Bakan Bayraktar'dan petrol ve doğal gaz aramaları açıklaması",
+      "srcTitles": [
+        "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
+        "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/gundem/bakan-bayraktardan-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-968764.html",
+        "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859"
+      ],
+      "ts": 1798812117410,
+      "score": 80,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerinin kararlılıkla süreceğini belirtti.",
+      "focusKeyword": "petrol ve doğal gaz aramaları"
     }
   ],
   "skipped": [
