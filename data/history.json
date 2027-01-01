@@ -1,86 +1,6 @@
 {
   "items": [
     {
-      "title": "Cumhurbaşkanı Erdoğan: İzmir'i aklımızdan çıkarmadık",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan: İzmir'i kalbimizden hiçbir zaman çıkarmadık",
-        "Cumhurbaşkanı Erdoğan: İzmir'i aklımızdan da kalbimizden de çıkarmadık"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmiri-kalbimizden-hicbir-zaman-cikarmadik-1757349",
-        "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-izmiri-aklimizdan-da-kalbimizde-de-cikarmadik-1111280038.html"
-      ],
-      "ts": 1798282892381,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-izmiri-aklmzdan.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni'nde İzmir'i aklımızdan ve kalbimizden hiçbir zaman çıkarmadık dedi.",
-      "focusKeyword": "İzmir"
-    },
-    {
-      "title": "Aydın Didim'de ağa takılan yavru Akdeniz foku kurtarıldı",
-      "srcTitles": [
-        "Aydın Didim'de ağa takılan yavru Akdeniz foku balıkçılarca denize bırakıldı",
-        "Aydın'da balıkçıların ağlarına yavru Akdeniz foku takıldı"
-      ],
-      "links": [
-        "https://www.haberler.com/guncel/aydin-didim-de-aga-takilan-yavru-akdeniz-foku-20563952-haberi/",
-        "https://www.aa.com.tr/tr/gundem/aydinda-balikcilarin-aglarina-yavru-akdeniz-foku-takildi/4171652"
-      ],
-      "ts": 1798282897511,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/aydn-didimde-aga-taklan-yavru-akdeniz.html",
-      "metaDescription": "Aydın'ın Didim ilçesinde balıkçıların ağlarına takılan yavru Akdeniz foku, teknedekilerin yardımıyla denize bırakılarak doğaya kazandırıldı.",
-      "focusKeyword": "yavru Akdeniz foku"
-    },
-    {
-      "title": "Bahçeşehir Koleji Trabzonspor Maçını 101-79 Kazandı",
-      "srcTitles": [
-        "Bahçeşehir Koleji, Trabzonspor'u farklı geçti",
-        "Bahçeşehir Koleji, Trabzonspor'u farklı yendi!"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/25/bahcesehir-koleji-trabzonsporu-farkli-gecti",
-        "https://www.hurriyet.com.tr/sporarena/bahcesehir-koleji-trabzonsporu-farkli-yendi-43427311"
-      ],
-      "ts": 1798282901841,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bahcesehir-koleji-trabzonspor-macn-101.html",
-      "metaDescription": "Bahçeşehir Koleji Trabzonspor maçı Türkiye Sigorta Basketbol Süper Ligi 13. haftasında 101-79 ev sahibi galibiyetiyle sonuçlandı.",
-      "focusKeyword": "Bahçeşehir Koleji Trabzonspor"
-    },
-    {
-      "title": "Bakan Kurum Gaziantep Kuzeyşehir afet konutlarını paylaştı",
-      "srcTitles": [
-        "Bakan Kurum'dan Gaziantep Kuzeyşehir'deki afet konutlarına ilişkin paylaşım",
-        "Bakan Kurum'dan Gaziantep Kuzeyşehir'deki afet konutlarına ilişkin paylaşım"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/gundem/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim-967919.html",
-        "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim/4171219"
-      ],
-      "ts": 1798282907627,
-      "score": 100,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bakan-kurum-gaziantep-kuzeysehir-afet.html",
-      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Gaziantep Kuzeyşehir afet konutlarında yaşayan vatandaşların görüntülü paylaşımını yayınlad",
-      "focusKeyword": "Gaziantep Kuzeyşehir"
-    },
-    {
       "title": "Şanlıurfa'da asansör boşluğuna düşen işçi hayatını kaybetti",
       "srcTitles": [
         "Şanlıurfa'da iş cinayeti: Asansör boşluğuna düşen 24 yaşındaki işçi hayatını kaybetti",
@@ -12701,6 +12621,86 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İstanbul'da Galata Köprüsü'ndeki Filistin'e destek eylemine katılan alimler, Türk halkının dayanışmasını övdü ve İslam ülkelerine birlik çağrısı yaptı",
       "focusKeyword": "Galata Köprüsü'ndeki Filistin'e destek eylemi"
+    },
+    {
+      "title": "Fransa'da Eric Fırtınası: 52 Bin Hane Elektriksiz Kaldı",
+      "srcTitles": [
+        "Fransa’da Eric Fırtınası alarmı: 52 bin hane elektriksiz kaldı",
+        "Fransa'da Eric Fırtınası nedeniyle 52 bin hane elektriksiz kaldı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/fransada-eric-firtinasi-alarmi-52-bin-hane-elektriksiz-kaldi-3519827",
+        "https://www.aa.com.tr/tr/dunya/fransada-eric-firtinasi-nedeniyle-52-bin-hane-elektriksiz-kaldi/4178084"
+      ],
+      "ts": 1798815680107,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/fransada-eric-frtnas-52-bin-hane.html",
+      "metaDescription": "Fransa'da etkili olan Eric Fırtınası nedeniyle 52 bin hane elektriksiz kaldı, iki vilayette kırmızı alarm verildi ve tren seferleri kısıtlandı.",
+      "focusKeyword": "Eric Fırtınası"
+    },
+    {
+      "title": "Van Muradiye'de Deprem Nedeniyle Eğitime Bir Hafta Ara",
+      "srcTitles": [
+        "Van 5,7 ve 5,4 ile sallanmıştı: Muradiye'de okullar bir hafta daha tatil edildi",
+        "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/van-57-ve-54-ile-sallanmisti-muradiyede-okullar-bir-hafta-daha-tatil-edildi-7734336",
+        "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138"
+      ],
+      "ts": 1798815691716,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/van-muradiyede-deprem-nedeniyle-egitime.html",
+      "metaDescription": "Van Muradiye'de meydana gelen depremlerin ardından ilçede okullar bir hafta tatil edildi. Engelli ve hamile personele idari izin verildi.",
+      "focusKeyword": "Van Muradiye'de deprem"
+    },
+    {
+      "title": "Adana'da sevgilisini boğan kadın gözaltına alındı",
+      "srcTitles": [
+        "Adana'da tartıştığı sevgilisini boğan kadın gözaltına alındı",
+        "Adana Seyhan'da birlikte yaşadığı sevgilisini boğan kadın gözaltına alındı"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/adana-da-tartistigi-sevgilisini-bogan-kadin-gozaltina-alindi-2569889",
+        "https://www.haberler.com/guncel/adana-seyhan-da-birlikte-yasadigi-sevgilisini-20583248-haberi/"
+      ],
+      "ts": 1798815707479,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/adanada-sevgilisini-bogan-kadn-gozaltna.html",
+      "metaDescription": "Adana'da sevgilisini boğan kadın gözaltına alındı. Şeyma V., tartışma sırasında Mahmut Küçük'ü elleriyle boğarak öldürdü ve emniyete götürüldü.",
+      "focusKeyword": "sevgilisini boğan kadın"
+    },
+    {
+      "title": "Barcelona Erkek Basketbol Takımı Paolo Galbiati ile Anlaştı",
+      "srcTitles": [
+        "Barcelona'da Paolo Galbiati dönemi!",
+        "Barcelona'da başantrenörlüğe, Paolo Galbiati getirildi"
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/barcelona-da-basantrenorluge-paolo-galbiati-getirildi-3939461",
+        "https://www.aa.com.tr/tr/spor/barcelonada-basantrenorluge-paolo-galbiati-getirildi/4178121"
+      ],
+      "ts": 1798815750402,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/barcelona-erkek-basketbol-takm-paolo.html",
+      "metaDescription": "Barcelona Erkek Basketbol Takımı, başantrenörlük görevi için İtalyan çalıştırıcı Paolo Galbiati ile 30 Haziran 2029'a kadar sürecek sözleşme imzaladı.",
+      "focusKeyword": "Paolo Galbiati"
     }
   ],
   "skipped": [
@@ -12881,7 +12881,9 @@
     "https://www.trthaber.com/haber/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusune-geldi-968769.html",
     "https://www.aa.com.tr/tr/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusunde-bulustu/4177872",
     "https://www.cnnturk.com/turkiye/bozcaada-geyikli-hattina-firtina-engeli-yarin-8-feribot-seferi-iptal-3519783",
-    "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857"
+    "https://www.dunya.com/gundem/canakkalede-firtina-engeli-yarin-yapilacak-8-feribot-seferi-iptal-edildi-haberi-852857",
+    "https://www.ntv.com.tr/dunya/cocuklarin-sosyal-medyaya-erisimini-sinirlama-hamleleri-2026da-hiz-kazandi-1758301",
+    "https://www.aa.com.tr/tr/bilim-teknoloji/cocuklarin-sosyal-medyaya-erisimini-sinirlama-hamleleri-2026da-hiz-kazandi/4177733"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
