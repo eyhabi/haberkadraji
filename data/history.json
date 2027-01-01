@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Beylikdüzü'nde 14 katlı binada yangın çıktı: 6 kişi kurtarıldı",
-      "srcTitles": [
-        "14 katlı binada yangın: 6 kişi kurtarıldı",
-        "Beylikdüzü'nde 14 katlı binada yangın: 6 kişi kurtarıldı"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/beylikduzu-nde-14-katli-binada-yangin-6-kisi-kurtarildi-3937982",
-        "https://www.hurriyet.com.tr/gundem/beylikduzunde-14-katli-binada-yangin-bolgeye-ekipler-sevk-edildi-43427695"
-      ],
-      "ts": 1798277474377,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/beylikduzunde-14-katl-binada-yangn-ckt.html",
-      "metaDescription": "İstanbul Beylikdüzü'nde 14 katlı apartmanın giriş katında çıkan Beylikdüzü'nde yangın nedeniyle 6 kişi kurtarıldı, 2 kişi hastaneye kaldırıldı.",
-      "focusKeyword": "Beylikdüzü'nde yangın"
-    },
-    {
-      "title": "Milli hızlı tren tüm testleri başarıyla tamamladı",
-      "srcTitles": [
-        "Ulaştırma ve Altyapı Bakanı Uraloğlu: Milli hızlı tren tüm testleri tamamladı",
-        "Milli hızlı tren tüm testleri başarıyla tamamladı"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261226/ulastirma-ve-altyapi-bakani-uraloglu-milli-hizli-tren-tum-testleri-tamamladi-1111277238.html",
-        "https://www.aa.com.tr/tr/ekonomi/milli-hizli-tren-tum-testleri-basariyla-tamamladi/4171574"
-      ],
-      "ts": 1798277480224,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Saatte 225 kilometre hız kapasitesine sahip milli hızlı tren projesinde tüm doğrulama testleri tamamlanarak belgelendirme aşamasına geçildi.",
-      "focusKeyword": "milli hızlı tren"
-    },
-    {
-      "title": "İzmir Kentsel Dönüşüm Desteği Resmi Gazete'de Yayımlandı",
-      "srcTitles": [
-        "Bu fotoğraftan bir hafta sonra: İzmir'e özel kentsel dönüşüm desteği yayımlandı, hibe ve kredi şartları belli oldu",
-        "İzmir'de kentsel dönüşüm için hibe ve kredi desteği kararı"
-      ],
-      "links": [
-        "https://www.dunya.com/sektorler/emlak/bu-fotograftan-bir-hafta-sonra-izmire-ozel-kentsel-donusum-destegi-yayimlandi-hibe-ve-kredi-sartlari-belli-oldu-haberi-852257",
-        "https://www.bloomberght.com/izmir-de-kentsel-donusum-icin-hibe-ve-kredi-destegi-karari-3798978"
-      ],
-      "ts": 1798277487027,
-      "score": 100,
-      "originality": 20,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İzmir kentsel dönüşüm desteği Resmi Gazete'de yayımlandı. Hak sahiplerine hibe, kredi ve tahliye desteklerinin şartları belli oldu.",
-      "focusKeyword": "İzmir kentsel dönüşüm desteği"
-    },
-    {
-      "title": "Suudi Arabistan'ın Yemen'e Hava Saldırısı Düzenlediği Öne Sürüldü",
-      "srcTitles": [
-        "Husiler: Suudi Arabistan, Sana ve Ras İsa Limanı'nı hava saldırılarıyla hedef aldı",
-        "Husiler: Suudi Arabistan, başkent Sana ve Ras İsa Limanı'nı hava saldırılarıyla hedef aldı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sana-ve-ras-isa-limanini-hava-saldirilariyla-hedef-aldi-967944.html",
-        "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-baskent-sana-ve-ras-isa-limanini-hava-saldirilariyla-hedef-aldi/4171206"
-      ],
-      "ts": 1798277515365,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Suudi Arabistan'ın Yemen'e hava saldırısı düzenlediğini iddia eden Husiler; Sana, Ras İsa Limanı ve elektrik santrallerinin hedef alındığını duyurdu.",
-      "focusKeyword": "Suudi Arabistan'ın Yemen'e hava saldırısı"
-    },
-    {
-      "title": "Margot Robbie yeni James Bond filminde rol alabilir",
-      "srcTitles": [
-        "Yeni Bond kızı RobbIe mi",
-        "Yeni 'Bond kızı' mı olacak?"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/yeni-bond-kizi-robbie-mi-43427447",
-        "https://www.haberturk.com/magazin/margot-robbie-yeni-bon-kizi-mi-olacak-3937558"
-      ],
-      "ts": 1798277546346,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Magazin",
-      "url": "https://haberkadraji.blogspot.com/2026/12/margot-robbie-yeni-james-bond-filminde.html",
-      "metaDescription": "Margot Robbie, Denis Villeneuve’ün yöneteceği yeni James Bond filminde Robert Pattinson ile başrolü paylaşmak üzere yapım şirketiyle görüşüyor.",
-      "focusKeyword": "Margot Robbie"
-    },
-    {
       "title": "Uludağ'da telesiyej arızası: 72 tatilci mahsur kaldı",
       "srcTitles": [
         "Uludağ'da telesiyej arızası! 72 tatilci metrelerce yükseklikte mahsur kaldı",
@@ -12711,6 +12611,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD'nin İran'ı beş küçük ülkeye bölerek ele geçirmek istediği iddia edildi. Devrim Muhafızları Sözcüsü Hüseyin Muhibbi'den açıklamalar.",
       "focusKeyword": "ABD'nin İran'ı 5 küçük ülkeye bölme planı"
+    },
+    {
+      "title": "Türkiye ve yakın çevresinde 2026'da 38 bin 156 deprem oldu",
+      "srcTitles": [
+        "Türkiye ve yakın çevresinde 2026'da 38 bin 156 deprem oldu",
+        "Türkiye ve yakın çevresinde 2026'da 38 bin 156 deprem oldu",
+        "Türkiye ve yakın çevresinde 2026'da büyüklükleri 0,5 ile 5,9 arasında değişen 38 bin 156 deprem kaydedildi"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270101/turkiye-ve-yakin-cevresinde-2026da-38-bin-156-deprem-oldu-1111461725.html",
+        "https://www.trthaber.com/haber/turkiye/turkiye-ve-yakin-cevresinde-2026da-38-bin-156-deprem-oldu-968781.html",
+        "https://www.aa.com.tr/tr/gundem/turkiye-ve-yakin-cevresinde-2026da-buyuklukleri-0-5-ile-5-9-arasinda-degisen-38-bin-156-deprem-kaydedildi/4177946"
+      ],
+      "ts": 1798806676453,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Afet ve Acil Durum Yönetimi Başkanlığı, Türkiye ve yakın çevresinde 2026 yılı boyunca büyüklükleri 0,5 ile 5,9 arasında değişen depremleri duyurdu.",
+      "focusKeyword": "deprem"
+    },
+    {
+      "title": "2026 Yılı Tünel ve Köprü Yatırımları Resmi Olarak Tamamlandı",
+      "srcTitles": [
+        "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+        "Bakan Uraloğlu: Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+        "2026'da 21 tünel ve 161 köprü tamamlandı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+        "https://www.dunya.com/gundem/bakan-uraloglu-gecen-yil-21-tunel-ve-161-kopru-tamamlandi-haberi-852854",
+        "https://www.trthaber.com/haber/ekonomi/2026da-21-tunel-ve-161-kopru-tamamlandi-968780.html"
+      ],
+      "ts": 1798806757474,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/2026-yl-tunel-ve-kopru-yatrmlar-resmi.html",
+      "metaDescription": "Ulaştırma Bakanlığı, 2026 yılı tünel ve köprü yatırımları kapsamında 21 tünel ve 161 köprünün tamamlandığını duyurdu. Toplam uzunluk 91,5 km oldu.",
+      "focusKeyword": "2026 yılı tünel ve köprü yatırımları"
+    },
+    {
+      "title": "2027 Yılı Trafik Cezaları Yüzde 27,83 Oranında Artırıldı",
+      "srcTitles": [
+        "2027 trafik cezaları belli oldu",
+        "2027 trafik cezaları belli oldu"
+      ],
+      "links": [
+        "https://www.cnnturk.com/video/ekonomi/2027-trafik-cezalari-belli-oldu-3519706",
+        "https://shiftdelete.net/2027-trafik-cezalari"
+      ],
+      "ts": 1798806765799,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2027/01/2027-yl-trafik-cezalar-yuzde-2783.html",
+      "metaDescription": "2027 trafik cezaları yüzde 27,83 oranında artırıldı. Güncel kural ihlali tutarları ve yeni idari para cezası rakamları detaylı olarak açıklandı.",
+      "focusKeyword": "2027 trafik cezaları"
+    },
+    {
+      "title": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+      "srcTitles": [
+        "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+        "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html",
+        "https://www.aa.com.tr/tr/ekonomi/elektrik-santrallerine-kasimda-1-09-milyar-liralik-kapasite-mekanizmasi-destegi/4177973"
+      ],
+      "ts": 1798806772909,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/elektrik-santrallerine-kasmda-109.html",
+      "metaDescription": "Türkiye Elektrik İletim AŞ tarafından kasım ayı için elektrik santrallerine 1,09 milyar liralık kapasite mekanizması desteği sağlanacak.",
+      "focusKeyword": "Elektrik santrallerine kasımda 1,09 milyar liralık destek"
+    },
+    {
+      "title": "Gebze-Darıca Metro Hattı Bahar Aylarında Açılıyor",
+      "srcTitles": [
+        "Gebze-Darıca Metro Hattı için bahar planı! Başkan Erdoğan’ın katılımı planlanıyor",
+        "Gebze-Darıca Metro Hattı için bahar planı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/gebze-darica-metro-hatti-icin-bahar-plani-cumhurbaskani-erdoganin-katilimi-planlaniyor-7734265",
+        "https://www.haberturk.com/ekonomi/gebze-darica-metro-hatti-icin-bahar-plani-3939410"
+      ],
+      "ts": 1798806857130,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/gebze-darca-metro-hatt-bahar-aylarnda.html",
+      "metaDescription": "Gebze-Darıca Metro Hattı projesinin bahar aylarında açılması hedefleniyor. Çalışma ile trafikteki araç sayısının azalması bekleniyor.",
+      "focusKeyword": "Gebze-Darıca Metro Hattı"
     }
   ],
   "skipped": [
