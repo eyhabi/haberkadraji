@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
-      "srcTitles": [
-        "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi",
-        "Ankara'da yıl boyunca 76 milyon muayene gerçekleştirildi"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/saglik/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi-967966.html",
-        "https://www.aa.com.tr/tr/gundem/ankarada-yil-boyunca-76-milyon-muayene-gerceklestirildi/4171548"
-      ],
-      "ts": 1798275687762,
-      "score": 80,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ankara İl Sağlık Müdürü Ali Niyazi Kurtcebe, 2026 yılında kamu ve özel sağlık kuruluşlarında toplam 76 milyon muayene yapıldığını açıkladı.",
-      "focusKeyword": "Ankara'da bir yılda 76 milyon muayene gerçekleştirildi"
-    },
-    {
-      "title": "Genel tarım sayımı sonuçları 29 Aralık'ta açıklanacak",
-      "srcTitles": [
-        "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçlarının 29 Aralık'ta açıklanması bekleniyor",
-        "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçları açıklanacak"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclarinin-29-aralikta-aciklanmasi-bekleniyor/4171576",
-        "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak-967963.html"
-      ],
-      "ts": 1798275697476,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/genel-tarm-saym-sonuclar-29-aralkta.html",
-      "metaDescription": "Türkiye İstatistik Kurumu ve Tarım ve Orman Bakanlığı iş birliğiyle yapılan genel tarım sayımı sonuçları 29 Aralık Salı günü duyurulacak.",
-      "focusKeyword": "genel tarım sayımı"
-    },
-    {
-      "title": "Fenerbahçe'nin en istikrarlı ismi Milan Skriniar oldu",
-      "srcTitles": [
-        "Fenerbahçe'nin en istikrarlı ismi Milan Skriniar",
-        "Fenerbahçe'nin en istikrarlı ismi Milan Skriniar"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/26/fenerbahcenin-en-istikrarli-ismi-milan-skriniar",
-        "https://www.aa.com.tr/tr/spor/fenerbahcenin-en-istikrarli-ismi-milan-skriniar/4171533"
-      ],
-      "ts": 1798275707879,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fenerbahcenin-en-istikrarl-ismi-milan.html",
-      "metaDescription": "Trendyol Süper Lig'in ilk bölümünde Fenerbahçe formasıyla en yüksek istikrarı yakalayan kaptan Milan Skriniar oldu.",
-      "focusKeyword": "Milan Skriniar"
-    },
-    {
-      "title": "Fed'in 2027 Yılında Sıkı Para Politikasını Sürdürmesi Bekleniyor",
-      "srcTitles": [
-        "Fed'in 2027'de de sıkı duruşunu sürdürmesi bekleniyor",
-        "Fed'in 2026'da faiz artırımlarına dönmesinin ardından 2027'de de sıkı duruşunu sürdürmesi bekleniyor"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/fed-in-2027-de-de-siki-durusunu-surdurmesi-bekleniyor-3937971",
-        "https://www.aa.com.tr/tr/ekonomi/fedin-2026da-faiz-artirimlarina-donmesinin-ardindan-2027de-de-siki-durusunu-surdurmesi-bekleniyor/4171536"
-      ],
-      "ts": 1798275718669,
-      "score": 100,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/fedin-2027-ylnda-sk-para-politikasn.html",
-      "metaDescription": "ABD Merkez Bankası Fed'in 2026'daki faiz artırımlarının ardından 2027 yılında da sıkı para politikası duruşunu sürdürmesi bekleniyor.",
-      "focusKeyword": "Fed"
-    },
-    {
-      "title": "Terör bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu",
-      "srcTitles": [
-        "Terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu",
-        "9 kişi ve 11 kuruluşun mal varlığı donduruldu"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/ekonomi/teror-orgutleriyle-baglantili-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-967952.html",
-        "https://www.dunya.com/gundem/9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-haberi-852261"
-      ],
-      "ts": 1798275727826,
-      "score": 75,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hazine ve Maliye Bakanlığı kararıyla terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu, 11 kişinin kararı kaldırıldı.",
-      "focusKeyword": "mal varlığı donduruldu"
-    },
-    {
       "title": "Beylikdüzü'nde 14 katlı binada yangın çıktı: 6 kişi kurtarıldı",
       "srcTitles": [
         "14 katlı binada yangın: 6 kişi kurtarıldı",
@@ -12711,6 +12611,106 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/izmir-bornovada-kacakclk-operasyonu.html",
       "metaDescription": "İzmir Bornova'da düzenlenen kaçakçılık operasyonunda CITES korumasındaki parmak maymun ele geçirildi, 1 şüpheliye adli işlem yapıldı.",
       "focusKeyword": "parmak maymun"
+    },
+    {
+      "title": "Melissa Vargas: Fenerbahçe ile yapacak çok şeyimiz var",
+      "srcTitles": [
+        "Melissa Vargas: 'Fenerbahçe ile birlikte yapacak çok şeyimiz var'",
+        "Melissa Vargas: 'Fenerbahçe'de yapacağımız daha çok şey var!'"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/melissa-vargas-fenerbahce-ile-birlikte-yapacak-cok-seyimiz-var-2569825",
+        "https://www.hurriyet.com.tr/sporarena/melissa-vargas-fenerbahcede-yapacagimiz-daha-cok-sey-var-43434286"
+      ],
+      "ts": 1798803274556,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/melissa-vargas-fenerbahce-ile-yapacak.html",
+      "metaDescription": "Yılın en iyi voleybolcusu seçilen Melissa Vargas, Fenerbahçe ile yeni hedeflerini ve 2026 yılı değerlendirmesini paylaştı.",
+      "focusKeyword": "Melissa Vargas"
+    },
+    {
+      "title": "İstanbul'da Yılın İlk Gününde Gazze'ye Destek Yürüyüşü",
+      "srcTitles": [
+        "İstanbul'da yılın ilk gününde Gazze'ye destek yürüyüşü",
+        "İstanbul'da yılın ilk gününde Gazze'ye destek yürüyüşü düzenlendi"
+      ],
+      "links": [
+        "https://tr.euronews.com/2027/01/01/istanbulda-yilin-ilk-gununde-gazzeye-destek-yuruyusu",
+        "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss"
+      ],
+      "ts": 1798803280976,
+      "score": 100,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul'da yılın ilk gününde Galata Köprüsü'nde Gazze'ye destek yürüyüşü düzenlendi. On binlerce kişi İsrail'in saldırılarına karşı bir araya geldi.",
+      "focusKeyword": "Gazze'ye destek yürüyüşü"
+    },
+    {
+      "title": "Kuşadası'nda 170 litre etil alkol ele geçirildi",
+      "srcTitles": [
+        "Kuşadası'nda etil alkol ele geçirildi",
+        "Kuşadası'nda depoda 170 litre etil alkol ele geçirildi"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/kusadasi-nda-depoda-170-litre-etil-alkol-ele-gecirildi-3939416",
+        "https://www.trthaber.com/haber/turkiye/kusadasinda-depoda-170-litre-etil-alkol-ele-gecirildi-968757.html"
+      ],
+      "ts": 1798803289257,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/kusadasnda-170-litre-etil-alkol-ele.html",
+      "metaDescription": "Aydın Kuşadası'nda polisin düzenlediği operasyonda 170 litre etil alkol ele geçirildi ve 1 şüpheli gözaltına alındı. Detaylar haberimizde.",
+      "focusKeyword": "etil alkol"
+    },
+    {
+      "title": "Kekova batığı BBC listesinde birinci sırada yer aldı",
+      "srcTitles": [
+        "Kekova batığı, BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı",
+        "Bakan Ersoy duyurdu: Kekova Batığı, BBC’nin 2026’nın en önemli bilimsel keşifleri listesinde zirvede!"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951",
+        "https://www.sabah.com.tr/yasam/bakan-ersoy-duyurdu-kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-zirvede-7734237"
+      ],
+      "ts": 1798803300072,
+      "score": 100,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Dünyanın bilinen en eski gemi batığı Kekova batığı BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı.",
+      "focusKeyword": "Kekova batığı"
+    },
+    {
+      "title": "ABD'nin İran'ı 5 küçük ülkeye bölme planı iddiası",
+      "srcTitles": [
+        "\"ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor\"",
+        "Devrim Muhafızları Sözcüsü Muhibbi: ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor"
+      ],
+      "links": [
+        "https://www.bloomberght.com/abd-iran-i-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-3799420",
+        "https://www.trthaber.com/haber/dunya/devrim-muhafizlari-sozcusu-muhibbi-abd-irani-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-968774.html"
+      ],
+      "ts": 1798803306525,
+      "score": 80,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'nin İran'ı beş küçük ülkeye bölerek ele geçirmek istediği iddia edildi. Devrim Muhafızları Sözcüsü Hüseyin Muhibbi'den açıklamalar.",
+      "focusKeyword": "ABD'nin İran'ı 5 küçük ülkeye bölme planı"
     }
   ],
   "skipped": [
