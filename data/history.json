@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "AK Parti'li Zorlu'dan KAAN ve Maturidi Vurgusu",
-      "srcTitles": [
-        "AK Parti Genel Başkan Yardımcısı Zorlu'dan KAAN için \"Türk aklının zaferi\" değerlendirmesi",
-        "AK Parti Genel Başkan Yardımcısı Zorlu'dan KAAN için \"Türk aklının zaferi\" değerlendirmesi:"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-kaan-icin-turk-aklinin-zaferi-degerlendirmesi/4171118",
-        "https://www.haberler.com/guncel/ak-parti-genel-baskan-yardimcisi-zorlu-dan-kaan-20562072-haberi/"
-      ],
-      "ts": 1798209078404,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ak-partili-zorludan-kaan-ve-maturidi.html",
-      "metaDescription": "AK Parti'li Kürşad Zorlu, Konya'daki Uluslararası Maturidi Araştırmaları Sempozyumu'nda milli muharip uçak KAAN ve Türk dünyası ilişkilerini değerlend",
-      "focusKeyword": "KAAN"
-    },
-    {
-      "title": "Pakistan'da Cenaze Saldırısı: En Az 27 Kişi Hayatını Kaybetti",
-      "srcTitles": [
-        "Pakistan'da cenaze törenine saldırı: 27 ölü",
-        "Pakistan'da cenaze namazına bombalı saldırı: 27 ölü, 52 yaralı"
-      ],
-      "links": [
-        "https://www.dw.com/tr/pakistan-da-cenaze-törenine-saldırı-27-ölü/a-80292048?maca=tur-rss-tur-all-1495-rdf",
-        "https://www.ntv.com.tr/dunya/pakistanda-cenaze-namazina-bombali-saldiri-27-olu-52-yarali-1757060"
-      ],
-      "ts": 1798209113134,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Pakistan'da cenaze saldırısı sonucu en az 27 kişi yaşamını yitirdi. Hayber Pahtunhva eyaletinde yaşanan patlamanın detayları ve tepkiler haberimizde.",
-      "focusKeyword": "Pakistan'da cenaze saldırısı"
-    },
-    {
-      "title": "Ertuğrul Doğan'dan Hacıosmanoğlu'na Yanıt: Destek Yok",
-      "srcTitles": [
-        "Kulüpler Birliği Başkanı Doğan'dan Hacıosmanoğlu'na yanıt: 'Destek olan bir başkan yok'",
-        "Kulüpler Birliği'nden İbrahim Hacıosmanoğlu'nun sözlerine yanıt: 'Destek olan bir başkan yok'"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261225/kulupler-birligi-baskani-dogandan-haciosmanogluna-yanit-destek-olan-bir-baskan-yok-1111268913.html",
-        "https://www.cumhuriyet.com.tr/spor/kulupler-birligi-nden-ibrahim-haciosmanoglu-nun-sozlerine-yanit-destek-olan-bir-baskan-yok-2568073"
-      ],
-      "ts": 1798210888601,
-      "score": 85,
-      "originality": 13,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ertugrul-dogandan-hacosmanogluna-yant.html",
-      "metaDescription": "Kulüpler Birliği Başkanı Ertuğrul Doğan, TFF Başkanı İbrahim Hacıosmanoğlu'nun yüzde 90 destek iddiasının gerçeği yansıtmadığını açıkladı.",
-      "focusKeyword": "Ertuğrul Doğan"
-    },
-    {
-      "title": "TUSAŞ Milli Muharip Uçak KAAN-1'in yeni görüntülerini paylaştı",
-      "srcTitles": [
-        "KAAN1'in yeni görüntüleri paylaşıldı",
-        "KAAN1'in yeni görüntüleri paylaşıldı",
-        "KAAN P1'in yeni görüntüleri yayınlandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/savunma/kaan-1in-yeni-goruntuleri-paylasildi-967901.html",
-        "https://www.trthaber.com/videolar/kaan-1in-yeni-goruntuleri-paylasildi-78381.html",
-        "https://www.ntv.com.tr/turkiye/video-kaan-p1in-yeni-goruntuleri-yayinlandi-1757168"
-      ],
-      "ts": 1798210895233,
-      "score": 85,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türk Havacılık ve Uzay Sanayii AŞ, Milli Muharip Uçak KAAN-1'in yeni görüntülerini ve uçuş detaylarını resmi hesaplarından paylaştı.",
-      "focusKeyword": "KAAN-1"
-    },
-    {
-      "title": "Çiftçilere 909,9 Milyon Lira Tarımsal Destek Ödemesi Yapılacak",
-      "srcTitles": [
-        "Bakan Yumaklı duyurdu: 909,9 milyon lira destek ödemesi yapılacak",
-        "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
-        "Bakan Yumaklı, 909,9 milyon lira tarımsal desteğin çiftçilere ödeneceğini açıkladı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/bakan-yumakli-duyurdu-909-9-milyon-lira-destek-odemesi-yapilacak-43427164",
-        "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
-        "https://www.haberler.com/ekonomi/bakan-yumakli-909-9-milyon-lira-tarimsal-destegin-20562211-haberi/"
-      ],
-      "ts": 1798212702753,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ciftcilere-9099-milyon-lira-tarmsal.html",
-      "metaDescription": "Tarım ve Orman Bakanı İbrahim Yumaklı, çiftçilerin hesaplarına 909,9 milyon lira tarımsal destek ödemesi yapılacağını duyurdu. Detaylar haberimizde.",
-      "focusKeyword": "tarımsal destek ödemesi"
-    },
-    {
       "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu Atandı",
       "srcTitles": [
         "Resmi Gazete'de yayımlandı: Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
@@ -12743,6 +12639,106 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/turkiye-sigorta-basketbol-super-ligi-14.html",
       "metaDescription": "Türkiye Sigorta Basketbol Süper Ligi'nde 14. hafta karşılaşmalarının programı açıklandı. Maç takvimi detayları haberimizde.",
       "focusKeyword": "Türkiye Sigorta Basketbol Süper Ligi"
+    },
+    {
+      "title": "Konya'da yılbaşı denetimleri: 14 eğlence yeri mühürlendi",
+      "srcTitles": [
+        "Konya'da 14 eğlence yeri mühürlendi",
+        "Konya'da yılbaşı denetimleri: 14 eğlence yeri mühürlendi"
+      ],
+      "links": [
+        "https://www.haberturk.com/gundem/konya-da-yilbasi-denetimlerinde-14-eglence-yeri-muhurlendi-3939361",
+        "https://www.cumhuriyet.com.tr/turkiye/konya-da-yilbasi-denetimleri-14-eglence-yeri-muhurlendi-2569763"
+      ],
+      "ts": 1798792271996,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/konyada-ylbas-denetimleri-14-eglence.html",
+      "metaDescription": "Konya'da yeni yıl denetimlerinde ruhsatsız veya amacı dışında faaliyet gösterdiği belirlenen 14 eğlence yeri mühürlendi.",
+      "focusKeyword": "eğlence yeri mühürlendi"
+    },
+    {
+      "title": "2027 MTV tutarları açıklandı: En düşük ve en yüksek rakamlar",
+      "srcTitles": [
+        "2027 MTV tutarları belli oldu",
+        "2027 MTV rakamları belli oldu"
+      ],
+      "links": [
+        "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu",
+        "https://www.ntv.com.tr/turkiye/2027-mtv-ucretleri-belli-oldu-1758179"
+      ],
+      "ts": 1798792283153,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2027/01/2027-mtv-tutarlar-ackland-en-dusuk-ve.html",
+      "metaDescription": "2027 yılı MTV tutarları Resmi Gazete'de yayımlandı. Yeniden değerleme oranına göre belirlenen en düşük ve en yüksek MTV rakamları belli oldu.",
+      "focusKeyword": "2027 MTV tutarları"
+    },
+    {
+      "title": "Zelenski: Ukrayna 2026'da bin 200 kilometrekareyi kontrol altına aldı",
+      "srcTitles": [
+        "Zelenski, Ukrayna'nın 2026'da bin 200 kilometrekarelik alanda yeniden kontrolü sağladığını belirtti",
+        "Zelenskiy, Ukrayna'nın 2026'da 1200 kilometrekarelik alanda yeniden kontrolü sağladığını belirtti"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/zelenski-ukraynanin-2026da-bin-200-kilometrekarelik-alanda-yeniden-kontrolu-sagladigini-belirtti-968716.html",
+        "https://www.aa.com.tr/tr/dunya/zelenskiy-ukraynanin-2026da-1200-kilometrekarelik-alanda-yeniden-kontrolu-sagladigini-belirtti/4177599"
+      ],
+      "ts": 1798792292045,
+      "score": 75,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ukrayna Devlet Başkanı Volodimir Zelenski, 2026 yılında bin 200 kilometrekarelik alanda yeniden kontrol sağlandığını açıkladı.",
+      "focusKeyword": "bin 200 kilometrekarelik alanda yeniden kontrolü sağladık"
+    },
+    {
+      "title": "Steam'de erişime engellenen oyun sayısı 1.408'e yükseldi",
+      "srcTitles": [
+        "Steam'de erişim engelli oyun sayısı 1.408 oldu",
+        "Rapor: Steam'de Erişime Engellenen Oyun Sayısı 1.408'e Çıktı"
+      ],
+      "links": [
+        "https://shiftdelete.net/steam-erisim-engeli-1408-oyun",
+        "https://www.webtekno.com/steam-erisime-engellenen-oyun-sayisi-1408-cikti-h231652.html"
+      ],
+      "ts": 1798792297510,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Teknoloji",
+      "url": "https://haberkadraji.blogspot.com/2027/01/steamde-erisime-engellenen-oyun-says.html",
+      "metaDescription": "Steam'de Türkiye'den erişime engellenen oyun sayısı son bir ayda 127 adet artarak 1.408'e ulaştı. Güncel teknoloji gelişmeleri ve detaylar haberimizde",
+      "focusKeyword": "erişime engellenen oyun sayısı"
+    },
+    {
+      "title": "Gazze'de 5 bin 200 çocuk tedavi için yurt dışına sevk bekliyor",
+      "srcTitles": [
+        "İşgalci İsrail'in kısıtlamaları Gazze'de binlerce çocuğun tedavi için yurt dışına çıkışını engelliyor",
+        "İsrail'in kısıtlamaları Gazze'de 5 bin 200 çocuğun tedavi için yurt dışına çıkışını engelliyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/isgalci-israilin-kisitlamalari-gazzede-binlerce-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor-968709.html",
+        "https://www.aa.com.tr/tr/dunya/israilin-kisitlamalari-gazzede-5-bin-200-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor/4177563"
+      ],
+      "ts": 1798792321589,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/gazzede-5-bin-200-cocuk-tedavi-icin.html",
+      "metaDescription": "İsrail'in kısıtlamaları sebebiyle Gazze'de 5 bin 200 çocuk yurt dışına tedaviye çıkamıyor. Hasta yakınları ve yetkililer acil sevk çağrısı yaptı.",
+      "focusKeyword": "Gazze'de 5 bin 200 çocuk"
     }
   ],
   "skipped": [
