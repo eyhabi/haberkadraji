@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Çiğ süt tip sözleşmelerindeki yeni düzenleme memnuniyet yarattı",
-      "srcTitles": [
-        "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
-        "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun"
-      ],
-      "links": [
-        "https://www.bloomberght.com/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun-3798990",
-        "https://www.aa.com.tr/tr/ekonomi/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun/4171559"
-      ],
-      "ts": 1798288288746,
-      "score": 85,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çiğ süt tip sözleşmeleri yenilendi. Tarım ve Bakanlığı düzenlemesiyle üretici fiyat dalgalanmalarından korunacak ve aracılar devre dışı kalacak.",
-      "focusKeyword": "çiğ süt tip sözleşmeleri"
-    },
-    {
-      "title": "Ankara'da bazı yollar yarın trafiğe kapatılacak",
-      "srcTitles": [
-        "Ankara'da yarın bazı yollar trafiğe kapatılacak",
-        "Ankaralılar dikkat: Yarın bazı yollar trafiğe kapatılacak"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turkiye/ankarada-yarin-bazi-yollar-trafige-kapatilacak-967981.html",
-        "https://anlatilaninotesi.com.tr/20261226/ankaralilar-dikkat-yarin-bazi-yollar-trafige-kapatilacak-1111278903.html"
-      ],
-      "ts": 1798288294245,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ankara'da Atatürk'ün Ankara'ya gelişinin 107. yıl dönümü etkinlikleri nedeniyle yarın bazı yollar çift yönlü olarak trafiğe kapatılacak.",
-      "focusKeyword": "Ankara'da bazı yollar yarın trafiğe kapatılacak"
-    },
-    {
-      "title": "Meta platformlarında erişim sorunu: Düzeldi mi?",
-      "srcTitles": [
-        "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
-        "Meta Çöktü mü? Facebook, Instagram ve WhatsApp'a Erişim Sorunu Yaşanıyor"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/teknoloji/sosyal-medyada-kuresel-kesinti-facebook-whatsapp-ve-instagramda-erisim-sorunlari-yasandi-1755394",
-        "https://www.hurriyet.com.tr/teknoloji/meta-coktu-mu-facebook-instagram-ve-whatsappa-erisim-sorunu-yasaniyor-43413385"
-      ],
-      "ts": 1798288299384,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/meta-platformlarnda-erisim-sorunu.html",
-      "metaDescription": "Instagram, Facebook ve WhatsApp'ta 14 Aralık 2026'da yaşanan erişim sorunu ve detayları. Meta'dan açıklama ve son durum.",
-      "focusKeyword": "erişim sorunu"
-    },
-    {
-      "title": "İzmir'de Yarısı Bizden Kampanyasının Detayları Belli Oldu",
-      "srcTitles": [
-        "İzmir'de Yarısı Bizden kampanyasının detayları belli oldu: Kimler yararlanabilecek?",
-        "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
-        "Bakan Kurum, İzmir'de başlatılan \"Yarısı Bizden\" kampanyasının detaylarını paylaştı"
-      ],
-      "links": [
-        "https://www.dunya.com/sektorler/emlak/izmirde-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-kimler-yararlanabilecek-haberi-852289",
-        "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html",
-        "https://www.aa.com.tr/tr/gundem/bakan-kurum-izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylarini-paylasti/4171779"
-      ],
-      "ts": 1798290091015,
-      "score": 85,
-      "originality": 22,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İzmir'de başlatılan Yarısı Bizden kampanyasının şartları ve destek tutarları netleşti. Konut ve iş yerleri için sağlanan finansal destek detayları.",
-      "focusKeyword": "Yarısı Bizden kampanyası"
-    },
-    {
-      "title": "Fenerbahçe Tarfin, Yukatel Denizli Basket'i Deplasmanda Yendi",
-      "srcTitles": [
-        "Fenerbahçe Tarfin deplasmanda farklı kazandı!",
-        "Fenerbahçe Tarfin deplasmanda farklı kazandı!"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/26/fenerbahce-tarfin-deplasmanda-farkli-kazandi",
-        "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-deplasmanda-farkli-kazandi-43427925"
-      ],
-      "ts": 1798290095281,
-      "score": 75,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Fenerbahçe Tarfin Erkek Basketbol Takımı, Türkiye Sigorta Basketbol Süper Ligi'nin 13. haftasında Yukatel Denizli Basket'i 98-74 mağlup etti.",
-      "focusKeyword": "Fenerbahçe Tarfin"
-    },
-    {
       "title": "Cumhurbaşkanı Erdoğan'dan İzmir Valiliğine Ziyaret",
       "srcTitles": [
         "Cumhurbaşkanı Erdoğan, İzmir Valiliğini ziyaret etti",
@@ -12719,6 +12617,108 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/konyada-coken-bina-sorusturmasnda-yap.html",
       "metaDescription": "Konya'da 3 kişinin hayatını kaybettiği 6 katlı binanın kısmen çökmesiyle ilgili soruşturmada yapı denetim sorumlusu Sabri K. tutuklandı.",
       "focusKeyword": "yapı denetim sorumlusu tutuklandı"
+    },
+    {
+      "title": "İran'dan ABD üslerine 'Fecr İHA Operasyonu' misillemesi",
+      "srcTitles": [
+        "İran ordusu açıkladı! ABD üslerine \"Fecr İHA Operasyonu\"",
+        "İran ordusu, ABD üslerine yönelik \"Fecr İHA Operasyonu\" başlattı",
+        "İran ordusu, bölgedeki ABD üslerine yönelik Fecr İHA Operasyonu başlattığını duyurdu"
+      ],
+      "links": [
+        "https://www.haberturk.com/dunya/iran-ordusu-acikladi-abd-uslerine-fecr-iha-operasyonu-3939538",
+        "https://www.sabah.com.tr/dunya/iran-ordusu-abd-uslerine-yonelik-fecr-iha-operasyonu-baslatti-7734676",
+        "https://www.trthaber.com/haber/dunya/iran-ordusu-bolgedeki-abd-uslerine-yonelik-fecr-iha-operasyonu-baslattigini-duyurdu-968843.html"
+      ],
+      "ts": 1798869685061,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/irandan-abd-uslerine-fecr-iha.html",
+      "metaDescription": "İran ordusu, ABD ve İsrail'in saldırılarına yanıt olarak bölgedeki ABD üslerine karşı Fecr İHA Operasyonu başlattığını duyurdu.",
+      "focusKeyword": "Fecr İHA Operasyonu"
+    },
+    {
+      "title": "ABD ve İsrail’den İran’a Ortak Askeri Saldırı Başlatıldı",
+      "srcTitles": [
+        "ABD ve İsrail, İran'ı vurdu",
+        "ABD ve İsrail, İran'a saldırdı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/abd-ve-israil-irani-vurdu-1758336",
+        "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430"
+      ],
+      "ts": 1798869690240,
+      "score": 95,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD ve İsrail’in İran’a yönelik başlattığı geniş çaplı askeri saldırılar sonucunda çok sayıda kentte patlamalar meydana geldi, bölgede tansiyon yüksel",
+      "focusKeyword": "ABD ve İsrail’den İran’a Ortak Askeri Saldırı"
+    },
+    {
+      "title": "Bursa Yıldırım'da Trafik Kazası: 2 Kişi Yaralandı",
+      "srcTitles": [
+        "Bursa'da minibüs ile hafif ticari araç çarpıştı: Yaralılar var",
+        "Bursa’da kaza! Minibüs ile hafif ticari araç çarpıştı: Yaralılar var"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/bursa-da-minibus-ile-hafif-ticari-arac-carpisti-yaralilar-var-2569978",
+        "https://www.sabah.com.tr/yasam/bursada-kaza-minibus-ile-hafif-ticari-arac-carpisti-yaralilar-var-7734686"
+      ],
+      "ts": 1798869692943,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/bursa-yldrmda-trafik-kazas-2-kisi.html",
+      "metaDescription": "Bursa'nın Yıldırım ilçesindeki Gökdere Kavşağı'nda gerçekleşen trafik kazasında iki araç çarpıştı; olayda 2 kişi yaralanarak hastaneye kaldırıldı.",
+      "focusKeyword": "Bursa Yıldırım'da trafik kazası"
+    },
+    {
+      "title": "İran Devrim Muhafızları petrol terminallerine yanaşmayı yasakladı",
+      "srcTitles": [
+        "İran Devrim Muhafızları, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladığını duyurdu",
+        "İran Devrim Muhafızları, Körfez'de petrol terminallerine tanker yanaşmasını yasakladı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-korfezdeki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladigini-duyurdu-968868.html",
+        "https://www.haberler.com/guncel/iran-devrim-muhafizlari-korfez-de-petrol-20584157-haberi/"
+      ],
+      "ts": 1798869696026,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/iran-devrim-muhafzlar-petrol.html",
+      "metaDescription": "İran Devrim Muhafızları, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tanker yanaşmasını yasakladığını duyurdu.",
+      "focusKeyword": "İran Devrim Muhafızları"
+    },
+    {
+      "title": "ABD Başkanı Donald Trump: Mücteba Hamaney saldırıda ölmüş olabilir",
+      "srcTitles": [
+        "Trump'tan Mücteba Hamaney iddiası: Ölmüş olabilir",
+        "Trump: Mücteba Hamaney, bu geceki saldırılarda ölmüş olabilir"
+      ],
+      "links": [
+        "https://www.dunya.com/dunya/trumptan-mucteba-hamaney-iddiasi-olmus-olabilir-haberi-852890",
+        "https://www.haberturk.com/dunya/trump-mucteba-hamaney-bu-geceki-saldirilarda-olmus-olabilir-3939537"
+      ],
+      "ts": 1798869699401,
+      "score": 100,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Donald Trump, İran lideri Mücteba Hamaney ve komutan Ahmed Vahidi'nin düzenlenen hava saldırılarında hayatını kaybetmiş olabileceğini beli",
+      "focusKeyword": "Mücteba Hamaney"
     }
   ],
   "skipped": [
