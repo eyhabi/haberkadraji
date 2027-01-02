@@ -1,48 +1,6 @@
 {
   "items": [
     {
-      "title": "Aston Villa, Leeds United maçı sonrası puanını 28'e çıkardı",
-      "srcTitles": [
-        "Aston Villa, Leeds United’a takılmadı!",
-        "Aston Villa, Leeds United'ı 2 golle mağlup etti"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/26/aston-villa-leeds-uniteda-takilmadi",
-        "https://www.cumhuriyet.com.tr/spor/aston-villa-leeds-united-i-2-golle-maglup-etti-2568292"
-      ],
-      "ts": 1798297310410,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/aston-villa-leeds-united-mac-sonras.html",
-      "metaDescription": "Aston Villa Leeds United maçı Premier Lig 17. haftasında 2-0 sona erdi. Ev sahibi ekip puanını 28 yaptı ve yenilmezlik serisini sürdürdü.",
-      "focusKeyword": "Aston Villa Leeds United"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan: 2027 Türkiye için çok daha iyi olacak",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
-        "Cumhurbaşkanı Erdoğan: 2027 çok daha iyi olacak",
-        "Cumhurbaşkanı Erdoğan: 2027, ülkemiz için inşallah çok daha iyi bir yıl olacak"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
-        "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-2027-cok-daha-iyi-olacak-1111288348.html",
-        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-ulkemiz-icin-insallah-cok-daha-iyi-bir-yil-olacak/4171820"
-      ],
-      "ts": 1798299083146,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/cumhurbaskan-erdogan-2027-turkiye-icin.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan, 2027 yılında Türkiye ekonomisinde rüzgarın yatırım ve ihracattan yana eseceğini belirterek iyimser mesajlar verdi.",
-      "focusKeyword": "2027 Türkiye"
-    },
-    {
       "title": "Türkiye'den Çad'daki terör saldırısına kınama",
       "srcTitles": [
         "Türkiye’den Çad'da düzenlenen terör saldırısına kınama",
@@ -12721,6 +12679,46 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD Başkanı Trump ve İsrail Başbakanı Eisenkot İran'a olası bir askeri harekatı görüştü. İngiltere, bölgedeki güvenlik endişeleriyle personelini çekti",
       "focusKeyword": "İran operasyonu"
+    },
+    {
+      "title": "ABD, Orta Doğu'daki 7 ülke için seyahat uyarısını en üste taşıdı",
+      "srcTitles": [
+        "ABD, Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkardı",
+        "ABD, Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkardı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/abd-orta-dogudaki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi-968885.html",
+        "https://www.aa.com.tr/tr/dunya/abd-orta-dogudaki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi/4179283"
+      ],
+      "ts": 1798875069646,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/abd-orta-dogudaki-7-ulke-icin-seyahat.html",
+      "metaDescription": "ABD, İran'a yönelik yeni saldırıların ardından Orta Doğu'daki 7 ülke için en üst seviyede seyahat uyarısı yayınladı ve diplomatlarına güvenlik çağrısı",
+      "focusKeyword": "seyahat uyarısı"
+    },
+    {
+      "title": "2027 Miraç Kandili Ne Zaman? Diyanet Tarihleri Açıkladı",
+      "srcTitles": [
+        "Miraç Kandili ne zaman, hangi gün? Diyanet 2027 Miraç Kandili tarihi belli oldu",
+        "MİRAÇ KANDİLİ NE ZAMAN? Yılın ilk Miraç Kandili hangi tarihte? 2027 kandil tarihleri"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/mirac-kandili-ne-zaman-hangi-gun-diyanet-2027-mirac-kandili-tarihi-belli-oldu-7734773",
+        "https://www.cnnturk.com/turkiye/mirac-kandili-ne-zaman-yilin-ilk-mirac-kandili-hangi-tarihte-2027-kandil-tarihleri-3519976"
+      ],
+      "ts": 1798875073306,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/2027-mirac-kandili-ne-zaman-diyanet.html",
+      "metaDescription": "Diyanet İşleri Başkanlığı 2027 yılı dini günler takvimini paylaştı. Miraç Kandili ne zaman ve hangi gün idrak edilecek? İşte detaylı bilgiler.",
+      "focusKeyword": "Miraç Kandili"
     }
   ],
   "skipped": [
