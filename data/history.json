@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "Kayserispor'da Ömer Erdoğan dönemi: Prensip anlaşması sağlandı",
-      "srcTitles": [
-        "Kayserispor'da Ömer Erdoğan dönemi!",
-        "Kayserispor Ömer Erdoğan ile anlaştı!",
-        "Kayserispor'da Ömer Erdoğan dönemi!"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/kayserispor-teknik-direktor-omer-erdogan-ile-prensipte-anlasti-3938082",
-        "https://www.hurriyet.com.tr/sporarena/kayserispor-omer-erdogan-ile-anlasti-43428203",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi"
-      ],
-      "ts": 1798349497771,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/kayserisporda-omer-erdogan-donemi.html",
-      "metaDescription": "Trendyol 1. Lig ekibi Kayserispor, teknik direktör Ömer Erdoğan ile prensipte anlaştı. 1,5 yıllık sözleşme imzalanması beklenen Erdoğan kampa katılıyo",
-      "focusKeyword": "Kayserispor"
-    },
-    {
-      "title": "İzmir'de yeni hizmet seferberliği başlatıldı",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan 7 projeyi açıkladı: İzmir’de hizmet seferberliği başlatıyoruz",
-        "İzmir'de hizmet seferberliği başlatıyoruz"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-7-projeyi-acikladi-izmirde-hizmet-seferberligi-baslatiyoruz-43428293",
-        "https://www.sabah.com.tr/gundem/2026/12/27/izmirde-hizmet-seferberligi-baslatiyoruz"
-      ],
-      "ts": 1798349506792,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/izmirde-yeni-hizmet-seferberligi.html",
-      "metaDescription": "Cumhurbaşkanı Erdoğan, İzmir'de yeni bir hizmet seferberliği başlatıldığını duyurarak eğitim, sağlık ve kentsel dönüşüm projelerini açıkladı.",
-      "focusKeyword": "İzmir'de yeni hizmet seferberliği"
-    },
-    {
-      "title": "Netanyahu'nun Çağrısıyla İsrail'de Protestolar Tırmandı",
-      "srcTitles": [
-        "Netanyahu İsrail’de sokakları karıştırdı",
-        "Soykırımcı Netanyahu yandaşları İsrail'i karıştırdı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/netanyahu-israilde-sokaklari-karistirdi-43428320",
-        "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-yandaslari-israili-karistirdi-968007.html"
-      ],
-      "ts": 1798349542807,
-      "score": 100,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/netanyahunun-cagrsyla-israilde.html",
-      "metaDescription": "Eski İsrail Başbakanı Netanyahu'nun çağrısıyla Tel Aviv'de düzenlenen hükümet karşıtı protestolarda 123 kişi yaralandı, 29 kişi gözaltına alındı.",
-      "focusKeyword": "İsrail protestoları"
-    },
-    {
-      "title": "Husilerden Açıklama: Suudi Arabistan Sana'yı Hedef Aldı",
-      "srcTitles": [
-        "Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı: 7 yaralı",
-        "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı",
-        "Husiler: Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-7-yarali-43428343",
-        "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html",
-        "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi/4171886"
-      ],
-      "ts": 1798351287144,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/husilerden-acklama-suudi-arabistan.html",
-      "metaDescription": "Yemen'deki Husiler, Suudi Arabistan'ın Sana'daki Cumhurbaşkanlığı Sarayı'na saldırı düzenlediğini ve 7 kişinin yaralandığını duyurdu.",
-      "focusKeyword": "Sana"
-    },
-    {
-      "title": "İstanbul'da denize düşen bebeği genç kurtardı",
-      "srcTitles": [
-        "Denize düşen bebeği suya atlayan genç kurtardı",
-        "İstanbul'da denize düşen bebeği suya atlayan genç kurtardı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/denize-dusen-bebegi-suya-atlayan-genc-kurtardi-7730501",
-        "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html"
-      ],
-      "ts": 1798351301215,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/istanbulda-denize-dusen-bebegi-genc.html",
-      "metaDescription": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği suya atlayan Kadir Ö. kurtardı. Bebeğin hayati tehlikesi sürüyor.",
-      "focusKeyword": "İstanbul'da denize düşen bebek"
-    },
-    {
       "title": "EPDK'den OSB ve Endüstri Bölgeleri İçin 2027 Tarifesi",
       "srcTitles": [
         "OSB'ler için elektrik dağıtım bedelleri açıklandı",
@@ -12707,6 +12603,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD ordusu, Epic Fury operasyonunun ilk saatinde İran'a yönelik saldırıda yaklaşık 10 tonluk GBU-43/B bombasını ilk kez kullandı.",
       "focusKeyword": "Epic Fury"
+    },
+    {
+      "title": "Ben Gurion Havalimanı 6 Ocak'a Kadar Kapalı Kalacak",
+      "srcTitles": [
+        "İsrail'deki Ben Gurion Havalimanı'nın 6 Ocak Çarşamba gününe kadar kapalı kalması bekleniyor",
+        "İsrail'deki Ben Gurion Havalimanı'nın 6 Ocak Çarşamba gününe kadar kapalı kalması bekleniyor",
+        "Tel Aviv'deki Ben Gurion Havalimanı'nın 6 Ocak'a kadar kapalı kalması bekleniyor"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/israildeki-ben-gurion-havalimaninin-6-ocak-carsamba-gunune-kadar-kapali-kalmasi-bekleniyor-968922.html",
+        "https://www.aa.com.tr/tr/dunya/israildeki-ben-gurion-havalimaninin-6-ocak-carsamba-gunune-kadar-kapali-kalmasi-bekleniyor/4179478",
+        "https://www.haberler.com/guncel/tel-aviv-deki-ben-gurion-havalimani-nin-6-ocak-a-20584742-haberi/"
+      ],
+      "ts": 1798880481822,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/ben-gurion-havaliman-6-ocaka-kadar.html",
+      "metaDescription": "İsrail'deki Ben Gurion Havalimanı, İran'a yönelik saldırıların ardından 6 Ocak Çarşamba gününe kadar uçuşlara kapalı kalacak.",
+      "focusKeyword": "Ben Gurion Havalimanı"
+    },
+    {
+      "title": "Irak hava sahasını kapattı: Çeşitli kentler hedef alındı",
+      "srcTitles": [
+        "Irak'a saldırı anı saniye saniye kamerada!",
+        "Irak'a saldırı anı saniye saniye kamerada! Kameralar canlı yayındayken bombalar patladı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/iraka-saldiri-ani-saniye-saniye-kamerada-3520080",
+        "https://www.sabah.com.tr/gundem/2027/01/02/iraka-saldiri-ani-saniye-saniye-kamerada-kameralar-canli-yayindayken-bombalar-patladi"
+      ],
+      "ts": 1798880487125,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Irak hava sahası artan gerilim nedeniyle tüm uçuşlara kapatılırken, Kerbela, Bağdat ve Erbil'de saldırılar ve patlamalar yaşandı.",
+      "focusKeyword": "Irak hava sahası"
+    },
+    {
+      "title": "Samsunspor Başkanı Yüksel Yıldırım'dan transfer açıklaması",
+      "srcTitles": [
+        "\"Transfer için gece gündüz çalışıyoruz!\"",
+        "Yüksel Yıldırım: \"Transfer için gece gündüz çalışıyoruz\""
+      ],
+      "links": [
+        "https://www.haberturk.com/spor/yuksel-yildirim-transfer-icin-gece-gunduz-calisiyoruz-3939587",
+        "https://www.sabah.com.tr/spor/futbol/2027/01/02/yuksel-yildirim-transfer-icin-gece-gunduz-calisiyoruz"
+      ],
+      "ts": 1798880490356,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/samsunspor-baskan-yuksel-yldrmdan.html",
+      "metaDescription": "Samsunspor Başkanı Yüksel Yıldırım, transfer çalışmaları hakkında açıklama yaparak gece gündüz çalıştıklarını belirtti.",
+      "focusKeyword": "Samsunspor Başkanı Yüksel Yıldırım"
+    },
+    {
+      "title": "Alperen Şengün 21 sayı attı, Rockets Mavericks'e yenildi",
+      "srcTitles": [
+        "Houston Rockets, Alperen Şengün'ün 21 sayı attığı maçta Dallas Mavericks'e yenildi",
+        "NBA'de Rockets, Alperen Şengün'ün 21 sayı attığı maçta Mavericks'e yenildi"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/houston-rockets-alperen-sengun-un-21-sayi-attigi-macta-dallas-mavericks-e-yenildi-2570022",
+        "https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-21-sayi-attigi-macta-maverickse-yenildi-/4179291"
+      ],
+      "ts": 1798880495402,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/alperen-sengun-21-say-att-rockets.html",
+      "metaDescription": "Amerikan Basketbol Ligi'nde Alperen Şengün'ün 21 sayı attığı maçta Houston Rockets, Dallas Mavericks'e 114-104 mağlup oldu.",
+      "focusKeyword": "Alperen Şengün"
+    },
+    {
+      "title": "Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası",
+      "srcTitles": [
+        "Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası",
+        "Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270101/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-1111465273.html",
+        "https://www.trthaber.com/haber/gundem/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-968811.html"
+      ],
+      "ts": 1798880502041,
+      "score": 85,
+      "originality": 12,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/galatasaray-ve-fenerbahceye-5er-mac.html",
+      "metaDescription": "Türkiye Basketbol Federasyonu Disiplin Kurulu, Galatasaray Çağdaş Faktoring ve Fenerbahçe Tarfin'e 5'er maç seyircisiz oynama ve para cezası verdi.",
+      "focusKeyword": "seyircisiz oynama cezası"
     }
   ],
   "skipped": [
