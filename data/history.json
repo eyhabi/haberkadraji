@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "title": "Van'ın Muradiye İlçesi Afet Bölgesi İlan Edildi",
-      "srcTitles": [
-        "SON DAKİKA! Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
-        "Van Muradiye afet bölgesi ilan edildi",
-        "Muradiye, afet bölgesi ilan edildi",
-        "Son dakika... Depremin vurduğu Muradiye için yeni karar: Afet bölgesi ilan edildi",
-        "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
-        "Van’ın Muradiye ilçesi afet bölgesi ilan edildi",
-        "Muradiye, afet bölgesi ilan edildi"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/son-dakika-vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-3514130",
-        "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
-        "https://www.haberturk.com/gundem/son-dakika-muradiye-afet-bolgesi-ilan-edildi-3938144",
-        "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
-        "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
-        "https://www.dunya.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-haberi-852331",
-        "https://www.sabah.com.tr/gundem/2026/12/27/muradiye-afet-bolgesi-ilan-edildi"
-      ],
-      "ts": 1798365678563,
-      "score": 100,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/vann-muradiye-ilcesi-afet-bolgesi-ilan.html",
-      "metaDescription": "Van'ın Muradiye ilçesi, 20 ve 21 Aralık'ta yaşanan depremlerin ardından genel hayata etkili afet bölgesi ilan edildi. Detaylar haberimizde.",
-      "focusKeyword": "Muradiye"
-    },
-    {
-      "title": "İsrail Başbakanı Eisenkot'tan Gazze ve Lübnan Açıklaması",
-      "srcTitles": [
-        "İsrail Başbakanı Eisenkot'tan Gazze ve Lübnan'da saldırıların süreceği mesajı",
-        "İsrail Başbakanı Eisenkot, Gazze ve Lübnan'daki saldırıların süreceği mesajını verdi"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkottan-gazze-ve-lubnanda-saldirilarin-surecegi-mesaji/4172361",
-        "https://www.haberler.com/guncel/israil-basbakani-eisenkot-gazze-ve-lubnan-daki-20565978-haberi/"
-      ],
-      "ts": 1798365686718,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail Başbakanı Gadi Eisenkot, İsrail Başbakanı Eisenkot'un Gazze ve Lübnan'daki saldırıların devam edeceğini bildirdiğini açıkladı.",
-      "focusKeyword": "İsrail Başbakanı Eisenkot"
-    },
-    {
-      "title": "Galatasaray'da en çok kart gören oyuncular Sanchez ve Sallai",
-      "srcTitles": [
-        "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
-        "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
-        "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291"
-      ],
-      "ts": 1798365693750,
-      "score": 100,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Trendyol Süper Lig'in ilk bölümünde Galatasaray'da Davinson Sanchez ile Roland Sallai en çok kart gören futbolcular oldu.",
-      "focusKeyword": "Galatasaray"
-    },
-    {
-      "title": "Fenerbahçe'de Ligin İlk Bölümünün Kart Raporu Açıklandı",
-      "srcTitles": [
-        "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
-        "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/futbol/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown",
-        "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294"
-      ],
-      "ts": 1798365699560,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Trendyol Süper Lig'in 2026-2027 sezonu ilk yarısında Fenerbahçe'nin kart raporu ve hırçın oyuncusu Archie Brown detayları haberimizde.",
-      "focusKeyword": "Fenerbahçe"
-    },
-    {
-      "title": "Üniversitelerde yapay zeka temalı projeler 4 bine dayandı",
-      "srcTitles": [
-        "Üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı",
-        "Üniversitelerde yapay zeka temalı proje sayısı 4 bine yaklaştı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/bilim-teknoloji/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti/4172309",
-        "https://www.trthaber.com/haber/egitim/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti-968024.html"
-      ],
-      "ts": 1798365708085,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye'deki üniversitelerde yapay zeka temalı proje sayısı 2025 yılında 4 bine yaklaştı. YÖK raporuna göre projelerin detayları haberimizde.",
-      "focusKeyword": "yapay zeka temalı proje sayısı"
-    },
-    {
       "title": "Müzelere Bu Yıl 11 Bin 300 Eser Kazandırıldı",
       "srcTitles": [
         "Müzelere bu yıl 11 bin 300 eser daha kazandırıldı",
@@ -12703,6 +12593,116 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Kütahya'nın Tavşanlı ilçesinde bir sitedeki kedi ölümleri üzerine kedi ölümleri incelemesi başlatıldı. Zehirlenme ve salgın ihtimali araştırılıyor.",
       "focusKeyword": "kedi ölümleri"
+    },
+    {
+      "title": "MHP lideri Bahçeli'den İran'a yönelik saldırılara tepki",
+      "srcTitles": [
+        "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
+        "Son dakika... Bahçeli'den İran'a saldırılara tepki: 'Öfkeyle kalkan zararla oturur'",
+        "Bahçeli: Öfkeyle kalkan zararla oturur",
+        "Bahçeli'den İran'a saldırılara tepki: Öfkeyle kalkan zararla oturur"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bahceliden-aciklama-ofkeyle-kalkan-zararla-oturur-3520143",
+        "https://www.cumhuriyet.com.tr/siyaset/son-dakika-bahceli-den-iran-a-saldirilara-tepki-ofkeyle-kalkan-zararla-oturur-2570080",
+        "https://www.haberturk.com/gundem/devlet-bahceli-ofkeyle-kalkan-zararla-oturur-3939629",
+        "https://www.trthaber.com/haber/gundem/bahceliden-irana-saldirilara-tepki-ofkeyle-kalkan-zararla-oturur-968996.html"
+      ],
+      "ts": 1798894885136,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "MHP Genel Başkanı Devlet Bahçeli, ABD ve İsrail'in İran'a yönelik saldırılarına tepki göstererek sağduyu ve diplomasi çağrısında bulundu.",
+      "focusKeyword": "İran'a yönelik saldırılar"
+    },
+    {
+      "title": "Tahran Büyükelçiliği'nden İran'daki Türk Vatandaşlarına Uyarı",
+      "srcTitles": [
+        "Türkiye'nin Tahran Büyükelçiliği'nden İran'daki Türk vatandaşlarına güvenlik uyarısı",
+        "Tahran Büyükelçiliği'nden İran'daki Türk vatandaşlarına güvenlik duyurusu!",
+        "Türkiye'nin Tahran Büyükelçiliğinden İran'daki Türk vatandaşlarına yönelik güvenlik duyurusu",
+        "Tahran Büyükelçiliğinden İrandaki Türk vatandaşlarına güvenlik duyurusu"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270102/turkiyenin-tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-uyarisi-1111475978.html",
+        "https://www.sabah.com.tr/gundem/2027/01/02/tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-duyurusu",
+        "https://www.aa.com.tr/tr/dunya/turkiyenin-tahran-buyukelciliginden-irandaki-turk-vatandaslarina-yonelik-guvenlik-duyurusu/4179927",
+        "https://www.trthaber.com/haber/gundem/tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-duyurusu-968989.html"
+      ],
+      "ts": 1798894897823,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/tahran-buyukelciliginden-irandaki-turk.html",
+      "metaDescription": "Türkiye'nin Tahran Büyükelçiliği, İran'daki Türk vatandaşlarına güvenlik uyarısında bulundu. İşte güncel seyahat ve iletişim bilgileri.",
+      "focusKeyword": "Tahran Büyükelçiliği"
+    },
+    {
+      "title": "Real Madrid'de sakatlanan Endrick sezonu kapattı",
+      "srcTitles": [
+        "Real Madrid'de büyük şok! Endrick sezonu kapattı",
+        "Real Madrid'de sakatlanan Endrick sezonu kapattı!",
+        "Real Madrid'de sakatlanan Endrick, sezonu kapattı"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/real-madridde-buyuk-sok-endrick-sezonu-kapatti-3520135",
+        "https://www.hurriyet.com.tr/sporarena/real-madridde-sakatlanan-endrick-sezonu-kapatti-43435271",
+        "https://www.aa.com.tr/tr/spor/real-madridde-sakatlanan-endrick-sezonu-kapatti/4179727"
+      ],
+      "ts": 1798895039125,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/real-madridde-sakatlanan-endrick-sezonu.html",
+      "metaDescription": "Real Madrid'in antrenmanında sol ayak tarak kemiği kırılan Brezilyalı golcü Endrick sezonu kapattı. Jose Mourinho sakatlık detaylarını açıkladı.",
+      "focusKeyword": "Endrick sezonu kapattı"
+    },
+    {
+      "title": "Trabzonspor Fenerbahçe maçı hazırlıklarını sürdürdü",
+      "srcTitles": [
+        "Trabzonspor, Fenerbahçe maçının hazırlıklarını sürdürdü!",
+        "Trabzonspor, Fenerbahçe'yle Süper Kupa yarı finali maçının hazırlıklarını sürdürdü"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2027/01/02/trabzonspor-fenerbahce-macinin-hazirliklarini-surdurdu",
+        "https://www.haberler.com/spor/trabzonspor-fenerbahce-yle-super-kupa-yari-finali-20585533-haberi/"
+      ],
+      "ts": 1798895060578,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/trabzonspor-fenerbahce-mac-hazrlklarn.html",
+      "metaDescription": "Trabzonspor, Fenerbahçe maçı hazırlıklarını Mehmet Ali Yılmaz Tesisleri'nde sürdürdü. Turkcell Süper Kupa yarı final maçı 5 Ocak'ta oynanacak.",
+      "focusKeyword": "Trabzonspor Fenerbahçe maçı"
+    },
+    {
+      "title": "İran Komutanı Vahidi'den suikast iddialarına yalanlama",
+      "srcTitles": [
+        "İran Devrim Muhafızları Komutanı Vahidi, Hamaney ile birlikte suikasta uğradığı iddialarını yalanladı",
+        "Devrim Muhafızları Komutanı Vahidi suikast iddialarını yalanladı"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270102/iran-devrim-muhafizlari-komutani-vahidi-hamaney-ile-birlikte-suikasta-ugradigi-iddialarini-1111476597.html",
+        "https://www.trthaber.com/haber/dunya/devrim-muhafizlari-komutani-vahidi-suikast-iddialarini-yalanladi-969000.html"
+      ],
+      "ts": 1798895071451,
+      "score": 80,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran Devrim Muhafızları Komutanı Ahmed Vahidi, İran lideri Mücteba Hamaney ile suikasta uğradığı iddialarını canlı yayında yalanladı.",
+      "focusKeyword": "Ahmed Vahidi"
     }
   ],
   "skipped": [
@@ -12910,7 +12910,10 @@
     "https://www.cnnturk.com/turkiye/anil-sirin-hastaligi-ne-neden-oldu-anil-sirin-kimdir-kac-yasindaydi-nereli-3520100",
     "https://www.habergazetesi.com.tr/anil-sirin-kimdir-neden-oldu",
     "https://www.trthaber.com/haber/dunya/abd-ve-israilin-irana-yonelik-saldirilarinda-bir-otomotiv-fabrikasi-ile-2-bakir-tesisi-hedef-alindi-968995.html",
-    "https://www.haberler.com/guncel/iran-da-abd-ve-israil-saldirilarinda-fabrikada-20585482-haberi/"
+    "https://www.haberler.com/guncel/iran-da-abd-ve-israil-saldirilarinda-fabrikada-20585482-haberi/",
+    "https://www.ntv.com.tr/turkiye/bahceliden-abd-ve-israilin-irana-saldirilarina-aciklama-itidal-ve-diplomasi-hakim-kilinmali-1758427",
+    "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceliden-irana-saldirilara-tepki-itidal-ve-diplomasi-hakim-kilinmali-43435297",
+    "https://www.sabah.com.tr/gundem/2027/01/02/bahceli-itidal-ve-diplomasi-hakim-kilinmali"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
