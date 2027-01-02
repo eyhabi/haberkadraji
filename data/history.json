@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "İstanbul Pendik'te İş Yerinde Patlama: 4 Yaralı",
-      "srcTitles": [
-        "Pendik'te bir binada patlama",
-        "Pendik'te bir binada patlama: Yaralılar var",
-        "İstanbul'da bir binada patlama"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/son-dakika-pendik-te-bir-binada-patlama-3938103",
-        "https://www.hurriyet.com.tr/gundem/pendikte-bir-binada-patlama-yaralilar-var-43428302",
-        "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html"
-      ],
-      "ts": 1798356674890,
-      "score": 100,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul'un Pendik ilçesinde 5 katlı bir binanın girişindeki iş yerinde meydana gelen patlamada 4 kişi yaralandı, bina sakinleri tahliye edildi.",
-      "focusKeyword": "Pendik'te patlama"
-    },
-    {
-      "title": "Husiler'den Riyad'a füze saldırısı: 2 ölü, 24 yaralı",
-      "srcTitles": [
-        "Husiler, Riyad'ı hedef aldı: 2 ölü, 24 yaralı",
-        "Husiler Riyad'ı hedef aldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/husiler-riyadi-hedef-aldi-2-olu-24-yarali-3514047",
-        "https://www.haberturk.com/dunya/husiler-suudi-arabistan-da-iki-elektrik-santralini-hedef-aldiklarini-duyurdu-3938063"
-      ],
-      "ts": 1798356681993,
-      "score": 80,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Husiler Suudi Arabistan'da elektrik santralleri ve radarı hedef aldı. Füze şarapnelleri nedeniyle 2 kadın hayatını kaybetti, 24 kişi yaralandı.",
-      "focusKeyword": "Riyad'a füze saldırısı"
-    },
-    {
-      "title": "İsrail'in Lübnan saldırısında komutan Muhammed Ali Şeref öldü",
-      "srcTitles": [
-        "Hizbullah'ın askeri komutanı Muhammed Ali Şeref İsrail saldırısında öldü",
-        "Hizbullah, askeri komutanı Muhammed Ali Şeref'in İsrail saldırısında hayatını kaybettiğini duyurdu"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/hizbullahin-askeri-komutani-muhammed-ali-seref-israil-saldirisinda-oldu-1757431",
-        "https://www.aa.com.tr/tr/dunya/hizbullah-askeri-komutani-muhammed-ali-serefin-israil-saldirisinda-hayatini-kaybettigini-duyurdu/4172147"
-      ],
-      "ts": 1798356698664,
-      "score": 100,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Hizbullah askeri komutanı Muhammed Ali Şeref, İsrail'in Cebel-i Lübnan'a düzenlediği hava saldırısında yaşamını yitirdi. Güncel dünya haberleri.",
-      "focusKeyword": "Muhammed Ali Şeref"
-    },
-    {
-      "title": "Manchester City deplasmanda Newcastle United'ı 2-1 yendi",
-      "srcTitles": [
-        "Manchester City, Newcastle United deplasmanında 2 golle güldü",
-        "Manchester City, Newcastle deplasmanında galip!"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/spor/manchester-city-newcastle-united-deplasmaninda-2-golle-guldu-2568394",
-        "https://www.sabah.com.tr/spor/futbol/2026/12/26/manchester-city-newcastle-deplasmaninda-galip"
-      ],
-      "ts": 1798356702610,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/manchester-city-deplasmanda-newcastle.html",
-      "metaDescription": "Manchester City, Premier Lig 17. hafta maçında Newcastle United deplasmanından 2-1 galibiyetle ayrılarak zirve takibini sürdürdü.",
-      "focusKeyword": "Manchester City"
-    },
-    {
-      "title": "MHP Lideri Bahçeli'den 2027 Yılı İçin Barış Çağrısı",
-      "srcTitles": [
-        "MHP Genel Başkanı Bahçeli’den 2027 için barış çağrısı: İlk adımı atmaya talibiz",
-        "MHP Genel Başkanı Devlet Bahçeli'den \"Barış 2027\" mesajı"
-      ],
-      "links": [
-        "https://www.dunya.com/gundem/mhp-genel-baskani-bahceliden-2027-icin-baris-cagrisi-ilk-adimi-atmaya-talibiz-haberi-852317",
-        "https://www.haberturk.com/gundem/son-dakika-bahceli-turk-barisi-nin-tum-dunyaya-umut-vermesini-diliyorum-3938109"
-      ],
-      "ts": 1798356710521,
-      "score": 85,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/mhp-lideri-bahceliden-2027-yl-icin-bars.html",
-      "metaDescription": "MHP Genel Başkanı Devlet Bahçeli, Barış 2027 vizyon belgesini yayımlayarak Türkiye, bölge ve dünya genelinde kalıcı barış çağrısında bulundu.",
-      "focusKeyword": "Barış çağrısı"
-    },
-    {
       "title": "Sırbistan'da halk erken cumhurbaşkanlığı seçimi için sandık başında",
       "srcTitles": [
         "Sırbistan’da halk cumhurbaşkanı seçimi için sandık başında",
@@ -12703,6 +12601,114 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD'de gelişmiş yapay zeka çiplerinin ihracatını ve yarı iletken denetimlerini sıkılaştıran 2026 İhracat Kontrolleri Modernizasyon Tasarısı yasalaştı.",
       "focusKeyword": "çip ihracatı kısıtlamaları"
+    },
+    {
+      "title": "Süper Kupa Yarı Final Maçlarının Hakemleri Belli Oldu",
+      "srcTitles": [
+        "SON DAKİKA | Süper Kupa maçlarının hakemleri belli oldu",
+        "İşte Süper Kupa yarı final maçlarının hakemleri!",
+        "Süper Kupa'da yarı final maçlarının hakemleri açıklandı",
+        "Süper Kupa yarı final maçlarının hakemleri açıklandı!",
+        "Son dakika haberi: Süper Kupa maçlarının hakemleri açıklandı!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/son-dakika-super-kupa-maclarinin-hakemi-belli-oldu-3520089",
+        "https://www.haberturk.com/spor/son-dakika-super-kupa-yari-final-maclarinin-hakemleri-belli-oldu-3939590",
+        "https://www.cumhuriyet.com.tr/spor/super-kupa-da-yari-final-maclarinin-hakemleri-aciklandi-2570035",
+        "https://www.hurriyet.com.tr/sporarena/super-kupa-yari-final-maclarinin-hakemleri-aciklandi-43435095",
+        "https://www.sabah.com.tr/spor/futbol/2027/01/02/son-dakika-haberi-super-kupa-maclarinin-hakemleri-aciklandi"
+      ],
+      "ts": 1798885890571,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/super-kupa-yar-final-maclarnn-hakemleri.html",
+      "metaDescription": "Süper Kupa yarı final maçlarının hakemleri açıklandı. Galatasaray-Konyaspor maçını Ozan Ergün, Trabzonspor-Fenerbahçe derbisini Oğuzhan Çakır yönetece",
+      "focusKeyword": "Süper Kupa yarı final maçlarının hakemleri"
+    },
+    {
+      "title": "Hakkari'de Uyuşturucu Operasyonu: 201 Kilo Madde Ele Geçirildi",
+      "srcTitles": [
+        "Hakkari’de 201 kilogram uyuşturucu madde ele geçirildi: 4 şüpheli yakalandı",
+        "İçişleri Bakanlığı: 201 kilogram farklı türde uyuşturucu madde ele geçirildi",
+        "Hakkari'de 201 kilogram uyuşturucu ele geçirildi, 4 şüpheli yakalandı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/hakkaride-201-kilogram-uyusturucu-madde-ele-gecirildi-4-supheli-yakalandi-7734849",
+        "https://www.hurriyet.com.tr/gundem/icisleri-bakanligi-201-kilogram-farkli-turde-uyusturucu-madde-ele-gecirildi-43435106",
+        "https://www.trthaber.com/haber/turkiye/hakkaride-201-kilogram-uyusturucu-ele-gecirildi-4-supheli-yakalandi-968928.html"
+      ],
+      "ts": 1798885920770,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Hakkari'de uyuşturucu operasyonu kapsamında 201 kilogram uyuşturucu madde ele geçirildi ve olayla ilgili 4 şüpheli gözaltına alındı.",
+      "focusKeyword": "Hakkari'de uyuşturucu operasyonu"
+    },
+    {
+      "title": "İran Dışişleri Bakanı Arakçi: Egemenliğimizi koruyacağız",
+      "srcTitles": [
+        "İran Dışişleri Bakanı Arakçi: İran, egemenliğini ve toprak bütünlüğünü savunmaya kararlı",
+        "İran Dışişleri Bakanı Erakçi: İran, egemenliğini ve toprak bütünlüğünü savunmaya kararlı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-iran-egemenligini-ve-toprak-butunlugunu-savunmaya-kararli-968950.html",
+        "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-iran-egemenligini-ve-toprak-butunlugunu-savunmaya-kararli/4179706"
+      ],
+      "ts": 1798885981361,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/iran-dsisleri-bakan-arakci.html",
+      "metaDescription": "İran Dışişleri Bakanı Arakçi, ABD ve İsrail'in saldırıları sonrası İran'ın egemenliğini ve toprak bütünlüğünü savunmada kararlı olduğunu söyledi.",
+      "focusKeyword": "İran Dışişleri Bakanı Arakçi"
+    },
+    {
+      "title": "İstanbul barajlarında son 8 yılın en yüksek doluluk oranı",
+      "srcTitles": [
+        "İstanbul barajlarında son 8 yılın en yüksek doluluk oranı",
+        "İstanbul barajlarında doluluk oranı geçen yılın yaklaşık 4 katına çıktı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/istanbul-barajlarinda-son-8-yilin-en-yuksek-doluluk-orani-7734853",
+        "https://www.trthaber.com/haber/turkiye/istanbul-barajlarinda-doluluk-orani-gecen-yilin-yaklasik-4-katina-cikti-968941.html"
+      ],
+      "ts": 1798885985142,
+      "score": 75,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İstanbul barajlarında son 8 yılın en yüksek doluluk oranı ölçüldü. Su rezervleri geçen yılın aynı dönemine göre yaklaşık 4 kat arttı.",
+      "focusKeyword": "İstanbul barajlarında son 8 yılın en yüksek doluluk oranı"
+    },
+    {
+      "title": "AKINCI TİHA, MORFOZ XR güdüm kitiyle hedefi vurdu",
+      "srcTitles": [
+        "Gökyüzünde Türk imzası! akıncı hedefi 113 kilometreden vurdu",
+        "AKINCI, MORFOZ XR ile hedefi 113 kilometreden vurdu"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/gokyuzunde-turk-imzasi-akinci-hedefi-113-kilometreden-vurdu-7734851",
+        "https://www.trthaber.com/videolar/akinci-morfoz-xr-ile-hedefi-113-kilometreden-vurdu-78409.html"
+      ],
+      "ts": 1798886080878,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/akinci-tiha-morfoz-xr-gudum-kitiyle.html",
+      "metaDescription": "Bayraktar AKINCI TİHA, ASELSAN'ın geliştirdiği yeni nesil jet motorlu MORFOZ XR güdüm kitiyle Sinop'taki ilk atış testinde hedefi 113 kilometreden vur",
+      "focusKeyword": "AKINCI TİHA"
     }
   ],
   "skipped": [
