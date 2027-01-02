@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Suriye'de Devrik Rejimin Savunma Bakan Yardımcısı Yakalandı",
-      "srcTitles": [
-        "Suriye'de devrik rejimin Savunma Bakan Yardımcısı Talal Tlas ve oğlu yakalandı",
-        "Suriye'de devrik rejimin Savunma Bakan Yardımcısı Talal Tlas ve oğlu yakalandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi-967916.html",
-        "https://www.aa.com.tr/tr/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi/4171231"
-      ],
-      "ts": 1798284685855,
-      "score": 80,
-      "originality": 17,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Suriye İç Güvenlik Güçleri, devrik rejim döneminde Savunma Bakan Yardımcılığı yapan Talal Tlas ve oğlu Mustafa Tlas'ı gözaltına aldı.",
-      "focusKeyword": "Talal Tlas"
-    },
-    {
-      "title": "Ertuğrul Doğan: Süper Lig'de TFF'ye yüzde 90 destek yok",
-      "srcTitles": [
-        "\"TFF'ye yüzde 90 destek söz konusu değil\"",
-        "Ertuğrul Doğan: 'Kulüpler Birliği'nde, TFF'ye yüzde 90 destek şeklinde bir oran söz konusu değil'"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/ertugrul-dogan-dan-ibrahim-haciosmanoglu-na-yanit-super-lig-kulupler-birligi-nde-yuzde-90-seklinde-bir-oran-soz-konusu-degil-3937865",
-        "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-kulupler-birliginde-tffye-yuzde-90-destek-seklinde-bir-oran-soz-konusu-degil-43427098"
-      ],
-      "ts": 1798284690162,
-      "score": 100,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ertugrul-dogan-super-ligde-tffye-yuzde.html",
-      "metaDescription": "Kulüpler Birliği Vakfı Başkanı Ertuğrul Doğan, TFF Başkanı Hacıosmanoğlu'nun yüzde 90 destek açıklamasını yalanlayarak böyle bir oran olmadığını belir",
-      "focusKeyword": "Ertuğrul Doğan"
-    },
-    {
-      "title": "Bayraktar AKINCI, ŞAHİN-SOM-B1 Seyir Füzesi İle Hedefi Vurdu",
-      "srcTitles": [
-        "Bayraktar AKINCI, ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu",
-        "Bayraktar AKINCI, ŞAHİN-SOM-B1 Seyir Füzesi ile ilk atışta hedefi tam isabetle vurdu",
-        "Bayraktar AKINCI, ŞAHİN-SOM-B1 Seyir Füzesi ile ilk atışında tam isabet sağladı"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/bayraktar-akinci-sahin-som-b1-seyir-fuzesiyle-ilk-atis-testinde-hedefi-tam-isabetle-vurdu-1757366",
-        "https://www.haberler.com/guncel/bayraktar-akinci-sahin-som-b1-seyir-fuzesi-ile-ilk-20564162-haberi/",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/bayraktar-akinci-sahin-som-b1-seyir-fuzesi-ile-ilk-atisinda-tam-isabet-sagladi/4171730"
-      ],
-      "ts": 1798286481048,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/bayraktar-akinci-sahin-som-b1-seyir.html",
-      "metaDescription": "Bayraktar AKINCI TİHA, ŞAHİN-SOM-B1 seyir füzesiyle Konya'da gerçekleştirilen ilk atış testini başarıyla tamamladı.",
-      "focusKeyword": "ŞAHİN-SOM-B1"
-    },
-    {
-      "title": "İsrail Başbakanı Eisenkot'tan İran Tehdidi Değerlendirmesi",
-      "srcTitles": [
-        "\"Eisenkot, İran'ın kimyasal silah programını öncelikli tehdit görmüyor\"",
-        "İsrail devlet televizyonu: Eisenkot \"İran'ın kimyasal silah programını\" öncelikli tehdit olarak görmüyor"
-      ],
-      "links": [
-        "https://www.haberturk.com/dunya/israil-devlet-televizyonu-eisenkot-iran-in-kimyasal-silah-programini-oncelikli-tehdit-olarak-gormuyor-3938022",
-        "https://www.aa.com.tr/tr/dunya/israil-devlet-televizyonu-eisenkot-iranin-kimyasal-silah-programini-oncelikli-tehdit-olarak-gormuyor/4171731"
-      ],
-      "ts": 1798286486778,
-      "score": 80,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail Başbakanı Gadi Eisenkot'un, Tahran'ın kimyasal silah programını öncelikli bir tehdit olarak görmediği bildirildi.",
-      "focusKeyword": "kimyasal silah programını"
-    },
-    {
-      "title": "Konya'da Uluslararası Maturudi Araştırmaları Sempozyumu Sona Erdi",
-      "srcTitles": [
-        "Konya'da \"Uluslararası Maturudi Araştırmaları Sempozyumu\" sona erdi",
-        "Konya'da \"Uluslararası Maturudi Araştırmaları Sempozyumu\" sona erdi"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/konyada-uluslararasi-maturudi-arastirmalari-sempozyumu-sona-erdi/4171756",
-        "https://www.haberler.com/guncel/konya-da-uluslararasi-maturudi-arastirmalari-20564212-haberi/"
-      ],
-      "ts": 1798288284647,
-      "score": 85,
-      "originality": 18,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Konya'da düzenlenen Uluslararası Maturudi Araştırmaları Sempozyumu bilimsel oturumlar ve sonuç bildirgesinin okunmasıyla tamamlandı.",
-      "focusKeyword": "Uluslararası Maturudi Araştırmaları Sempozyumu"
-    },
-    {
       "title": "Çiğ süt tip sözleşmelerindeki yeni düzenleme memnuniyet yarattı",
       "srcTitles": [
         "Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun",
@@ -12707,6 +12605,120 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/roketsan-2026da-rekor-ihracata-imza-att.html",
       "metaDescription": "ROKETSAN 2026 yılını rekor ihracat ve küresel başarılarla kapattı. TAYFUN Blok-3 envantere girdi, yeni tesisler açıldı.",
       "focusKeyword": "ROKETSAN"
+    },
+    {
+      "title": "Emine Erdoğan Rize Kültür ve Sanat Merkezi'nde İncelemelerde Bulundu",
+      "srcTitles": [
+        "Rize Kültür ve Sanat Merkezi'’ni ziyaret etti",
+        "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+        "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+        "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/gundem/2027/01/02/rize-kultur-ve-sanat-merkezini-ziyaret-etti",
+        "https://www.ntv.com.tr/turkiye/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-1758329",
+        "https://www.hurriyet.com.tr/gundem/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-43434733",
+        "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html"
+      ],
+      "ts": 1798867865059,
+      "score": 85,
+      "originality": 23,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Emine Erdoğan, yılın ilk gününde Rize Kültür ve Sanat Merkezi'ni ziyaret ederek, şehrin kültürel mirasını yaşatan atölye ve faaliyetleri yerinde incel",
+      "focusKeyword": "Rize Kültür ve Sanat Merkezi"
+    },
+    {
+      "title": "Bakanlıktan Beyaz Et Arzı Açıklaması: Kesinti Beklenmiyor",
+      "srcTitles": [
+        "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
+        "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+        "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
+        "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-3519861",
+        "https://www.ntv.com.tr/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-1758323",
+        "https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html",
+        "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
+      ],
+      "ts": 1798867871182,
+      "score": 85,
+      "originality": 13,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/bakanlktan-beyaz-et-arz-acklamas.html",
+      "metaDescription": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği'nin üretimi durdurma kararının beyaz et arzını etkilemeyeceğini bildir",
+      "focusKeyword": "beyaz et arzı"
+    },
+    {
+      "title": "Trump: Mücteba Hamaney ve Ahmed Vahidi'nin Ölme İhtimali Yüksek",
+      "srcTitles": [
+        "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
+        "Trump: Mücteba Hamaney yüzde 70 öldü",
+        "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/son-dakika-trump-mucteba-hamaney-yuzde-70-oldu-3519986",
+        "https://www.haberler.com/guncel/trump-iran-saldirisinda-hedef-alinan-hamaney-ve-20584110-haberi/",
+        "https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html"
+      ],
+      "ts": 1798867874909,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/trump-mucteba-hamaney-ve-ahmed.html",
+      "metaDescription": "ABD Başkanı Donald Trump, İran'a düzenlenen saldırılarda Mücteba Hamaney ve Ahmed Vahidi'nin öldürülmüş olma ihtimalinin %70 olduğunu belirtti.",
+      "focusKeyword": "Mücteba Hamaney"
+    },
+    {
+      "title": "Turkcell Süper Kupa yarı finalinde ortak basın toplantısı kararı",
+      "srcTitles": [
+        "Turkcell Süper Kupa'da basın toplantıları ortak düzenlenecek!",
+        "Süper Kupa'da basın toplantıları ortak düzenlenecek!",
+        "Süper Kupa'da basın toplantıları ortak düzenlenecek"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2027/01/01/turkcell-super-kupada-basin-toplantilari-ortak-duzenlenecek",
+        "https://www.haberturk.com/spor/super-kupa-da-basin-toplantilari-ortak-duzenlenecek-3939515",
+        "https://www.aa.com.tr/tr/spor/super-kupada-basin-toplantilari-ortak-duzenlenecek/4178316"
+      ],
+      "ts": 1798867885872,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/turkcell-super-kupa-yar-finalinde-ortak.html",
+      "metaDescription": "Türkiye Futbol Federasyonu, Turkcell Süper Kupa yarı final maçları öncesinde ortak basın toplantıları düzenleneceğini açıkladı.",
+      "focusKeyword": "Turkcell Süper Kupa"
+    },
+    {
+      "title": "Konya'da çöken bina soruşturmasında yapı denetim sorumlusu tutuklandı",
+      "srcTitles": [
+        "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+        "Konya'da çöken binada 3 kişi hayatını kaybetmişti! Yapı denetim sorumlusu tutuklandı",
+        "Konya'da çöken binayla ilgili soruşturmada yapı denetim sorumlusu tutuklandı"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/turkiye/3-kisi-hayatini-kaybetmisti-konyada-coken-binanin-yapi-sorumlusu-tutuklandi-1758312",
+        "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu-tutuklandi-43434719",
+        "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss"
+      ],
+      "ts": 1798867890617,
+      "score": 85,
+      "originality": 3,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/2027/01/konyada-coken-bina-sorusturmasnda-yap.html",
+      "metaDescription": "Konya'da 3 kişinin hayatını kaybettiği 6 katlı binanın kısmen çökmesiyle ilgili soruşturmada yapı denetim sorumlusu Sabri K. tutuklandı.",
+      "focusKeyword": "yapı denetim sorumlusu tutuklandı"
     }
   ],
   "skipped": [
