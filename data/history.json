@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "EPDK'den OSB ve Endüstri Bölgeleri İçin 2027 Tarifesi",
-      "srcTitles": [
-        "OSB'ler için elektrik dağıtım bedelleri açıklandı",
-        "OSB'ler ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedelleri belirlendi",
-        "EPDK, OSB ve endüstri bölgeleri için 2027 elektrik dağıtım bedellerini belirledi",
-        "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/osbler-icin-elektrik-dagitim-bedelleri-aciklandi-7730554",
-        "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178",
-        "https://www.haberler.com/ekonomi/epdk-osb-ve-endustri-bolgeleri-icin-2027-elektrik-20565395-haberi/",
-        "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153"
-      ],
-      "ts": 1798354879163,
-      "score": 80,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Enerji Piyasası Düzenleme Kurumu, OSB ve endüstri bölgelerinin 2027 elektrik dağıtım bedellerini Resmi Gazete'de yayımladı.",
-      "focusKeyword": "elektrik dağıtım bedelleri"
-    },
-    {
-      "title": "2027 Yılı Elektrik Serbest Tüketici Limiti Açıklandı",
-      "srcTitles": [
-        "EPDK açıkladı: 2027 için elektrikte serbest tüketici limiti belli oldu",
-        "Elektrikte serbest tüketici limiti 2027'de 300 kilovatsaat olacak",
-        "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261227/epdk-acikladi-2027-icin-elektrikte-serbest-tuketici-limiti-belli-oldu-1111292398.html",
-        "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155",
-        "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html"
-      ],
-      "ts": 1798354884737,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2027-yl-elektrik-serbest-tuketici.html",
-      "metaDescription": "Enerji Piyasası Düzenleme Kurumu kararıyla 2027 yılı elektrikte serbest tüketici limiti 300 kilovatsaat olarak Resmi Gazete'de yayımlandı.",
-      "focusKeyword": "serbest tüketici limiti"
-    },
-    {
-      "title": "Dominik Cumhuriyeti'nden Küba'ya giden gemide yakıt el koyma",
-      "srcTitles": [
-        "Dominik Cumhuriyeti, Küba'ya giden gemide 70 bin galon dizel yakıta el koydu",
-        "Dominik Cumhuriyeti, Haina Limanı'nda gemideki 70 bin galon dizel yakıta el koydu"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/dominik-cumhuriyeti-kubaya-giden-gemide-70-bin-galon-dizel-yakita-el-koydu/4172176",
-        "https://www.haberler.com/guncel/dominik-cumhuriyeti-haina-limani-nda-gemideki-70-20565390-haberi/"
-      ],
-      "ts": 1798354898104,
-      "score": 95,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/dominik-cumhuriyetinden-kubaya-giden.html",
-      "metaDescription": "Dominik Cumhuriyeti, Küba'ya gitmekte olan bir gemideki 70 bin galon dizel yakıta el koydu ve kaçakçılık soruşturması başlattı.",
-      "focusKeyword": "70 bin galon dizel yakıt"
-    },
-    {
-      "title": "27 Aralık 2026 Pazar TV yayın akışı ve dizileri açıklandı",
-      "srcTitles": [
-        "TV yayın akışı 27 Aralık Pazar! Bugün hangi kanalda ne var?",
-        "27 ARALIK 2026 PAZAR YAYIN AKIŞI: Bu akşam hangi diziler var?"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/tv-rehberi/tv-yayin-akisi-27-aralik-pazar-bugun-hangi-kanalda-ne-var-2568387",
-        "https://www.dunya.com/foto-galeri/aktuel/27-aralik-2026-pazar-yayin-akisi-bu-aksam-hangi-diziler-var-galeri-852305"
-      ],
-      "ts": 1798354907308,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/27-aralk-2026-pazar-tv-yayn-aks-ve.html",
-      "metaDescription": "27 Aralık 2026 Pazar günü TV yayın akışı açıklandı. Kanal D, ATV, Show TV, Star TV, TRT 1 ve TV8 ekranlarında yer alacak yapımlar netleşti.",
-      "focusKeyword": "TV yayın akışı"
-    },
-    {
-      "title": "2026 Dünya Spor Zirvesi yarın Dubai'de başlıyor",
-      "srcTitles": [
-        "Dünya Spor Zirvesi, Dubai'de başlayacak!",
-        "Dünya Spor Zirvesi yarın Dubai'de başlayacak"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/dunya-spor-zirvesi-dubai-de-baslayacak-3938117",
-        "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak/4172148"
-      ],
-      "ts": 1798354912405,
-      "score": 75,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "2026 Dünya Spor Zirvesi yarın Dubai'de kapılarını açıyor. Küresel spor dünyasının önde gelen isimleri bu zirvede buluşuyor.",
-      "focusKeyword": "2026 Dünya Spor Zirvesi"
-    },
-    {
       "title": "İstanbul Pendik'te İş Yerinde Patlama: 4 Yaralı",
       "srcTitles": [
         "Pendik'te bir binada patlama",
@@ -12705,6 +12599,110 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/galatasaray-ve-fenerbahceye-5er-mac.html",
       "metaDescription": "Türkiye Basketbol Federasyonu Disiplin Kurulu, Galatasaray Çağdaş Faktoring ve Fenerbahçe Tarfin'e 5'er maç seyircisiz oynama ve para cezası verdi.",
       "focusKeyword": "seyircisiz oynama cezası"
+    },
+    {
+      "title": "Keçiörengücü Başkanı Dursun Özbek ile Görüştü",
+      "srcTitles": [
+        "Keçiörengücü Başkanı açıkladı: Galatasaray ile Barış Alper Yılmaz görüşmesi",
+        "Galatasaray'dan Barış Alper Yılmaz için görüşme! Keçiörengücü'nden açıklama geldi...",
+        "Galatasaray, Barış Alper Yılmaz ile ilgili Keçiörengücü yönetimiyle görüştü"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/keciorengucu-baskani-acikladi-galatasaray-ile-baris-alper-yilmaz-gorusmesi-2570049",
+        "https://www.sabah.com.tr/spor/futbol/2027/01/02/galatasaraydan-baris-alper-yilmaz-icin-gorusme-keciorengucunden-aciklama-geldi",
+        "https://www.aa.com.tr/tr/spor/galatasaray-baris-alper-yilmaz-ile-ilgili-keciorengucu-yonetimiyle-gorustu/4179383"
+      ],
+      "ts": 1798884078767,
+      "score": 80,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ankara Keçiörengücü Başkanı Sedat Tahiroğlu, Galatasaray ile Barış Alper Yılmaz transferi hakkında yapılan görüşmenin detaylarını paylaştı.",
+      "focusKeyword": "Barış Alper Yılmaz transferi"
+    },
+    {
+      "title": "Sıfır otomobilde gizli ayıp kararı: Kusurlu araç değiştirilecek",
+      "srcTitles": [
+        "Sıfır kilometre otomobilde gizli ayıp kararı! Boya kusurlu araç yenisiyle değiştirilecek",
+        "Sıfır otomobilde 'gizli ayıp' kararı: Araç yenisiyle değiştirilecek",
+        "Boya kusurlu sıfır araç yenisiyle değiştirilecek"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/sifir-kilometre-otomobilde-boya-kusuru-karari-gizli-ayipli-arac-yenisiyle-degistirilecek-7734836",
+        "https://anlatilaninotesi.com.tr/20270102/sifir-otomobilde-gizli-ayip-karari-arac-yenisiyle-degistirilecek-1111472069.html",
+        "https://www.trthaber.com/haber/ekonomi/boya-kusurlu-sifir-arac-yenisiyle-degistirilecek-968906.html"
+      ],
+      "ts": 1798884134068,
+      "score": 100,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/sfr-otomobilde-gizli-ayp-karar-kusurlu.html",
+      "metaDescription": "İzmir'de sıfır otomobilde gizli ayıp kararı emsal oluşturdu. Mahkeme, imalat hatası boya kusuru bulunan aracın yenisiyle değiştirilmesine hükmetti.",
+      "focusKeyword": "sıfır otomobilde gizli ayıp kararı"
+    },
+    {
+      "title": "Türkiye İlk Deniz Üstü Rüzgar Enerjisi İhalesine Hazırlanıyor",
+      "srcTitles": [
+        "Türkiye'nin ilk deniz üstü rüzgar enerjisi ihalesi 2027'de yapılacak",
+        "Türkiye 2027'de ilk deniz üstü rüzgar enerjisi santrali ihalesine hazırlanıyor"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/turkiyenin-ilk-deniz-ustu-ruzgar-enerjisi-ihalesi-2027de-yapilacak-3520092",
+        "https://www.aa.com.tr/tr/ekonomi/turkiye-2027de-ilk-deniz-ustu-ruzgar-enerjisi-santrali-ihalesine-hazirlaniyor/4179377"
+      ],
+      "ts": 1798884139991,
+      "score": 100,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Türkiye ilk deniz üstü rüzgar enerjisi YEKA ihalesini 2027'nin ilk çeyreğinde yapacak. 1000 megavat kapasiteli ihale enerji sektöründe bir ilk olacak.",
+      "focusKeyword": "deniz üstü rüzgar enerjisi"
+    },
+    {
+      "title": "ATM'den para gönderenler dikkat: 2027 ücretleri değişti",
+      "srcTitles": [
+        "ATM'den para gönderenler dikkat: EFT, FAST ve havale ücretleri değişti",
+        "IBAN'a para gönderenler dikkat: ATM'lerde 2027 EFT, FAST ve havale ücretleri değişti"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270102/atmden-para-gonderenler-dikkat-eft-fast-ve-havale-ucretleri-degisti-1111473278.html",
+        "https://www.dunya.com/ekonomi/ibana-para-gonderenler-dikkat-atmlerde-2027-eft-fast-ve-havale-ucretleri-degisti-haberi-852897"
+      ],
+      "ts": 1798884145204,
+      "score": 80,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "2027 yılı itibarıyla ATM ve kiosk üzerinden yapılan EFT, FAST ve havale ücretleri değişti. Yeni azami ücret tarifesi ve detaylar haberimizde.",
+      "focusKeyword": "ATM'den para gönderenler dikkat"
+    },
+    {
+      "title": "ABD'de çip ihracatı kısıtlamalarını sıkılaştıran yasa yürürlükte",
+      "srcTitles": [
+        "ABD'de çip ihracatı kısıtlamalarını sıkılaştıran tasarı yasalaştı",
+        "ABD'de gelişmiş çip ihracatına yönelik kısıtlamaları sıkılaştıran tasarı yasalaştı"
+      ],
+      "links": [
+        "https://www.bloomberght.com/abd-de-cip-ihracati-kisitlamalarini-sikilastiran-tasari-yasalasti-3799442",
+        "https://www.aa.com.tr/tr/ekonomi/abdde-gelismis-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-tasari-yasalasti/4179498"
+      ],
+      "ts": 1798884151012,
+      "score": 80,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD'de gelişmiş yapay zeka çiplerinin ihracatını ve yarı iletken denetimlerini sıkılaştıran 2026 İhracat Kontrolleri Modernizasyon Tasarısı yasalaştı.",
+      "focusKeyword": "çip ihracatı kısıtlamaları"
     }
   ],
   "skipped": [
@@ -12903,7 +12901,10 @@
     "https://www.haberler.com/guncel/trump-abd-ve-israil-in-iran-a-yeni-saldiri-dalgasi-20584293-haberi/",
     "https://www.trthaber.com/haber/dunya/israil-ordusu-irana-yonelik-yeni-saldiri-dalgasi-baslattigini-duyurdu-968865.html",
     "https://www.sabah.com.tr/dunya/irandan-hava-sahasinin-ucuslara-kapatilmasi-karari-sure-uzatildi-7734803",
-    "https://www.trthaber.com/haber/dunya/iran-hava-sahasinin-ucuslara-kapatilmasi-kararinin-suresini-uzatti-968898.html"
+    "https://www.trthaber.com/haber/dunya/iran-hava-sahasinin-ucuslara-kapatilmasi-kararinin-suresini-uzatti-968898.html",
+    "https://www.cnnturk.com/turkiye/msb-kaynaklari-irana-saldirilarda-turk-hava-sahasi-kullanilmadi-3520093",
+    "https://www.haberler.com/guncel/msbden-irana-saldirilarda-turk-hava-sahasi-20584991-haberi/",
+    "https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
