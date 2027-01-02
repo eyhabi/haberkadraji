@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "İran'dan Irak'a ABD mesajı: Kağıttan duvara yaslanmak gibi",
-      "srcTitles": [
-        "İran'dan Irak'a ABD mesajı: 'Onlara güvenmek, kritik anlarda yıkılan kağıttan bir duvara yaslanmak gibi'",
-        "İranlı yetkiliden Irak'a \"ABD'ye güvenmek kağıttan bir duvara yaslanmak gibidir\" mesajı"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261226/irandan-iraka-abd-mesaji-onlara-guvenmek-kritik-anlarda-yikilan-kagittan-bir-duvara-yaslanmak-gibi-1111286825.html",
-        "https://www.aa.com.tr/tr/dunya/iranli-yetkiliden-iraka-abdye-guvenmek-kagittan-bir-duvara-yaslanmak-gibidir-mesaji/4171838"
-      ],
-      "ts": 1798293761264,
-      "score": 80,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İran Meclisi Komisyon Başkanı Azizi, ABD'ye güvenmenin bölgeye güvenlik getirmeyeceğini belirterek kağıttan duvar benzetmesi yaptı.",
-      "focusKeyword": "İran'dan Irak'a ABD mesajı"
-    },
-    {
-      "title": "MİT Operasyonu: Yasa Dışı Ödeme Sistemleri Devre Dışı Bırakıldı",
-      "srcTitles": [
-        "MİT operasyonuyla yasa dışı ödeme hizmeti veren 18 site devre dışı bırakıldı",
-        "MİT 10'dan fazla yasa dışı ödeme altyapısını deşifre etti, 18 site devre dışı bırakıldı",
-        "Yasa dışı ödeme hizmeti sunan 18 internet sitesi devre dışı bırakıldı"
-      ],
-      "links": [
-        "https://www.haberler.com/guncel/mit-operasyonuyla-yasa-disi-odeme-hizmeti-veren-18-20564525-haberi/",
-        "https://www.haberler.com/guncel/mit-10-dan-fazla-yasa-disi-odeme-altyapisini-20564492-haberi/",
-        "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html"
-      ],
-      "ts": 1798295510561,
-      "score": 100,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/mit-operasyonu-yasa-ds-odeme-sistemleri.html",
-      "metaDescription": "MİT ve MASAK iş birliğiyle düzenlenen operasyonda yasa dışı ödeme sistemleri hedef alındı, 18 internet sitesi devre dışı bırakıldı.",
-      "focusKeyword": "yasa dışı ödeme sistemleri"
-    },
-    {
-      "title": "Otomatik Araçta El Freni Nasıl Çekilir ve Park Edilir?",
-      "srcTitles": [
-        "Otomatik vitesli araçta el freni nasıl çekilir",
-        "Otomatik Araçta El Freni Nasıl Kullanılır?"
-      ],
-      "links": [
-        "https://shiftdelete.net/otomatik-vitesli-aracta-el-freni-nasil-cekilir",
-        "https://www.webtekno.com/otomatik-arac-el-freni-nasil-kullanilir-h230752.html"
-      ],
-      "ts": 1798295515365,
-      "score": 95,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/otomatik-aracta-el-freni-nasl-cekilir.html",
-      "metaDescription": "Otomatik vitesli araçta el freni nasıl çekilir? Doğru park sıralaması, şanzımanı koruma yöntemleri ve P konumu ile el freni kullanım rehberi.",
-      "focusKeyword": "otomatik vitesli araçta el freni nasıl çekilir"
-    },
-    {
-      "title": "Ziraat Bankkart Efeler Ligi ilk devreyi lider kapattı",
-      "srcTitles": [
-        "Ziraat Bankkart, Efeler Ligi'nde ilk devreyi lider tamamladı",
-        "Efeler Ligi'nde ilk yarının lideri Ziraat Bankkart!"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/spor/ziraat-bankkart-efeler-ligi-nde-ilk-devreyi-lider-tamamladi-2568289",
-        "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/26/efeler-liginde-ilk-yarinin-lideri-ziraat-bankkart"
-      ],
-      "ts": 1798295518578,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/ziraat-bankkart-efeler-ligi-ilk-devreyi.html",
-      "metaDescription": "Ziraat Bankkart, SMS Grup Efeler Ligi'nin 13. haftasında İstanbul Gençlikspor'u yenerek ilk devreyi lider tamamladı.",
-      "focusKeyword": "Efeler Ligi"
-    },
-    {
-      "title": "Finlandiya'dan Rus uçağı için hava sahası ihlali iddiası",
-      "srcTitles": [
-        "Finlandiya, füze sonrası Rus askeri uçağının hava sahasını ihlal ettiğini iddia etti",
-        "Finlandiya, Rus askeri uçağının hava sahasını ihlal ettiğinden şüpheleniyor"
-      ],
-      "links": [
-        "https://www.haberler.com/dunya/finlandiya-fuze-sonrasi-rus-askeri-ucaginin-hava-20564490-haberi/",
-        "https://tr.euronews.com/2026/12/26/finlandiya-rus-askeri-ucaginin-hava-sahasini-ihlal-ettiginden-supheleniyor"
-      ],
-      "ts": 1798295522678,
-      "score": 100,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/finlandiyadan-rus-ucag-icin-hava-sahas.html",
-      "metaDescription": "Finlandiya, düşürülen füzenin ardından bir Rus askeri uçağının hava sahasını ihlal ettiği iddiasıyla soruşturma başlattı. Gelişmeler detaylarıyla habe",
-      "focusKeyword": "hava sahası ihlali"
-    },
-    {
       "title": "Esnaf kredisi 210 milyar TL'yi aşacak",
       "srcTitles": [
         "Bakan Bolat açıkladı: Esnafa kullandırılan kredi 210 milyar TL'yi aşacak",
@@ -12721,6 +12619,106 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD ve İsrail'in düzenlediği hava saldırılarıyla Orta Doğu'da savaş yeniden başladı. Tahran dahil birçok noktada patlamalar yaşanırken İran karşılık v",
       "focusKeyword": "Orta Doğu'da savaş"
+    },
+    {
+      "title": "2 Ocak İstanbul elektrik kesintisi: Hangi ilçelerde elektrik yok?",
+      "srcTitles": [
+        "İstanbul Elektrik Kesintisi 2 Ocak: Silivri, Sarıyer, Bakırköy ve Başakşehir'de Elektrikler Ne Zaman Gelecek?",
+        "İSTANBUL ELEKTRİK KESİNTİSİ 2 OCAK: Hangi ilçe ve mahallelerde elektrik olmayacak? İstanbul'da elektrikler ne zaman gelecek?"
+      ],
+      "links": [
+        "https://www.habergazetesi.com.tr/istanbul-elektrik-kesintisi-2-ocak-silivri-sariyer-bakirkoy-ve-basaksehirde-elektrikler-ne-zaman-gelecek",
+        "https://www.cnnturk.com/turkiye/istanbul-elektrik-kesintisi-2-ocak-hangi-ilce-ve-mahallelerde-elektrik-olmayacak-istanbulda-elektrikler-ne-zaman-gelecek-3519927"
+      ],
+      "ts": 1798873282421,
+      "score": 85,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/2-ocak-istanbul-elektrik-kesintisi.html",
+      "metaDescription": "İstanbul'da 2 Ocak 2027 Cumartesi günü altyapı çalışmaları nedeniyle planlı elektrik kesintisi uygulanıyor. İşte kesinti yapılacak ilçeler.",
+      "focusKeyword": "İstanbul elektrik kesintisi"
+    },
+    {
+      "title": "Kekova Batığı Dünyanın En Önemli Bilimsel Keşfi Seçildi",
+      "srcTitles": [
+        "2026’nın en önemli keşfi Kekova batığı",
+        "Kekova batığı 7 yılın en önemli keşfi arasında"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/2026nin-en-onemli-kesfi-kekova-batigi-43434832",
+        "https://www.sabah.com.tr/yasam/kekova-batigi-7-yilin-en-onemli-kesfi-arasinda-7734683"
+      ],
+      "ts": 1798873287010,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/kekova-batg-dunyann-en-onemli-bilimsel.html",
+      "metaDescription": "Antalya'nın Kekova Adası açıklarında bulunan 4 bin 700 yıllık tarihi gemi batığı, BBC'nin 2026 yılındaki en önemli bilimsel keşifler listesinde zirvey",
+      "focusKeyword": "Kekova batığı"
+    },
+    {
+      "title": "Engelli vatandaşlar için ÖTV'siz araç alım limiti yükseltildi",
+      "srcTitles": [
+        "Engelli vatandaşa müjde! ÖTV’siz araçta limit arttı",
+        "ÖTV'siz araçta yeni limit"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/engelli-vatandasa-mujde-otvsiz-aracta-limit-artti-7734638",
+        "https://www.haberturk.com/ekonomi/otv-siz-aracta-limitler-degisti-3939393"
+      ],
+      "ts": 1798873291907,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/engelli-vatandaslar-icin-otvsiz-arac.html",
+      "metaDescription": "Engelli vatandaşların ÖTV'siz araç alımında uygulanan üst fiyat limiti 2027 yılı itibarıyla 3 milyon 673 bin 700 TL'ye yükseltildi.",
+      "focusKeyword": "ÖTV'siz araç alım limiti"
+    },
+    {
+      "title": "Bakan Çiftçi'den Mucur Belediyesi Memur Alımı İncelemesi",
+      "srcTitles": [
+        "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
+        "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/bakan-ciftciden-mucur-belediyesine-iliskin-iddialarin-incelenmesi-icin-talimat-3519919",
+        "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html"
+      ],
+      "ts": 1798873295418,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/bakan-ciftciden-mucur-belediyesi-memur.html",
+      "metaDescription": "İçişleri Bakanı Mustafa Çiftçi, Mucur Belediyesi memur alımı sürecindeki iddiaların incelenmesi için resmi talimat verdiğini duyurdu.",
+      "focusKeyword": "Mucur Belediyesi memur alımı"
+    },
+    {
+      "title": "Ata Demirer ve Selin Geçit’ten Pervaneler filmi için sürpriz düet",
+      "srcTitles": [
+        "Yeni yıla sürpriz düet!",
+        "Sürpriz düet"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/magazin/yeni-yila-surpriz-duet-7734519",
+        "https://www.haberturk.com/magazin/ata-demirer-ve-selin-gecit-ten-surpriz-duet-3939518"
+      ],
+      "ts": 1798873298678,
+      "score": 85,
+      "originality": 22,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Magazin",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Ata Demirer ve Selin Geçit, 8 Ocak'ta vizyona girecek Pervaneler filmi için Yaşar'ın Divane şarkısını yeniden yorumlayarak müzikseverlere sürpriz yapt",
+      "focusKeyword": "Pervaneler filmi"
     }
   ],
   "skipped": [
@@ -12912,7 +12910,12 @@
     "https://anlatilaninotesi.com.tr/20270101/disisleri-bakanligindan-israilin-gazze-saldirilarina-tepki-1111465410.html",
     "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html",
     "https://www.sabah.com.tr/dunya/disisleri-bakanligindan-israile-kinama-7734654",
-    "https://www.haberturk.com/dunya/son-dakika-disisleri-bakanligindan-israile-kinama-3939513"
+    "https://www.haberturk.com/dunya/son-dakika-disisleri-bakanligindan-israile-kinama-3939513",
+    "https://www.ntv.com.tr/turkiye/celik-gazzede-masumlara-yapilan-saldirilari-lanetliyoruz-1758357",
+    "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-gazzede-masum-sivillere-yapilan-saldirilari-lanetliyoruz-43434926",
+    "https://www.trthaber.com/haber/gundem/celik-gazzedeki-masum-sivillere-yapilan-saldirilari-lanetliyoruz-968874.html",
+    "https://www.haberler.com/guncel/trump-abd-ve-israil-in-iran-a-yeni-saldiri-dalgasi-20584293-haberi/",
+    "https://www.trthaber.com/haber/dunya/israil-ordusu-irana-yonelik-yeni-saldiri-dalgasi-baslattigini-duyurdu-968865.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
