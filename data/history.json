@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Müzelere Bu Yıl 11 Bin 300 Eser Kazandırıldı",
-      "srcTitles": [
-        "Müzelere bu yıl 11 bin 300 eser daha kazandırıldı",
-        "Müzelere bu yıl 11 bin 300 eser kazandırıldı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/kultur-sanat/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi-968032.html",
-        "https://www.aa.com.tr/tr/kultur/muzelere-bu-yil-11-bin-300-eser-kazandirildi/4172316"
-      ],
-      "ts": 1798367484411,
-      "score": 80,
-      "originality": 7,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2026 yılında Türkiye genelinde 795 arkeolojik kazı ve araştırma yapıldığını ve müzelere 11 bin 300 eser kaz",
-      "focusKeyword": "Müzelere bu yıl 11 bin 300 eser kazandırıldı"
-    },
-    {
-      "title": "TOKİ Bu Yıl 199.623 Konut Teslim Etti: Toplam Sayı 1,7 Milyona Ulaştı",
-      "srcTitles": [
-        "TOKİ bu yıl 199.623 konut teslim etti",
-        "TOKİ, bu sene 199 bin 623 konutu teslim etti"
-      ],
-      "links": [
-        "https://www.haberturk.com/ekonomi/toki-bu-yil-199-623-konut-teslim-etti-3938158",
-        "https://www.aa.com.tr/tr/gundem/toki-bu-sene-199-bin-623-konutu-teslim-etti/4172365"
-      ],
-      "ts": 1798367492020,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 2026 yılında TOKİ ile 199.623 konutun teslim edildiğini ve toplam konut sayısının 1.770.000'e çıktığ",
-      "focusKeyword": "TOKİ"
-    },
-    {
-      "title": "İsrail'in Gazze saldırılarında can kaybı arttı",
-      "srcTitles": [
-        "Katil İsrail'in Gazze'ye düzenlediği saldırılarda biri çocuk 3 Filistinli hayatını kaybetti",
-        "İsrail'in Gazze'ye düzenlediği saldırılarda biri çocuk 4 Filistinli hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-3-filistinli-hayatini-kaybetti-968033.html",
-        "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-4-filistinli-hayatini-kaybetti/4172231"
-      ],
-      "ts": 1798367500429,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail'in ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda aralarında çocukların da olduğu siviller hayatını kaybetti ve yaralandı.",
-      "focusKeyword": "Gazze saldırıları"
-    },
-    {
-      "title": "Melissa Vargas yılın kadın voleybolcusu seçildi",
-      "srcTitles": [
-        "Melissa Vargas, yılın kadın voleybolcusu seçildi!",
-        "Melissa Vargas yılın kadın voleybolcusu seçildi"
-      ],
-      "links": [
-        "https://www.haberturk.com/spor/foto/melissa-vargas-a-buyuk-onur-yilin-kadin-voleybolcusu-secildi-3938146",
-        "https://www.aa.com.tr/tr/spor/melissa-vargas-yilin-kadin-voleybolcusu-secildi/4172297"
-      ],
-      "ts": 1798367517409,
-      "score": 85,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/melissa-vargas-yln-kadn-voleybolcusu.html",
-      "metaDescription": "Melissa Vargas yılın kadın voleybolcusu seçildi. A Milli Takım ve Fenerbahçe'nin yıldızı, Volleyball World sıralamasında zirvede yer aldı.",
-      "focusKeyword": "Melissa Vargas yılın kadın voleybolcusu seçildi"
-    },
-    {
-      "title": "Küba lideri Diaz-Canel: ABD müdahalesine hazırız",
-      "srcTitles": [
-        "Küba lideri Diaz-Canel: Olası müdahaleye karşı hazırlıklıyız",
-        "Küba lideri Diaz-Canel: ABD'nin olası müdahalesine karşı hazırlık yapıyoruz"
-      ],
-      "links": [
-        "https://www.dunya.com/dunya/kuba-lideri-diaz-canel-olasi-mudahaleye-karsi-hazirlikliyiz-haberi-852313",
-        "https://www.ntv.com.tr/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahalesine-karsi-hazirlik-yapiyoruz-1757425"
-      ],
-      "ts": 1798367532777,
-      "score": 75,
-      "originality": 9,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Küba lideri Diaz-Canel, ABD'nin olası müdahale tehditlerine karşı hazırlıklı olduklarını ve ekonomik reformların önemini vurguladı.",
-      "focusKeyword": "Küba lideri"
-    },
-    {
       "title": "Trabzonspor'un sezonun ilk yarısındaki yıldız isimleri",
       "srcTitles": [
         "Fırtına'dan ilk yarısına damga vuran performanslar!",
@@ -12703,6 +12603,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "İran Devrim Muhafızları Komutanı Ahmed Vahidi, İran lideri Mücteba Hamaney ile suikasta uğradığı iddialarını canlı yayında yalanladı.",
       "focusKeyword": "Ahmed Vahidi"
+    },
+    {
+      "title": "DMM: İran sınırındaki hareketlilik iddiaları gerçeği yansıtmıyor",
+      "srcTitles": [
+        "DMM'den İran sınırındaki hareketlilik iddialarına yalanlama",
+        "DMM'den \"İran sınırında yoğun hareketlilik\" iddialarına yalanlama",
+        "Türkiye-İran sınırında 'yoğun hareketlilik' yaşandığı iddiasına DMM'den açıklama"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/dmmden-iran-sinirindaki-hareketlilik-iddialarina-yalanlama-3520129",
+        "https://www.sabah.com.tr/yasam/dmmden-iran-sinirinda-yogun-hareketlilik-iddialarina-yalanlama-7734942",
+        "https://anlatilaninotesi.com.tr/20270102/turkiye-iran-sinirinda-yogun-hareketlilik-yasandigi-iddiasina-dmmden-aciklama-1111475076.html"
+      ],
+      "ts": 1798896700095,
+      "score": 85,
+      "originality": 14,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/dmm-iran-snrndaki-hareketlilik-iddialar.html",
+      "metaDescription": "DMM, İran sınırındaki hareketlilik iddiaları hakkında açıklama yaparak sınır kapılarında herhangi bir olumsuz durum olmadığını duyurdu.",
+      "focusKeyword": "İran sınırındaki hareketlilik iddiaları"
+    },
+    {
+      "title": "Marmaris'te Sağanak Yağış Ulaşımı ve Yaşamı Olumsuz Etkiledi",
+      "srcTitles": [
+        "Muğla'da sağanak alarmı: Cadde ve sokaklar su altında kaldı!",
+        "Marmaris'te sağanak nedeniyle cadde ve sokaklar su altında kaldı"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/yasam/muglada-saganak-alarmi-cadde-ve-sokaklar-su-altinda-kaldi-7734936",
+        "https://www.aa.com.tr/tr/gundem/marmariste-saganak-nedeniyle-cadde-ve-sokaklar-su-altinda-kaldi/4180040"
+      ],
+      "ts": 1798896742123,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/marmariste-saganak-yags-ulasm-ve-yasam.html",
+      "metaDescription": "Marmaris'te sağanak yağış nedeniyle caddeler su altında kaldı, kaya parçaları yolu kapattı. Ekipler su baskınlarına karşı çalışma başlattı.",
+      "focusKeyword": "Marmaris'te sağanak yağış"
+    },
+    {
+      "title": "Kırsal kalkınma hibelerinin yarısı hayvancılığa aktarıldı",
+      "srcTitles": [
+        "Kırsal kalkınma hibelerinin yarısı hayvancılığa aktarıldı",
+        "Kırsal kalkınma hibelerinin yaklaşık yarısı hayvancılık sektörüne aktarıldı"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/kirsal-kalkinma-hibelerinin-yaklasik-yarisi-hayvancilik-sektorune-aktarildi-3939634",
+        "https://www.aa.com.tr/tr/ekonomi/kirsal-kalkinma-hibelerinin-yaklasik-yarisi-hayvancilik-sektorune-aktarildi/4179378"
+      ],
+      "ts": 1798896757524,
+      "score": 95,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/krsal-kalknma-hibelerinin-yars.html",
+      "metaDescription": "Tarım ve Kırsal Kalkınmayı Destekleme Kurumu, IPARD ödemelerinin yaklaşık yarısının hayvancılık projelerine aktarıldığını bildirdi.",
+      "focusKeyword": "kırsal kalkınma hibeleri"
+    },
+    {
+      "title": "Türkiye'de fiber internet abone sayısı 11,2 milyonu aştı",
+      "srcTitles": [
+        "Fiber internet abone sayısı 11 milyonu aştı: 5 yılda yüzde 143 artış",
+        "Fiber internet abone sayısı 11,2 milyona ulaştı"
+      ],
+      "links": [
+        "https://www.dunya.com/sektorler/bilim-ve-teknoloji/fiber-internet-abone-sayisi-11-milyonu-asti-5-yilda-yuzde-143-artis-haberi-852912",
+        "https://www.trthaber.com/haber/ekonomi/fiber-internet-abone-sayisi-112-milyona-ulasti-968913.html"
+      ],
+      "ts": 1798896765693,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/turkiyede-fiber-internet-abone-says-112.html",
+      "metaDescription": "Türkiye genelinde fiber internet abone sayısı son 5 yılda büyük bir artış göstererek 11,2 milyonu geçti ve altyapı güçlendi.",
+      "focusKeyword": "fiber internet abone sayısı"
+    },
+    {
+      "title": "Kadınlar Türkiye Kupası cezaları açıklandı: Derbide ağır yaptırım",
+      "srcTitles": [
+        "Kadın basketbol derbisindeki olayların \"cezaları\" açıklandı!",
+        "Kadın basketbol derbisindeki olayların \"cezaları\" açıklandı"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/sporarena/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi-43434778",
+        "https://www.aa.com.tr/tr/spor/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi/4178264"
+      ],
+      "ts": 1798896821606,
+      "score": 100,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/kadnlar-turkiye-kupas-cezalar-ackland.html",
+      "metaDescription": "TBF Disiplin Kurulu, olaylı derbinin ardından Kadınlar Türkiye Kupası cezaları kararlarını açıkladı; iki kulübe de 5'er maç seyircisiz oynama yaptırım",
+      "focusKeyword": "Kadınlar Türkiye Kupası cezaları"
     }
   ],
   "skipped": [
