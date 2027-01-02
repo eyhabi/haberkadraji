@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Sırbistan'da halk erken cumhurbaşkanlığı seçimi için sandık başında",
-      "srcTitles": [
-        "Sırbistan’da halk cumhurbaşkanı seçimi için sandık başında",
-        "Sırbistan'da halk erken cumhurbaşkanı seçimi için bugün sandık başında"
-      ],
-      "links": [
-        "https://www.cnnturk.com/dunya/sirbistanda-halk-cumhurbaskani-secimi-icin-sandik-basinda-3514077",
-        "https://www.ntv.com.tr/dunya/sirbistanda-halk-erken-cumhurbaskani-secimi-icin-bugun-sandik-basinda-1757416"
-      ],
-      "ts": 1798358488149,
-      "score": 95,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/srbistanda-halk-erken-cumhurbaskanlg.html",
-      "metaDescription": "Sırbistan'da seçmenler, Aleksandar Vucic'in istifasının ardından yeni cumhurbaşkanını belirlemek üzere bugün sandık başına gidiyor.",
-      "focusKeyword": "Sırbistan'da cumhurbaşkanı seçimi"
-    },
-    {
-      "title": "Meteoroloji'den Yılbaşı ve Hafta Sonu Hava Durumu Tahmini",
-      "srcTitles": [
-        "Tahminler açıklandı: Yılbaşında hava nasıl olacak? Kar var mı?",
-        "Yılın son haftası için tahminler netleşiyor. Yılbaşında hava nasıl olacak?"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261227/tahminler-aciklandi-yilbasinda-hava-nasil-olacak-kar-var-mi-1111293189.html",
-        "https://www.ntv.com.tr/turkiye/galeri-yilin-son-haftasi-icin-tahminler-netlesiyor-yilbasinda-hava-nasil-olacak-1757419"
-      ],
-      "ts": 1798358521268,
-      "score": 80,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Meteoroloji'nin son tahminlerine göre yılbaşında ve hafta sonu yurt genelinde hava sıcaklıkları düşüyor, sağanak yağış bekleniyor.",
-      "focusKeyword": "hava durumu"
-    },
-    {
-      "title": "İsrail'in Lübnan'a Saldırısında Üst Düzey Komutan Öldü",
-      "srcTitles": [
-        "İsrail'den Hizbullah'a yeni saldırı! Üst düzey komutan hayatını kaybetti",
-        "Hizbullah duyurdu: Üst düzey komutan İsrail saldırısında öldürüldü"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/israilden-hizbullaha-yeni-saldiri-ust-duzey-komutan-hayatini-kaybetti-43428478",
-        "https://www.cumhuriyet.com.tr/dunya/hizbullah-duyurdu-ust-duzey-komutan-israil-saldirisinda-olduruldu-2568397"
-      ],
-      "ts": 1798358525377,
-      "score": 100,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail'in Lübnan'ın Cebel-i Lübnan bölgesine düzenlediği hava saldırısında üst düzey Hizbullah komutanı Muhammed Ali Şeref hayatını kaybetti.",
-      "focusKeyword": "İsrail'in Lübnan'a Saldırısında Üst Düzey Komutan Öldü"
-    },
-    {
-      "title": "Mehmet Akif Ersoy vefatının 90. yılında anılıyor",
-      "srcTitles": [
-        "Mehmet Akif Ersoy'u andı",
-        "Bir dava adamı: Mehmet Akif Ersoy"
-      ],
-      "links": [
-        "https://www.haberturk.com/gundem/tbmm-baskani-numan-kurtulmus-tan-mehmet-akif-ersoy-u-anma-mesaji-3938130",
-        "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html"
-      ],
-      "ts": 1798358534316,
-      "score": 85,
-      "originality": 11,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/2026/12/mehmet-akif-ersoy-vefatnn-90-ylnda.html",
-      "metaDescription": "İstiklal Marşı şairi Mehmet Akif Ersoy vefatının 90. yılında anılıyor. TBMM Başkanı Kurtulmuş ve devlet erkânından mesajlar yayımlandı.",
-      "focusKeyword": "Mehmet Akif Ersoy"
-    },
-    {
-      "title": "İsrail'in Lübnan'daki Hava Saldırısında Hizbullah Komutanı Öldürüldü",
-      "srcTitles": [
-        "İsrail'in Lübnan'a düzenlediği saldırıda Hizbullah'ın üst düzey komutanı öldürüldü",
-        "İsrail’den Lübnan’a hava saldırısı: Hizbullah komutanı öldürüldü"
-      ],
-      "links": [
-        "https://tr.euronews.com/2026/12/27/israilin-lubnana-duzenledigi-saldirida-hizbullahin-ust-duzey-komutani-olduruldu",
-        "https://www.dunya.com/dunya/israilden-lubnana-hava-saldirisi-hizbullah-komutani-olduruldu-haberi-852318"
-      ],
-      "ts": 1798358538350,
-      "score": 95,
-      "originality": 12,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İsrail'in Lübnan'a düzenlediği hava saldırısında Hizbullah komutanı Bilal Ebu İsa öldürüldü. Bölgedeki gelişmeler ve ayrıntılar haberimizde.",
-      "focusKeyword": "İsrail'in Lübnan'a düzenlediği saldırı"
-    },
-    {
       "title": "Nijerya'da Noel Etkinliklerinde İzdiham: En Az 39 Ölü",
       "srcTitles": [
         "Nijerya’da Noel etkinliklerinde izdiham: En az 39 ölü",
@@ -12709,6 +12609,106 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/akinci-tiha-morfoz-xr-gudum-kitiyle.html",
       "metaDescription": "Bayraktar AKINCI TİHA, ASELSAN'ın geliştirdiği yeni nesil jet motorlu MORFOZ XR güdüm kitiyle Sinop'taki ilk atış testinde hedefi 113 kilometreden vur",
       "focusKeyword": "AKINCI TİHA"
+    },
+    {
+      "title": "Çin ile Saadet Partisi'nden İran'a saldırı kınaması",
+      "srcTitles": [
+        "Saadet Partisi lideri Mahmut Arıkan, ABD ve İsrail'in İran'a saldırısını kınadı",
+        "Çin, ABD ve İsrail'in İran'a saldırısını kınadı"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/saadet-partisi-lideri-mahmut-arikan-abd-ve-israil-20585204-haberi/",
+        "https://www.trthaber.com/haber/dunya/cin-abd-ve-israilin-irana-saldirisini-kinadi-968942.html"
+      ],
+      "ts": 1798887676384,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Çin ve Saadet Partisi lideri Mahmut Arıkan, ABD ve İsrail'in İran'a yönelik gerçekleştirdiği askeri saldırıları kınayarak tepki gösterdi.",
+      "focusKeyword": "İran'a saldırı"
+    },
+    {
+      "title": "İran'dan ABD'ye Sert Tepki: Saldırılara Ezici Karşılık Verilecek",
+      "srcTitles": [
+        "Pezeşkiyan: İran'a yönelik her türlü saldırganlık ezici bir karşılıkla yanıtlanacak",
+        "Pezeşkiyan, İran'a yönelik saldırganlığın ezici karşılıkla yanıtlanacağını bildirdi"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/pezeskiyan-irana-yonelik-her-turlu-saldirganlik-ezici-bir-karsilikla-yanitlanacak-968960.html",
+        "https://www.haberler.com/guncel/pezeskiyan-iran-a-yonelik-saldirganligin-ezici-20585190-haberi/"
+      ],
+      "ts": 1798887685045,
+      "score": 80,
+      "originality": 9,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran Cumhurbaşkanı Mesud Pezeşkiyan, İran'a yönelik her türlü saldırganlığın ezici bir karşılıkla yanıtlanacağını duyurdu. Son dakika gelişmeleri.",
+      "focusKeyword": "Mesud Pezeşkiyan"
+    },
+    {
+      "title": "Anıl Şirin öldü mü? Bilişim öğretmeni Anıl Şirin vefat etti",
+      "srcTitles": [
+        "Anıl Şirin öldü mü, neden öldü? Anıl Şirin hastalığı nedir, kanser mi, ne kanseri?",
+        "Anıl Şirin öldü mü? Anıl Şirin kimdir, hastalığı nedir?"
+      ],
+      "links": [
+        "https://www.haberler.com/haber/anil-sirin-oldu-mu-neden-oldu-anil-sirin-20585177-haberi/",
+        "https://www.ntv.com.tr/turkiye/galeri-artik-canima-tak-etti-demisti-kanserle-mucadelesiyle-taninan-anil-sirinden-aci-haber-1758391"
+      ],
+      "ts": 1798887687963,
+      "score": 85,
+      "originality": 8,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/anl-sirin-oldu-mu-bilisim-ogretmeni-anl.html",
+      "metaDescription": "Lenfoma kanseriyle mücadele eden Bilişim Teknolojileri Öğretmeni Anıl Şirin 35 yaşında hayatını kaybetti. Anıl Şirin vefat haberi ve detaylar.",
+      "focusKeyword": "Anıl Şirin öldü mü"
+    },
+    {
+      "title": "Kerbela'ya füze saldırısı: Çok sayıda ölü ve yaralı var",
+      "srcTitles": [
+        "Kerbela'ya füze saldırısı. Çok sayıda ölü ve yaralı var",
+        "Irak'ın Kerbela kentine füze saldırısı: Çok sayıda ölü ve yaralı var! İşte Kerbela'ya saldırıda yaşananlar"
+      ],
+      "links": [
+        "https://www.ntv.com.tr/dunya/kerbelaya-fuze-saldirisi-cok-sayida-olu-ve-yarali-var-1758406",
+        "https://www.hurriyet.com.tr/dunya/irakin-kerbela-kentine-fuze-saldirisi-cok-sayida-olu-ve-yarali-var-iste-kerbelaya-saldirida-yasananlar-43435131"
+      ],
+      "ts": 1798887691082,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Irak'ın Kerbela kentine düzenlenen füze saldırısında çok sayıda kişi hayatını kaybetti ve yaralandı. Olayların detayları haberimizde.",
+      "focusKeyword": "Kerbela'ya füze saldırısı"
+    },
+    {
+      "title": "MSB kaynaklarından Türk hava sahası açıklaması",
+      "srcTitles": [
+        "‘ABD uçakları, Türk hava sahasını kullandı' iddialarına MSB kaynaklarından açıklama",
+        "‘ABD uçakları, Türk hava sahasını kullandı' iddialarına MSB kaynaklarından yanıt: Görseller gerçeği yansıtmıyor"
+      ],
+      "links": [
+        "https://anlatilaninotesi.com.tr/20270102/abd-ucaklari-turk-hava-sahasini-kullandi-iddialarina-msb-kaynaklarindan-aciklama-1111473586.html",
+        "https://www.hurriyet.com.tr/gundem/msb-kaynaklarindan-abd-ucaklari-turkiye-hava-sahasini-kullandi-iddialarina-net-aciklama-gorseller-gercegi-yansitmiyor-43435124"
+      ],
+      "ts": 1798887696342,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanıldığı iddialarını yalanladı.",
+      "focusKeyword": "Türk hava sahası"
     }
   ],
   "skipped": [
@@ -12910,7 +12910,9 @@
     "https://www.trthaber.com/haber/dunya/iran-hava-sahasinin-ucuslara-kapatilmasi-kararinin-suresini-uzatti-968898.html",
     "https://www.cnnturk.com/turkiye/msb-kaynaklari-irana-saldirilarda-turk-hava-sahasi-kullanilmadi-3520093",
     "https://www.haberler.com/guncel/msbden-irana-saldirilarda-turk-hava-sahasi-20584991-haberi/",
-    "https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html"
+    "https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html",
+    "https://www.aa.com.tr/tr/dunya/lufthansa-orta-doguda-6-noktaya-ucuslarini-askiya-aldi/4179774",
+    "https://www.trthaber.com/haber/dunya/lufthansa-orta-doguda-6-noktaya-ucuslarini-askiya-aldi-968963.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
