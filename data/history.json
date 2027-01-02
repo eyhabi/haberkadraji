@@ -1,110 +1,6 @@
 {
   "items": [
     {
-      "title": "Türkiye'den Çad'daki terör saldırısına kınama",
-      "srcTitles": [
-        "Türkiye’den Çad'da düzenlenen terör saldırısına kınama",
-        "Türkiye, Çad'da düzenlenen terör saldırısını şiddetle kınadı",
-        "Türkiye'den Çad'daki terör saldırısına tepki"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/turkiyeden-cadda-duzenlenen-teror-saldirisina-kinama-43428107",
-        "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949",
-        "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html"
-      ],
-      "ts": 1798299167528,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Son Dakika",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Türkiye'den Çad'daki terör saldırısına kınama mesajı yayımlandı. Dışişleri Bakanlığı, Boko Haram'ın Çad askerlerini hedef aldığı saldırıyı kınadı.",
-      "focusKeyword": "Türkiye'den Çad'daki terör saldırısına kınama"
-    },
-    {
-      "title": "Diyarbakır'da Silahlı Saldırı: 1 Ölü, 1 Yaralı",
-      "srcTitles": [
-        "Eski çalışandan fabrika sahiplerine silahlı saldırı: 1 ölü, 1 yaralı",
-        "Fabrika sahiplerine silahlı saldırı: 1 ölü"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/eski-calisandan-fabrika-sahiplerine-silahli-saldiri-1-olu-1-yarali-2568305",
-        "https://www.haberturk.com/gundem/diyarbakir-da-eski-calisanin-silahli-saldirisinda-iki-kardesten-biri-oldu-3938043"
-      ],
-      "ts": 1798299171278,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Diyarbakır'da eski bir çalışanın düzenlediği silahlı saldırıda fabrika sahibi yaralandı, kız kardeşi hayatını kaybetti.",
-      "focusKeyword": "Diyarbakır'da Silahlı Saldırı"
-    },
-    {
-      "title": "Kuzey Koreli hackerlar ABD yapay zeka modellerini kullandı",
-      "srcTitles": [
-        "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
-        "İddiaya göre Kuzey Koreli hackerlar saldırılarda ABD yapay zeka modellerini kullandı"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
-        "https://www.haberler.com/guncel/iddiaya-gore-kuzey-koreli-hackerlar-saldirilarda-20564638-haberi/"
-      ],
-      "ts": 1798299176254,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Kuzey Koreli hackerların siber saldırılarda Amerikan yapay zeka modellerini kullandığı iddia edildi. 1400'den fazla kişi etkilendi.",
-      "focusKeyword": "Kuzey Koreli hackerlar"
-    },
-    {
-      "title": "Düsseldorf Havalimanı'nda bagaj sistemi arızası uçuşları aksattı",
-      "srcTitles": [
-        "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızalandı: Çok sayıda uçuş aksadı",
-        "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle çok sayıda uçuş aksadı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizalandi-cok-sayida-ucus-aksadi-7730134",
-        "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934"
-      ],
-      "ts": 1798299183683,
-      "score": 85,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/dusseldorf-havalimannda-bagaj-sistemi.html",
-      "metaDescription": "Almanya Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle uçuşlar aksadı, terminalde uzun kuyruklar ve yüzlerce valizlik yığılma oluştu.",
-      "focusKeyword": "Düsseldorf Havalimanı"
-    },
-    {
-      "title": "Van Muradiye Depremi Hasar Tespiti: 1308 Bağımsız Bölüm Yıkık",
-      "srcTitles": [
-        "Van’da deprem bilançosu: 1308 bağımsız bölüm ağır hasarlı veya yıkık",
-        "Van'daki depremin bilançosu netleşti…. 1308 bağımsız bölüm ağır hasarlı ve yıkık",
-        "Van Muradiye'deki depremlerde 1308 bağımsız bölüm ağır hasarlı ve yıkık çıktı"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/van-da-deprem-bilancosu-1308-bagimsiz-bolum-agir-hasarli-veya-yikik-2568306",
-        "https://www.hurriyet.com.tr/gundem/vandaki-depremin-bilancosu-netlesti-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-43428119",
-        "https://www.haberler.com/guncel/van-muradiye-deki-depremlerde-1308-bagimsiz-bolum-20564655-haberi/"
-      ],
-      "ts": 1798300891589,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Van Muradiye'de gerçekleşen depremlerin ardından yapılan hasar tespit çalışmalarında 1308 bağımsız bölümün ağır hasarlı veya yıkık olduğu belirlendi.",
-      "focusKeyword": "Van Muradiye depremi"
-    },
-    {
       "title": "Hürmüz Boğazı'nda mayına çarpan petrol tankerleri alev aldı",
       "srcTitles": [
         "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
@@ -12719,6 +12615,110 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/2027-mirac-kandili-ne-zaman-diyanet.html",
       "metaDescription": "Diyanet İşleri Başkanlığı 2027 yılı dini günler takvimini paylaştı. Miraç Kandili ne zaman ve hangi gün idrak edilecek? İşte detaylı bilgiler.",
       "focusKeyword": "Miraç Kandili"
+    },
+    {
+      "title": "AKINCI TİHA ve MORFOZ XR'dan Sinop'ta Rekor Test Başarısı",
+      "srcTitles": [
+        "AKINCI’dan MORFOZ XR ile tam isabet",
+        "AKINCI'dan MORFOZ XR ile tam isabet",
+        "AKINCI'dan MORFOZ XR ile tam isabet"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/akincidan-morfoz-xr-ile-tam-isabet-3520038",
+        "https://www.ntv.com.tr/turkiye/galeri-akincidan-morfoz-xr-ile-tam-isabet-1758374",
+        "https://www.aa.com.tr/tr/bilim-teknoloji/akincidan-morfoz-xr-ile-tam-isabet/4179300"
+      ],
+      "ts": 1798876879165,
+      "score": 85,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/akinci-tiha-ve-morfoz-xrdan-sinopta.html",
+      "metaDescription": "Baykar üretimi AKINCI TİHA, ASELSAN MORFOZ XR güdüm kitiyle Sinop'ta gerçekleştirilen ilk atışlı testte 113 kilometre menzile ulaştı.",
+      "focusKeyword": "MORFOZ XR"
+    },
+    {
+      "title": "İran'a saldırılar sonrası hava sahaları kapandı",
+      "srcTitles": [
+        "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+        "İran'a yönelik saldırılar... Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+        "Hava sahaları kapandı, uçaklar İstanbul'a döndü"
+      ],
+      "links": [
+        "https://www.haberturk.com/ekonomi/iran-a-saldirilarin-ardindan-bolgede-hava-sahalari-kapandi-ucaklar-istanbul-a-dondu-3939558",
+        "https://www.hurriyet.com.tr/gundem/irana-yonelik-saldirilar-hava-sahalari-kapandi-ucaklar-istanbula-dondu-43434971",
+        "https://www.ntv.com.tr/dunya/hava-sahalari-kapandi-ucaklar-istanbula-dondu-1758337"
+      ],
+      "ts": 1798876886099,
+      "score": 100,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD ve İsrail'in İran'a yönelik saldırıları sonrasında hava sahalarının kapanmasıyla Türk uçakları İstanbul'a döndü ve uçuşlarda aksamalar yaşandı.",
+      "focusKeyword": "hava sahaları kapandı"
+    },
+    {
+      "title": "Adalet Bakanı Gürlek'ten İYİ Partili Çömez'e tepki",
+      "srcTitles": [
+        "Adalet Bakanı Gürlek'ten İYİ Parti Grup Başkanvekili Çömez'e tepki",
+        "Adalet Bakanı Gürlek'ten İYİ Parti Grup Başkanvekili Çömez'e tepki"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-3520043",
+        "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861"
+      ],
+      "ts": 1798876890632,
+      "score": 100,
+      "originality": 15,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/adalet-bakan-gurlekten-iyi-partili.html",
+      "metaDescription": "Adalet Bakanı Akın Gürlek, eski Bakan Fatma Betül Sayan Kaya'nın ev hapsini ihlal ettiğini öne süren İYİ Parti Grup Başkanvekili Turhan Çömez'e tepki ",
+      "focusKeyword": "Adalet Bakanı Gürlek"
+    },
+    {
+      "title": "2 Ocak 2027 Maç Programı: Bugün Hangi Maçlar Var?",
+      "srcTitles": [
+        "Bugün Hangi Maçlar Var? 2 Ocak 2027 Cumartesi Maç Programı, Saatleri ve Yayın Kanalları",
+        "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 2 Ocak Cumartesi günü maç programı..."
+      ],
+      "links": [
+        "https://www.habergazetesi.com.tr/bugun-hangi-maclar-var-2-ocak-2027-cumartesi-mac-programi-saatleri-ve-yayin-kanallari",
+        "https://www.cumhuriyet.com.tr/spor/bugun-hangi-maclar-var-saat-kacta-hangi-kanalda-2-ocak-cumartesi-gunu-mac-programi-2570012"
+      ],
+      "ts": 1798876894813,
+      "score": 75,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "2 Ocak 2027 Cumartesi günü maç programı belli oldu. İngiltere Premier Lig, La Liga, Serie A ve Türkiye'deki derbilerin saatleri haberimizde.",
+      "focusKeyword": "maç programı"
+    },
+    {
+      "title": "Ardahan Göle Eksi 26,9 Dereceyle Türkiye'nin En Soğuk Yeri Oldu",
+      "srcTitles": [
+        "Ardahan Göle'de gece eksi 26,9 dereceyle Türkiye'nin en soğuk yeri kaydedildi",
+        "Ardahan'ın Göle ilçesi sıfırın altında 26,9 dereceyle Türkiye'nin en soğuk yeri oldu"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/ardahan-gole-de-gece-eksi-26-9-dereceyle-turkiye-20584474-haberi/",
+        "https://www.aa.com.tr/tr/gundem/ardahanin-gole-ilcesi-sifirin-altinda-26-9-dereceyle-turkiyenin-en-soguk-yeri-oldu/4179328"
+      ],
+      "ts": 1798876900309,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/ardahan-gole-eksi-269-dereceyle.html",
+      "metaDescription": "Ardahan'ın Göle ilçesi gece sıfırın altında 26,9 dereceyle Türkiye'nin en soğuk yeri olarak kayıtlara geçti. Doğu Anadolu'da dondurucu soğuklar etkili",
+      "focusKeyword": "Türkiye'nin en soğuk yeri"
     }
   ],
   "skipped": [
