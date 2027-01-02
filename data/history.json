@@ -1,106 +1,6 @@
 {
   "items": [
     {
-      "title": "Esnaf kredisi 210 milyar TL'yi aşacak",
-      "srcTitles": [
-        "Bakan Bolat açıkladı: Esnafa kullandırılan kredi 210 milyar TL'yi aşacak",
-        "Esnafa 210 milyar lirayı aşan kredi desteği! Bakan Bolat yıl sonu rakamını açıkladı"
-      ],
-      "links": [
-        "https://www.dunya.com/ekonomi/bakan-bolat-acikladi-esnafa-kullandirilan-kredi-210-milyar-tlyi-asacak-haberi-852292",
-        "https://www.sabah.com.tr/ekonomi/esnafa-210-milyar-lirayi-asan-kredi-destegi-bakan-bolat-yil-sonu-rakamini-acikladi-7730073"
-      ],
-      "ts": 1798295527086,
-      "score": 85,
-      "originality": 16,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Ticaret Bakanı Ömer Bolat, esnaf kredisi hacminin yıl sonunda 210 milyar TL'yi aşacağını duyurdu. Kredi şartları ve vadeler güncellendi.",
-      "focusKeyword": "esnaf kredisi"
-    },
-    {
-      "title": "Samsung Galaxy Store İçin Yapay Zeka Özeti Geliyor",
-      "srcTitles": [
-        "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
-        "Samsung Galaxy Store’a Yapay Zekâ Geliyor: Peki Ne İşe Yarayacak?"
-      ],
-      "links": [
-        "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
-        "https://www.webtekno.com/samsung-galaxy-store-yapay-zeka-geliyor-h231238.html"
-      ],
-      "ts": 1798297288981,
-      "score": 95,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Teknoloji",
-      "url": "https://haberkadraji.blogspot.com/2026/12/samsung-galaxy-store-icin-yapay-zeka.html",
-      "metaDescription": "Samsung Galaxy Store yapay zeka destekli uygulama özeti özelliği ile uzun açıklamaları kısaltarak kullanıcıların işini kolaylaştıracak.",
-      "focusKeyword": "yapay zeka destekli uygulama özeti"
-    },
-    {
-      "title": "Galatasaray MCT Technic Türk Telekom'u 87-75 Mağlup Etti",
-      "srcTitles": [
-        "Galatasaray MCT Technic, Türk Telekom'u İstanbul'da devirdi!",
-        "Galatasaray MCT Technic, Türk Telekom'u 87-75 yenerek ligde 7. galibiyetini aldı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/26/galatasaray-mct-technic-turk-telekomu-istanbulda-devirdi",
-        "https://www.haberler.com/spor/galatasaray-mct-technic-turk-telekom-u-87-75-20564578-haberi/"
-      ],
-      "ts": 1798297296702,
-      "score": 85,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/galatasaray-mct-technic-turk-telekomu.html",
-      "metaDescription": "Galatasaray MCT Technic Türk Telekom maçı Türkiye Sigorta Basketbol Süper Ligi 13. haftasında oynandı ve sarı-kırmızılılar sahadan galip ayrıldı.",
-      "focusKeyword": "Galatasaray MCT Technic Türk Telekom"
-    },
-    {
-      "title": "Adıyaman'da Hafriyat Kamyonu Dere Yatağına Devrildi: 1 Yaralı",
-      "srcTitles": [
-        "Adıyaman'da kamyon dere yatağına devrildi: 1 yaralı",
-        "Hafriyat kamyonu Adıyaman'da dere yatağına devrildi, kazada bir kişi yaralandı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/adiyamanda-kamyon-dere-yatagina-devrildi-1-yarali-7730121",
-        "https://www.haberler.com/guncel/hafriyat-kamyonu-adiyaman-da-dere-yatagina-20564556-haberi/"
-      ],
-      "ts": 1798297302423,
-      "score": 75,
-      "originality": 3,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Adıyaman'da hafriyat kamyonu dere yatağına devrildi, 1 kişi yaralandı. Kaza yerine sevk edilen ekipler yaralıyı hastaneye kaldırdı.",
-      "focusKeyword": "hafriyat kamyonu"
-    },
-    {
-      "title": "Stockholm'de İsveç yönetimine İsrail protestosu",
-      "srcTitles": [
-        "Stockholm'de İsrail'e destek veren İsveç Başbakanı, rahibe eşi ve Dışişleri Bakanı protesto edildi",
-        "İsrail'e destek veren İsveç Başbakanı Kristersson, eşi ve Bakan Busch protesto edildi"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/dunya/stockholmde-israile-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi/4171901",
-        "https://www.haberler.com/guncel/israil-e-destek-veren-isvec-basbakani-kristersson-20564566-haberi/"
-      ],
-      "ts": 1798297307743,
-      "score": 85,
-      "originality": 15,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/stockholmde-isvec-yonetimine-israil.html",
-      "metaDescription": "İsveç'in başkenti Stockholm'de İsrail'e destek veren Başbakan Ulf Kristersson, rahibe eşi Birgitta Ed ve Dışişleri Bakanı Ebba Busch protesto edildi.",
-      "focusKeyword": "İsrail protestosu"
-    },
-    {
       "title": "Aston Villa, Leeds United maçı sonrası puanını 28'e çıkardı",
       "srcTitles": [
         "Aston Villa, Leeds United’a takılmadı!",
@@ -12719,6 +12619,108 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "Ata Demirer ve Selin Geçit, 8 Ocak'ta vizyona girecek Pervaneler filmi için Yaşar'ın Divane şarkısını yeniden yorumlayarak müzikseverlere sürpriz yapt",
       "focusKeyword": "Pervaneler filmi"
+    },
+    {
+      "title": "Fordo Nükleer Tesisi çevresinde radyoaktif kirlilik riski bulunmuyor",
+      "srcTitles": [
+        "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi çevresinde radyoaktif kirlilik riski bulunmuyor",
+        "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi çevresinde radyoaktif kirlilik riski bulunmuyor",
+        "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi çevresinde radyoaktif kirlilik riski bulunmuyor"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-cevresinde-radyoaktif-kirlilik-riski-bulunmuyor/4179229",
+        "https://www.haberler.com/guncel/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-20584313-haberi/",
+        "https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-cevresinde-radyoaktif-kirlilik-riski-bulunmuyor-968881.html"
+      ],
+      "ts": 1798874487187,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/fordo-nukleer-tesisi-cevresinde.html",
+      "metaDescription": "İran Atom Enerjisi Kurumu, saldırıya uğrayan Fordo Nükleer Tesisi çevresinde yapılan incelemelerde radyoaktif kirlilik riskine rastlanmadığını açıklad",
+      "focusKeyword": "Fordo Nükleer Tesisi"
+    },
+    {
+      "title": "Ocak 2027 Kira Artış Oranı ve TÜİK Enflasyon Verileri Bekleniyor",
+      "srcTitles": [
+        "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
+        "Kira zammı ne zaman açıklanacak? Ocak 2027 kira artış oranı için gözler TÜİK’e çevrildi"
+      ],
+      "links": [
+        "https://www.cnnturk.com/ekonomi/ocak-ayi-kira-artis-orani-ocak-ayi-kira-zammi-yuzde-kac-olacak-ne-zaman-aciklanacak-aralik-ayi-enflasyon-orani-ne-zaman-aciklanacak-3514133",
+        "https://www.sabah.com.tr/yasam/kira-zammi-ne-zaman-aciklanacak-ocak-2027-kira-artis-orani-icin-gozler-tuike-cevrildi-7734764"
+      ],
+      "ts": 1798874491945,
+      "score": 85,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/2027/01/ocak-2027-kira-arts-oran-ve-tuik.html",
+      "metaDescription": "Ocak 2027 kira artış oranı, TÜİK tarafından açıklanacak Aralık ayı enflasyon verileriyle netleşecek. Milyonlarca kiracı ve ev sahibi zam oranını bekli",
+      "focusKeyword": "Ocak 2027 kira artış oranı"
+    },
+    {
+      "title": "TCMB 2027 Temerrüt Faiz Oranını Güncelledi: Yüzde 41 Oldu",
+      "srcTitles": [
+        "Borcunu geç ödeyenleri ilgilendiriyor! Merkez Bankası 2027 temerrüt faiz oranını açıkladı",
+        "Merkez Bankası 2027 yılı temerrüt faiz oranını belirledi"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/ekonomi/borcunu-gec-odeyenleri-ilgilendiriyor-merkez-bankasi-2027-temerrut-faiz-oranini-acikladi-7734762",
+        "https://www.dunya.com/ekonomi/merkez-bankasi-2027-yili-temerrut-faiz-oranini-belirledi-haberi-852895"
+      ],
+      "ts": 1798874495423,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/2027/01/tcmb-2027-temerrut-faiz-orann.html",
+      "metaDescription": "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı için ticari işlemlerde geç ödeme temerrüt faiz oranını yüzde 41 olarak güncelledi ve asgari giderim tutar",
+      "focusKeyword": "temerrüt faiz oranı"
+    },
+    {
+      "title": "Sosyal medyada fenomen olan 'ev genci' Barış Özbay'ın 2027 planı",
+      "srcTitles": [
+        "'Ev genci' Barış Özbay 2027 planını anlattı: 'Evde oturmaya ve yatmaya devam edeceğim'",
+        "'Ev genci' Barış Özbay'ın 2027 planı: Evde oturmaya ve yatmaya devam edeceğim"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/turkiye/ev-genci-baris-ozbay-2027-planini-anlatti-evde-oturmaya-ve-yatmaya-devam-edecegim-2570003",
+        "https://www.dunya.com/yasam/ev-genci-baris-ozbayin-2027-plani-evde-oturmaya-ve-yatmaya-devam-edecegim-haberi-852901"
+      ],
+      "ts": 1798874498569,
+      "score": 85,
+      "originality": 4,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/sosyal-medyada-fenomen-olan-ev-genci.html",
+      "metaDescription": "Hatay'da yaşayan ve 'ev genci' olarak tanınan Barış Özbay, 2027 yılından bir beklentisi olmadığını ve evde vakit geçirmeye devam edeceğini belirtti.",
+      "focusKeyword": "ev genci"
+    },
+    {
+      "title": "Trump ve Eisenkot İran operasyonu iddiaları ile görüştü",
+      "srcTitles": [
+        "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
+        "Trump ve Eisenkot İran'ı görüştü"
+      ],
+      "links": [
+        "https://www.dunya.com/dunya/trump-ve-eisenkot-irani-gorustu-yeni-askeri-harekat-iddiasi-haberi-852887",
+        "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428"
+      ],
+      "ts": 1798874503252,
+      "score": 80,
+      "originality": 7,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD Başkanı Trump ve İsrail Başbakanı Eisenkot İran'a olası bir askeri harekatı görüştü. İngiltere, bölgedeki güvenlik endişeleriyle personelini çekti",
+      "focusKeyword": "İran operasyonu"
     }
   ],
   "skipped": [
