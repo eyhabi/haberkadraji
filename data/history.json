@@ -1,112 +1,6 @@
 {
   "items": [
     {
-      "title": "Cooper Flagg'den NBA'de Tarihi Performans ve Mavericks Galibiyeti",
-      "srcTitles": [
-        "NBA'de Mavericks, Cooper Flagg'in tarihe geçen performansıyla Suns'ı yendi",
-        "Cooper Flagg'den Suns karşısında tarihe geçen performans",
-        "Cooper Flagg'den tarihe geçen performans!",
-        "NBA'de Mavericks, Cooper Flagg'in tarihe geçen performansıyla Suns'ı yendi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/basketbol/2026/12/27/nbade-mavericks-cooper-flaggin-tarihe-gecen-performansiyla-sunsi-yendi",
-        "https://www.cumhuriyet.com.tr/spor/cooper-flagg-den-suns-karsisinda-tarihe-gecen-performans-2568411",
-        "https://www.haberturk.com/spor/nba-de-mavericks-cooper-flagg-in-tarihe-gecen-performansiyla-suns-i-yendi-3938136",
-        "https://www.aa.com.tr/tr/spor/nbade-mavericks-cooper-flaggin-tarihe-gecen-performansiyla-sunsi-yendi/4172212"
-      ],
-      "ts": 1798362085678,
-      "score": 75,
-      "originality": 10,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "NBA'de Dallas Mavericks, Cooper Flagg'in tarihi performansıyla Phoenix Suns'ı yenerken, Memphis Grizzlies de Clippers karşısında galip geldi.",
-      "focusKeyword": "Cooper Flagg"
-    },
-    {
-      "title": "Hasan Basri Yalçın Mısır'da Filistinli Hastaları Ziyaret Etti",
-      "srcTitles": [
-        "AK Parti Genel Başkan Yardımcısı Yalçın, Mısır'da Filistinli hastaları ve aileleri ziyaret etti",
-        "AK Parti Genel Başkan Yardımcısı Hasan Basri Yalçın Filistinli hastaları ve aileleri ziyaret etti",
-        "AK Parti Genel Başkan Yardımcısı Yalçın, Mısır'da Filistinli hastaları ve aileleri ziyaret etti"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti-43428522",
-        "https://www.sabah.com.tr/gundem/2026/12/27/ak-parti-genel-baskan-yardimcisi-hasan-basri-yalcin-filistinli-hastalari-ve-aileleri-ziyaret-etti",
-        "https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055"
-      ],
-      "ts": 1798362092466,
-      "score": 85,
-      "originality": 24,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "AK Parti Genel Başkan Yardımcısı Hasan Basri Yalçın, Mısır'da tedavi gören Gazzeli hastaları ve ailelerini ziyaret ederek insani durumlarını inceledi.",
-      "focusKeyword": "Hasan Basri Yalçın"
-    },
-    {
-      "title": "2B arazilerinde tapu engeli kalktı: 5 milyon kişi hak kazandı",
-      "srcTitles": [
-        "5 milyon kişinin tapu engeli kalktı! 102 bin çiftçiye arazi kiralandı",
-        "5 milyon kişinin tapu engeli kalktı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/ekonomi/5-milyon-kisinin-tapu-engeli-kalkti-102-bin-ciftciye-arazi-kiralandi-7730604",
-        "https://www.trthaber.com/haber/turkiye/5-milyon-kisinin-tapu-engeli-kalkti-968026.html"
-      ],
-      "ts": 1798362131623,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/2b-arazilerinde-tapu-engeli-kalkt-5.html",
-      "metaDescription": "Çevre ve Şehircilik Bakanlığı, 2026 yılında 2B arazilerinde tapu alımının önündeki engelleri kaldırarak toplam 5 milyon vatandaşa mülkiyet imkanı sağl",
-      "focusKeyword": "2B arazilerinde tapu"
-    },
-    {
-      "title": "Tercan Baraj Gölü'nde Balık Hasadı Dondurucu Soğukta Sürüyor",
-      "srcTitles": [
-        "Sıfırın altında 20 derecede barajdaki buzları kırıp \"balık hasadı\" yapıyorlar",
-        "Barajdaki buzları kırıp &quot;balık hasadı&quot; yapıyorlar"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/ekonomi/sifirin-altinda-20-derecede-barajdaki-buzlari-kirip-balik-hasadi-yapiyorlar/4172270",
-        "https://www.trthaber.com/foto-galeri/barajdaki-buzlari-kirip-balik-hasadi-yapiyorlar/79599.html"
-      ],
-      "ts": 1798362214124,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Tercan Baraj Gölü'nde balık hasadı dondurucu kış şartlarında sürüyor. Sıfırın altında 20 derecede buzlar kırılarak toplanan balıklar illere sevk edili",
-      "focusKeyword": "Tercan Baraj Gölü'nde balık hasadı"
-    },
-    {
-      "title": "Taykonot Cu Yangcu Çin'in Uzayda En Uzun Süre Kalma Rekorunu Kırdı",
-      "srcTitles": [
-        "Taykonot Cu Yangcu, Çin'in uzayda en uzun kalma rekorunu kırdı",
-        "Taykonot Cu Yangcu, Çin'in \"uzayda en uzun süre kalma\" rekorunu kırdı"
-      ],
-      "links": [
-        "https://anlatilaninotesi.com.tr/20261227/taykonot-cu-yangcu-cinin-uzayda-en-uzun-kalma-rekorunu-kirdi-1111293775.html",
-        "https://www.aa.com.tr/tr/bilim-teknoloji/taykonot-cu-yangcu-cinin-uzayda-en-uzun-sure-kalma-rekorunu-kirdi/4172222"
-      ],
-      "ts": 1798362225966,
-      "score": 85,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/taykonot-cu-yangcu-cinin-uzayda-en-uzun.html",
-      "metaDescription": "Çin'in Tiengong Uzay İstasyonu'nda 217 günü geride bırakan Taykonot Cu Yangcu, ülkesinin uzayda en uzun süre kalma rekorunu resmen kırdı.",
-      "focusKeyword": "Taykonot Cu Yangcu"
-    },
-    {
       "title": "Türkiye'nin Altın Üretimi 2027'de 40 Tona Yaklaşabilir",
       "srcTitles": [
         "Türkiye'nin altın üretimi 2027'de 40 tona yaklaşabilir",
@@ -12709,6 +12603,108 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/mtv-ilk-taksit-odeme-donemi-baslad-son.html",
       "metaDescription": "Motorlu Taşıtlar Vergisi (MTV) ilk taksit ödeme dönemi başladı. Ödemelerin yapılacağı kanallar ve son ödeme tarihi netleşti.",
       "focusKeyword": "MTV ilk taksit"
+    },
+    {
+      "title": "Hakan Fidan İranlı mevkidaşı Arakçi ile görüştü",
+      "srcTitles": [
+        "Dışişeri Bakanı Hakan Fidan İranlı mevkidaşı ile görüştü",
+        "Hakan Fidan, İranlı mevkidaşı Arakçi ile görüştü",
+        "Dışişleri Bakanı Fidan, İranlı mevkidaşı Arakçi ile görüştü"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/dunya/disiseri-bakani-hakan-fidan-iranli-mevkidasi-ile-gorustu-43435268",
+        "https://anlatilaninotesi.com.tr/20270102/hakan-fidan-iranli-mevkidasi-arakci-ile-gorustu-1111475754.html",
+        "https://www.trthaber.com/haber/gundem/disisleri-bakani-fidan-iranli-mevkidasi-arakci-ile-gorustu-968981.html"
+      ],
+      "ts": 1798891288299,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/hakan-fidan-iranl-mevkidas-arakci-ile.html",
+      "metaDescription": "Dışişleri Bakanı Hakan Fidan, İranlı mevkidaşı Abbas Arakçi ile telefon görüşmesi gerçekleştirerek diplomatik süreç için destek mesajı verdi.",
+      "focusKeyword": "Hakan Fidan"
+    },
+    {
+      "title": "Türkiye'den İran'daki vatandaşlara güvenlik uyarısı",
+      "srcTitles": [
+        "Türkiye'den İran'daki vatandaşlara güvenlik uyarısı: Askeri alanlardan uzak durun",
+        "Türkiye'den İran'daki vatandaşlara güvenlik uyarısı: Askeri alanlardan uzak durun"
+      ],
+      "links": [
+        "https://www.cnnturk.com/turkiye/turkiyeden-irandaki-vatandaslara-guvenlik-uyarisi-askeri-alanlardan-uzak-durun-3520133",
+        "https://www.hurriyet.com.tr/gundem/turkiyeden-irandaki-vatandaslara-guvenlik-uyarisi-askeri-alanlardan-uzak-durun-43435251"
+      ],
+      "ts": 1798891292133,
+      "score": 85,
+      "originality": 11,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/2027/01/turkiyeden-irandaki-vatandaslara.html",
+      "metaDescription": "Türkiye'nin Tahran Büyükelçiliği, İran'daki vatandaşlar için güvenlik uyarısı yayımlayarak askeri alanlardan uzak durulmasını istedi.",
+      "focusKeyword": "güvenlik uyarısı"
+    },
+    {
+      "title": "İsrail'den İran'daki Natanz Nükleer Tesisine Geniş Çaplı Saldırı",
+      "srcTitles": [
+        "İsrail ordusu, İran'ın Natanz Nükleer Tesisine geniş çaplı saldırılar düzenlediğini duyurdu",
+        "İsrail ordusu, İran'ın Natanz tesisine geniş çaplı saldırı başlattığını açıkladı"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/israil-ordusu-iranin-natanz-nukleer-tesisine-genis-capli-saldirilar-duzenledigini-duyurdu-968985.html",
+        "https://www.haberler.com/guncel/israil-ordusu-iran-in-natanz-tesisine-genis-capli-20585416-haberi/"
+      ],
+      "ts": 1798891298361,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail ordusu, İran'ın İsfahan eyaletindeki Natanz Nükleer Tesisine geniş çaplı saldırılar başlattığını duyurdu. Bölgedeki son gelişmeler haberimizde.",
+      "focusKeyword": "Natanz Nükleer Tesisi"
+    },
+    {
+      "title": "İran Genelkurmay Başkanı Abdullahi: ABD ve İsrail'i vuracağız",
+      "srcTitles": [
+        "İran Genelkurmay Başkanı Abdullahi, ABD ve İsrail'i vuracaklarını açıkladı",
+        "İran Genelkurmay Başkanı Abdullahi: Başkomutanın liderliğinde ABD ve İsrail'in tüm hedeflerini vuracağız"
+      ],
+      "links": [
+        "https://www.haberler.com/guncel/iran-genelkurmay-baskani-abdullahi-abd-ve-israil-i-20585412-haberi/",
+        "https://www.trthaber.com/haber/dunya/iran-genelkurmay-baskani-abdullahi-baskomutanin-liderliginde-abd-ve-israilin-tum-hedeflerini-vuracagiz-968983.html"
+      ],
+      "ts": 1798891303580,
+      "score": 85,
+      "originality": 16,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İran Genelkurmay Başkanı Ali Abdullahi, ABD ve İsrail'e yönelik geniş çaplı füze ve İHA saldırıları başlatıldığını duyurarak misillemelerin süreceğini",
+      "focusKeyword": "İran Genelkurmay Başkanı Abdullahi"
+    },
+    {
+      "title": "Rafael Benitez, Ipswich Town'un Yeni Teknik Direktörü Oldu",
+      "srcTitles": [
+        "Ipswich Town'un yeni teknik direktörü Rafael Benitez!",
+        "Rafael Benitez, Ipswich Town'da 2026 yazına kadar teknik direktörlük yapacak"
+      ],
+      "links": [
+        "https://www.sabah.com.tr/spor/futbol/2027/01/02/ipswich-townun-yeni-teknik-direktoru-rafael-benitez",
+        "https://www.haberler.com/spor/rafael-benitez-ipswich-town-da-2026-yazina-kadar-20585408-haberi/"
+      ],
+      "ts": 1798891307146,
+      "score": 85,
+      "originality": 10,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/2027/01/rafael-benitez-ipswich-townun-yeni.html",
+      "metaDescription": "Ipswich Town teknik direktörlük görevine Rafael Benitez'i getirdi. İspanyol çalıştırıcı ile 2026 yazına kadar sözleşme imzalandı.",
+      "focusKeyword": "Rafael Benitez"
     }
   ],
   "skipped": [
@@ -12912,7 +12908,9 @@
     "https://www.haberler.com/guncel/msbden-irana-saldirilarda-turk-hava-sahasi-20584991-haberi/",
     "https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html",
     "https://www.aa.com.tr/tr/dunya/lufthansa-orta-doguda-6-noktaya-ucuslarini-askiya-aldi/4179774",
-    "https://www.trthaber.com/haber/dunya/lufthansa-orta-doguda-6-noktaya-ucuslarini-askiya-aldi-968963.html"
+    "https://www.trthaber.com/haber/dunya/lufthansa-orta-doguda-6-noktaya-ucuslarini-askiya-aldi-968963.html",
+    "https://www.cnnturk.com/turkiye/anil-sirin-hastaligi-ne-neden-oldu-anil-sirin-kimdir-kac-yasindaydi-nereli-3520100",
+    "https://www.habergazetesi.com.tr/anil-sirin-kimdir-neden-oldu"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
