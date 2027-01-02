@@ -1,118 +1,6 @@
 {
   "items": [
     {
-      "title": "Hürmüz Boğazı'nda mayına çarpan petrol tankerleri alev aldı",
-      "srcTitles": [
-        "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
-        "İran: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı"
-      ],
-      "links": [
-        "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-43428092",
-        "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-967927.html"
-      ],
-      "ts": 1798300899603,
-      "score": 85,
-      "originality": 2,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/2026/12/hurmuz-bogaznda-mayna-carpan-petrol.html",
-      "metaDescription": "Hürmüz Boğazı'nda seyreden iki petrol tankeri deniz mayınına çarparak alev aldı. Olayın detayları ve bölgedeki son gelişmeler haberimizde.",
-      "focusKeyword": "Hürmüz Boğazı"
-    },
-    {
-      "title": "Isparta Merkezli Kaçak Medikal Ürün Operasyonu: 21 Gözaltı",
-      "srcTitles": [
-        "6 ilde eş zamanlı kaçak medikal ürün operasyonu: 21 gözaltı",
-        "Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11'i uzman doktor 21 gözaltı",
-        "Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11’i uzman doktor 21 gözaltı"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/6-ilde-es-zamanli-kacak-medikal-urun-operasyonu-21-gozalti-7730158",
-        "https://www.ntv.com.tr/turkiye/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-1757389",
-        "https://www.hurriyet.com.tr/gundem/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-43428139"
-      ],
-      "ts": 1798306301991,
-      "score": 85,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/2026/12/isparta-merkezli-kacak-medikal-urun.html",
-      "metaDescription": "Isparta merkezli 6 ilde düzenlenen kaçak medikal ürün operasyonu kapsamında aralarında 11 uzman doktorun da yer aldığı 21 şüpheli gözaltına alındı.",
-      "focusKeyword": "kaçak medikal ürün operasyonu"
-    },
-    {
-      "title": "MHP MYK yedek üyesi Mesut Gönül Bolu'da ATV kazasında öldü",
-      "srcTitles": [
-        "Mesut Gönül kimdir? MHP MYK yedek üyesi Mesut Gönül neden öldü?",
-        "MHP MYK yedek üyesi Mesut Gönül Bolu'da ATV kazasında hayatını kaybetti",
-        "MHP MYK yedek üyesi Mesut Gönül ATV kazasında yaşamını yitirdi",
-        "Bolu’da ATV kazası. MHP MYK yedek üyesi hayatını kaybetti",
-        "Bolu'da ATV kazasında MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.cumhuriyet.com.tr/turkiye/mesut-gonul-kimdir-mhp-myk-yedek-uyesi-mesut-gonul-neden-oldu-2568336",
-        "https://www.trthaber.com/haber/gundem/mhp-myk-yedek-uyesi-mesut-gonul-boluda-atv-kazasinda-hayatini-kaybetti-967995.html",
-        "https://www.cumhuriyet.com.tr/turkiye/mhp-myk-yedek-uyesi-mesut-gonul-atv-kazasinda-yasamini-yitirdi-2568331",
-        "https://www.ntv.com.tr/turkiye/boluda-atv-kazasi-mhp-myk-yedek-uyesi-hayatini-kaybetti-1757398",
-        "https://www.aa.com.tr/tr/gundem/boluda-atv-kazasinda-mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti/4172019"
-      ],
-      "ts": 1798317069600,
-      "score": 85,
-      "originality": 6,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Bolu Mudurnu'da karlı yolda kontrolden çıkan ATV'nin uçuruma yuvarlanması sonucu MHP MYK yedek üyesi Mesut Gönül hayatını kaybetti, bir kişi yaralandı",
-      "focusKeyword": "Mesut Gönül"
-    },
-    {
-      "title": "İstanbul Sarıyer'de Üç Otomobilin Karıştığı Kazada 9 Kişi Yaralandı",
-      "srcTitles": [
-        "İstanbul'da üç otomobilin karıştığı kazada 9 kişi yaralandı",
-        "Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı",
-        "Sarıyer'de kavşaktan çıkan otomobilin neden olduğu kazada 9 kişi yaralandı"
-      ],
-      "links": [
-        "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html",
-        "https://www.hurriyet.com.tr/gundem/sariyerde-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-43428353",
-        "https://www.haberler.com/3-sayfa/sariyer-de-kavsaktan-cikan-otomobilin-neden-oldugu-20565258-haberi/"
-      ],
-      "ts": 1798349475822,
-      "score": 80,
-      "originality": 5,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "İstanbul Sarıyer'de üç otomobilin karıştığı zincirleme trafik kazasında 9 kişi yaralandı. Yaralılar hastaneye kaldırıldı.",
-      "focusKeyword": "İstanbul Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı"
-    },
-    {
-      "title": "ABD'de bıçaklı saldırı: 3 çocuk ve bir kadın öldü",
-      "srcTitles": [
-        "ABD'de bıçaklı saldırı. 3 çocuk ile bir kadın öldü",
-        "ABD'de bıçaklı saldırı: 3'ü çocuk 4 kişi hayatını kaybetti",
-        "ABD'de bıçaklı saldırı: 4 kişi hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/dunya/abdde-bicakli-saldiri-3-cocuk-ile-bir-kadin-oldu-1757408",
-        "https://www.hurriyet.com.tr/dunya/abdde-bicakli-saldiri-3u-cocuk-4-kisi-hayatini-kaybetti-43428280",
-        "https://www.sabah.com.tr/dunya/abdde-bicakli-saldiri-4-kisi-hayatini-kaybetti-7730294"
-      ],
-      "ts": 1798349492687,
-      "score": 75,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Dünya",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "ABD'nin Florida eyaletinde gerçekleşen bıçaklı saldırıda 3 çocuk ve bir kadın yaşamını yitirdi, 2 çocuk yaralandı.",
-      "focusKeyword": "ABD'de bıçaklı saldırı"
-    },
-    {
       "title": "Kayserispor'da Ömer Erdoğan dönemi: Prensip anlaşması sağlandı",
       "srcTitles": [
         "Kayserispor'da Ömer Erdoğan dönemi!",
@@ -12719,6 +12607,106 @@
       "url": "https://haberkadraji.blogspot.com/2027/01/ardahan-gole-eksi-269-dereceyle.html",
       "metaDescription": "Ardahan'ın Göle ilçesi gece sıfırın altında 26,9 dereceyle Türkiye'nin en soğuk yeri olarak kayıtlara geçti. Doğu Anadolu'da dondurucu soğuklar etkili",
       "focusKeyword": "Türkiye'nin en soğuk yeri"
+    },
+    {
+      "title": "İsrail'de Kritik Zirve: Eisenkot Güvenlik Yetkilileriyle Toplanıyor",
+      "srcTitles": [
+        "İsrail Başbakanı Eisenkot, İran'a saldırılara ilişkin güvenlik yetkilileriyle durum değerlendirmesi yapacak",
+        "İsrail Başbakanı Eisenkot, İran'a saldırılara ilişkin güvenlik yetkilileriyle durum değerlendirmesi yapacak"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-irana-saldirilara-iliskin-guvenlik-yetkilileriyle-durum-degerlendirmesi-yapacak-968912.html",
+        "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-irana-saldirilara-iliskin-guvenlik-yetkilileriyle-durum-degerlendirmesi-yapacak/4179424"
+      ],
+      "ts": 1798878672303,
+      "score": 80,
+      "originality": 2,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Dünya",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "İsrail Başbakanı Gadi Eisenkot, ABD ile ortaklaşa başlatılan İran saldırılarının ardından güvenlik yetkilileriyle kapsamlı durum değerlendirmesi yapac",
+      "focusKeyword": "İsrail Başbakanı Gadi Eisenkot"
+    },
+    {
+      "title": "AKINCI ve MORFOZ XR'dan Sinop'ta 113 Kilometrelik Menzil Rekoru",
+      "srcTitles": [
+        "ASELSAN MORFOZ XR ilk testinde rekor kırdı: AKINCI'dan 113 km menzile tam isabet!",
+        "AKINCI ve MORFOZ XR iş birliğinden tarihi menzil: 113 kilometreden tam isabet"
+      ],
+      "links": [
+        "https://shiftdelete.net/aselsan-morfoz-xr-ilk-testinde-rekor-kirdi-akinci-dan-113-km-menzile-tam-isabet",
+        "https://www.sabah.com.tr/yasam/akinci-ve-morfoz-xr-is-birliginden-tarihi-menzil-113-kilometreden-tam-isabet-7734782"
+      ],
+      "ts": 1798878677826,
+      "score": 75,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "AKINCI ve MORFOZ XR iş birliğiyle Sinop'ta gerçekleştirilen atış testinde 113 kilometrelik rekor menzile ulaşıldı.",
+      "focusKeyword": "AKINCI ve MORFOZ XR"
+    },
+    {
+      "title": "Adana'da Cinayet: Şeyma Varol Sevgilisini Boğarak Öldürdü",
+      "srcTitles": [
+        "Adana'da korkunç olay! Tartıştığı sevgilisini boğarak öldürdü",
+        "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu"
+      ],
+      "links": [
+        "https://www.hurriyet.com.tr/gundem/adanada-korkunc-olay-tartistigi-sevgilisini-bogarak-oldurdu-43435046",
+        "https://www.haberturk.com/gundem/adana-da-korkunc-olay-genc-kadin-tartistigi-sevgilisini-bogdu-3939535"
+      ],
+      "ts": 1798878689155,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Adana'nın Seyhan ilçesinde 7 yıldır birlikte olduğu sevgilisini elleriyle boğarak öldüren Şeyma Varol çıkarıldığı mahkemece tutuklandı.",
+      "focusKeyword": "Şeyma Varol"
+    },
+    {
+      "title": "Lübnan Cumhurbaşkanı Avn'dan çatışmalara sürüklenmeme çağrısı",
+      "srcTitles": [
+        "Lübnan Cumhurbaşkanı Avn'dan ülkesinin bölgedeki çatışmalara sürüklenmemesi çağrısı",
+        "Lübnan Cumhurbaşkanı Avn'dan ülkesinin bölgedeki çatışmalara sürüklenmemesi çağrısı"
+      ],
+      "links": [
+        "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avndan-ulkesinin-bolgedeki-catismalara-suruklenmemesi-cagrisi/4179311",
+        "https://www.trthaber.com/haber/dunya/lubnan-cumhurbaskani-avndan-ulkesinin-bolgedeki-catismalara-suruklenmemesi-cagrisi-968889.html"
+      ],
+      "ts": 1798878697809,
+      "score": 85,
+      "originality": 5,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/lubnan-cumhurbaskan-avndan-catsmalara.html",
+      "metaDescription": "Lübnan Cumhurbaşkanı Joseph Avn, bölgede artan çatışmaların ardından Lübnan'ın bu süreçlere sürüklenmemesi gerektiğini vurguladı.",
+      "focusKeyword": "Lübnan Cumhurbaşkanı Avn"
+    },
+    {
+      "title": "ABD'den İran'a Epic Fury Operasyonu: GBU-43/B Kullanıldı",
+      "srcTitles": [
+        "ABD ordusu: İran'a saldırıda yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
+        "ABD ilk kez kullandı: İran'a 'Tüm bombaların anası' atıldı"
+      ],
+      "links": [
+        "https://www.bloomberght.com/abd-ordusu-iran-a-saldirida-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi-3799433",
+        "https://www.dunya.com/dunya/abd-ilk-kez-kullandi-irana-tum-bombalarin-anasi-atildi-haberi-852891"
+      ],
+      "ts": 1798878707854,
+      "score": 85,
+      "originality": 0,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Ekonomi",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD ordusu, Epic Fury operasyonunun ilk saatinde İran'a yönelik saldırıda yaklaşık 10 tonluk GBU-43/B bombasını ilk kez kullandı.",
+      "focusKeyword": "Epic Fury"
     }
   ],
   "skipped": [
@@ -12915,7 +12903,9 @@
     "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celik-gazzede-masum-sivillere-yapilan-saldirilari-lanetliyoruz-43434926",
     "https://www.trthaber.com/haber/gundem/celik-gazzedeki-masum-sivillere-yapilan-saldirilari-lanetliyoruz-968874.html",
     "https://www.haberler.com/guncel/trump-abd-ve-israil-in-iran-a-yeni-saldiri-dalgasi-20584293-haberi/",
-    "https://www.trthaber.com/haber/dunya/israil-ordusu-irana-yonelik-yeni-saldiri-dalgasi-baslattigini-duyurdu-968865.html"
+    "https://www.trthaber.com/haber/dunya/israil-ordusu-irana-yonelik-yeni-saldiri-dalgasi-baslattigini-duyurdu-968865.html",
+    "https://www.sabah.com.tr/dunya/irandan-hava-sahasinin-ucuslara-kapatilmasi-karari-sure-uzatildi-7734803",
+    "https://www.trthaber.com/haber/dunya/iran-hava-sahasinin-ucuslara-kapatilmasi-kararinin-suresini-uzatti-968898.html"
   ],
   "eshotSeen": [
     "8be376d8b49ec7302a215ebb9a6016d35cc429da8a93fd14faafd5a366d6fea9",
