@@ -1,108 +1,6 @@
 {
   "items": [
     {
-      "title": "Cumhurbaşkanı Erdoğan'dan İzmir Valiliğine Ziyaret",
-      "srcTitles": [
-        "Cumhurbaşkanı Erdoğan, İzmir Valiliğini ziyaret etti",
-        "Başkan Erdoğan İzmir Valiliğini ziyaret etti",
-        "Cumhurbaşkanı Erdoğan, İzmir Valiliği'ni ziyaret etti"
-      ],
-      "links": [
-        "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti/4171815",
-        "https://www.sabah.com.tr/gundem/2026/12/26/baskan-erdogan-izmir-valiligini-ziyaret-etti",
-        "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html"
-      ],
-      "ts": 1798291875185,
-      "score": 75,
-      "originality": 0,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir Eğitim Yatırımları Toplu Açılış Töreni sonrasında İzmir Valiliğini ziyaret ederek bilgi aldı.",
-      "focusKeyword": "İzmir Valiliği"
-    },
-    {
-      "title": "Türkiye genelinde sahte içki operasyonu: 122 şüpheli",
-      "srcTitles": [
-        "Türkiye genelinde sahte içki operasyonu: 122 şüpheli hakkında işlem yapıldı",
-        "Sahte ve kaçak alkol operasyonu: 122 şüpheli hakkında işlem yapıldı"
-      ],
-      "links": [
-        "https://www.cnnturk.com/turkiye/turkiye-genelinde-sahte-icki-operasyonu-122-supheli-hakkinda-islem-yapildi-3513963",
-        "https://www.hurriyet.com.tr/gundem/sahte-ve-kacak-alkol-operasyonu-122-supheli-hakkinda-islem-yapildi-43427952"
-      ],
-      "ts": 1798293681762,
-      "score": 85,
-      "originality": 8,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Gündem",
-      "url": "https://haberkadraji.blogspot.com/2026/12/turkiye-genelinde-sahte-icki-operasyonu.html",
-      "metaDescription": "Türkiye genelinde gerçekleştirilen sahte içki operasyonu kapsamında 122 şüpheli hakkında adli işlem başlatıldı, çok sayıda malzeme ele geçirildi.",
-      "focusKeyword": "sahte içki operasyonu"
-    },
-    {
-      "title": "MİT'ten AlfaSystems Operasyonu: Siber Suç Altyapısı Çökertildi",
-      "srcTitles": [
-        "MİT'ten siber suçların finansal altyapısına operasyon",
-        "MİT'ten siber suçların finansal altyapısına operasyon"
-      ],
-      "links": [
-        "https://www.ntv.com.tr/turkiye/mitten-siber-suclarin-finansal-altyapisina-operasyon-1757386",
-        "https://www.trthaber.com/haber/ekonomi/mitten-siber-suclarin-finansal-altyapisina-operasyon-967986.html"
-      ],
-      "ts": 1798293715927,
-      "score": 85,
-      "originality": 4,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Ekonomi",
-      "url": "https://haberkadraji.blogspot.com/2026/12/mitten-alfasystems-operasyonu-siber-suc.html",
-      "metaDescription": "MİT'in düzenlediği AlfaSystems operasyonu ile siber suç gelirlerinin aktarıldığı finansal altyapı çökertildi, 2 şüpheli gözaltına alındı.",
-      "focusKeyword": "AlfaSystems operasyonu"
-    },
-    {
-      "title": "Zehra Güneş 2026 yılının en iyi 10 voleybolcusu arasında",
-      "srcTitles": [
-        "Zehra Güneş yılın en iyi 10 kadın voleybolcusu arasında!",
-        "Zehra Güneş, yılın en iyi 10 kadın voleybolcusu arasına girdi"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/26/zehra-gunes-yilin-en-iyi-10-kadin-voleybolcusu-arasinda",
-        "https://www.aa.com.tr/tr/spor/zehra-gunes-yilin-en-iyi-10-kadin-voleybolcusu-arasina-girdi/4171800"
-      ],
-      "ts": 1798293721766,
-      "score": 85,
-      "originality": 14,
-      "provider": "gemini",
-      "draft": false,
-      "category": "Spor",
-      "url": "https://haberkadraji.blogspot.com/2026/12/zehra-gunes-2026-ylnn-en-iyi-10.html",
-      "metaDescription": "Zehra Güneş 2026 yılının en iyi 10 kadın voleybolcusu listesinde ikinci sırada yer alarak uluslararası alanda büyük bir başarıya imza attı.",
-      "focusKeyword": "Zehra Güneş"
-    },
-    {
-      "title": "Sinop'ta feci kaza: Otomobil TIR'a çarptı, 1 kişi öldü",
-      "srcTitles": [
-        "Sinop’ta acı kaza! TIR ile otomobil çarpıştı: 18 yaşındaki Aleyna hayatını kaybetti!",
-        "Sinop'ta feci kaza! 18 yaşındaki Aleyna hayatını kaybetti"
-      ],
-      "links": [
-        "https://www.sabah.com.tr/yasam/sinopta-aci-kaza-tir-ile-otomobil-carpisti-18-yasindaki-aleyna-hayatini-kaybetti-7730092",
-        "https://www.cumhuriyet.com.tr/turkiye/sinop-ta-feci-kaza-18-yasindaki-aleyna-hayatini-kaybetti-2568270"
-      ],
-      "ts": 1798293753950,
-      "score": 85,
-      "originality": 1,
-      "provider": "gemini",
-      "draft": true,
-      "category": "Yaşam",
-      "url": "https://haberkadraji.blogspot.com/",
-      "metaDescription": "Sinop'ta feci kaza meydana geldi. Boyabat'ta otomobilin TIR dorsesine çarpması sonucu 18 yaşındaki Aleyna Kalyoncu hayatını kaybetti.",
-      "focusKeyword": "Sinop'ta feci kaza"
-    },
-    {
       "title": "İran'dan Irak'a ABD mesajı: Kağıttan duvara yaslanmak gibi",
       "srcTitles": [
         "İran'dan Irak'a ABD mesajı: 'Onlara güvenmek, kritik anlarda yıkılan kağıttan bir duvara yaslanmak gibi'",
@@ -12719,6 +12617,110 @@
       "url": "https://haberkadraji.blogspot.com/",
       "metaDescription": "ABD Başkanı Donald Trump, İran lideri Mücteba Hamaney ve komutan Ahmed Vahidi'nin düzenlenen hava saldırılarında hayatını kaybetmiş olabileceğini beli",
       "focusKeyword": "Mücteba Hamaney"
+    },
+    {
+      "title": "Teknik direktör Abdullah Avcı'nın babası Muhsin Avcı vefat etti",
+      "srcTitles": [
+        "Abdullah Avcı'nın acı günü: Babası vefat etti",
+        "Abdullah Avcı’nın acı günü!",
+        "Abdullah Avcı'nın babası Muhsin Avcı vefat etti",
+        "Abdullah Avcı'nın babası Muhsin Avcı hayatını kaybetti"
+      ],
+      "links": [
+        "https://www.cumhuriyet.com.tr/spor/abdullah-avci-nin-aci-gunu-babasi-vefat-etti-2569982",
+        "https://www.haberturk.com/spor/abdullah-avcinin-babasi-muhsin-avci-hayatini-kaybetti-3939512",
+        "https://www.aa.com.tr/tr/spor/abdullah-avcinin-babasi-muhsin-avci-vefat-etti/4178299",
+        "https://www.sabah.com.tr/spor/futbol/2027/01/01/abdullah-avcinin-babasi-muhsin-avci-hayatini-kaybetti"
+      ],
+      "ts": 1798871466337,
+      "score": 85,
+      "originality": 28,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Eski A Milli Futbol Takımı teknik direktörü Abdullah Avcı'nın babası Muhsin Avcı hayatını kaybetti. Spor camiası başsağlığı mesajları yayımladı.",
+      "focusKeyword": "Abdullah Avcı"
+    },
+    {
+      "title": "Trabzonspor'dan Abdullah Avcı'ya taziye mesajı",
+      "srcTitles": [
+        "Trabzonspor'dan Abdullah Avcı'ya taziye mesajı",
+        "Trabzonspor'dan Abdullah Avcı'ya başsağlığı mesajı!"
+      ],
+      "links": [
+        "https://www.cnnturk.com/spor/futbol/trabzonspordan-abdullah-avciya-taziye-mesaji-3519991",
+        "https://www.sabah.com.tr/spor/futbol/2027/01/01/trabzonspordan-abdullah-avciya-bassagligi-mesaji"
+      ],
+      "ts": 1798871470086,
+      "score": 85,
+      "originality": 17,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Spor",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "Trabzonspor Kulübü, eski teknik direktörleri Abdullah Avcı'nın babası Muhsin Avcı'nın vefatı üzerine bir başsağlığı mesajı yayımladı.",
+      "focusKeyword": "Abdullah Avcı"
+    },
+    {
+      "title": "İran'a yönelik saldırılar sonrası hava sahası uçuşlara kapatıldı",
+      "srcTitles": [
+        "İran'a yönelik saldırıların ardından bazı ülkeler hava sahasını kapattı",
+        "İran'a yönelik saldırıların ardından bazı ülkeler hava sahasını kapattı: Uçaklar İstanbul'a döndü"
+      ],
+      "links": [
+        "https://www.cnnturk.com/dunya/irana-yonelik-saldirilarin-ardindan-bazi-ulkeler-hava-sahasini-kapatti-3519987",
+        "https://www.cumhuriyet.com.tr/dunya/iran-a-yonelik-saldirilarin-ardindan-bazi-ulkeler-hava-sahasini-kapatti-ucaklar-istanbul-a-dondu-2569981"
+      ],
+      "ts": 1798871472878,
+      "score": 85,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Gündem",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD ve İsrail'in İran'a yönelik saldırıları sonrası bölgede hava sahası kapatıldı. Türk havayolu uçakları İstanbul'a dönerken, bazı uçaklar yönlendiri",
+      "focusKeyword": "İran'a yönelik saldırılar"
+    },
+    {
+      "title": "Memur ve emekli zammında gözler 4 Ocak enflasyon verilerinde",
+      "srcTitles": [
+        "Memur ve emekli zammında gözler 4 Ocak'ta",
+        "Memur ve emekli zammı için gözler 4 Ocak enflasyon verisinde"
+      ],
+      "links": [
+        "https://www.trthaber.com/haber/ekonomi/memur-ve-emekli-zamminda-gozler-4-ocakta-968870.html",
+        "https://www.cnnturk.com/ekonomi/memur-ve-emekli-zammi-icin-gozler-4-ocak-enflasyon-verisinde-3519828"
+      ],
+      "ts": 1798871477543,
+      "score": 85,
+      "originality": 6,
+      "provider": "gemini",
+      "draft": false,
+      "category": "Son Dakika",
+      "url": "https://haberkadraji.blogspot.com/2027/01/memur-ve-emekli-zammnda-gozler-4-ocak.html",
+      "metaDescription": "Memur ve emekli zammını doğrudan etkileyecek olan aralık ayı enflasyon verileri 4 Ocak'ta açıklanıyor. İşte zam sürecine dair detaylar.",
+      "focusKeyword": "memur ve emekli zammı"
+    },
+    {
+      "title": "ABD ve İsrail'den İran'a Büyük Saldırı: Orta Doğu'da Savaş Alevlendi",
+      "srcTitles": [
+        "ABD ve İsrail, İran'ı havadan vurdu: Bölgede savaş yeniden başladı",
+        "SON DAKİKA | Orta Doğu'da savaş yeniden başladı! ABD-İsrail savaş uçakları İran'ı vurdu: 21 noktada patlama"
+      ],
+      "links": [
+        "https://tr.euronews.com/2027/01/02/abd-ve-israil-irani-havadan-vurdu-bolgede-savas-yeniden-basladi",
+        "https://www.sabah.com.tr/yasam/canli-son-dakika-trump-irana-saldiri-sinyali-vermisti-tahran-ve-meshedde-pes-pese-patlamalar-7734630"
+      ],
+      "ts": 1798871481017,
+      "score": 100,
+      "originality": 1,
+      "provider": "gemini",
+      "draft": true,
+      "category": "Yaşam",
+      "url": "https://haberkadraji.blogspot.com/",
+      "metaDescription": "ABD ve İsrail'in düzenlediği hava saldırılarıyla Orta Doğu'da savaş yeniden başladı. Tahran dahil birçok noktada patlamalar yaşanırken İran karşılık v",
+      "focusKeyword": "Orta Doğu'da savaş"
     }
   ],
   "skipped": [
